@@ -1,0 +1,20 @@
+// Kør: node test.mjs
+import assert from "node:assert/strict";
+import "./logik.js"; import { md } from "./md.mjs";
+const { styrke, behov, bland, vaelg } = globalThis.Logik, ev = (...s) => s.map(s => ({ t: 0, s, w: 1 }));
+assert.equal(styrke([]).niveau, "utestet");
+assert.equal(styrke(ev(1)).niveau, "start", "ét rigtigt svar er hverken stærkt eller usikkert");
+for (const s of [[1, 0], [0, 1]]) assert.equal(styrke(ev(...s)).niveau, "usikker", "1 af 2 er usikker uanset rækkefølge");
+assert.equal(styrke(ev(1, 1, 1)).niveau, "staerk");
+assert.equal(styrke(ev(0)).niveau, "svag");
+assert.ok(styrke(ev(0, 1, 1)).score > styrke(ev(1, 1, 0)).score, "nyeste svar vejer mest");
+const e = { fag: "FDA", status: "valgt" }, p = { fag: "SWA", status: "pensum" };
+assert.ok(behov(e, styrke(ev(0))) > behov(e, styrke([])) && behov(e, styrke([])) > behov(e, styrke(ev(1, 1, 1))));
+assert.ok(behov(e, styrke(ev(0))) > behov(p, styrke(ev(0))), "valgte FDA-emner vejer tungest");
+assert.deepEqual(bland([1, 2, 3, 4]).sort(), [1, 2, 3, 4]);
+const Q = [1, 2, 3].map(i => ({ id: "q" + i, emne: "a" }));
+assert.deepEqual(vaelg(Q, ['a'], 2, { q1: { ok: true, t: 1 }, q2: { ok: false, t: 1 } }).sort(), ['q2', 'q3'], 'usete og forkerte før det, man kan');
+assert.equal(md("- a\n  - b\n- c"), "<ul><li>a<ul><li>b</li></ul></li><li>c</li></ul>");
+assert.match(md("|A|B|\n|-|-|\n|1|`x|y`|"), /<th>A<\/th>/);
+assert.ok(!md("<script>x</script>").includes("<script>"));
+console.log("ok");

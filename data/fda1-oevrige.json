@@ -1,0 +1,1747 @@
+{
+ "emner": [
+  {
+   "id": "bmc-to-be",
+   "titel": "Business Model Canvas TO-BE",
+   "status": "fravalgt",
+   "kort": "En BMC TO-BE viser, hvordan forretningsmodellen skal se ud i fremtiden.",
+   "hvad": "Det er det samme canvas med ni felter som i AS-IS, men nu beskriver det en ønsket fremtid. Den skal bygge på analysen, altså SWOT, TOWS og eventuelt et pattern, og ikke på frie idéer. Meget af den er antagelser, og de skal markeres. LEAP nævnes i fagets oversigt sammen med BMC, men pensum forklarer ikke ordet.",
+   "bruges_til": "Man bruger den, når forretningsmodellen skal ændres, fx med nye kunder, en ny måde at tjene penge på eller et nyt tilbud.",
+   "saadan": [
+    "Start med resultatet af SWOT og TOWS",
+    "Vælg, hvilken kunde modellen gælder for, fx privatkunder eller virksomheder",
+    "Find eventuelt et pattern, der passer",
+    "Udfyld ét felt ad gangen, og begynd med værditilbud og kunder",
+    "Markér, hvad der er antagelser",
+    "Sammenlign med AS-IS, og peg på det, der er ændret"
+   ],
+   "begreber": [
+    {
+     "term": "TO-BE",
+     "def": "Den ønskede fremtidige tilstand. Det modsatte er AS-IS, som er tilstanden i dag."
+    },
+    {
+     "term": "Antagelse",
+     "def": "Noget, man tror er rigtigt, men endnu ikke har undersøgt. En fremtidsmodel er fuld af dem."
+    },
+    {
+     "term": "Trigger-spørgsmål",
+     "def": "Et spørgsmål, der sætter idéer i gang, fx: Hvordan kunne vi få faste indtægter i stedet for engangssalg?"
+    },
+    {
+     "term": "Frontstage",
+     "def": "Den del af canvasset, kunden møder: kunder, kanaler, relationer og værditilbud."
+    },
+    {
+     "term": "Backstage",
+     "def": "Den del, kunden ikke ser: aktiviteter, ressourcer og partnere."
+    }
+   ],
+   "fordele": [
+    "Gør strategien konkret",
+    "Viser, hvad en ændring betyder i alle ni felter",
+    "Kan sammenlignes direkte med AS-IS"
+   ],
+   "ulemper": [
+    "Bygger på antagelser, der skal testes",
+    "Viser ikke, hvordan man kommer derhen",
+    "Giver kun lidt, hvis forretningsmodellen ikke skal ændres"
+   ],
+   "foelger_op": [
+    {
+     "id": "vpc",
+     "tekst": "Tester, om det nye værditilbud passer til kunden."
+    },
+    {
+     "id": "gap",
+     "tekst": "Viser, hvad der mangler for at komme fra nu til ønsket tilstand."
+    },
+    {
+     "id": null,
+     "tekst": "Test af de vigtigste antagelser, før man bruger mange penge."
+    }
+   ],
+   "eksempel": "En boghandel, der kun sælger enkelte bøger, tegner en TO-BE med et månedligt bogabonnement. Så ændrer indtægter, kunderelation og aktiviteter sig på samme tid. (Eget eksempel)",
+   "fravalg": {
+    "hvorfor": "Forretningsmodellen skulle ikke ændres. The Bank Live har samme kunder, samme værditilbud og samme provision efter vores løsning. Det er en intern proces, vi forbedrer, og det vurderede vi i tekst i afsnit 7.4.",
+    "kunne_have_givet": "Den kunne have testet påstanden i 7.4. Et bud er, at The Back Office ville stå som ny nøgleressource, og at der ville komme en omkostning til drift. Kunder og indtægter ville være de samme.",
+    "hvornaar": "Når en virksomhed vil have nye kunder, et nyt tilbud eller en ny måde at tjene penge på."
+   },
+   "billeder": [
+    "bilag05-bmc.jpg"
+   ],
+   "kilder": [
+    "FDA forelæsning 4, slide 12-17",
+    "Fagets oversigt (ordet LEAP)",
+    "Rapport afsnit 3.3.3 og 7.4"
+   ],
+   "fag": "FDA"
+  },
+  {
+   "id": "vpc",
+   "titel": "Value Proposition Canvas",
+   "status": "fravalgt",
+   "kort": "VPC undersøger, om det, en virksomhed tilbyder, passer til det, kunden har brug for.",
+   "hvad": "VPC zoomer ind på to felter i BMC: værditilbud og kundesegment. Cirklen er kundens profil med opgaver, besvær og ønsker. Firkanten er virksomhedens tilbud og viser, hvordan det hjælper. Når de to sider passer sammen, taler man om fit.",
+   "bruges_til": "Man bruger den, når man skal udvikle eller forbedre et tilbud og vil sikre sig, at kunden faktisk har brug for det.",
+   "saadan": [
+    "Vælg ét kundesegment",
+    "Customer jobs: Hvad prøver kunden at få gjort?",
+    "Pains: Hvad er besværligt eller risikabelt?",
+    "Gains: Hvad ville gøre kunden glad?",
+    "Rangér dem efter, hvor vigtige de er for kunden",
+    "Pain relievers og gain creators: Hvordan hjælper vi med netop det?",
+    "Products and services: Hvilke produkter giver den hjælp?",
+    "Tjek, om der er fit, og test det med rigtige kunder"
+   ],
+   "begreber": [
+    {
+     "term": "Customer jobs",
+     "def": "Det, kunden prøver at få gjort. Det kan være praktisk, socialt eller følelsesmæssigt."
+    },
+    {
+     "term": "Pains",
+     "def": "Det, der irriterer, forhindrer eller er en risiko for kunden før, under og efter opgaven."
+    },
+    {
+     "term": "Gains",
+     "def": "De resultater og fordele, kunden ønsker sig, fra det nødvendige til det uventede."
+    },
+    {
+     "term": "Pain relievers",
+     "def": "Den måde, tilbuddet fjerner eller mindsker bestemte pains på."
+    },
+    {
+     "term": "Gain creators",
+     "def": "Den måde, tilbuddet skaber bestemte gains på."
+    },
+    {
+     "term": "Products and services",
+     "def": "De konkrete produkter og ydelser, værditilbuddet bygger på."
+    },
+    {
+     "term": "Problem-solution fit",
+     "def": "Der er fit på papiret: Tilbuddet svarer på noget, kunden går op i."
+    },
+    {
+     "term": "Product-market fit",
+     "def": "Der er fit i markedet: Kunderne vil faktisk have det."
+    },
+    {
+     "term": "Business model fit",
+     "def": "Der er fit i banken: Tilbuddet kan leveres med overskud."
+    }
+   ],
+   "fordele": [
+    "Starter hos kunden og ikke hos produktet",
+    "Konkret og let at teste",
+    "Viser, hvilke funktioner der ikke løser noget"
+   ],
+   "ulemper": [
+    "Dækker kun to af de ni felter i BMC",
+    "Siger ikke noget om økonomi og drift",
+    "Bliver gætværk, hvis man ikke taler med kunden"
+   ],
+   "foelger_op": [
+    {
+     "id": "bmc-to-be",
+     "tekst": "Det testede værditilbud sættes ind i den nye forretningsmodel."
+    },
+    {
+     "id": "user-stories",
+     "tekst": "Kundens opgaver og besvær kan blive til brugerhistorier."
+    },
+    {
+     "id": "brugerrejse",
+     "tekst": "Viser, hvor i forløbet kundens besvær opstår."
+    }
+   ],
+   "eksempel": "Kunde: en freelancemusiker. Job: at planlægge sin måned. Pain: ved ikke, om datoen gælder. Pain reliever: et link, hvor man kan sige ja eller nej. (Eget eksempel, ikke fra rapporten)",
+   "fravalg": {
+    "hvorfor": "Vi var i tvivl mellem VPC og digital modenhed. Koordinatoren var mest interesseret i digital modenhed. Fagligt var grunden også, at værditilbuddet til artisterne ikke skulle ændres.",
+    "kunne_have_givet": "Et canvas med freelanceren som kunde kunne have vist, om svar via link og en fast frist faktisk løser det, der er vigtigst for dem. I dag kender vi kun deres behov gennem koordinatoren.",
+    "hvornaar": "Når man udvikler et nyt produkt eller er i tvivl om, hvorfor kunder vælger til eller fra."
+   },
+   "billeder": [],
+   "kilder": [
+    "FDA forelæsning 4, slide 3-9",
+    "Value Proposition Design",
+    "Rapport afsnit 3.3.2 og 3.3.3, Bilag 2"
+   ],
+   "fag": "FDA"
+  },
+  {
+   "id": "bm-environment",
+   "titel": "Business Model Environment",
+   "status": "fravalgt",
+   "kort": "Business Model Environment kortlægger de kræfter uden for virksomheden, som påvirker forretningsmodellen.",
+   "hvad": "Modellen lægger fire områder rundt om et Business Model Canvas: markedet, branchen, tendenser og makroøkonomi. Den viser det rum, forretningsmodellen skal fungere i. Virksomheden kan ikke styre kræfterne, men den kan tilpasse sig dem.",
+   "bruges_til": "Man bruger den som omverdensanalyse. Resultatet er input til muligheder og trusler i SWOT og til arbejdet med en ny forretningsmodel.",
+   "saadan": [
+    "Hæng en udfyldt BMC op i midten",
+    "Market forces: Hvem er kunderne, og hvad har de brug for?",
+    "Industry forces: Hvem er konkurrenter, leverandører og nye udbydere?",
+    "Key trends: Hvad sker der med teknologi, regler og samfund?",
+    "Macroeconomic forces: Hvordan går det med økonomi og adgang til ressourcer?",
+    "Skriv kilde på hvert fund",
+    "Udvælg de vigtigste, og flyt dem over som muligheder og trusler"
+   ],
+   "begreber": [
+    {
+     "term": "Market forces",
+     "def": "Kræfter i markedet: kunders behov, segmenter og vilje til at betale."
+    },
+    {
+     "term": "Industry forces",
+     "def": "Kræfter i branchen: konkurrenter, nye udbydere, erstatninger og leverandører."
+    },
+    {
+     "term": "Key trends",
+     "def": "Tendenser i teknologi, lovgivning, samfund og kultur."
+    },
+    {
+     "term": "Macroeconomic forces",
+     "def": "De store økonomiske forhold, fx konjunktur, kapital og priser på ressourcer."
+    },
+    {
+     "term": "Design space",
+     "def": "Det rum af muligheder og begrænsninger, en forretningsmodel skal passe ind i."
+    },
+    {
+     "term": "PESTEL",
+     "def": "En tjekliste over makroomverdenen: politik, økonomi, samfund, teknologi, miljø og lovgivning."
+    },
+    {
+     "term": "Porters Five Forces",
+     "def": "En model over konkurrencen i en branche: rivalisering, nye udbydere, erstatninger, leverandørers magt og kunders magt."
+    }
+   ],
+   "fordele": [
+    "Dækker omverdenen bredt",
+    "Er bundet direkte til BMC",
+    "Giver fakta til muligheder og trusler"
+   ],
+   "ulemper": [
+    "Tager tid og kræver eksterne kilder",
+    "Man kan samle meget uden at bruge det",
+    "Skal opdateres, fordi omverdenen ændrer sig"
+   ],
+   "foelger_op": [
+    {
+     "id": "swot",
+     "tekst": "Fundene bliver til muligheder og trusler."
+    },
+    {
+     "id": "bmc-to-be",
+     "tekst": "Omverdenen sætter rammen for den fremtidige model."
+    }
+   ],
+   "eksempel": "En lokal biograf: Streaming er en erstatning (industry forces). Familier vil have oplevelser sammen (market forces). Billigere skærme til hjemmet er en teknologitrend (key trends). Stigende huslejer er makroøkonomi. (Eget eksempel)",
+   "fravalg": {
+    "hvorfor": "Vi skrev, at formålet ikke var at ændre virksomhedens måde at fungere på, men at forbedre en intern proces. Derfor så vi ikke systematisk på omverdenen.",
+    "kunne_have_givet": "Den kunne have undersøgt de påstande, vi kun har fra interviewet: om artister søger væk fra de store selskaber, hvilke alternativer der er til SystemOne, og hvilke regler der gælder for persondata.",
+    "hvornaar": "Før enhver SWOT, der skal bruges til strategi, og når en virksomhed vil ind på et nyt marked."
+   },
+   "billeder": [],
+   "kilder": [
+    "FDA forelæsning 2, slide 6-9",
+    "Business Model Generation s. 200-211",
+    "Rapport afsnit 3.3.3 og 4.3.1"
+   ],
+   "fag": "FDA"
+  },
+  {
+   "id": "bm-patterns",
+   "titel": "Business Model Patterns",
+   "status": "fravalgt",
+   "kort": "Patterns er afprøvede opskrifter på, hvordan en forretningsmodel kan bygges stærkere.",
+   "hvad": "Et pattern er en måde at sætte felterne i en BMC sammen på, som har virket for andre. Bogen deler dem i tre: frontstage, backstage og profit formula. Frontstage handler om kunder og levering, backstage om hvordan værdien skabes, og profit formula om indtægter og omkostninger.",
+   "bruges_til": "Man bruger dem til at få idéer, når en virksomhed vil have en ny eller stærkere forretningsmodel.",
+   "saadan": [
+    "Tag udgangspunkt i jeres BMC og TOWS",
+    "Vælg, hvad I vil ændre: kunder, produktion eller indtjening",
+    "Find et pattern, der passer til problemet",
+    "Brug patternets trigger-spørgsmål på jeres egen virksomhed",
+    "Tegn ændringen ind i en BMC TO-BE",
+    "Vurdér risikoen, før I går videre"
+   ],
+   "begreber": [
+    {
+     "term": "Pattern",
+     "def": "En gentagelig opskrift på en forretningsmodel, som kan bruges i flere brancher."
+    },
+    {
+     "term": "Frontstage disruption",
+     "def": "Man ændrer, hvem kunden er, eller hvordan kunden får værdien."
+    },
+    {
+     "term": "Backstage disruption",
+     "def": "Man ændrer, hvordan værdien bliver skabt, fx med andre ressourcer eller aktiviteter."
+    },
+    {
+     "term": "Profit formula disruption",
+     "def": "Man ændrer, hvordan der tjenes penge, enten på indtægter eller omkostninger."
+    },
+    {
+     "term": "Recurring revenue",
+     "def": "Faste, gentagne indtægter i stedet for enkelte salg, fx et abonnement."
+    },
+    {
+     "term": "Freemium",
+     "def": "En gratis basisversion til mange og en betalt version til nogle, fx Spotify."
+    },
+    {
+     "term": "Bait and hook",
+     "def": "Et billigt grundprodukt, der binder kunden til at købe noget igen og igen."
+    },
+    {
+     "term": "Build-to-order",
+     "def": "Produktet laves først, når kunden har bestilt det, fx Dell."
+    },
+    {
+     "term": "Franchisors",
+     "def": "Man vokser ved at lade andre drive forretninger på ens koncept, fx McDonald's."
+    },
+    {
+     "term": "Fire risici",
+     "def": "Vil kunderne have det, kan vi levere det, kan vi tjene på det, og passer omverdenen til det?"
+    }
+   ],
+   "fordele": [
+    "Giver idéer fra modeller, der har virket",
+    "Hurtigere end at starte fra bunden",
+    "Trigger-spørgsmål gør det nemt at komme i gang"
+   ],
+   "ulemper": [
+    "Mange eksempler er fra meget store virksomheder",
+    "Man kan kopiere noget, der ikke passer",
+    "Hjælper ikke med at rette en intern proces"
+   ],
+   "foelger_op": [
+    {
+     "id": "bmc-to-be",
+     "tekst": "Patternet tegnes ind i den nye forretningsmodel."
+    },
+    {
+     "id": "vpc",
+     "tekst": "Tester, om kunden vil have det nye tilbud."
+    }
+   ],
+   "eksempel": "Spotify er freemium: Mange lytter gratis med reklamer, og nogle betaler for at slippe. De betalende er med til at finansiere, at resten kan være med gratis.",
+   "fravalg": {
+    "hvorfor": "The Bank Lives forretningsmodel skulle bevares. Vi skulle gøre en proces bedre og ikke finde en ny måde at tjene penge på.",
+    "kunne_have_givet": "Idéer til, hvordan en bedre proces kunne blive en fordel over for andre bureauer. Et bud er de patterns, der handler om aktiviteter, fordi bureauet kunne konkurrere på hurtig og sikker koordinering.",
+    "hvornaar": "Når en virksomhed vil have nye indtægter, vokse eller forsvare sig mod nye konkurrenter."
+   },
+   "billeder": [],
+   "kilder": [
+    "FDA forelæsning 3, slide 17-26",
+    "The Invincible Company (uddrag: Business Model Patterns)",
+    "Rapport afsnit 3.3.3"
+   ],
+   "fag": "FDA"
+  },
+  {
+   "id": "operating-model",
+   "titel": "Business Operating Model",
+   "status": "fravalgt",
+   "kort": "En operating model beskriver, hvordan virksomheden er indrettet for at kunne levere sin værdi.",
+   "hvad": "Forretningsmodellen siger, hvad man lever af, og for hvem man skaber værdi. Operating model siger, hvordan man får det til at ske i praksis. I undervisningen vises den som venstre side af BMC: partnere, aktiviteter, ressourcer og omkostninger. Højre side kaldes value model. Pensum går ikke dybere end det.",
+   "bruges_til": "Man bruger den til at koble strategi og drift og til at se, om ansvar, processer og systemer passer sammen i hele virksomheden.",
+   "saadan": [
+    "Start med værditilbuddet: Hvad skal vi kunne levere?",
+    "Beskriv de vigtigste aktiviteter og processer",
+    "Skriv, hvem der har ansvar og beslutter",
+    "Skriv, hvilke systemer og ressourcer der bruges",
+    "Skriv, hvilke partnere og leverandører man er afhængig af",
+    "Find steder, hvor delene ikke passer sammen"
+   ],
+   "begreber": [
+    {
+     "term": "Operating model",
+     "def": "Den måde, virksomheden er indrettet og drives på for at levere sit værditilbud."
+    },
+    {
+     "term": "Value model",
+     "def": "Højre side af BMC i undervisningens opdeling: kunder, relationer, kanaler, værditilbud og indtægter."
+    },
+    {
+     "term": "Business model",
+     "def": "Hele logikken i, hvordan virksomheden skaber, leverer og fanger værdi."
+    },
+    {
+     "term": "Proces",
+     "def": "En række aktiviteter, der tilsammen skaber et resultat. Operating model består af mange processer."
+    },
+    {
+     "term": "Beslutningsret",
+     "def": "Hvem der har lov til at afgøre noget. Ligger den det forkerte sted, bliver processen langsom."
+    },
+    {
+     "term": "POLISM (ud over pensum)",
+     "def": "En huskeregel for delene i en operating model: processer, organisation, steder, information, leverandører og ledelse."
+    }
+   ],
+   "fordele": [
+    "Kobler strategi med hverdagen",
+    "Viser ansvar, systemer og processer i sammenhæng",
+    "Kan afsløre det samme problem flere steder"
+   ],
+   "ulemper": [
+    "Overordnet og uden detaljer om det enkelte trin",
+    "Kræver indsigt i hele virksomheden",
+    "Begrebet bruges forskelligt fra sted til sted"
+   ],
+   "foelger_op": [
+    {
+     "id": "capability",
+     "tekst": "Viser, hvilke evner virksomheden skal have for at levere."
+    },
+    {
+     "id": "bpmn",
+     "tekst": "Går ned i detaljen i den enkelte proces."
+    }
+   ],
+   "eksempel": "To pizzeriaer sælger samme pizza til samme pris. Det ene laver alt i ét køkken. Det andet har et centralt køkken og fire små butikker. Forretningsmodellen ligner hinanden, men operating model er helt forskellig. (Eget eksempel)",
+   "fravalg": {
+    "hvorfor": "I rapporten begrunder vi det med, at vi ikke skulle ændre virksomhedens måde at fungere på, men forbedre én proces. En operating model ser på hele virksomheden. Den ville også have krævet mere viden, for vi interviewede kun koordinatoren.",
+    "kunne_have_givet": "Den kunne have vist, om problemet med, at ansvaret ligger ét sted og viden et andet, også findes i andre processer end tourplanen.",
+    "hvornaar": "Når en virksomhed skal omorganiseres, vokse, slås sammen med en anden eller have et fælles system på tværs."
+   },
+   "billeder": [],
+   "kilder": [
+    "FDA 5. BPMN intro 1, slide 7",
+    "Rapport afsnit 3.3.3",
+    "POLISM: Operating Model Canvas (ud over pensum)"
+   ],
+   "fag": "FDA"
+  },
+  {
+   "id": "industri-4",
+   "titel": "Industri 4.0 og den fjerde industrielle revolution",
+   "status": "fravalgt",
+   "kort": "Den fjerde industrielle revolution handler om, at digitale, fysiske og biologiske teknologier smelter sammen og ændrer samfund og virksomheder.",
+   "hvad": "Industri 4.0 er et tysk udtryk, der blev kendt på Hannover-messen i 2011, og det handler om intelligent produktion. Klaus Schwab bruger et bredere begreb, den fjerde industrielle revolution, om hele samfundet. Hans pointe er, at ændringerne sker hurtigere, bredere og dybere end før.",
+   "bruges_til": "Man bruger det til at sætte teknologi i et stort perspektiv og til at spørge, hvordan nye teknologier kan ændre en branche.",
+   "saadan": [
+    "Find de teknologier, der påvirker branchen",
+    "Spørg, hvordan de ændrer kunder, produkter og konkurrence",
+    "Skeln mellem noget, der sker nu, og noget, der er forventninger",
+    "Vurdér, hvad det betyder for netop denne virksomhed",
+    "Brug fundene som tendenser i en omverdensanalyse"
+   ],
+   "begreber": [
+    {
+     "term": "Første industrielle revolution",
+     "def": "Dampmaskine og jernbane. Arbejde går fra håndkraft til maskiner."
+    },
+    {
+     "term": "Anden industrielle revolution",
+     "def": "Elektricitet og samlebånd. Masseproduktion bliver muligt."
+    },
+    {
+     "term": "Tredje industrielle revolution",
+     "def": "Computere og internet. Kaldes også den digitale revolution."
+    },
+    {
+     "term": "Fjerde industrielle revolution",
+     "def": "Digitale, fysiske og biologiske teknologier arbejder sammen og påvirker hele samfundet."
+    },
+    {
+     "term": "Industri 4.0",
+     "def": "Intelligent produktion, hvor maskiner og systemer er forbundet og deler data."
+    },
+    {
+     "term": "Internet of Things",
+     "def": "Fysiske ting med sensorer, der er forbundet til internettet."
+    },
+    {
+     "term": "Platformøkonomi",
+     "def": "Forretning, hvor en platform forbinder dem, der tilbyder noget, med dem, der søger det."
+    },
+    {
+     "term": "Megatrend",
+     "def": "En stor og langvarig udvikling, der påvirker hele samfundet."
+    }
+   ],
+   "fordele": [
+    "Giver et stort perspektiv",
+    "Kan sætte gang i en snak om fremtiden",
+    "Viser, hvorfor hurtig forandring er et vilkår"
+   ],
+   "ulemper": [
+    "Meget overordnet",
+    "Svær at omsætte til en konkret løsning",
+    "Bogens forventninger er fra 2016-17 og skal læses som det"
+   ],
+   "foelger_op": [
+    {
+     "id": "bm-environment",
+     "tekst": "Teknologier kan sættes ind som tendenser under key trends."
+    },
+    {
+     "id": "digital-modenhed",
+     "tekst": "Viser, hvor virksomheden selv står digitalt."
+    },
+    {
+     "id": "digital-transformation",
+     "tekst": "Handler om, hvordan virksomheden faktisk forandrer sig."
+    }
+   ],
+   "eksempel": "En fabrik sætter sensorer på sine maskiner. Maskinerne melder selv, når en del er ved at være slidt, så den bliver skiftet, før den går i stykker. (Eget eksempel)",
+   "fravalg": {
+    "hvorfor": "Opgaven handlede om en intern proces hos en mindre virksomhed og ikke om megatrends i samfundet.",
+    "kunne_have_givet": "Et bredere blik på, hvordan platforme og AI kan ændre musikbranchen. Det kunne have styrket den eksterne del af SWOT'en, men næppe have ændret løsningen.",
+    "hvornaar": "Når en virksomhed skal lægge en langsigtet strategi, eller når ny teknologi kan ændre hele branchen."
+   },
+   "billeder": [],
+   "kilder": [
+    "Den fjerde industrielle revolution (Schwab), s. 15-41",
+    "Rapport afsnit 3.3.3"
+   ],
+   "fag": "FDA"
+  },
+  {
+   "id": "situationsanalyse",
+   "titel": "Situationsanalyse",
+   "status": "pensum",
+   "kort": "En situationsanalyse undersøger, hvor virksomheden står, både indefra og udefra, før man vælger strategi.",
+   "hvad": "Situationsanalysen er en samling af analyser af omverden, branche, kunder og virksomhedens egne forhold. SWOT er opsamlingen til sidst og ikke selve analysen. Lærebogen kalder SWOT et executive summary.",
+   "bruges_til": "Man bruger den til at sikre, at en strategi bygger på viden og ikke på mavefornemmelser.",
+   "saadan": [
+    "Undersøg den store omverden, fx med PESTEL",
+    "Undersøg branchen, fx med Porters Five Forces",
+    "Undersøg kunderne og deres behov",
+    "Undersøg virksomheden selv, fx med BMC",
+    "Saml det vigtigste i en SWOT",
+    "Prioritér, og brug resultatet i TOWS"
+   ],
+   "begreber": [
+    {
+     "term": "Situationsanalyse",
+     "def": "Den samlede undersøgelse af virksomhedens interne og eksterne situation."
+    },
+    {
+     "term": "Makroomverden",
+     "def": "Store forhold i samfundet, fx økonomi, lovgivning og teknologi."
+    },
+    {
+     "term": "Mikroomverden",
+     "def": "De aktører, der er tæt på virksomheden, fx kunder, konkurrenter og leverandører. Lærebogen kalder det den nære omverden."
+    },
+    {
+     "term": "Intern analyse",
+     "def": "Undersøgelse af virksomhedens egne ressourcer, evner og processer."
+    },
+    {
+     "term": "PESTEL",
+     "def": "Tjekliste over makroomverdenen: politik, økonomi, samfund, teknologi, miljø og lovgivning."
+    },
+    {
+     "term": "Porters Five Forces",
+     "def": "Model over konkurrencen i en branche med fem kræfter."
+    },
+    {
+     "term": "Executive summary",
+     "def": "En kort opsamling af det vigtigste, fx som en SWOT gør for situationsanalysen."
+    }
+   ],
+   "fordele": [
+    "Giver et samlet billede",
+    "Gør strategien bedre begrundet",
+    "Tvinger en til at se både ind og ud"
+   ],
+   "ulemper": [
+    "Kan tage lang tid",
+    "Viser et øjebliksbillede",
+    "Kan give mere viden, end man bruger"
+   ],
+   "foelger_op": [
+    {
+     "id": "swot",
+     "tekst": "Samler det vigtigste fra analyserne."
+    },
+    {
+     "id": "tows",
+     "tekst": "Gør opsamlingen til strategier."
+    }
+   ],
+   "eksempel": "En café overvejer at åbne en filial. Den undersøger lejepriser og lovkrav, andre caféer i kvarteret, hvem der bor dér, og om dens egne folk kan drive to steder. Først derefter laver den en SWOT. (Eget eksempel)",
+   "billeder": [],
+   "kilder": [
+    "Moderne markedsføring, 5. udg., kap. 11, s. 259-269",
+    "FDA forelæsning 3, slide 4-7"
+   ],
+   "fag": "FDA"
+  },
+  {
+   "id": "it-roller",
+   "titel": "IT-arkitektroller",
+   "status": "pensum",
+   "kort": "Der er fire typiske arkitektroller, som spænder fra strategi og forretning til dyb teknik.",
+   "hvad": "Business architect ser på forretningen, enterprise architect på hele it-landskabet, solution architect på en konkret løsning og technical architect på teknikken i dybden. De arbejder i forlængelse af hinanden: Retningen kommer fra forretningen, og fokus på strategi bliver mindre for hver rolle, indtil man ender i dyb teknik.",
+   "bruges_til": "Man bruger rollerne til at forstå, hvem der tager hvilke beslutninger, og hvorfor forretning og it skal tale sammen.",
+   "saadan": [
+    "Find ud af, om spørgsmålet handler om forretning, landskab, løsning eller teknik",
+    "Vælg den rolle, der passer til niveauet",
+    "Sørg for, at resultatet kan bruges af den næste rolle",
+    "I små virksomheder: Lad én person have flere roller, men hold niveauerne adskilt"
+   ],
+   "begreber": [
+    {
+     "term": "Business architect",
+     "def": "Forstår forretningen, dens mål og processer. Har mest fokus på strategi og mindst på teknologi."
+    },
+    {
+     "term": "Enterprise architect",
+     "def": "Har overblik over alle systemer og laver en plan for, hvordan de skal udvikle sig."
+    },
+    {
+     "term": "Solution architect",
+     "def": "Finder den bedste løsning på et konkret problem og oversætter behov til et it-design."
+    },
+    {
+     "term": "Technical architect",
+     "def": "Har dyb teknisk viden og sørger for, at løsningen bliver bygget og fungerer."
+    },
+    {
+     "term": "Applikationslandskab",
+     "def": "Alle de systemer, en virksomhed bruger, og hvordan de hænger sammen."
+    },
+    {
+     "term": "Roadmap",
+     "def": "En plan over tid for, hvad der skal ændres og hvornår."
+    },
+    {
+     "term": "TOGAF",
+     "def": "Et kendt rammeværk for enterprise-arkitektur."
+    }
+   ],
+   "fordele": [
+    "Gør det klart, hvem der beslutter hvad",
+    "Binder strategi og teknik sammen",
+    "Passer til forskellige størrelser virksomheder"
+   ],
+   "ulemper": [
+    "Titlerne bruges forskelligt i praksis",
+    "Små virksomheder har sjældent alle fire",
+    "Mange led kan give langsomme beslutninger"
+   ],
+   "foelger_op": [
+    {
+     "id": "capability",
+     "tekst": "Et værktøj, som især business architects bruger."
+    },
+    {
+     "id": "forretningsanalyse",
+     "tekst": "Ligger tæt på business architectens arbejde."
+    },
+    {
+     "id": "digital-transformation",
+     "tekst": "Kræver, at rollerne arbejder sammen."
+    }
+   ],
+   "eksempel": "En kommune vil have online booking af idrætshaller. Business architecten beskriver behovet, enterprise architecten ser, hvor det passer ind, solution architecten tegner løsningen, og technical architecten får den bygget rigtigt. (Eget eksempel)",
+   "billeder": [],
+   "kilder": [
+    "Plakat om IT-arkitektroller (SAP LeanIX)"
+   ],
+   "fag": "FDA"
+  }
+ ],
+ "quiz": [
+  {
+   "emne": "bmc-to-be",
+   "niveau": 1,
+   "q": "Hvad viser et Business Model Canvas AS-IS, og hvad viser et Business Model Canvas TO-BE?",
+   "valg": [
+    "AS-IS viser modellen i dag, TO-BE viser den ønskede model",
+    "AS-IS viser kunderne, TO-BE viser partnere og leverandører",
+    "AS-IS viser hele virksomheden, TO-BE viser en enkelt proces",
+    "AS-IS viser ni felter, TO-BE viser kun de felter, der ændres"
+   ],
+   "svar": 0,
+   "forklaring": "De to bruger samme skabelon med ni felter. Det er kun tidspunktet, der er forskelligt. En enkelt proces viser man med BPMN.",
+   "kilde": "FDA forelæsning 4, slide 12-17"
+  },
+  {
+   "emne": "bmc-to-be",
+   "niveau": 1,
+   "q": "Hvilke analyser skal et Business Model Canvas TO-BE bygge på ifølge undervisningen?",
+   "valg": [
+    "Ledelsens egne ønsker og idéer",
+    "Konkurrentens nuværende model",
+    "Kravene til det kommende system",
+    "Resultaterne fra SWOT og TOWS"
+   ],
+   "svar": 3,
+   "forklaring": "Fremtidsmodellen er en konsekvens af analysen. Ledelsens ønsker kan være med, men uden analyse bag er de bare idéer.",
+   "kilde": "FDA forelæsning 4, slide 12-13"
+  },
+  {
+   "emne": "bmc-to-be",
+   "niveau": 2,
+   "q": "Hvorfor er det ekstra vigtigt at markere antagelser i et Business Model Canvas TO-BE?",
+   "valg": [
+    "Den bliver lavet af færre personer end en AS-IS",
+    "Den har flere felter end en almindelig AS-IS",
+    "Den beskriver noget, som endnu ikke er sket",
+    "Den skal godkendes af kunden før brug"
+   ],
+   "svar": 2,
+   "forklaring": "Fremtiden kan man ikke slå op, så meget er gæt, der skal testes. I en AS-IS kan man i højere grad spørge eller undersøge.",
+   "kilde": "Designing Crystal Clear Business Model Canvases"
+  },
+  {
+   "emne": "bmc-to-be",
+   "niveau": 2,
+   "q": "Et Business Model Canvas TO-BE er relevant, når selve forretningsmodellen skal ændres. I hvilken butik er det tilfældet?",
+   "valg": [
+    "En butik vil have færre fejl i sin vagtplan",
+    "En butik vil gå fra engangssalg til abonnement",
+    "En butik vil skifte leverandør af sine kvitteringsruller",
+    "En butik vil vide, hvorfor en pakke blev forsinket"
+   ],
+   "svar": 1,
+   "forklaring": "Abonnement ændrer indtægter, relation og aktiviteter og dermed selve modellen. Fejl i en vagtplan er et procesproblem ligesom jeres.",
+   "kilde": "FDA forelæsning 4, slide 12-17 (eget eksempel)"
+  },
+  {
+   "emne": "bmc-to-be",
+   "niveau": 2,
+   "q": "Du har lavet et Business Model Canvas TO-BE. Hvad skal du stadig beskrive et andet sted, fordi canvasset ikke har et felt til det?",
+   "valg": [
+    "De kunder, virksomheden satser på fremover",
+    "De trin, der fører fra nu til den nye model",
+    "De indtægter, den nye model skal leve af",
+    "De partnere, den nye model er afhængig af"
+   ],
+   "svar": 1,
+   "forklaring": "Den viser målet, ikke vejen. Kunder, indtægter og partnere er derimod felter i canvasset.",
+   "kilde": "FDA forelæsning 4, slide 12-17"
+  },
+  {
+   "emne": "bmc-to-be",
+   "niveau": 3,
+   "q": "Hvad var jeres begrundelse for ikke at lave et Business Model Canvas TO-BE for The Bank Live?",
+   "valg": [
+    "Kunde, værditilbud og indtægt var uændrede",
+    "Kunden havde allerede fået lavet en selv",
+    "I manglede en AS-IS at sammenligne med",
+    "Opgaven tillod kun én model fra hvert emne"
+   ],
+   "svar": 0,
+   "forklaring": "Løsningen ændrer en intern proces. I havde en AS-IS, så manglende grundlag var ikke grunden.",
+   "kilde": "Rapport afsnit 3.3.3 og 7.4"
+  },
+  {
+   "emne": "bmc-to-be",
+   "niveau": 3,
+   "q": "Forestil dig et Business Model Canvas TO-BE for The Bank Live, hvor The Back Office er i brug og koster penge i drift. Kunder, tilbud og priser er som før. I hvilke to felter skal der en ny note?",
+   "valg": [
+    "I kundesegmenter og indtægter",
+    "I kundesegmenter og værditilbud",
+    "I indtægter og nøglepartnere",
+    "I ressourcer og omkostninger"
+   ],
+   "svar": 3,
+   "forklaring": "Systemet er en ny ressource, og driften er en ny omkostning. Artisten er stadig kunden og betaler stadig provision. I rapporten vurderede I, at selve forretningsmodellen ikke ændrer sig, og derfor lavede I ikke en TO-BE.",
+   "kilde": "Rapport afsnit 7.4 (vurdering)"
+  },
+  {
+   "emne": "vpc",
+   "niveau": 1,
+   "q": "Hvilke to felter fra Business Model Canvas går Value Proposition Canvas i dybden med?",
+   "valg": [
+    "Kanaler og kunderelationer",
+    "Indtægter og omkostninger",
+    "Værditilbud og kundesegment",
+    "Kundesegment og nøglepartnere"
+   ],
+   "svar": 2,
+   "forklaring": "VPC ser på, om tilbuddet passer til kunden. Kanaler og relationer handler om vejen til kunden og er ikke med.",
+   "kilde": "FDA forelæsning 4, slide 3"
+  },
+  {
+   "emne": "vpc",
+   "niveau": 1,
+   "q": "Hvad er 'pains' i kundeprofilen i et Value Proposition Canvas?",
+   "valg": [
+    "Det, der gør virksomhedens produkt dyrt at fremstille",
+    "Det, der fjerner kundens problemer på en smart måde",
+    "Det, der gør kundens opgave besværlig eller risikabel",
+    "Det, der får kunden til at anbefale produktet til andre"
+   ],
+   "svar": 2,
+   "forklaring": "Pains hører til kunden. Det, der fjerner dem, hedder pain relievers og hører til virksomhedens side.",
+   "kilde": "FDA forelæsning 4, slide 4-6"
+  },
+  {
+   "emne": "vpc",
+   "niveau": 2,
+   "q": "Et Value Proposition Canvas har to sider: kundens profil og virksomhedens tilbud. Hvilken side skal man ifølge undervisningen udfylde først?",
+   "valg": [
+    "Tilbuddets, så man ved, hvad kunden skal vurdere",
+    "Kundens, så tilbuddet ikke farver billedet",
+    "Tilbuddets, så prisen kan regnes ud fra starten",
+    "Kundens, så man kan springe tilbuddet helt over"
+   ],
+   "svar": 1,
+   "forklaring": "Starter man med produktet, finder man let de behov, der passer til det. Begge sider skal udfyldes, for ellers kan man ikke se fit.",
+   "kilde": "FDA forelæsning 4, slide 4"
+  },
+  {
+   "emne": "vpc",
+   "niveau": 2,
+   "q": "Value Proposition Design beskriver tre slags fit. Kunderne køber et produkt, men virksomheden taber penge på hvert salg. Hvilket fit mangler?",
+   "valg": [
+    "Business model fit",
+    "Product-market fit",
+    "Problem-solution fit",
+    "Customer job fit"
+   ],
+   "svar": 0,
+   "forklaring": "Markedet vil have produktet, så product-market fit er der. Det mangler at kunne betale sig.",
+   "kilde": "Value Proposition Design, afsnittet om fit"
+  },
+  {
+   "emne": "vpc",
+   "niveau": 2,
+   "q": "I Value Proposition Canvas skelner man mellem typer af customer jobs. En kunde siger: 'Jeg vil gerne se professionel ud over for mine kolleger.' Hvilken type job er det?",
+   "valg": [
+    "Et funktionelt job",
+    "Et støttende job",
+    "Et teknisk job",
+    "Et socialt job"
+   ],
+   "svar": 3,
+   "forklaring": "Det handler om, hvordan man bliver set af andre. Et funktionelt job er en praktisk opgave, fx at få skrevet en rapport færdig.",
+   "kilde": "Value Proposition Design, s. 12-13"
+  },
+  {
+   "emne": "vpc",
+   "niveau": 2,
+   "q": "En gruppe skriver i kundeprofilen i et Value Proposition Canvas: 'Kunden mangler vores app.' Hvorfor hører den sætning ikke til dér?",
+   "valg": [
+    "Den handler om besvær, og det må ikke stå i profilen",
+    "Den er skrevet af gruppen og ikke af kunden selv",
+    "Den handler om én kunde og ikke om flere på én gang",
+    "Den handler om produktet og ikke om kundens problem"
+   ],
+   "svar": 3,
+   "forklaring": "Kunden mangler ikke en app, men har et problem. Man skal beskrive kunden, som om produktet ikke fandtes. Flere segmenter i samme profil er tværtimod også en fejl.",
+   "kilde": "Value Proposition Design, s. 24-25"
+  },
+  {
+   "emne": "vpc",
+   "niveau": 3,
+   "q": "Hvorfor kunne I ikke have lavet en troværdig kundeprofil af freelancerne med de data, I havde?",
+   "valg": [
+    "Freelancere kan ikke være kunder i et canvas",
+    "I har ikke talt med nogen freelancere",
+    "Freelancere har ingen opgaver at beskrive",
+    "Freelancere er ukendte for koordinatoren"
+   ],
+   "svar": 1,
+   "forklaring": "Profilen skal bygge på kunden selv, og I har kun koordinatorens beskrivelse. Et canvas må gerne bruges på interne brugere og samarbejdspartnere.",
+   "kilde": "Rapport afsnit 3.2 og 3.7"
+  },
+  {
+   "emne": "bm-environment",
+   "niveau": 1,
+   "q": "Hvad beskriver et Business Model Environment?",
+   "valg": [
+    "De kræfter udefra, der påvirker forretningsmodellen",
+    "De felter i forretningsmodellen, der koster mest",
+    "De krav, en ny forretningsmodel skal leve op til",
+    "De systemer, som forretningsmodellen er bygget på"
+   ],
+   "svar": 0,
+   "forklaring": "Modellen ser på omverdenen rundt om BMC'en. Det, der koster penge, står inde i selve canvasset.",
+   "kilde": "FDA forelæsning 2, slide 6-9"
+  },
+  {
+   "emne": "bm-environment",
+   "niveau": 1,
+   "q": "En ny lov om persondata træder i kraft. Hvilket af de fire områder i Business Model Environment hører den til?",
+   "valg": [
+    "Key trends",
+    "Market forces",
+    "Industry forces",
+    "Macroeconomic forces"
+   ],
+   "svar": 0,
+   "forklaring": "Lovgivning og regulering er en del af key trends sammen med teknologi og samfund. Makroøkonomi handler om fx konjunktur og kapital.",
+   "kilde": "Business Model Generation s. 206-207"
+  },
+  {
+   "emne": "bm-environment",
+   "niveau": 1,
+   "q": "I hvilket af de fire områder i Business Model Environment hører konkurrenter og leverandører hjemme?",
+   "valg": [
+    "Market forces",
+    "Key trends",
+    "Macroeconomic forces",
+    "Industry forces"
+   ],
+   "svar": 3,
+   "forklaring": "Industry forces er branchen og dens aktører. Market forces ligger tæt på, men handler om kunderne og deres behov.",
+   "kilde": "Business Model Generation s. 204-205"
+  },
+  {
+   "emne": "bm-environment",
+   "niveau": 2,
+   "q": "Området 'industry forces' i Business Model Environment ser på rivaler, nye udbydere, erstatninger og leverandører. Hvilken kendt model ser på det samme?",
+   "valg": [
+    "Value Proposition Canvas",
+    "TOWS",
+    "Porters Five Forces",
+    "Business Model Patterns"
+   ],
+   "svar": 2,
+   "forklaring": "Begge ser på rivaler, nye udbydere, erstatninger og leverandører. TOWS bruger resultatet, men er et strategiværktøj.",
+   "kilde": "FDA forelæsning 2, slide 8"
+  },
+  {
+   "emne": "bm-environment",
+   "niveau": 2,
+   "q": "Et Business Model Environment beskriver omverdenen. Hvilke felter i en SWOT kan det give input til?",
+   "valg": [
+    "I styrker og svagheder",
+    "I muligheder og trusler",
+    "I styrker og muligheder",
+    "I svagheder og trusler"
+   ],
+   "svar": 1,
+   "forklaring": "Business Model Environment handler om det, virksomheden ikke styrer, og det er muligheder og trusler. Styrker og svagheder kommer fra interne analyser, fx BMC.",
+   "kilde": "FDA forelæsning 3, slide 7"
+  },
+  {
+   "emne": "bm-environment",
+   "niveau": 2,
+   "q": "Skal omverdenen bestemme, hvilken forretningsmodel man vælger, ifølge Business Model Generation?",
+   "valg": [
+    "Ja, den skal afgøre, hvilken model man ender med",
+    "Nej, den skal påvirke valgene, men ikke stoppe idéerne",
+    "Nej, man skal først se på den, når modellen er godkendt",
+    "Nej, den er kun vigtig, når konkurrenterne ændrer sig"
+   ],
+   "svar": 1,
+   "forklaring": "Omverdenen giver både muligheder og begrænsninger, men den vælger ikke for en. Venter man til sidst, kan modellen være forkert fra starten.",
+   "kilde": "Business Model Generation s. 200-201"
+  },
+  {
+   "emne": "bm-environment",
+   "niveau": 3,
+   "q": "I fravalgte Business Model Environment, som undersøger omverdenen. Hvilke felter i jeres SWOT fik derfor mindre belæg?",
+   "valg": [
+    "Muligheder og trusler",
+    "Styrker og svagheder",
+    "Styrker og muligheder",
+    "Svagheder og trusler"
+   ],
+   "svar": 0,
+   "forklaring": "Muligheder og trusler ligger uden for virksomheden. I jeres SWOT bygger de på interviewet og ikke på en systematisk omverdensanalyse.",
+   "kilde": "Rapport afsnit 4.3.1"
+  },
+  {
+   "emne": "bm-environment",
+   "niveau": 3,
+   "q": "I fravalgte Business Model Environment, fordi virksomheden ikke skulle ændres. Kan metoden godt bruges, selvom intet skal ændres?",
+   "valg": [
+    "Nej, den kræver, at virksomheden først bliver ændret",
+    "Nej, den kan kun bruges på helt nye virksomheder",
+    "Ja, for den viser det samme som den BMC, I lavede",
+    "Ja, for den undersøger kun omverdenen"
+   ],
+   "svar": 3,
+   "forklaring": "En omverdensanalyse beskriver det, der påvirker virksomheden, og kan sagtens støtte en procesforbedring. Derfor er jeres begrundelse svag.",
+   "kilde": "Rapport afsnit 3.3.3"
+  },
+  {
+   "emne": "bm-patterns",
+   "niveau": 1,
+   "q": "Hvad er et Business Model Pattern?",
+   "valg": [
+    "En tegning af alle virksomhedens arbejdsgange i dag",
+    "En liste over virksomhedens vigtigste konkurrenter",
+    "En afprøvet opskrift på at bygge en forretningsmodel",
+    "En fast skabelon med ni felter, der skal udfyldes"
+   ],
+   "svar": 2,
+   "forklaring": "Et pattern er en gentagelig måde at sætte felterne sammen på. Skabelonen med ni felter er selve canvasset.",
+   "kilde": "FDA forelæsning 3, slide 17-20"
+  },
+  {
+   "emne": "bm-patterns",
+   "niveau": 1,
+   "q": "Spotify har en gratis version med reklamer og en betalt version uden. Hvilket business model pattern er det?",
+   "valg": [
+    "Bait and hook",
+    "Build-to-order",
+    "Freemium",
+    "Franchisors"
+   ],
+   "svar": 2,
+   "forklaring": "Basis er gratis, og det bedre produkt koster penge. Bait and hook ligner, men dér køber man et grundprodukt og derefter forbrugsvarer til det.",
+   "kilde": "The Invincible Company (uddrag: Business Model Patterns)"
+  },
+  {
+   "emne": "bm-patterns",
+   "niveau": 2,
+   "q": "En producent sælger billige kaffemaskiner og tjener på kapslerne, som kun den selv laver. Hvilket business model pattern er det?",
+   "valg": [
+    "Freemium",
+    "Bait and hook",
+    "Franchisors",
+    "Build-to-order"
+   ],
+   "svar": 1,
+   "forklaring": "Maskinen er lokkemaden, og kapslerne er krogen, der giver indtægt igen og igen. Ved freemium er en basisudgave gratis, og her betaler man for maskinen.",
+   "kilde": "The Invincible Company (uddrag: Business Model Patterns) (eget eksempel)"
+  },
+  {
+   "emne": "bm-patterns",
+   "niveau": 2,
+   "q": "En møbelfabrik begynder først at producere, når kunden har bestilt. Kunder, tilbud og priser er de samme som før. Hvor i forretningsmodellen ligger ændringen?",
+   "valg": [
+    "Backstage, fordi aktiviteterne lægges om",
+    "Frontstage, fordi kunderne bliver nogle andre",
+    "Profit formula, fordi kunden betaler abonnement",
+    "Omverdenen, fordi branchen får nye regler"
+   ],
+   "svar": 0,
+   "forklaring": "Build-to-order ændrer, hvordan værdien skabes. Kunderne kan være præcis de samme som før.",
+   "kilde": "The Invincible Company (uddrag: Business Model Patterns)"
+  },
+  {
+   "emne": "bm-patterns",
+   "niveau": 2,
+   "q": "Hvorfor kan man ikke bare kopiere et business model pattern fra en kendt virksomhed?",
+   "valg": [
+    "Man må kun bruge ét pattern ad gangen",
+    "Man beskriver så nutiden og ikke fremtiden",
+    "Man skal betale bogens forfattere for det",
+    "Man ved ikke, om det passer til ens egen"
+   ],
+   "svar": 3,
+   "forklaring": "Eksemplerne er ofte store globale firmaer, så de skal tilpasses. Man må gerne kombinere flere patterns, og det gjorde I i undervisningsopgaven om Ønskeskyen.",
+   "kilde": "The Invincible Company (uddrag: Business Model Patterns)"
+  },
+  {
+   "emne": "bm-patterns",
+   "niveau": 2,
+   "q": "En ny forretningsidé kan vurderes på desirability, feasibility, viability og adaptability. Hvilken af de fire handler spørgsmålet 'Kan vi levere det?' om?",
+   "valg": [
+    "Desirability",
+    "Viability",
+    "Adaptability",
+    "Feasibility"
+   ],
+   "svar": 3,
+   "forklaring": "Feasibility er, om man har evner og ressourcer til det. Viability lyder næsten ens, men handler om, hvorvidt det kan betale sig.",
+   "kilde": "The Invincible Company (uddrag: Business Model Patterns)"
+  },
+  {
+   "emne": "bm-patterns",
+   "niveau": 3,
+   "q": "Hvorfor var business model patterns relevante i Ønskeskyen-opgaven, men ikke hos The Bank Live?",
+   "valg": [
+    "Ønskeskyen er en digital virksomhed, og det kræver patterns",
+    "The Bank Live er for lille til at have en forretningsmodel",
+    "Ønskeskyen skulle udvikle modellen, The Bank Live en proces",
+    "The Bank Live har allerede et pattern, der ikke må skiftes"
+   ],
+   "svar": 2,
+   "forklaring": "Metoden skal passe til opgaven. Størrelse er ikke grunden, for alle virksomheder har en forretningsmodel, og I tegnede selv The Bank Lives.",
+   "kilde": "Rapport afsnit 3.3.3"
+  },
+  {
+   "emne": "operating-model",
+   "niveau": 1,
+   "q": "Hvad beskriver en virksomheds operating model?",
+   "valg": [
+    "Hvorfor kunderne vælger virksomheden frem for andre",
+    "Hvordan virksomheden er indrettet for at levere værdi",
+    "Hvilke kræfter i omverdenen der truer virksomheden",
+    "Hvordan en enkelt arbejdsgang forløber trin for trin"
+   ],
+   "svar": 1,
+   "forklaring": "Det handler om indretning og drift. En enkelt arbejdsgang ligger et niveau længere nede og vises i BPMN.",
+   "kilde": "FDA 5, slide 7"
+  },
+  {
+   "emne": "operating-model",
+   "niveau": 1,
+   "q": "Undervisningen deler Business Model Canvas i to: value model og operating model. Hvilken del af canvasset er operating model?",
+   "valg": [
+    "Venstre side: partnere, aktiviteter, ressourcer og omkostninger",
+    "Højre side: kunder, relationer, kanaler, værditilbud og indtægter",
+    "Midten: værditilbuddet sammen med de vigtigste kundesegmenter",
+    "Bunden: indtægter og omkostninger, som de står over for hinanden"
+   ],
+   "svar": 0,
+   "forklaring": "Venstre side er det, der skal til for at levere. Højre side er det, kunden møder, og den kaldes value model.",
+   "kilde": "FDA 5, slide 7"
+  },
+  {
+   "emne": "operating-model",
+   "niveau": 2,
+   "q": "To firmaer har samme kunder, tilbud og priser, men det ene har outsourcet sit lager. Hvilken model er forskellig hos de to?",
+   "valg": [
+    "Deres operating model",
+    "Deres value model",
+    "Deres kundesegment",
+    "Deres værditilbud"
+   ],
+   "svar": 0,
+   "forklaring": "Det, kunden ser, er ens, men arbejdet er indrettet forskelligt. Value model er kundesiden, og den er den samme her.",
+   "kilde": "FDA 5, slide 7 (eget eksempel)"
+  },
+  {
+   "emne": "operating-model",
+   "niveau": 2,
+   "q": "Hvad kan man aflæse af en virksomheds operating model?",
+   "valg": [
+    "Hvad kunderne vil betale, og hvor ofte de køber",
+    "Hvilke tendenser der vil præge branchen de næste år",
+    "Hvilken aktivitet der kommer efter den, der er i gang",
+    "Hvem der har ansvar for hvad, og med hvilke systemer"
+   ],
+   "svar": 3,
+   "forklaring": "Operating model kobler ansvar, processer og systemer. Rækkefølgen af aktiviteter hører til i en procesmodel.",
+   "kilde": "FDA 5, slide 7"
+  },
+  {
+   "emne": "operating-model",
+   "niveau": 2,
+   "q": "Hvor stor en del af virksomheden viser en operating model, og hvor stor en del viser en BPMN?",
+   "valg": [
+    "Operating model: én afdeling. BPMN: hele virksomheden",
+    "Operating model: én proces. BPMN: hele indretningen",
+    "Operating model: hele indretningen. BPMN: én proces",
+    "Operating model: kun økonomien. BPMN: kun kunderne"
+   ],
+   "svar": 2,
+   "forklaring": "Forskellen er niveauet. Begge kan bruges til både nutid og fremtid, og BPMN bruges også af folk i forretningen.",
+   "kilde": "FDA 5, slide 7"
+  },
+  {
+   "emne": "operating-model",
+   "niveau": 3,
+   "q": "En operating model viser, hvordan ansvar og arbejde er fordelt internt. Hvilket punkt fra jeres SWOT handler om det?",
+   "valg": [
+    "De store selskaber har skåret ned",
+    "Ansvaret ligger ikke dér, hvor viden er",
+    "Artisten bestemmer i sidste ende",
+    "Der er tætte relationer til artisterne"
+   ],
+   "svar": 1,
+   "forklaring": "En operating model beskriver, hvordan arbejde og ansvar er fordelt internt. At artisten bestemmer, påvirker processen, men er et eksternt forhold.",
+   "kilde": "Bilag 6"
+  },
+  {
+   "emne": "operating-model",
+   "niveau": 3,
+   "q": "I fravalgte at lave en operating model for The Bank Live. Hvorfor ville den have krævet flere data, end I havde?",
+   "valg": [
+    "Den kræver regnskabstal, og dem må studerende ikke bruge",
+    "Den dækker hele virksomheden, og I interviewede én person",
+    "Den kræver adgang til SystemOnes kode og database",
+    "Den kræver en BMC TO-BE, og den havde I ikke lavet"
+   ],
+   "svar": 1,
+   "forklaring": "I havde koordinatorens syn på én proces. En operating model kræver også viden om fx booking, produktion og økonomi.",
+   "kilde": "Rapport afsnit 3.2 og 3.7"
+  },
+  {
+   "emne": "industri-4",
+   "niveau": 1,
+   "q": "Hvilke teknologier smelter ifølge Klaus Schwab sammen i den fjerde industrielle revolution?",
+   "valg": [
+    "Digitale, fysiske og biologiske",
+    "Damp, jernbaner og maskiner",
+    "Elektricitet, samlebånd og motorer",
+    "Computere, internet og telefoner"
+   ],
+   "svar": 0,
+   "forklaring": "Det nye er samspillet på tværs. Computere og internet hører til den tredje, selvom det er den, de fleste tænker på.",
+   "kilde": "Den fjerde industrielle revolution (Schwab)"
+  },
+  {
+   "emne": "industri-4",
+   "niveau": 1,
+   "q": "Hvilken teknologi drev den anden industrielle revolution?",
+   "valg": [
+    "Dampmaskine og jernbane",
+    "Computere og internet",
+    "Sensorer og kunstig intelligens",
+    "Elektricitet og samlebånd"
+   ],
+   "svar": 3,
+   "forklaring": "Den anden gjorde masseproduktion mulig. Dampmaskinen hører til den første.",
+   "kilde": "Den fjerde industrielle revolution (Schwab)"
+  },
+  {
+   "emne": "industri-4",
+   "niveau": 2,
+   "q": "Hvilket begreb dækker mest: Industri 4.0 eller Schwabs fjerde industrielle revolution?",
+   "valg": [
+    "Industri 4.0, for det dækker alle fire revolutioner",
+    "Industri 4.0, for det dækker både samfund og fabrikker",
+    "Den fjerde revolution, for Industri 4.0 er om produktion",
+    "Ingen af dem, for det er to navne for præcis det samme"
+   ],
+   "svar": 2,
+   "forklaring": "Industri 4.0 er det tyske udtryk om intelligent fabriksproduktion. Schwabs begreb dækker hele samfundet. De to bliver let byttet om.",
+   "kilde": "Den fjerde industrielle revolution (Schwab), s. 18"
+  },
+  {
+   "emne": "industri-4",
+   "niveau": 2,
+   "q": "I Industri 4.0 er maskiner forbundet og handler selv ud fra data. Hvilket eksempel viser det?",
+   "valg": [
+    "En medarbejder skriver timer ind i et regneark",
+    "En fabrik køber flere maskiner af samme type",
+    "En maskine melder selv, at en del skal skiftes",
+    "En butik sender nyhedsbreve ud til alle sine kunder"
+   ],
+   "svar": 2,
+   "forklaring": "Maskinen er forbundet og bruger data til at handle. Et regneark er digitalt, men der er ingen forbundne systemer.",
+   "kilde": "Den fjerde industrielle revolution (Schwab) (eget eksempel)"
+  },
+  {
+   "emne": "industri-4",
+   "niveau": 2,
+   "q": "Under hvilket af de fire områder i Business Model Environment hører ny teknologi som AI til?",
+   "valg": [
+    "Key trends",
+    "Market forces",
+    "Industry forces",
+    "Macroeconomic forces"
+   ],
+   "svar": 0,
+   "forklaring": "Teknologi er en tendens uden for virksomheden og hører til key trends sammen med lovgivning og samfund.",
+   "kilde": "Business Model Generation s. 206-207"
+  },
+  {
+   "emne": "industri-4",
+   "niveau": 3,
+   "q": "Hvorfor var Industri 4.0 ikke relevant for jeres opgave om The Bank Live?",
+   "valg": [
+    "Musikbranchen bliver slet ikke påvirket af ny teknologi",
+    "The Bank Live har allerede indført forbundne maskiner",
+    "Emnet er kun relevant for virksomheder i Tyskland",
+    "Problemet var en intern proces i en lille virksomhed"
+   ],
+   "svar": 3,
+   "forklaring": "Metoden skal passe til problemet. Musikbranchen bliver selvfølgelig påvirket af teknologi, så dét argument holder ikke.",
+   "kilde": "Rapport afsnit 3.3.3"
+  },
+  {
+   "emne": "situationsanalyse",
+   "niveau": 1,
+   "q": "Skal man ifølge lærebogen Moderne markedsføring lave SWOT før eller efter de andre analyser af virksomheden og markedet?",
+   "valg": [
+    "Før, for SWOT viser, hvad man skal analysere",
+    "Før, for SWOT kræver ingen viden på forhånd",
+    "Efter, for SWOT er den endelige strategi",
+    "Efter, for SWOT samler op på de andre analyser"
+   ],
+   "svar": 3,
+   "forklaring": "Lærebogen kalder SWOT en slags executive summary af hele situationsanalysen. Man skal altså have analyseret, før man samler op. Strategien kommer bagefter i TOWS.",
+   "kilde": "Moderne markedsføring, 5. udg., kap. 11, s. 259-262"
+  },
+  {
+   "emne": "situationsanalyse",
+   "niveau": 1,
+   "q": "Hvilken analysemodel bruger man til makroomverdenen, fx lovgivning, økonomi og teknologi?",
+   "valg": [
+    "Porters Five Forces",
+    "Business Model Canvas",
+    "PESTEL",
+    "Prioriteringsmatrix"
+   ],
+   "svar": 2,
+   "forklaring": "PESTEL dækker makroforhold. Porter ser også udad, men kun på konkurrencen i branchen.",
+   "kilde": "FDA forelæsning 3, slide 7"
+  },
+  {
+   "emne": "situationsanalyse",
+   "niveau": 1,
+   "q": "Hvilke felter i en SWOT kan et Business Model Canvas give input til ifølge undervisningen?",
+   "valg": [
+    "Muligheder og trusler",
+    "Styrker og svagheder",
+    "Styrker og muligheder",
+    "Svagheder og trusler"
+   ],
+   "svar": 1,
+   "forklaring": "BMC beskriver virksomheden selv og er derfor input til den interne del. Tendenser og konkurrenter kræver en omverdensanalyse.",
+   "kilde": "FDA forelæsning 3, slide 6"
+  },
+  {
+   "emne": "situationsanalyse",
+   "niveau": 2,
+   "q": "En gruppe laver en SWOT-analyse alene ud fra et interview med ledelsen om virksomhedens egen drift. Hvilken del af SWOT'en mangler gruppen data til?",
+   "valg": [
+    "Den eksterne, da markedet ikke er undersøgt",
+    "Den interne, da ledelsen ikke er en gyldig kilde",
+    "Begge dele, da et interview ikke giver rigtige data",
+    "Ingen af dem, da ledelsen har det fulde overblik"
+   ],
+   "svar": 0,
+   "forklaring": "Interviewet handler om det interne, så muligheder og trusler mangler belæg. Ledelsen er en gyldig kilde til det interne, men viser kun én vinkel.",
+   "kilde": "Moderne markedsføring, 5. udg., kap. 11, s. 261 (eget eksempel)"
+  },
+  {
+   "emne": "situationsanalyse",
+   "niveau": 2,
+   "q": "En situationsanalyse deles i interne forhold, mikroomverden og makroomverden. En leverandør sætter prisen op. Hvor hører det til?",
+   "valg": [
+    "Mikroomverdenen, da leverandøren er tæt på",
+    "Makroomverdenen, da priser er økonomi",
+    "Den interne del, da det rammer budgettet",
+    "Kundeanalysen, da kunden betaler i sidste ende"
+   ],
+   "svar": 0,
+   "forklaring": "Leverandører er en aktør tæt på virksomheden. Det rammer økonomien internt, men selve prisen bestemmer virksomheden ikke.",
+   "kilde": "Moderne markedsføring, 5. udg., kap. 11, s. 260-261 (ordet mikroomverden er ud over pensum)"
+  },
+  {
+   "emne": "situationsanalyse",
+   "niveau": 3,
+   "q": "Hvilken del af jeres situationsanalyse af The Bank Live er bedst undersøgt: den interne eller den eksterne?",
+   "valg": [
+    "Den eksterne, for I undersøgte markedet grundigt",
+    "Begge lige godt, for I brugte de samme kilder",
+    "Ingen af dem, for I havde ingen data om dem",
+    "Den interne, for I kortlagde model og proces"
+   ],
+   "svar": 3,
+   "forklaring": "I havde BMC, interview og senere BPMN om det interne. Omverdenen er kun beskrevet gennem interviewet.",
+   "kilde": "Rapport afsnit 4.3.1"
+  },
+  {
+   "emne": "situationsanalyse",
+   "niveau": 3,
+   "q": "Muligheder og trusler i jeres SWOT af The Bank Live bygger på interviewet. Hvilken ekstra analyse kunne give dem bedre belæg?",
+   "valg": [
+    "En ny gennemgang af felterne i jeres BMC",
+    "En ny TOWS med flere strategier end de elleve",
+    "En analyse af branche, regler og teknologi",
+    "En mere detaljeret BPMN over den samme proces"
+   ],
+   "svar": 2,
+   "forklaring": "Muligheder og trusler ligger uden for virksomheden, så de kræver viden om omverdenen. BMC og BPMN handler om det interne, og TOWS bruger punkterne uden at undersøge dem.",
+   "kilde": "Rapport afsnit 4.3.1 (vurdering)"
+  },
+  {
+   "emne": "it-roller",
+   "niveau": 1,
+   "q": "Undervisningen beskriver fire IT-arkitektroller. Hvilken har mest fokus på strategi og mindst på teknologi?",
+   "valg": [
+    "Business architect",
+    "Enterprise architect",
+    "Solution architect",
+    "Technical architect"
+   ],
+   "svar": 0,
+   "forklaring": "Business architecten arbejder med mål, processer og forretningens evner. Enterprise architecten er også strategisk, men skal kende hele it-landskabet.",
+   "kilde": "Plakat om IT-arkitektroller (SAP LeanIX)"
+  },
+  {
+   "emne": "it-roller",
+   "niveau": 1,
+   "q": "Undervisningen beskriver fire IT-arkitektroller. Hvilken har den dybeste tekniske viden?",
+   "valg": [
+    "Solution architect",
+    "Enterprise architect",
+    "Business architect",
+    "Technical architect"
+   ],
+   "svar": 3,
+   "forklaring": "Technical architecten er tæt på kode og drift. Solution architecten kan også teknik, men har fokus på den samlede løsning på et problem.",
+   "kilde": "Plakat om IT-arkitektroller (SAP LeanIX)"
+  },
+  {
+   "emne": "it-roller",
+   "niveau": 2,
+   "q": "En virksomhed vil have en samlet plan for, hvilke af dens 80 systemer der skal udskiftes de næste tre år. Hvilken IT-arkitektrolle har ansvar for hele systemlandskabet?",
+   "valg": [
+    "Business architect",
+    "Solution architect",
+    "Technical architect",
+    "Enterprise architect"
+   ],
+   "svar": 3,
+   "forklaring": "Det handler om hele landskabet og en plan over tid. En solution architect ser typisk på én løsning ad gangen.",
+   "kilde": "Plakat om IT-arkitektroller (SAP LeanIX)"
+  },
+  {
+   "emne": "it-roller",
+   "niveau": 2,
+   "q": "En afdeling har ét konkret problem. Hvilken IT-arkitektrolle designer den løsning, der passer til problemet?",
+   "valg": [
+    "Enterprise architect",
+    "Business architect",
+    "Solution architect",
+    "Technical architect"
+   ],
+   "svar": 2,
+   "forklaring": "Solution architecten oversætter et konkret behov til et design. Technical architecten kommer ind, når designet skal bygges i dybden.",
+   "kilde": "Plakat om IT-arkitektroller (SAP LeanIX)"
+  },
+  {
+   "emne": "it-roller",
+   "niveau": 2,
+   "q": "I hvilken rækkefølge går de fire IT-arkitektroller fra mest til mindst fokus på strategi?",
+   "valg": [
+    "Enterprise, business, technical, solution",
+    "Business, enterprise, solution, technical",
+    "Business, solution, enterprise, technical",
+    "Solution, business, enterprise, technical"
+   ],
+   "svar": 1,
+   "forklaring": "Business architecten har mest fokus på strategi, og technical architecten har mindst. Enterprise ligger før solution, fordi den laver planen for hele landskabet, mens solution ser på ét konkret problem.",
+   "kilde": "Plakat om IT-arkitektroller (SAP LeanIX)"
+  },
+  {
+   "emne": "it-roller",
+   "niveau": 3,
+   "q": "Business Model Canvas, SWOT og BPMN beskriver forretning og processer. Hvilken IT-arkitektrolle har det som sit hovedområde?",
+   "valg": [
+    "Business architect",
+    "Technical architect",
+    "Solution architect",
+    "Enterprise architect"
+   ],
+   "svar": 0,
+   "forklaring": "Modellerne beskriver forretning og processer. Jeres valg af arkitektur og integration ligner mere solution architectens arbejde.",
+   "kilde": "Plakat om IT-arkitektroller (SAP LeanIX) (vurdering)"
+  }
+ ],
+ "eksamen": [
+  {
+   "emne": "bmc-to-be",
+   "type": "fravalg",
+   "q": "Hvorfor lavede I et Business Model Canvas AS-IS, men ikke et TO-BE?",
+   "modelsvar": "Fordi vi ikke ændrer forretningsmodellen. Vi lavede AS-IS for at forstå, hvad The Bank Live lever af, og hvad vi ikke måtte ødelægge. Efter vores løsning er artisten stadig kunden, de får stadig det samme, og The Bank Live får stadig provision. Det er måden, arbejdet bliver gjort på, der er ny. Derfor viste vi fremtiden i en BPMN TO-BE i stedet. Vi vurderede også forretningsmodellen i afsnit 7.4, men kun i tekst. En BMC TO-BE kunne have testet den påstand. Mit bud er, at The Back Office så ville stå som en ny nøgleressource, og at der ville komme en driftsomkostning. I Ønskeskyen-projektet lavede vi en TO-BE, fordi opgaven dér var at udvikle selve modellen. Så vi kender metoden og valgte den fra her.",
+   "noegle": [
+    "Forretningsmodellen er uændret",
+    "Fremtiden vises i BPMN TO-BE",
+    "Vurderet i tekst i 7.4",
+    "Ny ressource og omkostning som bud",
+    "Brugt i Ønskeskyen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvornår ville du lave en?",
+     "a": "Hvis The Bank Live for eksempel ville sælge The Back Office til andre bureauer. Så er der en ny kunde og en ny indtægt."
+    }
+   ],
+   "faelde": "At sige, at intet ændrer sig. Systemet er en ny ressource, og det skal du kunne sige højt."
+  },
+  {
+   "emne": "bmc-to-be",
+   "type": "kritisk",
+   "q": "I skriver, at tourplanprocessen ikke indgår direkte i forretningsmodellen, altså jeres Business Model Canvas. Passer det?",
+   "modelsvar": "Formuleringen er for skarp. I vores BMC står der under værditilbud, at The Bank Live koordinerer showdage, musikere og crew. Tourplanen er netop den koordinering i praksis. Rapporten siger faktisk også selv, at processen kan ses som en underproces af værditilbuddet eller nøgleaktiviteterne. Det, vi mener, er, at vores løsning ikke ændrer, hvem kunden er, hvad kunden får, eller hvordan der tjenes penge. Den ændrer, hvordan arbejdet bliver udført. Man kan sige, at værditilbuddet bliver leveret mere stabilt, fordi freelancerne får rigtige datoer og kan svare. I dag ville vi skrive, at processen understøtter forretningsmodellen, i stedet for at den ikke indgår direkte. En lille BMC TO-BE ville have gjort det tydeligere for læseren.",
+   "noegle": [
+    "Koordinering står som værditilbud",
+    "Processen understøtter modellen",
+    "Kunde, tilbud og indtægt er uændrede",
+    "Bedre formulering i dag"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilket felt bliver mest påvirket?",
+     "a": "Nøgleressourcer, fordi The Back Office kommer til, og nøgleaktiviteter, fordi arbejdet bliver udført anderledes."
+    }
+   ]
+  },
+  {
+   "emne": "vpc",
+   "type": "fravalg",
+   "q": "Hvorfor brugte I ikke et Value Proposition Canvas, og hvad kunne det have givet?",
+   "modelsvar": "Et Value Proposition Canvas undersøger, om et tilbud passer til kunden. På den ene side har man kundens opgaver, besvær og ønsker. På den anden side har man, hvordan tilbuddet hjælper. Vi var faktisk i tvivl om det. Vi valgte det fra, fordi problemet hos The Bank Live lå i en intern proces og ikke i det, artisterne får. Koordinatoren var også mere interesseret i digital modenhed. Men vi mistede noget. Hvis vi havde lavet et canvas med freelanceren som kunde, kunne vi have undersøgt, hvad der er vigtigst for dem. Det kunne for eksempel være at få svar tidligt eller at kunne sige nej uden at miste fremtidige job. Det ville dog kræve, at vi talte med freelancere, og det gjorde vi ikke. Uden det ville canvasset have været gæt.",
+   "noegle": [
+    "Hvad VPC gør",
+    "Problemet lå i processen",
+    "Koordinatorens interesse",
+    "Freelanceren som mulig kunde",
+    "Kræver samtale med freelancere"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på en pain og en gain?",
+     "a": "En pain er noget, kunden vil undgå. En gain er noget, kunden ønsker at opnå."
+    },
+    {
+     "q": "Hvad er fit?",
+     "a": "At tilbuddet svarer på de opgaver, besvær og ønsker, der er vigtigst for kunden."
+    }
+   ],
+   "faelde": "Kun at sige, at kunden hellere ville have noget andet."
+  },
+  {
+   "emne": "vpc",
+   "type": "forklar",
+   "q": "Hvordan hænger Value Proposition Canvas sammen med Business Model Canvas?",
+   "modelsvar": "Man kan se det som et forstørrelsesglas. Business Model Canvas viser hele forretningen i ni felter. Value Proposition Canvas går tæt på to af dem, værditilbud og kundesegment. I vores BMC står der for eksempel, at værditilbuddet er at formidle koncerter og koordinere musikere og crew. Det er ydelser, og man kan ikke se, hvilket problem de løser for artisten. Et Value Proposition Canvas ville tvinge os til at sige det: Hvad prøver artisten at opnå, hvad er besværligt, og hvordan hjælper The Bank Live? Bagefter kan man gå tilbage til BMC'en og skrive værditilbuddet skarpere. De to modeller supplerer altså hinanden. VPC viser, om kunden vil have tilbuddet. BMC viser, om man også kan levere det og leve af det.",
+   "noegle": [
+    "Zoom på to felter",
+    "Vores værditilbud er skrevet som ydelser",
+    "VPC kræver kundens problem",
+    "BMC viser, om forretningen hænger sammen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er business model fit?",
+     "a": "At tilbuddet ikke kun er ønsket af kunden, men også kan leveres med overskud."
+    }
+   ]
+  },
+  {
+   "emne": "bm-environment",
+   "type": "fravalg",
+   "q": "Hvorfor lavede I ikke et Business Model Environment?",
+   "modelsvar": "Vi valgte det fra, fordi vi skulle forbedre en intern proces og ikke finde en ny plads i markedet. Et Business Model Environment ser på fire ting uden om virksomheden: markedet, branchen, tendenser og økonomi. Vi kender metoden, for vi brugte alle fire områder i Ønskeskyen-projektet. Men jeg synes, det er vores svageste fravalg. Vores SWOT har muligheder og trusler, og de skal egentlig komme fra sådan en analyse. Hos os kommer de kun fra interviewet. En kort version havde været nok. Den kunne have undersøgt, om artister faktisk søger væk fra de store selskaber, hvilke alternativer der er til SystemOne, og hvad reglerne om persondata betyder for freelancernes data. Det ville ikke have ændret selve processen, men det havde gjort vores strategi mere sikker.",
+   "noegle": [
+    "Fire områder uden om BMC",
+    "Fravalgt på grund af intern proces",
+    "Brugt i Ønskeskyen",
+    "Muligheder og trusler er svagt dokumenteret",
+    "En kort version havde været nok"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilket område ville du starte med?",
+     "a": "Branchen, fordi afhængigheden af SystemOne er den trussel, der påvirker løsningen mest."
+    },
+    {
+     "q": "Hvor ville du finde data?",
+     "a": "Fx brancheorganisationer, leverandørers hjemmesider og Datatilsynets vejledninger."
+    }
+   ],
+   "faelde": "At forsvare fravalget for hårdt. Vis, at du kan se konsekvensen."
+  },
+  {
+   "emne": "bm-environment",
+   "type": "kobling",
+   "q": "Hvad er forskellen på Business Model Environment, PESTEL og Porters Five Forces?",
+   "modelsvar": "De ser alle på omverdenen, men med forskellig bredde. PESTEL ser på de store forhold: politik, økonomi, samfund, teknologi, miljø og lov. Porter ser på konkurrencen i en branche, altså rivaler, nye udbydere, erstatninger, leverandører og kunder. Business Model Environment samler begge dele og lægger også markedet til. Den er samtidig tegnet rundt om et Business Model Canvas, så man direkte kan se, hvilket felt en ændring rammer. Hvis en leverandør bliver stærkere, kan man for eksempel se det over for nøglepartnere. For os ville Business Model Environment have været det naturlige valg, fordi vi allerede havde en BMC. PESTEL alene ville have været for bredt, og Porter alene ville ikke have fanget regler om persondata.",
+   "noegle": [
+    "PESTEL er makro",
+    "Porter er branchen",
+    "BME samler og tilføjer markedet",
+    "BME er bundet til BMC"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvor passer GDPR ind?",
+     "a": "Under lov i PESTEL og under key trends i Business Model Environment."
+    }
+   ]
+  },
+  {
+   "emne": "bm-patterns",
+   "type": "fravalg",
+   "q": "Hvad er Business Model Patterns, og hvorfor brugte I dem ikke i projektet?",
+   "modelsvar": "Patterns er opskrifter på forretningsmodeller, som har virket for andre. Et kendt eksempel er freemium, hvor basis er gratis, og nogle betaler for mere. De er delt i tre grupper: dem, der ændrer noget for kunden, dem, der ændrer, hvordan værdien skabes, og dem, der ændrer, hvordan der tjenes penge. Vi brugte dem ikke, fordi The Bank Live ikke skal have en ny forretningsmodel. De tjener provision på at formidle artister, og det skal de blive ved med. Vores opgave var at gøre tourplanprocessen bedre. I Ønskeskyen-projektet brugte vi patterns, fordi vi dér skulle finde en ny måde at skabe indtægter på. Så det er et bevidst valg. Havde vi brugt dem her, kunne det have givet idéer til, om god koordinering kan være en fordel over for andre bureauer. Men det lå uden for opgaven.",
+   "noegle": [
+    "Afprøvede opskrifter",
+    "Tre grupper",
+    "Forretningsmodellen bevares",
+    "Brugt i Ønskeskyen",
+    "Mulig idé: koordinering som fordel"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Giv et eksempel på et backstage-pattern.",
+     "a": "Build-to-order, hvor man først producerer, når ordren er der. Dell er bogens eksempel."
+    },
+    {
+     "q": "Hvilke patterns brugte I i Ønskeskyen?",
+     "a": "Recurring revenue og efficiency disruptors."
+    }
+   ]
+  },
+  {
+   "emne": "bm-patterns",
+   "type": "fordele-ulemper",
+   "q": "Hvad er fordelen og ulempen ved at bruge færdige business model patterns?",
+   "modelsvar": "Fordelen er, at man ikke starter på bar bund. Man kan se, hvad der har virket for andre, og bruge spørgsmålene i bogen på sin egen virksomhed. For eksempel: Hvordan kunne vi få faste indtægter i stedet for enkelte salg? Det er en hurtig måde at få idéer på, og det hænger godt sammen med canvasset, fordi hvert pattern viser, hvilke felter der ændrer sig. Ulempen er, at eksemplerne tit er store firmaer som IKEA, Dell og Spotify. Det, der virker for dem, virker ikke nødvendigvis for et lille bookingbureau med tætte personlige relationer. Et pattern er altså et forslag, som skal testes. Man skal spørge, om kunderne vil have det, om man kan levere det, om det kan betale sig, og om omverdenen er til det.",
+   "noegle": [
+    "Idéer fra afprøvede modeller",
+    "Trigger-spørgsmål",
+    "Viser ændrede felter",
+    "Eksemplerne er store firmaer",
+    "De fire risici"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad kommer efter et pattern?",
+     "a": "Man tegner det ind i en BMC TO-BE og tester de vigtigste antagelser."
+    }
+   ]
+  },
+  {
+   "emne": "operating-model",
+   "type": "fravalg",
+   "q": "Hvorfor fravalgte I operating model, og hvad kunne den have givet jer?",
+   "modelsvar": "En operating model beskriver, hvordan hele virksomheden er indrettet: hvem der gør hvad, med hvilke processer og systemer. I undervisningen er det venstre side af Business Model Canvas. Vi fravalgte den, fordi vores projekt handlede om én proces og ikke hele virksomheden. Vi havde også kun interviewet koordinatoren, så vi manglede viden om resten. Men den kunne have været interessant, for et af vores vigtigste fund er netop et problem med indretningen. Koordinatoren har ansvaret for tourplanen, men det er produktionen, der kender holdene. Vi løste det i den ene proces ved at flytte ansvaret. En operating model kunne have vist, om det samme sker andre steder, for eksempel ved fakturering eller kontrakter. Det ville være et godt næste projekt, hvis The Bank Live vil samle flere arbejdsgange.",
+   "noegle": [
+    "Hvordan virksomheden er indrettet",
+    "Afgrænset til én proces",
+    "Kun ét interview",
+    "W2 er et indretningsproblem",
+    "Kunne vise problemet på tværs"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på en business model og en operating model?",
+     "a": "Business model er, hvad man lever af, og for hvem. Operating model er, hvordan man får det gjort."
+    },
+    {
+     "q": "Hvad dækker venstre side af BMC?",
+     "a": "Partnere, aktiviteter, ressourcer og omkostninger."
+    }
+   ],
+   "faelde": "At forveksle den med BPMN. BPMN er én proces, operating model er hele indretningen."
+  },
+  {
+   "emne": "operating-model",
+   "type": "kobling",
+   "q": "Er jeres løsning ikke en ændring af The Bank Lives operating model?",
+   "modelsvar": "Jo, i lille skala. Vi ændrer, hvem der har ansvaret for at afstemme holdet, og vi tilføjer et nyt system. Begge dele hører til virksomhedens indretning. Derfor er det rigtigt at sige, at forretningsmodellen er den samme, men at en del af operating model bliver ændret. Kunden får det samme og betaler det samme. Vi kaldte det ikke operating model i rapporten, fordi vi arbejdede på procesniveau og viste ændringen i BPMN TO-BE. Det, vi dermed ikke har undersøgt, er, hvad det betyder for resten af virksomheden. Når produktionen får en ny opgave, tager det tid fra noget andet. Den konsekvens burde man undersøge, før man indfører løsningen, og det kræver, at man taler med produktionen.",
+   "noegle": [
+    "Ansvar og system ændres",
+    "Forretningsmodellen er uændret",
+    "Vist i BPMN TO-BE",
+    "Konsekvens for produktionen er ikke undersøgt"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan ville du undersøge det?",
+     "a": "Tale med de produktionsansvarlige og prøve den nye proces af på en enkelt måned eller artist."
+    }
+   ]
+  },
+  {
+   "emne": "industri-4",
+   "type": "fravalg",
+   "q": "Hvorfor er Industri 4.0 ikke med i jeres rapport?",
+   "modelsvar": "Fordi vores problem ligger et helt andet sted. Industri 4.0 og den fjerde industrielle revolution handler om store teknologiske bevægelser som sensorer, robotter og kunstig intelligens, der ændrer hele brancher. Hos The Bank Live var problemet, at koordinatoren retter datoer i hånden i Excel, og at ingen har overblik over, hvem der har svaret. Det løser man ikke med en megatrend, men med en bedre proces, tydeligt ansvar og et enkelt system. Digital modenhed passede bedre, fordi den viser, hvor virksomheden selv står. Havde vi taget emnet med, ville det mest have givet perspektiv, for eksempel på hvordan platforme og AI kan ændre bookingbranchen. Det kunne have været en del af en omverdensanalyse, men jeg tror ikke, det havde ændret vores løsning.",
+   "noegle": [
+    "Store teknologiske bevægelser",
+    "Problemet er manuelt arbejde og ansvar",
+    "Digital modenhed passer bedre",
+    "Kunne give perspektiv i en omverdensanalyse"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på Industri 4.0 og Schwabs begreb?",
+     "a": "Industri 4.0 handler om intelligent produktion. Schwabs begreb handler om hele samfundet."
+    },
+    {
+     "q": "Hvilken industriel revolution er The Bank Live i?",
+     "a": "Deres problemer er typisk den tredje: computere og filer, der ikke hænger sammen."
+    }
+   ]
+  },
+  {
+   "emne": "industri-4",
+   "type": "kritisk",
+   "q": "Kunne ny teknologi som AI ikke have løst problemet for The Bank Live?",
+   "modelsvar": "Måske en del af det, men jeg tror ikke, det var det rigtige sted at starte. Automatisk læsning af mails blev nævnt i kundeinterviewet, og vi har den med i SWOT'en under GDPR. Men vores rodårsager handler om, at ansvaret ligger det forkerte sted, og at der ikke er en fast måde at svare på. AI kan ikke afgøre, om en musiker kan spille på en bestemt dato, hvis musikeren ikke har svaret. Der er også et hensyn til persondata, når man læser folks mails. Derfor valgte vi en enkel løsning: et link, en frist og en status, alle kan se. Når processen er på plads, og data er ens, kan man bygge videre. Så giver det også mere mening at tale om automatisering. Den rækkefølge synes jeg er vigtig: først processen, så teknologien.",
+   "noegle": [
+    "Rodårsagerne er ansvar og proces",
+    "AI kan ikke erstatte et svar",
+    "Hensyn til persondata",
+    "Først proces, så teknologi"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvor kunne AI hjælpe senere?",
+     "a": "Et bud er at finde fejl i importerede data eller foreslå afløsere. Et menneske skal stadig godkende."
+    }
+   ]
+  },
+  {
+   "emne": "situationsanalyse",
+   "type": "forklar",
+   "q": "Hvad er en situationsanalyse, og hvordan har I lavet jeres?",
+   "modelsvar": "En situationsanalyse er det arbejde, man gør, før man vælger strategi. Man undersøger både virksomheden selv og verden omkring den. SWOT'en er opsamlingen til sidst og ikke hele analysen. Hos os bygger den interne del på kundeinterviewet, og vi havde vores Business Model Canvas som baggrund. Den er ret solid, fordi koordinatoren kender arbejdet indefra og gav konkrete eksempler. Den eksterne del er tyndere. Dér har vi kun, hvad koordinatoren fortalte om markedet og leverandøren. Efter lærebogen burde vi også have brugt for eksempel PESTEL eller Porter. Derefter samlede vi det i SWOT, prioriterede punkterne og lavede TOWS. Så forløbet er rigtigt, men et af leddene mangler. Det skriver vi også selv i rapporten.",
+   "noegle": [
+    "Før strategi",
+    "Internt og eksternt",
+    "SWOT er opsamlingen",
+    "Intern del solid, ekstern del tynd",
+    "Forløb: SWOT, prioritering, TOWS"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på makro og mikro?",
+     "a": "Makro er de store forhold i samfundet. Mikro er aktører tæt på, som kunder og leverandører."
+    }
+   ]
+  },
+  {
+   "emne": "situationsanalyse",
+   "type": "kobling",
+   "q": "Hvilke af jeres modeller hører til situationsanalysen, og hvilke hører til strategien?",
+   "modelsvar": "BMC AS-IS og SWOT hører til situationsanalysen. De beskriver, hvordan det ser ud nu, og de må ikke indeholde løsninger. Prioriteringsmatricen ligger midt imellem, for dér vælger vi, hvad der er vigtigst. TOWS er strategi, fordi den siger, hvad man skal gøre. Senere har vi samme skel i procesarbejdet: SIPOC og BPMN AS-IS beskriver situationen, og BPMN TO-BE viser den ønskede fremtid. Skellet er vigtigt, fordi man ellers kommer til at blande fakta med ønsker. Hvis vi havde skrevet 'indfør et nyt system' i SWOT'en, havde vi valgt løsningen, før vi havde forstået problemet. Vi er næsten konsekvente. Et sted, hvor det glipper, er, at rapporten nævner ønsket om optimering som en styrke, og det er ikke et forhold i situationen.",
+   "noegle": [
+    "BMC og SWOT er situation",
+    "Matricen udvælger",
+    "TOWS er strategi",
+    "Bland ikke fakta og løsning",
+    "Eksempel på, hvor det glipper"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor må en SWOT ikke indeholde løsninger?",
+     "a": "Fordi den skal beskrive grundlaget. Løsningen skal komme ud af analysen og ikke ligge i den."
+    }
+   ]
+  },
+  {
+   "emne": "it-roller",
+   "type": "forklar",
+   "q": "Hvilke arkitektroller kender du, og hvordan adskiller de sig?",
+   "modelsvar": "Jeg kender fire. Business architecten er tættest på forretningen og ser på mål, processer og hvad virksomheden skal kunne. Enterprise architecten har overblik over alle systemerne og laver en plan for, hvordan de skal udvikle sig. Solution architecten arbejder med et konkret problem og designer en løsning, der passer til kravene. Technical architecten har den dybeste tekniske viden og sørger for, at løsningen bliver bygget rigtigt. Man kan se dem som en kæde, hvor det starter med strategi og bliver mere teknisk undervejs. I store virksomheder er det forskellige personer. I små har én person tit flere roller. Det vigtige er, at man ved, hvilket niveau man taler på. Ellers kan man komme til at diskutere database, før man er enige om, hvilket problem der skal løses.",
+   "noegle": [
+    "Fire roller",
+    "Fra strategi til teknik",
+    "Kæde, hvor de afleverer til hinanden",
+    "Små firmaer samler roller"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilken rolle ville du selv helst have?",
+     "a": "Svar ærligt, og begrund det med noget, du lavede i projektet."
+    }
+   ]
+  },
+  {
+   "emne": "it-roller",
+   "type": "kobling",
+   "q": "Hvilke arkitektroller har I selv haft i projektet?",
+   "modelsvar": "Vi har i praksis været omkring dem alle i lille skala. Da vi lavede Business Model Canvas, SWOT og BPMN, arbejdede vi som business architects, fordi vi skulle forstå forretningen og processen. Digital modenhed og gap-analysen ligger mellem forretning og enterprise-niveau, for dér så vi på, hvor virksomheden står, og hvad der mangler. Da vi valgte arkitektur, og at data skulle komme fra SystemOne via CSV først og måske API senere, var det solution architectens arbejde. Og da vi byggede produktet og fik det til at køre i Docker, var det teknisk arkitektur. Det gav en fordel, fordi vi kunne følge et behov hele vejen fra interview til kode. Ulempen er, at vi ikke er specialister i nogen af rollerne, og at løsningen mangler hosting og et uafhængigt sikkerhedstjek, før den kan tages i brug.",
+   "noegle": [
+    "Business: BMC, SWOT, BPMN",
+    "Mellemniveau: modenhed og gap",
+    "Solution: arkitektur og integration",
+    "Technical: bygning og Docker",
+    "Fordel og ulempe"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvem ville have ansvaret hos The Bank Live bagefter?",
+     "a": "Det er ikke afklaret. Et bud er en fast kontaktperson i virksomheden og en aftale med en udvikler om drift."
+    }
+   ]
+  }
+ ]
+}

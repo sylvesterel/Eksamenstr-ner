@@ -1,0 +1,2033 @@
+{
+ "emner": [
+  {
+   "id": "terminal-linux",
+   "fag": "INFRA",
+   "titel": "Terminal og Linux",
+   "status": "pensum",
+   "kort": "Terminalen er et sted, hvor man skriver, hvad maskinen skal gøre, i stedet for at klikke.",
+   "hvad": "En terminal er et tekstvindue til maskinen. Man skriver en kommando, og maskinen svarer med tekst. Linux er det styresystem, som de fleste servere og containere kører på. Derfor møder man de samme kommandoer på en server, i en container og i en automatisk test.",
+   "bruges_til": "Til at styre maskiner uden skærmbillede, fx servere og containere, og til at gentage og automatisere arbejde. Det gør det også muligt at læse og kontrollere, hvad en AI-agent gør på ens maskine.",
+   "saadan": [
+    "Find ud af, hvor du er: pwd",
+    "Se, hvad der ligger her: ls -la (også skjulte filer og rettigheder)",
+    "Flyt dig: cd mappe, og cd .. for ét niveau op",
+    "Læs filer: cat (hele filen), less (bladre), head og tail (start og slut)",
+    "Lav og flyt ting: mkdir, touch, cp, mv. Slet med rm – der er ingen papirkurv",
+    "Er du i tvivl: man ls eller ls --help",
+    "Løft kun rettighederne med sudo, når det er nødvendigt"
+   ],
+   "begreber": [
+    {
+     "term": "Terminal",
+     "def": "Et tekstvindue, hvor man styrer maskinen ved at skrive kommandoer"
+    },
+    {
+     "term": "Absolut sti",
+     "def": "En sti, der starter fra roden af disken, fx /home/anna/docs. Den virker, uanset hvor man står"
+    },
+    {
+     "term": "Relativ sti",
+     "def": "En sti, der regnes fra den mappe, man står i, fx ../docs"
+    },
+    {
+     "term": "rwx",
+     "def": "Read, write, execute: retten til at læse, ændre og køre en fil"
+    },
+    {
+     "term": "Ejer, gruppe, andre",
+     "def": "De tre slags brugere, en Linux-fil har rettigheder for, i den rækkefølge"
+    },
+    {
+     "term": "chmod",
+     "def": "Kommandoen, der ændrer en fils rettigheder, fx chmod +x script.sh, så filen kan køres"
+    },
+    {
+     "term": "sudo",
+     "def": "Kører én kommando som administrator"
+    },
+    {
+     "term": "Pakkehåndtering",
+     "def": "Et program, der henter og opdaterer andre programmer, fx apt, brew eller npm"
+    },
+    {
+     "term": "Least privilege",
+     "def": "Princippet om kun at give den adgang, der er brug for"
+    }
+   ],
+   "fordele": [
+    "Samme kommandoer på egen maskine, server og container",
+    "Alt, man skriver, kan gemmes i et script og gentages præcist",
+    "Virker over netværket uden grafisk skærm",
+    "Man kan se nøjagtigt, hvad der blev kørt"
+   ],
+   "ulemper": [
+    "Man skal kende kommandoerne; intet på skærmen viser mulighederne",
+    "Fejl kan være uoprettelige: rm -r sletter uden papirkurv",
+    "Med sudo kan en lille tastefejl ramme hele maskinen"
+   ],
+   "foelger_op": [
+    {
+     "id": "bash-http",
+     "tekst": "Når man kender enkelte kommandoer, kan man kæde dem sammen og lave scripts"
+    },
+    {
+     "id": "docker",
+     "tekst": "Containere er små Linux-miljøer, så kommandoerne kan bruges direkte inde i dem"
+    },
+    {
+     "id": "sikkerhed",
+     "tekst": "Filrettigheder og sudo er de første eksempler på least privilege"
+    }
+   ],
+   "eksempel": "ls -la viser linjen -rwxr-x--- for filen report.sh. Første tegn siger, at det er en fil. Derefter kommer tre grupper: ejeren må alt (rwx), gruppen må læse og køre (r-x), og alle andre må intet (---).",
+   "kilder": [
+    "Session 2 (kursets GitHub)",
+    "Talformen for rettigheder (750) er ud over pensum"
+   ]
+  },
+  {
+   "id": "git",
+   "fag": "INFRA",
+   "titel": "Git og versionsstyring",
+   "status": "valgt",
+   "kort": "Git gemmer øjebliksbilleder af projektet, så man kan se, hvem der ændrede hvad, og gå tilbage.",
+   "hvad": "Git er et værktøj til versionsstyring. Hver gang man laver en commit, gemmes et øjebliksbillede af projektet med en besked, en tid og et navn. Hele historikken ligger på ens egen maskine. GitHub er noget andet: en hjemmeside, hvor man deler sit Git-projekt med andre.",
+   "bruges_til": "Til at arbejde flere på samme kode, spore ændringer og gå tilbage, når noget går galt. Det er også udløseren for automatiske tests.",
+   "saadan": [
+    "git clone: hent projektet til din maskine",
+    "Ret i filerne",
+    "git status: se, hvad der er ændret",
+    "git add: vælg, hvad der skal med",
+    "git commit -m \"besked\": gem et øjebliksbillede lokalt",
+    "git push: send dine commits til GitHub"
+   ],
+   "begreber": [
+    {
+     "term": "Repository",
+     "def": "Et projekt med alle filer og hele historikken"
+    },
+    {
+     "term": "Commit",
+     "def": "Et gemt øjebliksbillede af projektet med en besked, en tid og et navn"
+    },
+    {
+     "term": "Push",
+     "def": "At sende sine lokale commits til fx GitHub, så andre kan hente dem"
+    },
+    {
+     "term": "Clone",
+     "def": "At hente en fuld kopi af et repository, inklusive historikken"
+    },
+    {
+     "term": "Branch",
+     "def": "En sidevej, hvor man kan arbejde uden at forstyrre hovedversionen (ud over Session 2)"
+    },
+    {
+     "term": "Pull request",
+     "def": "En anmodning om, at andre kigger på en branch, før den flettes ind (ud over Session 2)"
+    },
+    {
+     "term": "Merge-konflikt",
+     "def": "Det, der sker, når to har ændret samme sted, og et menneske skal vælge"
+    },
+    {
+     "term": ".gitignore",
+     "def": "En liste over filer, som Git skal lade ligge, fx .env"
+    },
+    {
+     "term": "PAT",
+     "def": "Personal access token: en nøgle til GitHub med afgrænset adgang og udløbsdato"
+    },
+    {
+     "term": "CI",
+     "def": "Continuous integration: koden bliver bygget og testet automatisk, når nogen pusher"
+    }
+   ],
+   "fordele": [
+    "Fuld historik: man kan se, hvad der blev ændret og hvornår",
+    "Flere kan arbejde samtidig",
+    "Man kan gå tilbage til en version, der virkede",
+    "Automatiske tests kan starte ved hver push"
+   ],
+   "ulemper": [
+    "Konflikter, når to retter det samme sted",
+    "Historikken gemmer også fejl, fx et password, der blev slettet igen",
+    "Ikke god til store binære filer som video",
+    "Historikken viser, hvem der committede, og ikke nødvendigvis hvem der fik ideen"
+   ],
+   "foelger_op": [
+    {
+     "id": "test-qa",
+     "tekst": "Git er udløseren: Når der pushes, kører lint og tests automatisk"
+    },
+    {
+     "id": "sikkerhed",
+     "tekst": "Historikken glemmer ikke, så nøgler må aldrig committes"
+    },
+    {
+     "id": "spec-driven",
+     "tekst": "Specs, plan og opgaver ligger i samme repository som koden, så de kan følges ad"
+    }
+   ],
+   "eksempel": "Et password bliver committet mandag og slettet igen tirsdag. Tirsdagens version ser ren ud, men mandagens commit ligger stadig i historikken og hos alle, der har klonet projektet. Passwordet skal derfor skiftes.",
+   "vores": {
+    "hvor": "Rapport kap. 9 (indledning), 9.1 og 9.4, Bilag 15 (krav). Selve historikken ligger i repositoryet",
+    "gjorde": "Vi brugte Git med GitHub til samarbejdet. Specs, plan, opgaver og kode ligger i samme repository. Hovedgrenen main har 537 commits fra 2. til 15. december 2026. Når der pushes til main, eller der laves en pull request, starter GitHub Actions systemet, kører lint og tests og lukker ned igen. Filen .env er sat i .gitignore.",
+    "korrekt": [
+     "Kode, krav og specs ligger samme sted og kan følges ad",
+     "Små commits, hvor nogle henviser til et opgavenummer som T040",
+     "Nøgler er holdt ude: .env er ignoreret, og der er ingen commit med filen i historikken",
+     "Tests kører automatisk ved push til main"
+    ],
+    "kritik": [
+     {
+      "punkt": "Rapporten siger, at hver feature får sin egen Git-branch. Det gælder kun feature 001, 002 og 003. 004, 005 og 006 blev lavet direkte på main.",
+      "forsvar": "Ja, det er formuleret for bredt. Vi startede med branches og gik derefter over til at arbejde direkte på main. Det står i vores egne specs, at det var aftalt. Hver feature har sin egen mappe med spec, men ikke sin egen branch. I dag ville vi holde fast i branches og pull requests, så en anden ser ændringen før den lander."
+     },
+     {
+      "punkt": "Næsten alle commits kommer fra én konto. De to andre står som medforfattere på 530 af de 537.",
+      "forsvar": "Historikken viser, hvem der trykkede på knappen, og ikke, hvordan vi arbejdede. Linjerne med medforfattere var en regel, vi selv lavede, fordi vi ejer koden sammen. Men den kan ikke bevise, hvem der gjorde hvad, og det skal vi kunne svare på mundtligt."
+     },
+     {
+      "punkt": "Commits nævner ikke, at AI har skrevet koden. Vores egne regler forbød at sætte AI på som medforfatter.",
+      "forsvar": "AI-brugen står åbent i rapporten afsnit 3.6 og i promptloggen. Men det er rigtigt, at man ikke kan se den i Git. I dag ville vi også skrive det dér, så historikken er ærlig i sig selv."
+     },
+     {
+      "punkt": "Vi har CI, men ikke CD: Intet bliver sat i drift automatisk.",
+      "forsvar": "Det er bevidst, for hosting var uden for scope. CI giver os svar på, om koden virker. Udrulning er næste trin, når der er et sted at rulle ud til."
+     }
+    ]
+   },
+   "kilder": [
+    "Session 2 (kursets GitHub)",
+    "Rapport kap. 9 (indledning), 9.1 og 9.4",
+    "Repositoryets historik på main",
+    "Branch og pull request er ud over Session 2"
+   ]
+  },
+  {
+   "id": "bash-http",
+   "fag": "INFRA",
+   "titel": "Bash og HTTP",
+   "status": "pensum",
+   "kort": "I Bash kæder man små værktøjer sammen, og HTTP er det sprog, programmer taler sammen på nettet.",
+   "hvad": "Bash er det program, der læser kommandoerne i terminalen. Styrken er, at hvert værktøj kan én ting, og at man kan sende resultatet videre til det næste. HTTP er reglerne for, hvordan en klient spørger, og en server svarer. Med kommandoen curl kan man sende et HTTP-kald direkte fra terminalen og se præcis, hvad der kommer tilbage.",
+   "bruges_til": "Bash bruges til at undersøge logfiler og automatisere arbejde. HTTP bruges hver gang en browser, en app eller et script henter eller sender noget til en server.",
+   "saadan": [
+    "Tag et input, fx en logfil",
+    "Send det gennem små værktøjer med en pipe",
+    "Gem resultatet med > (overskriv) eller >> (tilføj)",
+    "Tjek exit code: 0 betyder, at det gik godt",
+    "Et HTTP-kald består af metode, URL, headers og måske en body",
+    "Et HTTP-svar består af statuskode, headers og body"
+   ],
+   "begreber": [
+    {
+     "term": "Pipe |",
+     "def": "Sender det, den ene kommando skriver, ind i den næste"
+    },
+    {
+     "term": "stdout og stderr",
+     "def": "To udgange fra et program: en til det normale resultat og en til fejl"
+    },
+    {
+     "term": "> og >>",
+     "def": "> gemmer i en fil og overskriver den. >> tilføjer i slutningen"
+    },
+    {
+     "term": "Exit code",
+     "def": "Et tal, et program afslutter med. 0 betyder succes, alt andet betyder fejl"
+    },
+    {
+     "term": "Miljøvariabel",
+     "def": "En værdi, der ligger uden for koden, og som programmet læser, når det starter"
+    },
+    {
+     "term": "curl",
+     "def": "En kommando, der sender et HTTP-kald fra terminalen"
+    },
+    {
+     "term": "Header",
+     "def": "Ekstra oplysninger i et kald eller svar, fx hvilket format data har"
+    },
+    {
+     "term": "Body",
+     "def": "Selve indholdet i et kald eller svar, fx JSON"
+    },
+    {
+     "term": "Bearer token",
+     "def": "En nøgle i en header. Den, der har den, har adgangen, ligesom en biografbillet"
+    },
+    {
+     "term": "set -euo pipefail",
+     "def": "En linje øverst i et script, der får det til at stoppe ved den første fejl"
+    }
+   ],
+   "fordele": [
+    "Små værktøjer kan kombineres til meget uden at skrive et program",
+    "Et script gør det samme hver gang",
+    "curl viser det rå kald, så man kan finde ud af, om fejlen ligger i frontend eller backend"
+   ],
+   "ulemper": [
+    "Lange kæder er svære at læse for andre",
+    "Et script fortsætter efter en fejl, medmindre man beder det stoppe",
+    "Nøgler kan havne i kommandohistorikken, hvis man skriver dem direkte"
+   ],
+   "foelger_op": [
+    {
+     "id": "netvaerk",
+     "tekst": "Næste skridt er at forstå, hvordan kaldet overhovedet finder frem til serveren"
+    },
+    {
+     "id": "rest",
+     "tekst": "REST er aftaler om, hvordan man bruger HTTP på en ensartet måde"
+    },
+    {
+     "id": "docker",
+     "tekst": "Healthchecks i Docker er små kommandoer, der bruger exit code"
+    }
+   ],
+   "eksempel": "cut -d' ' -f1 access.log | sort | uniq -c | sort -rn | head -5 finder de fem adresser, der har besøgt serveren mest: Tag første kolonne, sortér så ens står sammen, tæl ens, sortér efter tallet med størst først, og vis fem.",
+   "kilder": [
+    "Session 3 (Bash og HTTP)",
+    "Session 5 (report.sh)"
+   ]
+  },
+  {
+   "id": "netvaerk",
+   "fag": "INFRA",
+   "titel": "Netværk: IP, port og DNS",
+   "status": "pensum",
+   "kort": "En klient spørger, en server svarer, og på vejen imellem dem kan alt gå galt.",
+   "hvad": "Når to maskiner taler sammen, skal klienten finde den rigtige maskine og det rigtige program på den. DNS oversætter navnet til en IP-adresse, og porten vælger programmet. Et kald over netværket er ikke som et kald inde i et program: Svaret kan blive væk, og så ved man ikke, om arbejdet blev gjort.",
+   "bruges_til": "Til at forstå, hvordan browser, backend og database finder hinanden, og til at finde fejl, når de ikke gør. Det er også grundlaget for at bygge systemer, der kan tåle, at noget fejler.",
+   "saadan": [
+    "Navn til adresse: DNS slår navnet op og giver en IP. Filen /etc/hosts på egen maskine tjekkes først",
+    "Adresse til maskine: data finder vej til den IP",
+    "Port til program: porten vælger det rigtige program på maskinen",
+    "Programmet behandler kaldet og spørger måske selv en database",
+    "Svaret kommer retur, hvis alt går godt"
+   ],
+   "begreber": [
+    {
+     "term": "IP-adresse",
+     "def": "En maskines adresse på netværket. Den svarer til gadeadressen"
+    },
+    {
+     "term": "Port",
+     "def": "Et tal, der vælger et bestemt program på maskinen. Det svarer til lejlighedsnummeret"
+    },
+    {
+     "term": "DNS",
+     "def": "Telefonbogen, der oversætter et navn som github.com til en IP-adresse"
+    },
+    {
+     "term": "localhost",
+     "def": "Maskinens navn for sig selv, også skrevet 127.0.0.1"
+    },
+    {
+     "term": "0.0.0.0",
+     "def": "Når et program lytter her, tager det imod kald på alle maskinens netværk og ikke kun fra den selv"
+    },
+    {
+     "term": "SSH",
+     "def": "En krypteret forbindelse, der giver en terminal på en anden maskine. Bruger normalt port 22"
+    },
+    {
+     "term": "Connection refused",
+     "def": "Maskinen svarede, men intet program lytter på porten"
+    },
+    {
+     "term": "Timeout",
+     "def": "Der kom ikke noget svar inden for tiden, og man ved ikke hvorfor"
+    },
+    {
+     "term": "Partial failure",
+     "def": "Noget af arbejdet blev gjort, og noget gjorde ikke, og man kan ikke vide hvad"
+    },
+    {
+     "term": "Idempotent",
+     "def": "En handling, der giver samme resultat, uanset om den udføres en eller flere gange"
+    }
+   ],
+   "fordele": [
+    "Navne i stedet for adresser: serveren kan flytte, uden at brugerne mærker det",
+    "Ét navn kan pege på flere maskiner, så belastningen deles",
+    "Mange programmer kan køre på samme maskine på hver sin port"
+   ],
+   "ulemper": [
+    "Et svar kan blive væk, selv om arbejdet er gjort",
+    "Netværkskald er meget langsommere end kald inde i et program",
+    "Fejl kan ligge mange steder: DNS, netværk, port eller program"
+   ],
+   "foelger_op": [
+    {
+     "id": "docker",
+     "tekst": "Compose laver sit eget lille netværk, hvor servicenavnet fungerer som DNS-navn"
+    },
+    {
+     "id": "rest",
+     "tekst": "Når forbindelsen virker, skal parterne være enige om, hvordan man spørger og svarer"
+    }
+   ],
+   "eksempel": "En butik sender POST /charge til en betalingstjeneste. Kortet bliver trukket, men svaret bliver væk på vejen. Butikken ser en timeout. Prøver den igen uden videre, kan kunden betale to gange. Løsningen er at sende et unikt nummer med, så tjenesten kan genkende den samme betaling.",
+   "kilder": [
+    "Session 4 (Netværk)"
+   ]
+  },
+  {
+   "id": "docker",
+   "fag": "INFRA",
+   "titel": "Docker og Docker Compose",
+   "status": "valgt",
+   "kort": "Docker pakker et program med alt, det skal bruge, og Compose starter flere af dem sammen.",
+   "hvad": "Et image er en færdig pakke med programmet, dets biblioteker og indstillinger. En container er et image, der kører. Containere er adskilt fra hinanden, men deler maskinens kerne, og derfor er de lette og hurtige at starte. Docker Compose er én fil, der beskriver alle systemets containere, og hvordan de hænger sammen.",
+   "bruges_til": "Til at få et system til at køre på samme måde på alle maskiner og til at starte flere dele med én kommando. Det fjerner det klassiske problem: Det virker på min maskine.",
+   "saadan": [
+    "Skriv en Dockerfile: FROM (udgangspunkt), WORKDIR (mappe), COPY (filer ind), RUN (kør ved bygning), CMD (kør ved start)",
+    "Kopiér listen over pakker og installér dem, før resten af koden kopieres. Så kan trinnet genbruges",
+    "Byg et image, og start det som en container",
+    "Beskriv alle dele i docker-compose.yml som services",
+    "Giv databasen et volume, så data overlever",
+    "Tilføj healthcheck, og lad de andre vente på, at databasen er klar",
+    "Start det hele med docker compose up --build, og stop med docker compose down"
+   ],
+   "begreber": [
+    {
+     "term": "Image",
+     "def": "En færdig, uforanderlig pakke med program og biblioteker. Det svarer til opskriften"
+    },
+    {
+     "term": "Container",
+     "def": "Et image, der kører. Det svarer til kagen, man bager efter opskriften"
+    },
+    {
+     "term": "Dockerfile",
+     "def": "Filen med de trin, der bygger et image"
+    },
+    {
+     "term": "Layer",
+     "def": "Resultatet af hvert trin i en Dockerfile. Det gemmes, så uændrede trin ikke skal køres igen"
+    },
+    {
+     "term": "Volume",
+     "def": "Lagerplads uden for containeren, så data overlever, at containeren slettes"
+    },
+    {
+     "term": "Port mapping",
+     "def": "Kobler en port på din maskine til en port i containeren. 8080:80 betyder 8080 udenfor og 80 indenfor"
+    },
+    {
+     "term": "Service",
+     "def": "Én del af systemet i en Compose-fil, fx databasen"
+    },
+    {
+     "term": "Healthcheck",
+     "def": "En lille kommando, Docker kører igen og igen for at se, om en service virker"
+    },
+    {
+     "term": "depends_on",
+     "def": "Bestemmer startrækkefølgen i Compose. Med service_healthy venter den, til servicen er klar"
+    },
+    {
+     "term": "Virtuel maskine",
+     "def": "En hel computer lavet i software med sit eget styresystem. Tungere, men bedre adskilt end en container"
+    },
+    {
+     "term": "Mailpit",
+     "def": "En falsk mailserver til udvikling, der fanger alle mails i en lokal indbakke"
+    }
+   ],
+   "fordele": [
+    "Samme miljø på alle maskiner og i den automatiske test",
+    "Hele systemet starter med én kommando",
+    "Containere starter hurtigt og fylder mindre end virtuelle maskiner",
+    "Opsætningen står i en fil, så den kan læses og versionsstyres"
+   ],
+   "ulemper": [
+    "Endnu et lag at lære og fejlsøge i",
+    "Data forsvinder med containeren, hvis man glemmer et volume",
+    "Svagere adskillelse end en virtuel maskine, fordi kernen deles",
+    "Compose passer til én maskine. Det flytter ikke selv containere til en anden, hvis maskinen går ned"
+   ],
+   "foelger_op": [
+    {
+     "id": "cloud",
+     "tekst": "Når systemet er i containere, er næste spørgsmål, hvor de skal køre i drift"
+    },
+    {
+     "id": "test-qa",
+     "tekst": "CI starter præcis samme opsætning, så testen ligner udviklingsmiljøet"
+    },
+    {
+     "id": "sikkerhed",
+     "tekst": "Nøgler må ikke bygges ind i et image, for alle med imaget kan læse dem"
+    }
+   ],
+   "eksempel": "En ny udvikler henter projektet og skriver make up. Efter kort tid kører database, backend, frontend, Mailpit og Swagger UI, uden at udvikleren har installeret Node eller PostgreSQL på sin egen maskine.",
+   "vores": {
+    "hvor": "Rapport afsnit 9.3, Bilag 26 + 27 i mappen (arkitekturdiagrammer), docker-compose.yml",
+    "gjorde": "Vi har fem services i én Compose-fil: db (PostgreSQL 18), backend, frontend, mailpit og swagger. Databasen har en healthcheck, der kører pg_isready hvert andet sekund. Backend venter, til databasen er healthy, og Mailpit er startet. Frontend starter efter backend. Data ligger i et volume, der hedder pgdata. Alt startes med make up.",
+    "korrekt": [
+     "Healthcheck og service_healthy, så backend ikke starter, før databasen kan svare",
+     "Volume til databasen, så data overlever en genstart",
+     "Databasen har ingen åben port ud mod maskinen og kan kun nås af de andre containere",
+     "Pakkelisten kopieres og installeres før koden, så bygningen er hurtig",
+     "CI bruger samme kommandoer som udviklerne",
+     "Rapporten siger selv, at det er en udviklingsopsætning"
+    ],
+    "kritik": [
+     {
+      "punkt": "Opsætningen er kun til udvikling: Frontend kører på en udviklingsserver, kildekoden er koblet ind udefra, og udviklingslogin er slået til.",
+      "forsvar": "Ja, og det skriver vi selv i 9.3. En produktionsopsætning skal have byggede filer bag en webserver, HTTPS, ingen Mailpit, udviklingslogin slået fra og backup. I dag ville vi lave en ekstra Compose-fil til produktion, så det var bevist og ikke kun beskrevet."
+     },
+     {
+      "punkt": "Rapporten siger, at systemet starter ens på alle maskiner. Men Mailpit og Swagger UI har ikke et versionsnummer, så to maskiner kan få hver sin udgave.",
+      "forsvar": "Det er rigtigt set. De tre vigtigste dele er bedre styret: databasen står som version 18, og backend og frontend bygger på Node 26. For de to hjælpeværktøjer ville vi i dag skrive versionen på. Det er én linje hvert sted."
+     },
+     {
+      "punkt": "Rapporten siger, at backend ville fejle stille, hvis den startede før databasen. Det passer ikke med koden.",
+      "forsvar": "Det er formuleret forkert. Backend skriver en fejl i loggen og stopper med fejlkode 1. Det, vi mente, er, at man ikke ser det i browseren, og at udviklingsopsætningen kan få containeren til at se ud, som om den kører."
+     },
+     {
+      "punkt": "Backend har ingen healthcheck i Compose, og ingen services genstarter af sig selv, hvis de går ned.",
+      "forsvar": "Ja, vi har kun sikret starten. Backend har et endpoint, /api/health, der tjekker databasen, men Compose bruger det ikke. I produktion ville vi koble det på og tilføje en genstartsregel."
+     },
+     {
+      "punkt": "Diagrammet over arkitekturen mangler Mailpit og viser Node 24, mens koden kører Node 26.",
+      "forsvar": "Diagrammet er ikke blevet opdateret med koden. docker-compose.yml er den rigtige kilde. Det viser, hvorfor dokumentation skal rettes samtidig med koden."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag26-arkitektur-1.jpg",
+    "bilag26-arkitektur-2.jpg"
+   ],
+   "kilder": [
+    "Session 5 (Docker, Compose og cloud)",
+    "Rapport afsnit 9.3",
+    "docker-compose.yml på main",
+    "Billederne opskrift/kage og hus/køleskab er hjælpebilleder"
+   ]
+  },
+  {
+   "id": "cloud",
+   "fag": "INFRA",
+   "titel": "Cloud og driftsmodeller",
+   "status": "pensum",
+   "kort": "Cloud er at leje computerkraft i stedet for at eje den og vælge, hvor meget man selv vil passe.",
+   "hvad": "I stedet for at købe en server kan man leje den hos fx Microsoft eller Amazon. Der er flere trin: Jo mere leverandøren tager sig af, jo mindre skal man selv passe, og jo mindre bestemmer man. De tre klassiske trin hedder IaaS, PaaS og SaaS. Ejer man det hele selv, hedder det on-premises.",
+   "bruges_til": "Til at vælge, hvor et system skal køre, ud fra økonomi, behov for kapacitet, krav til data og hvilke folk man har til at passe det.",
+   "saadan": [
+    "Find ud af, hvad der er vigtigst: pris, kontrol, fleksibilitet eller lovkrav",
+    "On-premises: du passer alt selv",
+    "IaaS: du lejer en maskine og passer styresystem, program og data",
+    "PaaS: du afleverer din kode og dine data, og leverandøren passer resten",
+    "SaaS: du bruger et færdigt program og ejer kun dine data og indstillinger",
+    "Undersøg, hvor data ligger, hvad det koster over tid, og hvor svært det er at flytte igen"
+   ],
+   "begreber": [
+    {
+     "term": "On-premises",
+     "def": "Man ejer og passer selv serverne, typisk i sin egen bygning"
+    },
+    {
+     "term": "IaaS",
+     "def": "Infrastructure as a Service: man lejer en rå maskine og passer selv resten"
+    },
+    {
+     "term": "PaaS",
+     "def": "Platform as a Service: man afleverer kode og data, og leverandøren passer drift og opdateringer"
+    },
+    {
+     "term": "SaaS",
+     "def": "Software as a Service: et færdigt program over nettet, fx Gmail eller SystemOne"
+    },
+    {
+     "term": "Capex",
+     "def": "En stor udgift på én gang, fx køb af en server"
+    },
+    {
+     "term": "Opex",
+     "def": "En løbende udgift, fx en månedlig regning"
+    },
+    {
+     "term": "Elasticitet",
+     "def": "At kapaciteten kan skrues op og ned efter behov"
+    },
+    {
+     "term": "Vendor lock-in",
+     "def": "At man er så bundet til én leverandør, at det er dyrt eller svært at skifte"
+    }
+   ],
+   "fordele": [
+    "Man kommer hurtigt i gang uden at købe udstyr",
+    "Kapaciteten kan følge behovet",
+    "Leverandøren tager sig af meget af driften",
+    "Backup og sikkerhedsopdateringer kan købes med"
+   ],
+   "ulemper": [
+    "Regningen bliver ved med at komme",
+    "Man bliver afhængig af leverandøren",
+    "Mindre kontrol over, hvor data ligger, og hvordan det kører",
+    "Opsætningen kræver stadig viden. Fejl i den er kundens ansvar"
+   ],
+   "foelger_op": [
+    {
+     "id": "sikkerhed",
+     "tekst": "I skyen skal nøgler, adgang og persondata have en plan fra starten"
+    },
+    {
+     "id": "docker",
+     "tekst": "Containere gør det lettere at flytte mellem leverandører"
+    },
+    {
+     "id": "ibrugtagning",
+     "tekst": "Valg af drift er en del af at få systemet ud til brugerne"
+    }
+   ],
+   "eksempel": "En webshop har 20 gange så mange kunder på Black Friday. Ejer den selv sine servere, skal den købe nok til den ene dag, og resten af året står de stille. I skyen lejer den ekstra kapacitet i nogle dage. Hos The Bank Live kører vores løsning kun lokalt, men rapporten anbefaler Azure, fordi virksomheden allerede bruger Microsoft 365.",
+   "kilder": [
+    "Session 5 (Docker, Compose og cloud)",
+    "Rapport afsnit 5.1 og 9.5",
+    "Azure-eksempler og databehandleraftale er ud over pensum"
+   ]
+  },
+  {
+   "id": "sikkerhed",
+   "fag": "INFRA",
+   "titel": "Sikkerhed: login, rettigheder og secrets",
+   "status": "valgt",
+   "kort": "Sikkerhed er tre spørgsmål: Hvem er du, hvad må du, og hvor ligger nøglerne?",
+   "hvad": "Autentificering finder ud af, hvem brugeren er. Autorisation afgør, hvad brugeren må. Secrets er alt, der giver adgang, fx adgangskoder, nøgler og tokens. De skal holdes ude af koden, og hver nøgle skal kun kunne det nødvendige. Sikkerhed er aldrig helt færdig; man gør risikoen mindre i flere lag.",
+   "bruges_til": "Til at beskytte data og funktioner mod folk, der ikke skal have adgang, og til at begrænse skaden, hvis noget alligevel slipper ud.",
+   "saadan": [
+    "Find ud af, hvem brugeren er (autentificering). Fejler det, svares 401",
+    "Tjek på serveren, hvad brugeren må (autorisation). Fejler det, svares 403",
+    "Hold secrets ude af kode, Git, images, logfiler og frontend",
+    "Giv kun den adgang, der er brug for (least privilege)",
+    "Tjek alt input på serveren, og send værdier adskilt fra SQL",
+    "Hav en plan for lækkede nøgler: tilbagekald først, undersøg, giv besked, ryd op"
+   ],
+   "begreber": [
+    {
+     "term": "Autentificering",
+     "def": "At finde ud af, hvem brugeren er. Det svarer til passet i lufthavnen. Fejlkode 401"
+    },
+    {
+     "term": "Autorisation",
+     "def": "At afgøre, hvad brugeren må. Det svarer til boardingkortet. Fejlkode 403"
+    },
+    {
+     "term": "Secret",
+     "def": "Alt, der giver adgang: adgangskode, API-nøgle eller token"
+    },
+    {
+     "term": "Least privilege",
+     "def": "At man kun giver den adgang, der er brug for, og ikke mere"
+    },
+    {
+     "term": "Hash",
+     "def": "Et fingeraftryk af en værdi. Man kan sammenligne det, men ikke regne tilbage til værdien"
+    },
+    {
+     "term": "Session-cookie",
+     "def": "Et tilfældigt nummer i browseren, som serveren slår op for at se, hvem man er"
+    },
+    {
+     "term": "httpOnly",
+     "def": "En cookie-indstilling, der gør, at JavaScript på siden ikke kan læse den"
+    },
+    {
+     "term": "Rate limiting",
+     "def": "At begrænse, hvor mange forsøg der må laves inden for en periode"
+    },
+    {
+     "term": "SSO",
+     "def": "Single sign-on: ét login til flere systemer, fx med sin Microsoft-konto (ud over pensum)"
+    },
+    {
+     "term": "SQL-injection",
+     "def": "Et angreb, hvor tekst fra brugeren bliver kørt som en del af databasekommandoen"
+    },
+    {
+     "term": "OWASP Top 10",
+     "def": "En kendt liste over de mest udbredte svagheder i webapplikationer"
+    }
+   ],
+   "fordele": [
+    "Flere lag gør, at én fejl ikke åbner det hele",
+    "Rettigheder på serveren kan ikke omgås ved at ændre i browseren",
+    "Nøgler uden for koden kan skiftes uden at ændre koden"
+   ],
+   "ulemper": [
+    "Hvert ekstra lag gør systemet mere besværligt at bruge og passe",
+    "Sikkerhed kan ikke bevises færdig; der kan altid være et hul, man ikke har set",
+    "Det kræver viden, som små hold ofte mangler"
+   ],
+   "foelger_op": [
+    {
+     "id": "rest",
+     "tekst": "Statuskoderne 401 og 403 er en del af aftalen mellem frontend og backend"
+    },
+    {
+     "id": "cloud",
+     "tekst": "I drift skal nøgler flyttes fra en fil til en tjeneste, der er lavet til det"
+    },
+    {
+     "id": "test-qa",
+     "tekst": "Rettigheder kan testes automatisk med en tabel over, hvem der må hvad"
+    }
+   ],
+   "eksempel": "En freelancer er logget ind og prøver at åbne listen over alle artister. Systemet ved godt, hvem det er, så svaret er ikke 401. Men freelancere må ikke se listen, så svaret er 403.",
+   "vores": {
+    "hvor": "Rapport afsnit 9.4 og 9.5, Bilag 15 (krav), Bilag 26 + 27 i mappen",
+    "gjorde": "Freelancere logger ind med en engangskode på mail, der gælder i 10 minutter. Medarbejdere skal kunne logge ind med Microsoft, men det er ikke bygget; lokalt bruges et udviklingslogin. Der er to roller, medarbejder og administrator, og rettigheder tjekkes i backend på hvert kald. Nøgler ligger i miljøvariabler, og .env er holdt ude af Git. Cookies er httpOnly og sameSite strict, og loginforsøg er begrænset.",
+    "korrekt": [
+     "Rettigheder tjekkes på serveren og ikke kun ved at skjule knapper",
+     "Databasen gemmer kun et hash af sessioner og et nøglebeskyttet fingeraftryk af koder",
+     "Login svarer altid det samme, så man ikke kan finde ud af, hvilke mails der er oprettet",
+     "Deaktiveres en bruger, virker sessionen ikke længere fra næste kald",
+     "Værdier sendes adskilt fra SQL, så injection undgås",
+     "Backend nægter at starte i produktion, hvis udviklingslogin er slået til"
+    ],
+    "kritik": [
+     {
+      "punkt": "Microsoft-login er ikke bygget. Afsnit 9.4 kan læses, som om det findes, mens 9.5 siger, at det er uden for scope.",
+      "forsvar": "Det er rigtigt, og 9.4 burde være skrevet som en plan. Det kræver, at The Bank Live registrerer systemet hos Microsoft, og vi holdt det bevidst uden for scope. Konsekvensen er alvorlig: Medarbejdere kan ikke logge ind i produktion, før det er lavet. Derfor ville det være det første, vi byggede."
+     },
+     {
+      "punkt": "Rapporten viser ikke en gennemgang mod OWASP Top 10, selv om krav I26 om dokumenteret sikkerhed er et Must.",
+      "forsvar": "Det er et krav, vi ikke har opfyldt. Vi nævner udvalgte tiltag og anbefaler en uafhængig gennemgang. I dag ville vi lave en simpel tabel med de ti punkter, og hvad vi har gjort ved hvert af dem."
+     },
+     {
+      "punkt": "Rapporten skriver selv, at gruppens viden om cybersikkerhed er begrænset, og at AI indbyggede tiltagene.",
+      "forsvar": "Ja, og derfor skal vi kunne forklare dem. Vi har tests af login og rettigheder, men tests, som AI også har skrevet, er ikke en uafhængig kontrol. Derfor siger vi, at en anden skal gennemgå det før drift."
+     },
+     {
+      "punkt": "Rapporten beskriver ikke GDPR: hvor længe data gemmes, og hvem der har ansvaret.",
+      "forsvar": "Det mangler i rapporten. I systemet kan en administrator slette en freelancer permanent, og så fjernes koblingen i loggen også. Men der er ingen automatisk sletning og ingen frister. Det skal aftales med The Bank Live, som er dataansvarlig."
+     },
+     {
+      "punkt": "Tælleren for loginforsøg ligger i backendens hukommelse. Kører man to backends, tæller de hver for sig.",
+      "forsvar": "Det er et bevidst valg, for vi har kun én. Det står som en kommentar i koden. Ved flere ville vi flytte tælleren til et fælles sted."
+     },
+     {
+      "punkt": "Alle medarbejdere kan godkende ændringer, selv om rapporten lægger ansvaret hos koordinatoren.",
+      "forsvar": "Kun afslutning af rettelser er låst til koordinatoren og administratorer. Resten er åbent, så processen ikke går i stå ved sygdom, og loggen viser, hvem der gjorde det. Rapporten burde have været mere præcis."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag26-arkitektur-2.jpg"
+   ],
+   "kilder": [
+    "Session 20 (kursets GitHub)",
+    "Session 7 (OWASP, ekstra læsning)",
+    "Rapport afsnit 9.4 og 9.5",
+    "SSO, OAuth og OpenID Connect er ud over pensum, kilde: https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow",
+    "OWASP Top 10 2025, kilde: https://top10.owasp.org/2025/0x00_2025-Introduction"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "emne": "terminal-linux",
+   "niveau": 1,
+   "q": "Du har åbnet en Linux-terminal og ved ikke, hvilken mappe du står i. Hvilken kommando fortæller dig det?",
+   "valg": [
+    "cd",
+    "ls",
+    "pwd",
+    "man"
+   ],
+   "svar": 2,
+   "forklaring": "pwd (print working directory) skriver den mappe, du står i. ls er fristende, men den viser, hvad der ligger i mappen, og ikke hvor mappen er.",
+   "kilde": "Session 2 (kursets GitHub)"
+  },
+  {
+   "emne": "terminal-linux",
+   "niveau": 1,
+   "q": "Hvad gør sudo foran en kommando i Linux?",
+   "valg": [
+    "Kører netop den ene kommando som administrator",
+    "Kører kommandoen i baggrunden, så man kan arbejde videre",
+    "Kører kommandoen som en prøve uden at ændre noget",
+    "Kører kommandoen igen, indtil den lykkes uden fejl"
+   ],
+   "svar": 0,
+   "forklaring": "sudo løfter rettighederne for én kommando. Det er ikke en prøvekørsel: Kommandoen bliver virkelig udført, og med fulde rettigheder.",
+   "kilde": "Session 2 (kursets GitHub)"
+  },
+  {
+   "emne": "terminal-linux",
+   "niveau": 1,
+   "q": "Hvilken af disse stier i Linux er absolut?",
+   "valg": [
+    "../anna/docs",
+    "docs/anna",
+    "./docs",
+    "/home/anna/docs"
+   ],
+   "svar": 3,
+   "forklaring": "En absolut sti starter med / fra roden og virker, uanset hvor man står. ../anna/docs ligner, men den regnes fra den mappe, man står i, og er derfor relativ.",
+   "kilde": "Session 2 (kursets GitHub)"
+  },
+  {
+   "emne": "terminal-linux",
+   "niveau": 2,
+   "q": "En fil i Linux har rettighederne -rwxr-x---. Hvad må et medlem af filens gruppe?",
+   "valg": [
+    "Læse, ændre og køre filen ligesom ejeren",
+    "Læse og køre filen, men ikke ændre den",
+    "Læse og ændre filen, men ikke køre den",
+    "Ingenting, for kun ejeren har adgang til filen"
+   ],
+   "svar": 1,
+   "forklaring": "Den midterste tredjedel gælder gruppen: r-x betyder læse og køre, og stregen betyder, at skrive mangler. rwx er ejerens del, og --- er alle andres.",
+   "kilde": "Session 2 (kursets GitHub)"
+  },
+  {
+   "emne": "terminal-linux",
+   "niveau": 2,
+   "q": "Du vil køre dit eget script i Linux, men får fejlen 'permission denied', fordi filen ikke må køres. Hvilken kommando giver den lov?",
+   "valg": [
+    "mv script.sh",
+    "chmod +x script.sh",
+    "cat script.sh",
+    "touch script.sh"
+   ],
+   "svar": 1,
+   "forklaring": "Filen mangler x-rettigheden, og chmod +x giver den. De andre kommandoer flytter, viser eller opdaterer filen, men ændrer ikke, om den må køres.",
+   "kilde": "Session 2 (kursets GitHub)"
+  },
+  {
+   "emne": "terminal-linux",
+   "niveau": 2,
+   "q": "Hvad sker der med en mappe, når man sletter den med kommandoen rm -r?",
+   "valg": [
+    "Den bliver også slettet hos alle, der har en kopi",
+    "Den bliver lagt i papirkurven og kan hentes igen",
+    "Den bliver skjult, til en administrator sletter den",
+    "Den bliver slettet med det samme uden en papirkurv"
+   ],
+   "svar": 3,
+   "forklaring": "Terminalen spørger normalt ikke og har ingen papirkurv. Derfor er kommandoen farligere end at slette med musen. Den rammer kun den mappe, man peger på, og kræver ikke i sig selv administratorrettigheder.",
+   "kilde": "Session 2 (kursets GitHub)"
+  },
+  {
+   "emne": "terminal-linux",
+   "niveau": 3,
+   "q": "Hvorfor arbejder man i Linux som almindelig bruger og ikke som administrator hele tiden?",
+   "valg": [
+    "En fejl eller et skadeligt program kan så gøre mindre skade",
+    "Maskinen bliver hurtigere, når færre rettigheder skal tjekkes",
+    "Kommandoer som ls og cd findes ikke for administratorer",
+    "Filer oprettet af administratorer kan ikke læses af andre"
+   ],
+   "svar": 0,
+   "forklaring": "Det er least privilege: færre rettigheder betyder mindre skade, når noget går galt. Hastighed har ikke noget med det at gøre.",
+   "kilde": "Session 2 (kursets GitHub)"
+  },
+  {
+   "emne": "terminal-linux",
+   "niveau": 3,
+   "q": "En AI-agent vil køre en kommando i terminalen for dig. Hvorfor skal du selv kunne læse kommandoen, før du siger ja?",
+   "valg": [
+    "Agenten kan kun køre kommandoer, du har skrevet før",
+    "Agenten får flere rettigheder, når du er erfaren",
+    "Du kan se, hvad den vil gøre, og nå at stoppe det",
+    "Agenten kører kommandoen hurtigere, når du har læst den"
+   ],
+   "svar": 2,
+   "forklaring": "Agenten kører almindelige kommandoer med de rettigheder, den får. Kan man læse dem, kan man kontrollere den. Rettigheder følger af opsætningen og ikke af, hvor dygtig man er.",
+   "kilde": "Session 2 (kursets GitHub)"
+  },
+  {
+   "emne": "git",
+   "niveau": 1,
+   "q": "Hvad er Git, og hvad er GitHub?",
+   "valg": [
+    "Git er til tekstfiler, GitHub er til kode og billeder",
+    "Git er den gamle udgave, GitHub er efterfølgeren",
+    "Git er værktøjet på maskinen, GitHub er et sted at dele",
+    "Git er gratis, GitHub er betalingsudgaven af det samme"
+   ],
+   "svar": 2,
+   "forklaring": "Git virker helt uden internet på din egen maskine. GitHub er en tjeneste, der opbevarer og deler Git-projekter. Den ene er ikke en nyere eller betalt udgave af den anden.",
+   "kilde": "Session 2 (kursets GitHub)"
+  },
+  {
+   "emne": "git",
+   "niveau": 1,
+   "q": "Hvad er en commit i Git?",
+   "valg": [
+    "Et gemt øjebliksbillede af projektet med en besked",
+    "En kopi af projektet, som ligger på en server",
+    "En anmodning om, at andre skal læse ændringen",
+    "En liste over filer, som Git ikke skal følge"
+   ],
+   "svar": 0,
+   "forklaring": "En commit gemmes lokalt og bliver en del af historikken. Den ligger ikke på en server, før man pusher. Anmodningen er en pull request, og listen er .gitignore.",
+   "kilde": "Session 2 (kursets GitHub)"
+  },
+  {
+   "emne": "git",
+   "niveau": 1,
+   "q": "Hvad bruges filen .gitignore til i Git?",
+   "valg": [
+    "At slette bestemte filer fra den gamle historik",
+    "At skjule bestemte commits for andre i gruppen",
+    "At låse bestemte filer, så andre ikke kan rette dem",
+    "At fortælle Git, hvilke filer der skal holdes udenfor"
+   ],
+   "svar": 3,
+   "forklaring": ".gitignore holder fx .env ude, før den bliver committet. Den virker ikke bagud: En fil, der allerede ligger i historikken, bliver der.",
+   "kilde": "Session 2 (kursets GitHub)"
+  },
+  {
+   "emne": "git",
+   "niveau": 2,
+   "q": "Du har rettet en fil og lavet en commit i Git, men din makker kan ikke se ændringen på GitHub. Hvad mangler?",
+   "valg": [
+    "At du kører git status",
+    "At du kører git push",
+    "At din makker kører git add",
+    "At din makker kører git commit"
+   ],
+   "svar": 1,
+   "forklaring": "En commit ligger kun på din egen maskine, indtil du pusher. git status viser bare, hvad der er ændret, og sender ingenting.",
+   "kilde": "Session 2 (kursets GitHub)"
+  },
+  {
+   "emne": "git",
+   "niveau": 2,
+   "q": "Hvornår opstår der en merge-konflikt i Git?",
+   "valg": [
+    "Når to arbejder på samme tidspunkt af dagen",
+    "Når to har ændret samme sted i samme fil",
+    "Når en fil er blevet for stor til at gemme",
+    "Når en commit mangler en beskrivende besked"
+   ],
+   "svar": 1,
+   "forklaring": "Git kan selv flette ændringer forskellige steder. Først når to har rettet det samme sted, må et menneske vælge. At man arbejder samtidig er ikke i sig selv et problem.",
+   "kilde": "Session 2 (kursets GitHub)"
+  },
+  {
+   "emne": "git",
+   "niveau": 2,
+   "q": "Du committede et password til Git i går og slettede det i en ny commit i dag. Hvor ligger passwordet nu, og hvad skal du gøre?",
+   "valg": [
+    "Ingen steder, så du behøver ikke gøre mere",
+    "Kun hos dig, så det er væk, når du har pushet",
+    "Kun i en branch, så du skal slette den branch",
+    "Stadig i historikken, så du skal skifte det ud"
+   ],
+   "svar": 3,
+   "forklaring": "Git gemmer alle versioner, så den gamle commit indeholder stadig passwordet. At den nyeste version ser ren ud, hjælper ikke dem, der kigger bagud.",
+   "kilde": "Session 2 (kursets GitHub) og Session 20"
+  },
+  {
+   "emne": "git",
+   "niveau": 2,
+   "q": "Hvad sker der i jeres projekt på GitHub, når nogen pusher en kodeændring til main?",
+   "valg": [
+    "GitHub starter systemet og kører lint og tests",
+    "GitHub lægger den nye version ud til kunden",
+    "GitHub retter automatisk de fejl, den finder",
+    "GitHub sender ændringen til godkendelse hos kunden"
+   ],
+   "svar": 0,
+   "forklaring": "Det er CI: bygge og teste automatisk. At lægge en ny version i drift hedder CD, og det har I ikke.",
+   "kilde": "Repositoryets .github/workflows/ci.yml"
+  },
+  {
+   "emne": "bash-http",
+   "niveau": 1,
+   "q": "Hvad gør tegnet | (pipe) mellem to kommandoer i Bash?",
+   "valg": [
+    "Sender den førstes output ind i den næste",
+    "Kører de to kommandoer hver for sig samtidig",
+    "Gemmer den førstes output i en ny fil",
+    "Kører kun den næste, hvis den første fejler"
+   ],
+   "svar": 0,
+   "forklaring": "En pipe kobler værktøjer sammen, så den enes resultat bliver den andens input. At gemme i en fil gør man med >.",
+   "kilde": "Session 3 (Bash og HTTP)"
+  },
+  {
+   "emne": "bash-http",
+   "niveau": 1,
+   "q": "Hvad betyder det i Bash, når et program slutter med exit code 0?",
+   "valg": [
+    "At det blev afbrudt",
+    "At det ikke fandt noget",
+    "At det stadig kører",
+    "At det gik godt"
+   ],
+   "svar": 3,
+   "forklaring": "0 betyder succes, og alt andet betyder en fejl. Det kan føles omvendt, fordi 0 ofte betyder ingenting, men her er der én måde at lykkes på og mange måder at fejle på.",
+   "kilde": "Session 3 (Bash og HTTP)"
+  },
+  {
+   "emne": "bash-http",
+   "niveau": 1,
+   "q": "Hvilke tre dele består et HTTP-svar af?",
+   "valg": [
+    "Metode, URL og statuskode",
+    "Statuskode, headers og body",
+    "Metode, headers og port",
+    "URL, body og exit code"
+   ],
+   "svar": 1,
+   "forklaring": "Svaret fortæller, hvordan det gik (statuskode), oplysninger om svaret (headers) og indholdet (body). Metode og URL hører til kaldet, altså spørgsmålet.",
+   "kilde": "Session 3 (Bash og HTTP)"
+  },
+  {
+   "emne": "bash-http",
+   "niveau": 2,
+   "q": "Du tæller ens linjer i en fil med 'sort | uniq -c' i Bash. Hvorfor skal sort stå først?",
+   "valg": [
+    "uniq kan kun læse linjer, der står i alfabetisk orden",
+    "uniq ser kun ens linjer, der står lige efter hinanden",
+    "uniq bliver langsom, hvis linjerne ikke er sorteret",
+    "uniq sletter linjer, som den ikke har set før"
+   ],
+   "svar": 1,
+   "forklaring": "uniq sammenligner kun en linje med den foregående. sort stiller ens linjer sammen, så de bliver talt samlet. uniq kan godt læse linjer i enhver rækkefølge, men så bliver tallet forkert.",
+   "kilde": "Session 3 (Bash og HTTP)"
+  },
+  {
+   "emne": "bash-http",
+   "niveau": 2,
+   "q": "Et Bash-script kører hver nat og skal gemme en ny linje i den samme logfil. Hvilket tegn skal det bruge?",
+   "valg": [
+    ">, fordi den tilføjer i slutningen af filen",
+    "|, fordi den sender linjen videre til filen",
+    "$, fordi den gemmer linjen til næste nat",
+    ">>, fordi den tilføjer i slutningen af filen"
+   ],
+   "svar": 3,
+   "forklaring": ">> tilføjer. > ligner, men den overskriver filen, så der kun ville være én linje tilbage hver morgen.",
+   "kilde": "Session 3 (Bash og HTTP)"
+  },
+  {
+   "emne": "bash-http",
+   "niveau": 2,
+   "q": "Hvorfor lægger man et token i en miljøvariabel i stedet for at skrive det direkte i et Bash-script?",
+   "valg": [
+    "Så følger det ikke med, når scriptet deles",
+    "Så udløber det ikke, når scriptet bruges",
+    "Så bliver det krypteret, når scriptet kører",
+    "Så virker det også uden internetforbindelse"
+   ],
+   "svar": 0,
+   "forklaring": "Scriptet kan ligge i Git, mens tokenet bliver på maskinen. En miljøvariabel er ikke krypteret. Den er bare holdt uden for koden.",
+   "kilde": "Session 3 (Bash og HTTP)"
+  },
+  {
+   "emne": "bash-http",
+   "niveau": 2,
+   "q": "En knap på jeres hjemmeside virker ikke. Hvad finder I ud af ved at sende det samme HTTP-kald med curl?",
+   "valg": [
+    "Hvilken linje i frontendens kode der fejler",
+    "Hvor mange brugere der har trykket på knappen",
+    "Om fejlen ligger i backend eller i frontend",
+    "Om knappen er synlig i alle slags browsere"
+   ],
+   "svar": 2,
+   "forklaring": "Svarer backend rigtigt på curl, ligger fejlen sandsynligvis i frontend eller i browserens regler for kald mellem to adresser (CORS). curl kender ikke jeres knap eller frontendens kode, for det sender kun selve kaldet.",
+   "kilde": "Session 3 (Bash og HTTP)"
+  },
+  {
+   "emne": "bash-http",
+   "niveau": 3,
+   "q": "Et Bash-script starter ikke med 'set -euo pipefail'. Hvad gør det normalt, når en linje midt i scriptet fejler?",
+   "valg": [
+    "Det stopper med det samme og viser fejlen",
+    "Det prøver linjen igen, indtil den lykkes",
+    "Det fortsætter med den næste linje alligevel",
+    "Det går tilbage og starter forfra fra toppen"
+   ],
+   "svar": 2,
+   "forklaring": "Bash går normalt bare videre, selv om den forrige linje fejlede. Så kan scriptet bygge videre på forkerte data. Med 'set -euo pipefail' øverst stopper det i stedet.",
+   "kilde": "Session 5 (report.sh)"
+  },
+  {
+   "emne": "netvaerk",
+   "niveau": 1,
+   "q": "Hvad er DNS' opgave i et netværk?",
+   "valg": [
+    "At kryptere trafikken mellem to maskiner",
+    "At vælge det rigtige program på maskinen",
+    "At give hver bruger sin egen adgangskode",
+    "At oversætte et navn til en IP-adresse"
+   ],
+   "svar": 3,
+   "forklaring": "DNS er netværkets telefonbog. Det rigtige program vælges af porten, og kryptering står TLS (HTTPS) for.",
+   "kilde": "Session 4 (Netværk)"
+  },
+  {
+   "emne": "netvaerk",
+   "niveau": 1,
+   "q": "Hvad bruges en port til i et netværk?",
+   "valg": [
+    "At vælge, hvilken maskine på netværket der skal have kaldet",
+    "At vælge, hvilket program på maskinen der skal have kaldet",
+    "At vælge, hvilken bruger på maskinen der må sende kaldet",
+    "At vælge, hvilken vej gennem netværket kaldet skal tage"
+   ],
+   "svar": 1,
+   "forklaring": "Maskinen findes med IP-adressen, og porten peger på programmet. IP er gadeadressen, og porten er lejligheden.",
+   "kilde": "Session 4 (Netværk)"
+  },
+  {
+   "emne": "netvaerk",
+   "niveau": 2,
+   "q": "Du kalder en server og får fejlen 'connection refused'. Hvad fortæller den dig?",
+   "valg": [
+    "Maskinen svarer ikke, og årsagen er helt ukendt",
+    "Maskinen svarer, men intet program lytter på porten",
+    "Navnet findes ikke, så der er ingen adresse at gå til",
+    "Programmet svarer, men du mangler at logge ind"
+   ],
+   "svar": 1,
+   "forklaring": "Afvisningen er et svar: Maskinen er der, men porten er tom, fx fordi programmet ikke er startet. Kommer der slet ikke noget svar, er det en timeout.",
+   "kilde": "Session 4 (Netværk)"
+  },
+  {
+   "emne": "netvaerk",
+   "niveau": 2,
+   "q": "Du starter din backend og får fejlen 'address already in use'. Hvad er årsagen?",
+   "valg": [
+    "En anden bruger er allerede logget ind i systemet",
+    "En anden maskine har allerede fået samme navn",
+    "En anden fane i browseren viser allerede siden",
+    "Et andet program bruger allerede den samme port"
+   ],
+   "svar": 3,
+   "forklaring": "Kun ét program ad gangen kan lytte på en port. Løsningen er at stoppe det andet program eller vælge en anden port.",
+   "kilde": "Session 4 (Netværk)"
+  },
+  {
+   "emne": "netvaerk",
+   "niveau": 2,
+   "q": "En server får en ny IP-adresse. Hvorfor virker klienterne stadig, hvis de bruger et DNS-navn i stedet for den gamle adresse?",
+   "valg": [
+    "Navnet kan pege på den nye adresse, så koden er uændret",
+    "Navnet gemmer den gamle adresse, så den stadig virker",
+    "Navnet sender kaldet til alle servere på samme tid",
+    "Navnet krypterer kaldet, så adressen er lige meget"
+   ],
+   "svar": 0,
+   "forklaring": "Navnet er stabilt, mens adressen bag det kan ændres ét sted. Står IP-adressen fast i koden, skal hver klient rettes. DNS krypterer ikke kaldet.",
+   "kilde": "Session 4 (Netværk)"
+  },
+  {
+   "emne": "netvaerk",
+   "niveau": 2,
+   "q": "En server lytter kun på adressen 127.0.0.1. Hvem kan kontakte den?",
+   "valg": [
+    "Kun maskiner på det samme trådløse net",
+    "Alle, der kender maskinens IP-adresse",
+    "Kun programmer på den samme maskine",
+    "Alle, der har adgang via SSH-nøgler"
+   ],
+   "svar": 2,
+   "forklaring": "127.0.0.1 er localhost, altså maskinen selv. Skal andre kunne nå programmet, skal det lytte på fx 0.0.0.0.",
+   "kilde": "Session 4 (Netværk)"
+  },
+  {
+   "emne": "netvaerk",
+   "niveau": 3,
+   "q": "En klient sender en betaling over netværket og får en timeout. Hvad ved klienten om betalingen?",
+   "valg": [
+    "Betalingen er ikke gennemført, så den kan sendes igen",
+    "Betalingen er gennemført, men kvitteringen mangler",
+    "Den ved ikke, om betalingen er gennemført eller ej",
+    "Betalingen er sat i kø og gennemføres af sig selv"
+   ],
+   "svar": 2,
+   "forklaring": "Et tabt svar og et arbejde, der aldrig blev gjort, ser ens ud for klienten. Antager man, at intet skete, kan man trække pengene to gange.",
+   "kilde": "Session 4 (Netværk)"
+  },
+  {
+   "emne": "netvaerk",
+   "niveau": 3,
+   "q": "En betaling fik en timeout, og klienten vil sende den igen. Hvordan undgår man, at pengene bliver trukket to gange?",
+   "valg": [
+    "Kaldet har et unikt nummer, som serveren genkender",
+    "Kaldet venter et minut, før det bliver sendt igen",
+    "Kaldet sendes til en anden server med samme navn",
+    "Kaldet krypteres, så ingen kan ændre beløbet"
+   ],
+   "svar": 0,
+   "forklaring": "Med et unikt nummer kan serveren se, at den allerede har behandlet kaldet, og nøjes med at svare igen. Ventetid alene ændrer ikke på, at betalingen kan blive lavet to gange.",
+   "kilde": "Session 4 (Netværk)"
+  },
+  {
+   "emne": "netvaerk",
+   "niveau": 3,
+   "q": "I jeres system bliver mailen til agenten først sendt, når databasen har gemt. Hvad sker der med det gemte, hvis mailen fejler?",
+   "valg": [
+    "Det bliver slettet, så mail og database passer sammen",
+    "Det bliver låst, til mailen er blevet sendt igen",
+    "Det bliver gemt en gang til, når mailen er sendt",
+    "Det bliver liggende, og fejlen bliver skrevet i loggen"
+   ],
+   "svar": 3,
+   "forklaring": "Rækkefølgen sikrer, at opgaven findes i systemet, selv om mailen fejler. Mailen bliver dog ikke sendt igen automatisk, så nogen skal opdage fejlen i loggen.",
+   "kilde": "Materialekort 08, afsnit 14"
+  },
+  {
+   "emne": "docker",
+   "niveau": 1,
+   "q": "Hvad er et image, og hvad er en container i Docker?",
+   "valg": [
+    "Et image er den kørende udgave, en container er opskriften",
+    "Et image er opskriften, en container er den kørende udgave",
+    "Et image er flere containere, en container er ét program",
+    "Et image er til test, en container er til drift hos kunden"
+   ],
+   "svar": 1,
+   "forklaring": "Imaget er den færdige pakke (opskriften), og containeren er det, der kører (kagen). Man kan starte mange containere fra samme image.",
+   "kilde": "Session 5 (Docker, Compose og cloud)"
+  },
+  {
+   "emne": "docker",
+   "niveau": 1,
+   "q": "Hvorfor skal en database i Docker have et volume?",
+   "valg": [
+    "Så databasen kan svare hurtigere på kald",
+    "Så data overlever, at containeren slettes",
+    "Så andre containere kan finde databasen",
+    "Så databasen starter før de andre dele"
+   ],
+   "svar": 1,
+   "forklaring": "Det, der kun ligger i containeren, forsvinder med den. Navne på netværket og startrækkefølge styres af Compose og ikke af et volume.",
+   "kilde": "Session 5 (Docker, Compose og cloud)"
+  },
+  {
+   "emne": "docker",
+   "niveau": 1,
+   "q": "Hvad bruger man Docker Compose til?",
+   "valg": [
+    "At oversætte koden, så den kan køre hurtigere",
+    "At flytte containere mellem flere servere",
+    "At gøre et image mindre, før det bliver delt",
+    "At beskrive og starte flere containere samlet"
+   ],
+   "svar": 3,
+   "forklaring": "Compose er én fil med alle services og én kommando til at starte dem. Det flytter ikke containere mellem servere; dertil bruger man andre værktøjer.",
+   "kilde": "Session 5 (Docker, Compose og cloud)"
+  },
+  {
+   "emne": "docker",
+   "niveau": 2,
+   "q": "I jeres Docker Compose-opsætning skal backend forbinde til databasen. Hvilken adresse er rigtig?",
+   "valg": [
+    "db:5432, fordi servicenavnet virker som værtsnavn",
+    "localhost:5432, fordi alt kører på samme computer",
+    "backend:5432, fordi det er backend, der ringer op",
+    "127.0.0.1:5432, fordi databasen er lokal"
+   ],
+   "svar": 0,
+   "forklaring": "For en container betyder localhost den selv, og der er ingen database inde i backend-containeren. Compose gør servicenavnet db til et navn, de andre kan slå op.",
+   "kilde": "Session 5 (Docker, Compose og cloud); docker-compose.yml"
+  },
+  {
+   "emne": "docker",
+   "niveau": 2,
+   "q": "Hvad betyder det, at en databasecontainer i Docker er 'started', og hvad betyder det, at den er 'healthy'?",
+   "valg": [
+    "Started er, at den er bygget. Healthy er, at den kører",
+    "Started er første gang. Healthy er efter en genstart",
+    "Started er, at den kører. Healthy er, at den kan svare",
+    "Started er uden data. Healthy er, når data er lagt ind"
+   ],
+   "svar": 2,
+   "forklaring": "Processen kan køre i nogle sekunder, før databasen tager imod kald. Healthchecken spørger, om den faktisk svarer.",
+   "kilde": "Session 5 (Docker, Compose og cloud)"
+  },
+  {
+   "emne": "docker",
+   "niveau": 2,
+   "q": "Hvorfor kopierer man i en Dockerfile package.json og installerer pakker, før man kopierer resten af koden?",
+   "valg": [
+    "Så pakkerne ikke bliver en del af det færdige image",
+    "Så koden ikke kan læses af andre, der har imaget",
+    "Så trinnet kan genbruges, når kun koden er ændret",
+    "Så containeren kan starte uden en CMD-linje"
+   ],
+   "svar": 2,
+   "forklaring": "Docker gemmer resultatet af hvert trin. Er pakkelisten uændret, springes installationen over. Pakkerne er stadig med i imaget.",
+   "kilde": "Session 5 (Docker, Compose og cloud)"
+  },
+  {
+   "emne": "docker",
+   "niveau": 2,
+   "q": "Hvad sker der med jeres database, når man kører 'docker compose down' uden flere tilvalg?",
+   "valg": [
+    "Containerne fjernes, men volumet med data bliver",
+    "Containerne og volumet med data bliver begge slettet",
+    "Containerne sættes på pause, og intet bliver fjernet",
+    "Kun databasen fjernes, og resten kører videre"
+   ],
+   "svar": 0,
+   "forklaring": "down fjerner containerne, men rører ikke volumes. Først med down -v slettes data også. Det er det, genvejen 'make reset' gør i jeres projekt.",
+   "kilde": "Session 5 (Docker, Compose og cloud); Makefile"
+  },
+  {
+   "emne": "docker",
+   "niveau": 3,
+   "q": "I skriver i rapporten, at Docker får systemet til at starte ens på alle maskiner. Hvilke dele i jeres Docker Compose-fil kan alligevel være forskellige fra maskine til maskine?",
+   "valg": [
+    "Databasen, for den får ny version ved hver genstart",
+    "Backend, for hver udvikler skal selv installere Node",
+    "Volumet, for det henter nye data fra nettet hver gang",
+    "Mailpit og Swagger UI, for de har intet versionsnummer"
+   ],
+   "svar": 3,
+   "forklaring": "Uden versionsnummer kan de to images blive hentet i forskellige udgaver. Databasen er låst til version 18, og Node ligger inde i jeres egne images.",
+   "kilde": "docker-compose.yml på main"
+  },
+  {
+   "emne": "docker",
+   "niveau": 3,
+   "q": "Hvorfor kan jeres nuværende Docker Compose-fil ikke bruges direkte i produktion?",
+   "valg": [
+    "Den bruger PostgreSQL, som kun er til udvikling",
+    "Den kører udviklingsserver og login, hvor en mail er nok",
+    "Den starter flere containere, og det må man ikke i drift",
+    "Den har et volume, og det virker kun på egen maskine"
+   ],
+   "svar": 1,
+   "forklaring": "Filen slår et udviklingslogin til, hvor en medarbejder kun skriver sin mail, og den starter frontenden på en udviklingsserver. PostgreSQL, flere containere og volumes er helt normale i produktion.",
+   "kilde": "Rapport afsnit 9.3; docker-compose.yml"
+  },
+  {
+   "emne": "docker",
+   "niveau": 3,
+   "q": "Hvad har en virtuel maskine, som en container ikke har?",
+   "valg": [
+    "En kortere starttid, fordi den fylder mindre",
+    "Sit eget styresystem og derfor stærkere adskillelse",
+    "Bedre plads til mange små programmer på én maskine",
+    "En opskrift, så alle udviklere får samme miljø"
+   ],
+   "svar": 1,
+   "forklaring": "En container deler kerne med maskinen, den kører på. En virtuel maskine har hele sit eget styresystem og er derfor bedre adskilt, men tungere og langsommere at starte.",
+   "kilde": "Session 5 (Docker, Compose og cloud)"
+  },
+  {
+   "emne": "cloud",
+   "niveau": 1,
+   "q": "Hvad er SaaS (Software as a Service)?",
+   "valg": [
+    "En rå maskine, som man selv sætter op og passer",
+    "En platform, hvor man afleverer sin egen kode",
+    "En server, som man ejer og har stående selv",
+    "Et færdigt program, som man bruger over nettet"
+   ],
+   "svar": 3,
+   "forklaring": "Ved SaaS passer leverandøren alt, og man har kun sine data og indstillinger. En rå maskine er IaaS, og en platform til egen kode er PaaS.",
+   "kilde": "Session 5 (Docker, Compose og cloud)"
+  },
+  {
+   "emne": "cloud",
+   "niveau": 1,
+   "q": "Hvad betyder vendor lock-in, når man bruger cloud?",
+   "valg": [
+    "At det er svært eller dyrt at skifte leverandør",
+    "At leverandøren låser systemet, når regningen mangler",
+    "At kun leverandøren kender adgangskoden til systemet",
+    "At data er krypteret, så leverandøren ikke kan læse dem"
+   ],
+   "svar": 0,
+   "forklaring": "Lock-in handler om afhængighed: Jo flere af leverandørens særlige funktioner man bruger, jo dyrere bliver det at flytte.",
+   "kilde": "Session 5 (Docker, Compose og cloud)"
+  },
+  {
+   "emne": "cloud",
+   "niveau": 2,
+   "q": "SystemOne ejes og drives af en leverandør, og The Bank Live logger ind i en browser. Hvilken cloud-model er det?",
+   "valg": [
+    "PaaS",
+    "IaaS",
+    "SaaS",
+    "On-premises"
+   ],
+   "svar": 2,
+   "forklaring": "The Bank Live bruger et færdigt program. PaaS ville kræve, at de afleverede deres egen kode til en platform.",
+   "kilde": "Session 5 (Docker, Compose og cloud); Rapport afsnit 5.1"
+  },
+  {
+   "emne": "cloud",
+   "niveau": 2,
+   "q": "Hvem opdaterer styresystemet, når man bruger PaaS (Platform as a Service)?",
+   "valg": [
+    "Kunden, for kunden ejer selv den maskine, koden kører på",
+    "Kunden, for leverandøren passer kun strøm og netværk",
+    "Leverandøren, for kunden passer kun kode og data",
+    "Ingen, for der er ikke noget styresystem i skyen"
+   ],
+   "svar": 2,
+   "forklaring": "Ved PaaS tager leverandøren sig af alt under koden. Er det kunden, der passer styresystemet, er det IaaS.",
+   "kilde": "Session 5 (Docker, Compose og cloud)"
+  },
+  {
+   "emne": "cloud",
+   "niveau": 2,
+   "q": "En virksomhed køber sine egne servere og betaler et stort beløb én gang. Hvad kaldes den type udgift?",
+   "valg": [
+    "Capex",
+    "Opex",
+    "Lock-in",
+    "Elasticitet"
+   ],
+   "svar": 0,
+   "forklaring": "Capex er en investering på én gang. Opex er løbende udgifter som en månedlig regning for cloud.",
+   "kilde": "Session 5 (Docker, Compose og cloud)"
+  },
+  {
+   "emne": "cloud",
+   "niveau": 3,
+   "q": "En lille startup har skrevet sin egen kode og vil hverken passe servere eller styresystem. Hvilken driftsmodel skal den vælge?",
+   "valg": [
+    "On-premises, så de har fuld kontrol fra starten",
+    "IaaS, så de selv kan sætte styresystemet op",
+    "Egen server hos en udvikler, så det er gratis",
+    "PaaS, så de kan nøjes med at passe koden"
+   ],
+   "svar": 3,
+   "forklaring": "PaaS lader dem nøjes med koden, for leverandøren passer resten. Ved IaaS skal de selv passe styresystemet, og med egne servere skal de passe det hele.",
+   "kilde": "Session 5 (Docker, Compose og cloud)"
+  },
+  {
+   "emne": "cloud",
+   "niveau": 3,
+   "q": "I anbefaler Azure som cloud til The Bank Live. Hvad bruger de i forvejen, som taler for det valg?",
+   "valg": [
+    "Et API fra SystemOne, som kun virker i Azure",
+    "Microsoft 365, som de har til mail og login",
+    "Egne servere, som kun kan flyttes til Azure",
+    "En udgave af jeres løsning, der kører i Azure"
+   ],
+   "svar": 1,
+   "forklaring": "Det giver ét login og én leverandør at tale med. SystemOne har ikke et API endnu, og jeres løsning er ikke lagt i skyen. Prisen har I ikke undersøgt.",
+   "kilde": "Rapport afsnit 5.1 og 9.5"
+  },
+  {
+   "emne": "cloud",
+   "niveau": 3,
+   "q": "Hvad gør det lettere at flytte jeres løsning væk fra Azure igen, hvis kunden vil skifte cloud-leverandør?",
+   "valg": [
+    "At den bruger Microsoft-login til alle medarbejdere",
+    "At den kører i containere og på almindelig PostgreSQL",
+    "At den er lavet af en lille gruppe med få brugere",
+    "At den gemmer sine nøgler hos samme leverandør"
+   ],
+   "svar": 1,
+   "forklaring": "Containere og standardsoftware findes hos alle leverandører. Microsoft-login trækker den anden vej: Det er dét, der binder mest.",
+   "kilde": "Materialekort 08, afsnit 16"
+  },
+  {
+   "emne": "sikkerhed",
+   "niveau": 1,
+   "q": "Hvad betyder autentificering, og hvad betyder autorisation?",
+   "valg": [
+    "Den første er, hvad du må. Den anden er, hvem du er",
+    "Den første er for medarbejdere. Den anden er for kunder",
+    "Den første sker på serveren. Den anden sker i browseren",
+    "Den første er, hvem du er. Den anden er, hvad du må"
+   ],
+   "svar": 3,
+   "forklaring": "Autentificering er passet, og autorisation er boardingkortet. Begge skal ske på serveren, for alt i browseren kan ændres af brugeren.",
+   "kilde": "Session 20 (kursets GitHub)"
+  },
+  {
+   "emne": "sikkerhed",
+   "niveau": 1,
+   "q": "Hvilken af disse filer må gerne ligge i Git?",
+   "valg": [
+    ".env.example med navne, men uden rigtige værdier",
+    ".env med de rigtige værdier til lokal udvikling",
+    ".env med de rigtige værdier, hvis den slettes igen",
+    ".env.production med de rigtige værdier til drift"
+   ],
+   "svar": 0,
+   "forklaring": ".env.example viser, hvilke værdier man selv skal udfylde. En fil med rigtige værdier bliver liggende i historikken, også hvis den slettes bagefter.",
+   "kilde": "Session 20 (kursets GitHub)"
+  },
+  {
+   "emne": "sikkerhed",
+   "niveau": 1,
+   "q": "Hvad betyder princippet 'least privilege' i it-sikkerhed?",
+   "valg": [
+    "At give alle den samme adgang, så det er fair",
+    "At give adgang til så få personer som muligt",
+    "At give netop den adgang, der er brug for",
+    "At give nye brugere fuld adgang i en kort periode"
+   ],
+   "svar": 2,
+   "forklaring": "Princippet handler om, hvor meget hver enkelt må, og ikke om antallet af personer. Mange kan godt have adgang, hvis den er begrænset til det nødvendige.",
+   "kilde": "Session 20 (kursets GitHub)"
+  },
+  {
+   "emne": "sikkerhed",
+   "niveau": 2,
+   "q": "En freelancer er logget ind i jeres system og kalder en adresse, der kun er for medarbejdere. Hvilken HTTP-statuskode svarer jeres backend med?",
+   "valg": [
+    "401, for serveren ved ikke, hvem personen er",
+    "404, for siden findes ikke i systemet",
+    "403, for serveren ved, hvem det er, men personen må ikke",
+    "429, for personen har prøvet for mange gange"
+   ],
+   "svar": 2,
+   "forklaring": "401 bruges, når man ikke er logget ind. Her er brugeren kendt, men mangler rettigheden. 404 kan nogle systemer vælge for at skjule, at noget findes, men jeres backend svarer 403.",
+   "kilde": "Session 20 (kursets GitHub); backend/src/http/authorize.js"
+  },
+  {
+   "emne": "sikkerhed",
+   "niveau": 2,
+   "q": "En API-nøgle er blevet pushet til et offentligt repository på GitHub. Hvad gør du først?",
+   "valg": [
+    "Tilbagekalder nøglen og laver en ny",
+    "Sletter nøglen fra koden i en ny commit",
+    "Gør repositoryet privat med det samme",
+    "Undersøger i loggen, om den er blevet brugt"
+   ],
+   "svar": 0,
+   "forklaring": "Så længe nøglen virker, kan den misbruges, og den ligger i historikken. De andre trin kan være fornuftige, men først når nøglen er ubrugelig.",
+   "kilde": "Session 20 (kursets GitHub)"
+  },
+  {
+   "emne": "sikkerhed",
+   "niveau": 2,
+   "q": "Hvorfor er det værre at have et token i frontend-koden end i docker-compose.yml?",
+   "valg": [
+    "Browseren sender det automatisk videre til Google",
+    "Frontend-kode kan ikke ændres, når den er udgivet",
+    "Tokens i frontend har altid fulde rettigheder",
+    "Alle, der besøger siden, kan hente og læse det"
+   ],
+   "svar": 3,
+   "forklaring": "Frontend-kode bliver sendt til hver besøgende. Compose-filen kan kun læses af dem, der har adgang til repositoryet. Rettighederne afhænger af tokenet og ikke af stedet.",
+   "kilde": "Session 20 (kursets GitHub)"
+  },
+  {
+   "emne": "sikkerhed",
+   "niveau": 2,
+   "q": "Når nogen skriver en mailadresse på jeres loginside, svarer systemet det samme, uanset om mailen findes. Hvorfor?",
+   "valg": [
+    "Så brugeren ikke bliver ked af at få en fejl",
+    "Så ingen kan finde ud af, hvem der er oprettet",
+    "Så serveren slipper for at slå op i databasen",
+    "Så koden når frem, selv om mailen er stavet forkert"
+   ],
+   "svar": 1,
+   "forklaring": "Et forskelligt svar ville afsløre, hvilke freelancere der findes. Serveren slår stadig op, men viser ikke resultatet.",
+   "kilde": "backend/src/auth/freelancer/code.service.js; Materialekort 03, afsnit f"
+  },
+  {
+   "emne": "sikkerhed",
+   "niveau": 3,
+   "q": "I jeres system er knappen 'Slet' skjult for almindelige medarbejdere. Er det sikkert nok?",
+   "valg": [
+    "Nej, knappen skal også være grå, så ingen kommer til at trykke",
+    "Nej, kaldet kan sendes uden om knappen, så serveren skal tjekke",
+    "Ja, for man kan ikke kalde en funktion, der ikke er på siden",
+    "Ja, hvis frontenden er lavet i React og bygget til produktion"
+   ],
+   "svar": 1,
+   "forklaring": "Enhver kan sende et kald direkte til API'et. At skjule knappen er god brugervenlighed, men adgangen skal afgøres på serveren.",
+   "kilde": "Rapport afsnit 9.4 og 9.5"
+  },
+  {
+   "emne": "sikkerhed",
+   "niveau": 3,
+   "q": "Rapporten nævner login med Microsoft. Hvordan logger medarbejdere ind i den løsning, I har afleveret?",
+   "valg": [
+    "Med Microsoft, for det login er bygget og slået til",
+    "Med en engangskode, som de får sendt på mail",
+    "Med en adgangskode, som administratoren har valgt",
+    "Med et udviklingslogin, for Microsoft-login mangler"
+   ],
+   "svar": 3,
+   "forklaring": "Rapportens afsnit om sikkerhed kan læses, som om Microsoft-login findes, men afsnittet om test og produktionsparathed siger, at det er uden for scope. Knappen findes, men lokalt åbner den bare et felt til en mail. Engangskoden er til freelancere.",
+   "kilde": "Rapport afsnit 9.4 og 9.5"
+  }
+ ],
+ "eksamen": [
+  {
+   "emne": "terminal-linux",
+   "type": "forklar",
+   "q": "Hvorfor skal en IT-arkitekt kunne bruge en terminal? Kan man ikke bare klikke?",
+   "modelsvar": "På min egen computer kan jeg godt klikke. Men en server eller en container har som regel ikke noget skærmbillede, så dér er terminalen indgangen. De fleste servere kører Linux, og derfor er det de samme kommandoer, man møder igen og igen. Den anden grund er gentagelse. Et klik kan jeg ikke gemme, men en kommando kan jeg lægge i et script, og så bliver det gjort på præcis samme måde hver gang. Det bruger vi selv: Når vi skriver make up, kører der en Docker-kommando bagved, og vores automatiske test på GitHub bruger de samme kommandoer. Den tredje grund er kontrol. Vi har brugt en AI-agent, og den har ingen magisk adgang. Den kører kommandoer i terminalen ligesom mig. Hvis jeg kan læse dem, kan jeg se, om den er ved at gøre noget dumt. Ulempen er, at man skal kende kommandoerne, og at fejl kan være hårde. rm har for eksempel ingen papirkurv.",
+   "noegle": [
+    "Servere og containere har sjældent skærmbillede",
+    "Kommandoer kan gemmes i scripts og gentages",
+    "Eksempel fra projektet: make up og CI",
+    "Man kan kontrollere en AI-agent",
+    "En ulempe: fejl kan ikke altid fortrydes"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er de tre første kommandoer, du ville bruge på en ukendt server?",
+     "a": "pwd for at se, hvor jeg er, ls -la for at se, hvad der ligger, og cd for at flytte mig."
+    },
+    {
+     "q": "Hvad er forskellen på en absolut og en relativ sti?",
+     "a": "En absolut sti starter fra roden og virker overalt. En relativ sti regnes fra den mappe, jeg står i."
+    }
+   ],
+   "faelde": "At remse kommandoer op uden at forklare, hvorfor terminalen er nødvendig."
+  },
+  {
+   "emne": "terminal-linux",
+   "type": "fordele-ulemper",
+   "q": "Hvad gør sudo, og hvornår er det en dårlig idé at bruge det?",
+   "modelsvar": "sudo kører én kommando som administrator. Fordelen er, at jeg kan arbejde som almindelig bruger det meste af tiden og kun løfte rettighederne, når det er nødvendigt, for eksempel når jeg installerer et program. Så er skaden mindre, hvis jeg laver en fejl. Det er en dårlig idé at sætte sudo foran, bare fordi noget ikke virker. Får jeg permission denied, er det en besked om, at jeg ikke har adgang, og så skal jeg først forstå hvorfor. Måske mangler et script bare retten til at blive kørt, og så er svaret chmod +x. Det er også farligt at køre et script fra nettet med sudo, uden at have læst det, for så kan det gøre hvad som helst ved maskinen. Princippet bag hedder least privilege: Giv kun den adgang, der er brug for. Et sted, vi selv ikke følger det godt nok, er vores containere til backend og frontend. Programmet kører som administrator inde i containeren. I dag ville vi give dem en almindelig bruger, så et hul i programmet giver mindre adgang.",
+   "noegle": [
+    "Kører én kommando som administrator",
+    "Kun når det er nødvendigt",
+    "Forstå fejlen først",
+    "Least privilege",
+    "Vores egne containere kører som administrator"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan gør du en fil kørbar uden sudo?",
+     "a": "Med chmod +x og filens navn, hvis det er min egen fil."
+    },
+    {
+     "q": "Hvad er forskellen på sudo og at logge ind som administrator?",
+     "a": "sudo gælder kun den ene kommando. Logger jeg ind som administrator, har alt, jeg gør, fulde rettigheder."
+    }
+   ]
+  },
+  {
+   "emne": "git",
+   "type": "forklar",
+   "q": "Fortæl kort, hvad Git er, og hvordan I har brugt det i projektet.",
+   "modelsvar": "Git er versionsstyring. Hver gang jeg laver en commit, gemmer Git et øjebliksbillede af hele projektet med en besked og et tidspunkt. Så kan vi se, hvad der er ændret, og gå tilbage, hvis noget går i stykker. GitHub er ikke det samme. Det er stedet, hvor vi deler projektet. Hos os ligger både koden og vores specs i samme repository. Det betyder, at krav, opgaver og kode kan følges ad, og nogle af vores commits henviser direkte til et opgavenummer. Når der bliver pushet til main, starter GitHub Actions hele systemet, kører kodetjek og tests og lukker ned igen. Det er CI. Vi har ikke CD, altså automatisk udrulning, for hosting var uden for vores scope. Vi har også brugt Git til at holde nøgler ude: Filen .env står i .gitignore. En ting, jeg vil rette i rapporten: Vi skriver, at hver feature har sin egen branch. Det gjaldt kun de tre første. Derefter arbejdede vi direkte på main.",
+   "noegle": [
+    "Commit som øjebliksbillede",
+    "Git er ikke GitHub",
+    "Kode og specs samme sted",
+    "CI ved push, men ikke CD",
+    "Ærlig om branches"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på commit og push?",
+     "a": "Commit gemmer lokalt hos mig. Push sender det til GitHub, så de andre kan hente det."
+    },
+    {
+     "q": "Hvad er CI?",
+     "a": "Continuous integration. Koden bliver bygget og testet automatisk, hver gang nogen pusher, så fejl bliver fundet tidligt."
+    }
+   ],
+   "faelde": "At bruge Git og GitHub som samme ord."
+  },
+  {
+   "emne": "git",
+   "type": "kritisk",
+   "q": "Jeg har kigget i jeres repository. Næsten alle commits kommer fra én person. Hvad har I andre lavet?",
+   "modelsvar": "Det er et fair spørgsmål, og det er rigtigt set. Næsten alle commits kommer fra én konto. Git viser, hvem der gemte ændringen, men ikke, hvem der var med til at beslutte den. Koden er skrevet af AI ud fra vores krav og specs, og den er næsten udelukkende gemt fra den ene konto. De to andre står som medforfattere, fordi vi har aftalt, at vi ejer koden sammen. Men den linje blev sat på næsten alle commits, så den beviser ikke, hvem der gjorde hvad. Det må vi vise mundtligt. Det arbejde, Git ikke viser, er interviews, analyserne, prioriteringen af krav og kontrollen af, om løsningen passer til kunden. Skulle vi gøre det igen, ville vi lave en branch per feature og en pull request, som en anden i gruppen læser og godkender. Så ville samarbejdet kunne ses i historikken, og vi ville samtidig fange flere fejl.",
+   "noegle": [
+    "Indrøm det, man kan se",
+    "Forklar, hvad Git måler og ikke måler",
+    "AI skrev koden ud fra gruppens specs",
+    "Forbedring: branches og pull requests"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor står der ikke, at AI har skrevet koden, i jeres commits?",
+     "a": "Vores egne regler sagde, at AI ikke skulle stå som medforfatter. Vi har skrevet det i rapporten og promptloggen i stedet. I dag ville vi også have skrevet det i Git."
+    },
+    {
+     "q": "Hvad får man ud af en pull request?",
+     "a": "En anden læser ændringen, før den kommer med. Det giver kvalitetskontrol og deler viden i gruppen."
+    }
+   ],
+   "faelde": "At gå i forsvar eller påstå, at alle har kodet lige meget, hvis det ikke passer. Tilpas svaret til det, der faktisk skete."
+  },
+  {
+   "emne": "git",
+   "type": "fordele-ulemper",
+   "q": "Hvad er fordelene ved versionsstyring, og hvor kan det give problemer?",
+   "modelsvar": "Den største fordel er sikkerhedsnettet. Vi kan altid gå tilbage til en version, der virkede, og vi kan se, hvornår en fejl kom ind. Den næste fordel er samarbejde: Flere kan arbejde på samme tid, og Git fletter ændringerne sammen. Og så er det udløseren for automatiske tests, så vi hurtigt får at vide, om noget er gået i stykker. Problemerne er især tre. For det første konflikter. Hvis to har rettet samme sted, kan Git ikke vælge, og så må et menneske gøre det. For det andet glemmer historikken ikke. Kommer et password med ved en fejl, hjælper det ikke at slette det i en ny commit, for den gamle ligger der stadig. Så skal passwordet skiftes. For det tredje er Git lavet til tekst. Store binære filer, for eksempel video, fylder meget, og man kan ikke se forskellen på to versioner. Vi tog for eksempel videoen ud af designmockuppen for at holde projektet let, men login-siden har stadig en video på omkring fem megabyte.",
+   "noegle": [
+    "Historik og mulighed for at gå tilbage",
+    "Samarbejde",
+    "Automatiske tests",
+    "Konflikter",
+    "Historikken glemmer ikke"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad gør du, hvis en nøgle er blevet pushet?",
+     "a": "Først tilbagekalder jeg den og laver en ny. Så undersøger jeg, om den er brugt, giver besked, og til sidst fjerner jeg den fra koden."
+    },
+    {
+     "q": "Hvordan løser man en konflikt?",
+     "a": "Man åbner filen, ser begge versioner, vælger eller kombinerer dem og laver en ny commit."
+    }
+   ]
+  },
+  {
+   "emne": "bash-http",
+   "type": "fordele-ulemper",
+   "q": "Hvornår vil du lave et script i stedet for at skrive kommandoerne selv, og hvad kendetegner et godt script?",
+   "modelsvar": "Jeg laver et script, når jeg gør det samme mere end et par gange, eller når rækkefølgen er vigtig. Så bliver det gjort ens hver gang, og andre kan bruge det. Et godt script har tre ting. For det første stopper det, når noget går galt. Bash går normalt bare videre til næste linje, også når den forrige fejlede. Derfor skriver man set -euo pipefail øverst. For det andet indeholder det ikke nøgler. De skal læses fra en miljøvariabel, så scriptet kan ligge i Git. For det tredje fortæller det, hvordan det gik. Det gør det med en exit code, hvor 0 betyder succes. Det er vigtigt, når et andet program skal bruge svaret. Hos os er det Docker, der gør det. Den kører et lille tjek mod databasen, og først når det slutter med 0, må backend starte. Ulempen ved scripts er, at lange kæder af kommandoer bliver svære at læse. Bliver det for indviklet, er et rigtigt program bedre.",
+   "noegle": [
+    "Gentagelse og fast rækkefølge",
+    "Stop ved fejl",
+    "Ingen nøgler i scriptet",
+    "Exit code 0 betyder succes",
+    "Eksempel: databasens healthcheck"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er en pipe?",
+     "a": "Den lodrette streg. Den sender resultatet fra én kommando ind i den næste."
+    },
+    {
+     "q": "Hvad er forskellen på > og >>?",
+     "a": "> overskriver filen. >> tilføjer i slutningen."
+    }
+   ]
+  },
+  {
+   "emne": "bash-http",
+   "type": "kobling",
+   "q": "Hvad sker der i HTTP, når jeres frontend henter listen over artister?",
+   "modelsvar": "Browseren sender et HTTP-kald. Det har en metode, GET, som betyder hent, og en adresse, /api/artists. Med følger nogle headers, og den vigtigste er cookien, for den fortæller serveren, hvem der er logget ind. Der er ingen body, fordi vi kun henter noget. Backend svarer med tre ting: en statuskode, nogle headers og en body. Går det godt, er koden 200, og bodyen er en liste med artister i JSON. Er jeg ikke logget ind, får jeg 401. Er jeg logget ind som freelancer, får jeg 403, for den liste er kun for medarbejdere. Præcis det samme kan man gøre fra terminalen med curl. Det er nyttigt til fejlsøgning: Svarer backend rigtigt på curl, så ved jeg, at fejlen ligger i frontend. Det viser også, hvorfor rettigheder skal tjekkes i backend. Enhver kan sende et kald uden om vores knapper.",
+   "noegle": [
+    "Metode, adresse, headers, evt. body",
+    "Statuskode, headers, body tilbage",
+    "200, 401 og 403 forklaret",
+    "Rettigheder skal ligge i backend"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er en header?",
+     "a": "Ekstra oplysninger ved siden af indholdet, fx hvilket format data har, eller hvem jeg er."
+    },
+    {
+     "q": "Hvad er et bearer token?",
+     "a": "En nøgle, der sendes i en header. Den, der har den, får adgangen. Vi bruger selv en session-cookie i stedet for vores brugere."
+    }
+   ]
+  },
+  {
+   "emne": "netvaerk",
+   "type": "opfølgning",
+   "q": "Jeres side loader ikke. Hvordan finder du ud af, hvor fejlen ligger?",
+   "modelsvar": "Jeg går vejen igennem ét led ad gangen i stedet for at gætte. Først kigger jeg på fejlen i browseren. Står der, at navnet ikke findes, er det DNS, altså opslaget fra navn til adresse. Står der connection refused, er det faktisk en god oplysning: Maskinen svarede, men der er ikke noget program på den port. Så er programmet nok ikke startet, eller jeg bruger en forkert port. Kommer der slet ikke noget svar, er det en timeout, og så ved jeg mindre. Maskinen kan være nede, eller noget spærrer på vejen. Lokalt hos os er der tre led. Frontenden ligger på port 5173, backend på 3000, og databasen kan kun nås inde fra Docker. Så jeg ville først se, om alle containere kører, og derefter kalde backendens /api/health direkte. Svarer den, er fejlen i frontenden. Svarer den ikke, læser jeg backendens log. Når jeg halverer problemet på den måde, finder jeg det hurtigere, end hvis jeg genstarter det hele.",
+   "noegle": [
+    "Ét led ad gangen",
+    "DNS-fejl, refused og timeout betyder forskellige ting",
+    "Portene 5173 og 3000",
+    "Kald backend direkte",
+    "Læs loggen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er en port?",
+     "a": "Et nummer, der vælger programmet på maskinen. IP-adressen er gaden, og porten er lejligheden."
+    },
+    {
+     "q": "Hvorfor kan du ikke nå databasen direkte?",
+     "a": "Den har ingen åben port ud mod maskinen. Kun de andre containere kan nå den, og det er med vilje."
+    }
+   ]
+  },
+  {
+   "emne": "netvaerk",
+   "type": "kobling",
+   "q": "Man siger, at et netværkskald ikke er et funktionskald. Hvad betyder det, og hvor mærker I det i jeres system?",
+   "modelsvar": "Når en funktion kalder en anden inde i samme program, får jeg enten et svar eller en fejl. Over et netværk er der en tredje mulighed: Jeg hører ingenting. Så ved jeg ikke, om arbejdet blev gjort, eller om kun svaret blev væk. Det hedder partial failure. Det klassiske eksempel er en betaling. Hvis jeg bare prøver igen, kan kunden betale to gange. Derfor sætter man en grænse for, hvor længe man venter, og sørger for, at det er trygt at prøve igen. Hos os mærker vi det mest ved mail. Når koordinatoren sender til agenterne, gemmer vi først i databasen og sender derefter mailen. Fejler mailen, er arbejdet stadig gemt, og agenten kan se opgaven i systemet. Svagheden er, at en fejlet mail kun bliver skrevet i loggen. Den bliver ikke sendt igen. I dag ville vi gemme mailen i en kø i databasen, så systemet selv kunne prøve igen.",
+   "noegle": [
+    "Tredje udfald: intet svar",
+    "Partial failure",
+    "Risikoen ved at prøve igen",
+    "Mail hos os: gem først, send bagefter",
+    "Svaghed: ingen automatisk genudsendelse"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad betyder idempotent?",
+     "a": "At det giver samme resultat, uanset om jeg gør det én eller flere gange. Så er det trygt at prøve igen."
+    },
+    {
+     "q": "Hvor mange netværkskald er der, når I henter artistlisten?",
+     "a": "Browser til frontend, frontend til backend og backend til database. Hver af dem kan fejle."
+    }
+   ]
+  },
+  {
+   "emne": "docker",
+   "type": "forklar",
+   "q": "Forklar jeres Docker-opsætning for en, der aldrig har hørt om Docker.",
+   "modelsvar": "Forestil dig, at vi pakker hvert program i sin egen kasse sammen med alt, det skal bruge. Kassen kan åbnes på en hvilken som helst computer, og programmet opfører sig ens. Den færdige pakke hedder et image, og når den kører, hedder den en container. Vores system består af fem: en database, en backend, en frontend, en falsk mailserver, der hedder Mailpit, og en side, der viser vores API. Docker Compose er én fil, der beskriver dem alle, så vi kan starte det hele med én kommando. Rækkefølgen er vigtig. Backend skal bruge databasen med det samme, så den venter, til databasen melder, at den er klar. Det gør den med en healthcheck, altså et lille tjek hvert andet sekund. Databasens indhold ligger i et volume uden for containeren, så det ikke forsvinder, når vi stopper. Det er en opsætning til udvikling. Skal det i drift, skal der en anden konfiguration til.",
+   "noegle": [
+    "Image og container",
+    "De fem services",
+    "Compose: én fil og én kommando",
+    "Healthcheck og rækkefølge",
+    "Volume",
+    "Kun til udvikling"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor Mailpit?",
+     "a": "Så vi kan teste mails uden at sende noget til rigtige mennesker. Alle mails havner i en lokal indbakke."
+    },
+    {
+     "q": "Hvad er forskellen på en container og en virtuel maskine?",
+     "a": "En virtuel maskine har sit eget styresystem. En container deler maskinens kerne og er derfor lettere, men mindre adskilt."
+    }
+   ],
+   "faelde": "At sige, at en container er en lille virtuel maskine. Den har ikke sit eget styresystem."
+  },
+  {
+   "emne": "docker",
+   "type": "korrekt?",
+   "q": "Har I sat jeres Compose-fil rigtigt op? Hvad ville du rette?",
+   "modelsvar": "Som udviklingsopsætning synes jeg, den er god. Det vigtigste er rigtigt: Databasen har en healthcheck, og backend venter på, at den er klar, og ikke kun på, at den er startet. Databasen har et volume, og den er ikke åben ud mod maskinen, så kun de andre containere kan nå den. Der er tre ting, jeg ville rette. For det første har Mailpit og Swagger UI ikke noget versionsnummer. Rapporten siger, at systemet starter ens overalt, men de to kan være forskellige fra maskine til maskine. For det andet har backend ikke selv en healthcheck, og ingen services genstarter automatisk. Vi har altså sikret starten, men ikke det, der sker bagefter. For det tredje mangler der en udgave til produktion. Den her fil kører en udviklingsserver og har login uden adgangskode slået til. Det sidste har vi dog sikret: Backend nægter at starte, hvis det er slået til i produktion.",
+   "noegle": [
+    "Healthcheck og service_healthy er rigtigt",
+    "Volume og lukket database",
+    "Manglende versioner",
+    "Ingen healthcheck eller genstart på backend",
+    "Mangler produktionsudgave"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad sker der, hvis databasen går ned, mens systemet kører?",
+     "a": "depends_on hjælper kun ved start. Vi har ikke testet det, men koden fanger ikke en tabt forbindelse, så backend kan selv gå ned, og intet genstarter den. I produktion skal der være genstart og overvågning."
+    },
+    {
+     "q": "Hvorfor er det et problem, at versionen mangler?",
+     "a": "Så henter Docker den nyeste. Den kan være ændret, siden vi testede."
+    }
+   ]
+  },
+  {
+   "emne": "docker",
+   "type": "kritisk",
+   "q": "I skriver, at backend ville fejle stille, hvis den startede før databasen. Passer det?",
+   "modelsvar": "Nej, ikke som det står. Jeg har kigget i koden, og hvis backend ikke kan starte, skriver den en fejl i loggen og stopper med en fejlkode. Det er det modsatte af stille. Det, sætningen skulle have sagt, er noget andet. Backend kører databasens opdateringer, lige når den starter. Er databasen ikke klar, fejler det med det samme, og så er der ikke nogen backend. I browseren ser man bare, at siden ikke virker, og man skal vide, at man skal kigge i loggen. Derfor er rækkefølgen vigtig, og derfor bruger vi en healthcheck. Forskellen på started og healthy er hele pointen: PostgreSQL kan køre som proces i nogle sekunder, før den tager imod kald. Resten af sætningen er heller ikke helt præcis. Er databasen ikke klar, starter backend og frontend ikke, men database og Mailpit kører stadig.",
+   "noegle": [
+    "Nej: der logges en fejl og stoppes",
+    "Hvorfor rækkefølgen er vigtig",
+    "Started mod healthy",
+    "Præciser, hvad der ikke starter"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan tjekker I, om databasen er klar?",
+     "a": "Med kommandoen pg_isready hvert andet sekund. Den slutter med 0, når databasen svarer."
+    },
+    {
+     "q": "Kunne man løse det uden healthcheck?",
+     "a": "Ja, backend kunne prøve igen nogle gange, før den gav op. Det bedste er at gøre begge dele."
+    }
+   ],
+   "faelde": "At forsvare formuleringen i rapporten. Ret den hellere selv."
+  },
+  {
+   "emne": "docker",
+   "type": "fordele-ulemper",
+   "q": "Hvorfor Docker? Kunne I ikke bare have installeret det hele på jeres egne maskiner?",
+   "modelsvar": "Jo, det kunne vi godt, men så skulle vi alle tre have samme version af Node og PostgreSQL og den samme opsætning. Det er præcis dér, man ender med at sige: Det virker på min maskine. Med Docker står opsætningen i en fil, og den kan alle læse. En ny på projektet kan starte det hele med én kommando. Den anden fordel er, at vores automatiske test på GitHub starter det samme system. Så tester vi mod en rigtig database og ikke en efterligning. Der er også ulemper. Det er et ekstra lag at forstå, og når noget fejler, skal man vide, hvilken container man skal kigge i. Man skal huske volumes, ellers er data væk. Og Compose kører på én maskine. Går den ned, er der ingen, der flytter systemet. For en kunde med få brugere er det fint. Docker Compose var også et krav i opgaven, men jeg ville have valgt det alligevel.",
+   "noegle": [
+    "Samme miljø for alle",
+    "Én kommando",
+    "Samme opsætning i CI",
+    "Ulemper: ekstra lag, volumes, én maskine",
+    "Krav i opgaven, men begrundet"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvornår ville Compose ikke være nok?",
+     "a": "Hvis systemet skal køre på flere maskiner og selv flytte sig ved fejl. Så skal man bruge fx Kubernetes eller en færdig tjeneste i skyen."
+    },
+    {
+     "q": "Hvad er port mapping?",
+     "a": "At koble en port på min maskine til en port inde i containeren, fx 5173 til frontenden."
+    }
+   ]
+  },
+  {
+   "emne": "cloud",
+   "type": "forklar",
+   "q": "Hvis jeres system skulle i skyen, hvilken driftsmodel ville du så vælge, og hvorfor?",
+   "modelsvar": "Jeg ville vælge PaaS. Der afleverer vi vores containere eller kode, og leverandøren passer styresystem, opdateringer og en stor del af driften. Alternativet er IaaS, hvor man lejer en rå maskine. Der bestemmer man mere, men så skal nogen også opdatere den og holde øje med den. Vores system er lille og har få brugere, så det er svært at forsvare det arbejde. Databasen ville jeg også købe som en færdig tjeneste, fordi backup så kan være med. SaaS er ikke en mulighed for vores egen kode, for det er færdige programmer som SystemOne, hvor man bare logger ind. Rapporten anbefaler Azure, fordi The Bank Live allerede bruger Microsoft 365. Vi har ikke selv sat det op, og vi har ikke sammenlignet priser, så det er en anbefaling og ikke noget, vi har bevist. Ulempen ved PaaS er, at man bliver mere bundet til leverandøren. Det dæmper vi ved at bruge containere og almindelig PostgreSQL.",
+   "noegle": [
+    "PaaS: leverandøren passer det meste",
+    "IaaS giver mere arbejde",
+    "SaaS er færdige programmer",
+    "Azure er en anbefaling, ikke afprøvet",
+    "Lock-in dæmpes af containere"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilken model er SystemOne?",
+     "a": "SaaS. The Bank Live logger ind i en browser, og leverandøren står for resten."
+    },
+    {
+     "q": "Hvad er forskellen på capex og opex?",
+     "a": "Capex er en stor udgift på én gang, fx en server. Opex er en løbende regning."
+    }
+   ]
+  },
+  {
+   "emne": "cloud",
+   "type": "kritisk",
+   "q": "I anbefaler Azure. Gør I ikke bare kunden endnu mere afhængig af Microsoft?",
+   "modelsvar": "Jo, det er en reel ulempe. De bruger allerede Microsoft 365, og med Azure kommer login, mail og drift samme sted fra. Det kaldes vendor lock-in. Vi anbefaler det alligevel, fordi fordelene er konkrete. Medarbejderne får ét login, og når en stopper, skal kontoen kun lukkes ét sted. Der er også kun én leverandør at tale med, når noget ikke virker. Samtidig har vi holdt den tekniske binding nede. Løsningen kører i containere og på almindelig PostgreSQL, så den kan flyttes til en anden udbyder. Det mest bundne bliver login. Vi har ikke lavet en rigtig sammenligning af priser og leverandører, og det burde man gøre, før man beslutter sig. Uanset hvem man vælger, skal data ligge i EU, og der skal være en databehandleraftale, fordi vi gemmer navne, mails og telefonnumre på freelancere.",
+   "noegle": [
+    "Anerkend lock-in",
+    "Begrundelse: Microsoft 365 i forvejen",
+    "Containere og PostgreSQL kan flyttes",
+    "Ikke sammenlignet priser",
+    "Persondata: EU og databehandleraftale"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor har I ikke selv sat det op i skyen?",
+     "a": "Det holdt vi bevidst uden for scope, og det står i afsnit 9.5. Vi prioriterede selve løsningen."
+    },
+    {
+     "q": "Hvad ville koste mest at flytte?",
+     "a": "Login, fordi alle medarbejderes konti ligger hos Microsoft."
+    }
+   ],
+   "faelde": "At sige, at der ingen lock-in er. Sig hellere, hvordan den er begrænset."
+  },
+  {
+   "emne": "cloud",
+   "type": "fordele-ulemper",
+   "q": "Hvad ville The Bank Live vinde og miste ved cloud i forhold til en server på kontoret?",
+   "modelsvar": "De ville vinde tid og tryghed. En server på kontoret skal købes, opdateres og passes, og nogen skal reagere, hvis den går ned en lørdag midt i en tour. I skyen betaler man sig fra det meste. Man kan også begynde småt og betale efter forbrug, hvor en server er en stor udgift på én gang. Og systemet kan nås udefra, og det skal det kunne, fordi freelancere svarer fra deres telefon. De ville miste noget kontrol. Leverandøren bestemmer priser og ændringer, og det bliver dyrere at flytte, jo flere særlige funktioner man bruger. Regningen bliver også ved med at komme. Og så skal der styr på persondata: hvor de ligger, og en aftale med leverandøren om, hvordan de behandles. Den store fordel ved cloud, at man kan skrue meget op og ned, betyder mindre her, for de har få brugere og jævn belastning. Så for dem handler valget mest om, hvem der skal passe systemet.",
+   "noegle": [
+    "Mindre at passe selv",
+    "Løbende udgift i stedet for en stor",
+    "Mindre kontrol og lock-in",
+    "Persondata kræver en aftale",
+    "Elasticitet betyder mindre her"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilken slags virksomhed har mest gavn af elasticitet?",
+     "a": "En webshop med Black Friday. Den har brug for meget kapacitet i få dage og næsten ingen resten af året."
+    },
+    {
+     "q": "Hvornår er egne servere bedst?",
+     "a": "Når kontrol og lovkrav vejer tungest, og man har folk til at passe dem, fx på et hospital."
+    }
+   ]
+  },
+  {
+   "emne": "sikkerhed",
+   "type": "kobling",
+   "q": "Hvordan sikrer I, at en freelancer kun kan se sine egne shows?",
+   "modelsvar": "Vi stoler ikke på noget, browseren fortæller os om, hvem man er. Når en freelancer henter sine shows, sender siden ikke et freelancer-nummer med. Backend finder selv ud af, hvem det er, ud fra sessionen. Så kan man ikke bare ændre et tal i adressen og se en andens. Databasen bliver spurgt om de shows, netop den person er blevet spurgt til, og honoraret er slet ikke med i svaret. Prøver man at svare på et show, man ikke er sat på, får man at vide, at det ikke findes. Alle de sider, der er til medarbejdere, svarer 403 til en freelancer. Den slags fejl, hvor man kan se andres data ved at ændre et nummer, hører under brudt adgangskontrol, og det står øverst på OWASP Top 10. Vi har automatiske tests, der går alle kald igennem og tjekker, hvem der må hvad. Det svage punkt er linket i mailen. Sender en freelancer det videre, kan en anden svare med det. Derfor gælder det kun i syv dage og kun til ét svar.",
+   "noegle": [
+    "Identitet kommer fra sessionen, ikke fra browseren",
+    "Kun egne shows, uden honorar",
+    "403 på medarbejdersider",
+    "Brudt adgangskontrol øverst hos OWASP",
+    "Svagt punkt: linket i mailen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på 401 og 403?",
+     "a": "401 betyder, at vi ikke ved, hvem du er. 403 betyder, at vi ved det, men at du ikke må."
+    },
+    {
+     "q": "Er det nok at skjule menupunkterne?",
+     "a": "Nej. Enhver kan sende et kald uden om siden, så serveren skal tjekke."
+    }
+   ],
+   "faelde": "At sige, at frontenden sørger for det."
+  },
+  {
+   "emne": "sikkerhed",
+   "type": "fordele-ulemper",
+   "q": "Er en .env-fil en sikker måde at gemme nøgler på?",
+   "modelsvar": "Den er god til én ting og dårlig til en anden. Den er god til at holde nøgler ude af koden. Vores .env står i .gitignore og har aldrig ligget i Git. I stedet har vi en .env.example, der viser, hvilke navne man skal udfylde, men ikke værdierne. Men den er ikke et pengeskab. Værdierne står i klar tekst, og alle med adgang til maskinen kan læse dem. Kan man køre Docker-kommandoer, kan man også få dem vist dér. Så .env beskytter mod Git og ikke mod en, der sidder ved computeren. Til udvikling er det godt nok, for nøglerne giver kun adgang til vores eget lokale system. Vores Makefile laver endda filen selv med et enkelt standardpassword til databasen. Det er praktisk, men må aldrig bruges i drift. Der skal nøglerne ligge i en tjeneste, der er lavet til det, for eksempel Azure Key Vault. Den kan styre, hvem der må læse dem, og gøre det nemmere at skifte dem.",
+   "noegle": [
+    "Holder nøgler ude af Git",
+    "Klar tekst på maskinen",
+    ".env.example uden værdier",
+    "Godt nok lokalt",
+    "I drift: en secrets manager"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad gør du, hvis en nøgle slipper ud?",
+     "a": "Tilbagekalder den og laver en ny først. Så undersøger jeg, om den er brugt, giver besked og rydder op i koden."
+    },
+    {
+     "q": "Hvad er det værste sted at lægge en nøgle?",
+     "a": "I frontenden, for den kode bliver sendt til alle, der besøger siden."
+    }
+   ],
+   "faelde": "At svare et rent ja eller nej."
+  },
+  {
+   "emne": "sikkerhed",
+   "type": "korrekt?",
+   "q": "Er jeres system sikkert nok til at blive taget i brug?",
+   "modelsvar": "Nej, ikke endnu. Grundlaget er fornuftigt. Rettigheder bliver tjekket på serveren, cookies kan ikke læses af JavaScript, koder udløber efter ti minutter, og der er grænser for antal forsøg. Vi gemmer ikke koder eller sessioner i klar tekst. Men der er fire ting, der mangler. Den største er Microsoft-login. Uden det kan medarbejdere slet ikke logge ind i produktion, for udviklingslogin er spærret dér. Nummer to er, at ingen udefra har gennemgået sikkerheden. Vi skriver selv, at vores viden er begrænset, og at AI har lavet en del af det. Nummer tre er dokumentation. Vi havde et krav om at vise sikkerheden, for eksempel mod OWASP Top 10, og den gennemgang findes ikke. Nummer fire er persondata: Man kan slette en freelancer manuelt, men der er ingen faste frister. Så mit svar er: godt fundament, men det skal gennemgås og gøres færdigt, før rigtige brugere kommer på.",
+   "noegle": [
+    "Klart nej først",
+    "Hvad der er på plads",
+    "Microsoft-login mangler",
+    "Ingen uafhængig gennemgang",
+    "OWASP og GDPR mangler"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Nævn tre ting fra OWASP Top 10, I har gjort noget ved.",
+     "a": "Adgangskontrol med tjek på serveren, injection ved at sende værdier adskilt fra SQL, og login med udløb og begrænsede forsøg."
+    },
+    {
+     "q": "Hvad er SQL-injection?",
+     "a": "At en bruger skriver noget, der bliver kørt som databasekommando. Vi undgår det ved at sende tekst og kommando hver for sig."
+    }
+   ],
+   "faelde": "At svare ja, fordi testene er grønne. Tests viser kun det, man har tænkt på at teste."
+  },
+  {
+   "emne": "sikkerhed",
+   "type": "opfølgning",
+   "q": "I skriver, at medarbejdere kan logge ind med single sign-on. Hvordan ville det fungere, hvis I byggede det?",
+   "modelsvar": "Først vil jeg sige, at det ikke er bygget. Rapporten beskriver valget, men i dag er der kun et udviklingslogin. Skulle vi bygge det, ville det gå sådan her. Medarbejderen klikker på Log ind med Microsoft og bliver sendt til Microsofts egen side. Der logger man ind, så vores system ser aldrig adgangskoden. Microsoft sender browseren tilbage til os med en kode, der kun gælder kort tid. Den kode bytter vores backend til et ID-token, der fortæller, hvem personen er. Så slår vi mailen op, tjekker, at personen er oprettet og aktiv, og laver vores egen session præcis som i dag. Så resten af systemet kan blive, som det er. Fordelen for The Bank Live er, at de har ét login, og at en konto kun skal lukkes ét sted, når en stopper. Arbejdet er mere end ét modul. Kunden skal registrere systemet hos Microsoft, og både backend, frontend og miljøvariabler skal ændres.",
+   "noegle": [
+    "Ærlig: ikke bygget",
+    "Login sker hos Microsoft",
+    "Kode byttes til ID-token",
+    "Vores egen session bagefter",
+    "Fordel for kunden",
+    "Hvad der skal ændres"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på OAuth og OpenID Connect?",
+     "a": "OAuth handler om, hvad en app må få adgang til. OpenID Connect bygger ovenpå og fortæller, hvem brugeren er."
+    },
+    {
+     "q": "Skal freelancere også bruge Microsoft?",
+     "a": "Nej, de er ikke ansatte og har ikke en konto hos The Bank Live. De bruger en kode på mail eller linket i mailen."
+    }
+   ],
+   "faelde": "At fortælle det, som om det allerede virker."
+  }
+ ]
+}

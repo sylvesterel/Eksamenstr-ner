@@ -1,0 +1,626 @@
+{
+ "eksamen": [
+  {
+   "emne": "problemformulering",
+   "type": "forklar",
+   "q": "Fortæl kort om jeres projekt. Hvad er problemet, og hvad har I lavet?",
+   "modelsvar": "The Bank Live er liveafdelingen i musikselskabet The Bank. De booker koncerter og sender tourplaner ud til omkring 500 freelancere. I dag trækker en koordinator data ud af SystemOne, retter dem i Excel, printer planen og går over til agenten med den. Bagefter skal produktionen sige, hvem der er på holdet. En runde for 15 artister tager omkring tre uger, og det meste er ventetid. Vores hovedpointe er, at problemet er ansvaret. Koordinatoren skal sende planen, men det er produktionen, der kender holdet. Vi har derfor gjort to ting. Vi har tegnet en ny proces med én fast runde om ugen, hvor produktionen selv afstemmer holdet. Og vi har bygget The Back Office, en webapplikation, der styrer runden og lader freelancere svare via et link. Systemet er ikke i drift. Det virker kun, hvis The Bank Live også flytter ansvaret, og det er vores vigtigste forbehold.",
+   "noegle": [
+    "Kunden og processen i to sætninger",
+    "Problemet: ventetid og ansvar ét sted, viden et andet",
+    "Ny proces plus system",
+    "Forbehold: ikke i drift, kræver ændret ansvar"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvem er målgruppen?",
+     "a": "Internt koordinator, agenter og produktionsansvarlige. Eksternt freelancerne. Artisten er interessent og kunde i forretningsmodellen, men bruger ikke systemet."
+    },
+    {
+     "q": "Hvad er det vigtigste tal?",
+     "a": "De tre uger pr. runde. Det er kundens eget skøn og mest ventetid. De ca. 30 arbejdstimer fylder langt mindre."
+    }
+   ],
+   "faelde": "At begynde med teknologien. Start med kundens problem."
+  },
+  {
+   "emne": "bpm",
+   "type": "forklar",
+   "q": "Hvordan hænger jeres metoder sammen? Tag mig igennem den røde tråd.",
+   "modelsvar": "Vi brugte BPM's fire trin som ramme, og hver metode skulle svare på ét spørgsmål, som den næste bygger på. I scoping fandt vi ud af, hvad forretningen lever af, med Business Model Canvas, og hvilke forhold der presser den, med SWOT. TOWS gjorde det til fire hovedgreb, og SIPOC afgrænsede processen. Så tegnede vi nutiden i BPMN og fandt 22 aktiviteter og to steder, hvor det går i stå. Brugerrejsen viste de samme to steder fra koordinatorens side. I analysen sorterede vi aktiviteterne efter værdi og spild, og 5 Whys gav os årsagerne. Digital modenhed og gap-analysen satte et realistisk mål. Det blev til TO-BE-modellen med 12 aktiviteter, og den blev til krav, specifikationer og kode. Fjerde trin, selve implementeringen, er vi kun begyndt på. Vi har bygget systemet, men The Bank Live har ikke indført processen.",
+   "noegle": [
+    "BPM som ramme: scoping, AS-IS, analyse og redesign, implementering",
+    "Hver metode giver input til den næste",
+    "To kilder peger på samme smertepunkter",
+    "TO-BE bliver til krav og kode",
+    "Trin 4 er ikke gennemført"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvor er tråden svagest?",
+     "a": "Mellem prioriteringsmatricen og resten. W8 om den uundværlige koordinator stod som mindre vigtig, men blev senere en rodårsag. Vi burde være gået tilbage og have rettet matricen."
+    },
+    {
+     "q": "Var rækkefølgen så pæn i virkeligheden?",
+     "a": "Nej, der var mere frem og tilbage. TO-BE-modellen findes i flere versioner, og løsningen blev justeret efter midtvejsmødet."
+    }
+   ],
+   "faelde": "At opremse metoder uden at sige, hvad den ene giver videre til den næste."
+  },
+  {
+   "emne": "bmc",
+   "type": "kobling",
+   "q": "Vis mig én tråd, der går hele vejen fra Business Model Canvas til koden.",
+   "modelsvar": "Den bedste tråd er den menneskelige kontakt. I vores Business Model Canvas står personlig kontakt og tillid under kunderelationer. I SWOT blev det til vores første styrke. I TOWS blev det til hovedgrebet om at bevare den nære kontakt og kun automatisere, hvor det ikke koster relationen. Det tog vi med ind i udviklingen. I vores constitution, som er de faste regler for projektet, står der, at intet må sendes fuldautomatisk til artister, musikere eller crew. En medarbejder skal godkende først og kan skrive en personlig tekst. Og det kan man se i systemet. Mailen til holdet bliver først sendt, når den produktionsansvarlige trykker, og der er et felt til egen tekst. Et ord på en gul seddel er altså endt som en regel i koden. Hvis vi havde sprunget forretningsmodellen over, havde vi nok automatiseret afsendelsen, fordi det er teknisk nemmest.",
+   "noegle": [
+    "BMC: Customer Relationships",
+    "SWOT S1 og første hovedgreb i TOWS",
+    "Constitution, princip I: intet sendes fuldautomatisk",
+    "Koden: medarbejder trykker og kan skrive personlig tekst"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Kan du give en tråd mere?",
+     "a": "\"SystemOne er eneste datakilde\" i TOWS blev til krav A8 og til, at rettelser altid ender som en opgave om at rette i SystemOne."
+    },
+    {
+     "q": "Er der noget i modellen, som ikke endte i løsningen?",
+     "a": "Ja. Gratis rådgivning og forhandling har intet med tourplaner at gøre. BMC viser hele forretningen, og vi valgte én proces."
+    }
+   ]
+  },
+  {
+   "emne": "moscow",
+   "type": "kritisk",
+   "q": "I har brugt over ti modeller. Hvorfor netop dem, og var det ikke for mange?",
+   "modelsvar": "Vi valgte ud fra, hvilket spørgsmål vi manglede svar på. Hvem er kunden, og hvad må vi ikke ødelægge? Dér brugte vi Business Model Canvas og SWOT. Hvad sker der i dag, og hvem gør hvad? Dér brugte vi SIPOC, BPMN og brugerrejsen. Hvorfor går det galt? Dér brugte vi spildanalyse og 5 Whys. Hvor langt kan vi komme? Dér brugte vi digital modenhed og gap. Udvælgelsen lavede vi med MoSCoW, og her er der noget at kritisere. Vi brugte kun Must og Won't, så det blev i praksis en ja-nej-liste uden skrevne kriterier på tavlen. Var det for mange? Nogle overlapper. Gap-analysen gentager en del fra modenhed og 5 Whys. Med plads til 30 sider har bredden kostet dybde, for eksempel i omverdensanalysen. Skulle jeg skære, ville jeg slå gap og modenhed sammen og bruge pladsen på at måle ventetid.",
+   "noegle": [
+    "Hver metode besvarer ét spørgsmål",
+    "MoSCoW brugt til valget, men kun Must og Won't",
+    "Overlap: gap, modenhed og 5 Whys",
+    "Bredde har kostet dybde"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilken metode kunne I bedst undvære?",
+     "a": "Prioriteringsmatricen, som vi brugte den. Næsten alt endte som vigtigt, så den sorterede ikke meget."
+    },
+    {
+     "q": "Hvem bestemte, at digital modenhed skulle med?",
+     "a": "Koordinatoren var mest interesseret i den. Det er ærligt, men en bedre begrundelse er, at vi skulle finde et realistisk mål."
+    }
+   ],
+   "faelde": "At svare \"fordi vi har lært dem i undervisningen\"."
+  },
+  {
+   "emne": "bpmn",
+   "type": "opfølgning",
+   "q": "Hvis I kun måtte have beholdt tre modeller, hvilke skulle det så være?",
+   "modelsvar": "Jeg ville beholde BPMN, 5 Whys og kravspecifikationen med user stories. BPMN er den vigtigste, for den viser, at koordinatoren har 17 af 22 aktiviteter, og at processen stopper to steder, hvor andre skal svare. Uden den havde vi nok bare bygget en bedre Excel-skabelon. 5 Whys forklarer, hvorfor det sker: holdet bliver først afstemt, efter at planen er lavet, og af nogle andre end dem, der laver planen. Det er den indsigt, der flyttede ansvaret i vores TO-BE. Og kravene er nødvendige, fordi de oversætter analysen til noget, man kan bygge og teste. Det, jeg ville miste, er forretningssiden. Uden Business Model Canvas og SWOT ville vi ikke have begrundet, hvorfor den menneskelige kontakt skal bevares. Så ville jeg i det mindste skrive den ene pointe ind som et krav.",
+   "noegle": [
+    "BPMN: hvem gør hvad, og hvor stopper det",
+    "5 Whys: hvorfor",
+    "Krav: fra analyse til byggeri",
+    "Sig også, hvad der går tabt"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor ikke brugerrejsen?",
+     "a": "Den viser de samme to smertepunkter som BPMN. Den tilføjer følelser, men ændrede ikke løsningen lige så meget."
+    },
+    {
+     "q": "Hvorfor ikke SIPOC?",
+     "a": "SIPOC var et godt første overblik. Når BPMN er tegnet, kan man i stort omfang læse det samme dér."
+    }
+   ]
+  },
+  {
+   "emne": "five-whys",
+   "type": "kobling",
+   "q": "Tag én af rodårsagerne fra jeres 5 Whys, og vis, hvad den blev til i det færdige system.",
+   "modelsvar": "Jeg tager den første: Holdet bliver afstemt, efter at planen er lavet, og af nogle andre end dem, der laver planen. I dag spørger koordinatoren produktionen, og så venter hele planen. I TO-BE har vi derfor flyttet afstemningen til den produktionsansvarlige. Koordinatorens runde kan blive færdig, selv om et hold mangler. I systemet er det syvende og sidste trin i runden at sende artisten videre til produktionen. Derefter har den produktionsansvarlige sin egen side til bemanding, hvor man godkender holdet, sender mailen og ser svarene. Et show uden afklaret hold bliver liggende dér og spærrer ikke for andre. Så rodårsagen er blevet til en anden rolle, et andet skærmbillede og en anden rækkefølge. Men systemet kan ikke tvinge produktionen til at gøre det. Det kræver en aftale, og vi har ikke interviewet produktionen. Det er den største antagelse i løsningen.",
+   "noegle": [
+    "Rodårsag: forkert rækkefølge og forkert ansvar",
+    "TO-BE: afstemning hos produktionen",
+    "System: trin 7 og egen bemandingsside",
+    "Uafklarede shows spærrer ikke",
+    "Kræver en aftale, ikke kun software"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad blev de to andre rodårsager til?",
+     "a": "\"Planen er et udtræk\" blev til en webvisning med link, hvor nye shows kommer med i næste runde. \"Én person er uundværlig\" blev til, at trinene ligger i systemet, så en kollega kan se, hvor runden er."
+    },
+    {
+     "q": "Hvordan ved I, at årsagen er rigtig?",
+     "a": "Interviewet støtter den direkte, og BPMN peger på samme sted. Men begge bygger på koordinatoren. Den endelige test er, om ventetiden falder i en pilot."
+    }
+   ]
+  },
+  {
+   "emne": "waste",
+   "type": "kobling",
+   "q": "Hvilket spild har I fjernet, og hvilket spild er der stadig?",
+   "modelsvar": "I den nye proces har vi fjernet den manuelle Excel-skabelon, det faste print og turen hen til agentens bord. Agenten får en mail og retter direkte i systemet, og kun ændringerne vises. Ventetiden er ikke væk, men den er isoleret. En agent, der ikke svarer, holder ikke længere de andre artister tilbage. Det, der er tilbage, er dobbeltrettelsen. Når en fejl bliver rettet i The Back Office, skal koordinatoren stadig rette den i SystemOne. Vi har gjort den synlig som en opgave, og næste import lukker den automatisk, men arbejdet er der stadig. Automatisk rensning af skrivemåder blev heller ikke bygget, selv om det var et Must-krav. Og vi har måske tilføjet lidt nyt spild. En ugentlig runde er en batch, så et show, der bookes tirsdag, venter som regel til mandag. Det valgte vi, fordi en fast rytme stopper det evige omarbejde, og fordi data kommer som en fil.",
+   "noegle": [
+    "Fjernet: print, Excel-skabelon, fysisk overdragelse",
+    "Ventetid isoleret, ikke fjernet",
+    "Tilbage: dobbeltrettelse og datarensning (F19)",
+    "Ny batch-ventetid som bevidst valg"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Forsvinder dobbeltrettelsen, når der kommer et API?",
+     "a": "Ja, hvis man retter i SystemOne og lader systemet hente rettelsen. Vil man rette i The Back Office, skal vi også have lov til at skrive til SystemOne."
+    },
+    {
+     "q": "Findes print slet ikke mere?",
+     "a": "Jo. Agenter, der foretrækker papir, kan printe tourplanen. Det er en overgangsløsning, så rapporten er for skarp, når den siger, at print er erstattet."
+    }
+   ],
+   "faelde": "At påstå, at alt spild er fjernet."
+  },
+  {
+   "emne": "kvalitetsattributter",
+   "type": "kobling",
+   "q": "Vis mig, hvordan ét ønske fra kunden blev til et kvalitetskrav og videre til kode.",
+   "modelsvar": "Kunden sagde, at det bare skal stemme, og at fejl går ud over freelancere med usikre vilkår. Det blev til kvalitetsattributten korrekthed, og vi gav den veto over effektivitet. Er de to i konflikt, vinder korrekthed. I arkitekturen betyder det, at importen sker i to trin. Først en forhåndsvisning, der ikke ændrer noget. Så godkender koordinatoren, og først dér bliver data skrevet. Er noget ændret imens, afviser systemet med en konfliktfejl, og man skal se listen igen. Hele filen bliver skrevet i én transaktion, så man aldrig ender med en halv import. Og databasen nægter selv en slutdato før en startdato. Prisen er et ekstra klik og lidt mere tid. Det er vores tydeligste trade-off. Et af målene, at 95 procent af de kosmetiske fejl rettes automatisk, blev derimod ikke nået, for den funktion er ikke bygget.",
+   "noegle": [
+    "Kundens ord → korrekthed med veto",
+    "To-trins import, konfliktkontrol, transaktion",
+    "Databasen håndhæver regler",
+    "Trade-off mod effektivitet",
+    "Ærligt: målet på 95 % er ikke bygget"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Er korrekthed overhovedet en kvalitetsattribut?",
+     "a": "Den er ikke på undervisningens liste med seks. ISO 25010 har den som funktionel korrekthed, og det er ud over pensum."
+    },
+    {
+     "q": "Hvilke af undervisningens attributter bygger arkitekturen på?",
+     "a": "Mest maintainability, fordi importen er samlet ét sted, og security, fordi adgang tjekkes på serveren."
+    }
+   ]
+  },
+  {
+   "emne": "kravspecifikation",
+   "type": "kobling",
+   "q": "Følg ét krav fra interviewet og hele vejen ned til en test.",
+   "modelsvar": "Jeg tager import uden dubletter. Kunden fortæller, at der hele tiden kommer nye og ændrede shows, mens planen er undervejs, så den skal laves om. Det blev til en user story om, at nye oplysninger skal fanges og afstemmes med SystemOne, og til krav F1 om upload af en CSV-fil. I specifikationen for shows blev det gjort testbart: Givet et kendt show, når det kommer med ny dato, men samme opstilling, spillested og by, så skal det genkendes som ændret, og der må ikke oprettes et nyt show. I koden ligger reglen i den del af importen, der matcher shows. Udtrækket har ikke et id, vi kan bruge, så vi sammenligner fire felter. Og der er en test, som flytter en dato og kontrollerer, at resultatet er en ændring og ikke en dublet. Det er sporbarhed, men kæden kan man bedst følge i vores repository. I bilaget mangler koblingen mellem krav og story.",
+   "noegle": [
+    "Interview → user story → F1 → acceptkriterium → matchning → test",
+    "Given/When/Then gør det testbart",
+    "Match på fire felter, fordi id mangler",
+    "Koblingen krav til story mangler i bilaget"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilke Must-krav kan du ikke følge til kode?",
+     "a": "Især F2 om Office 365-login, F16 og F17 om tourplanen som link og PDF med og uden honorar, og F19 om automatisk rensning. De er ikke bygget eller kun delvist dækket."
+    },
+    {
+     "q": "Hvad sker der, hvis to rækker ligner det samme show?",
+     "a": "Så gætter systemet ikke. Er det ikke entydigt, bliver det vist som et muligt match, og koordinatoren vælger."
+    }
+   ]
+  },
+  {
+   "emne": "brugerrejse",
+   "type": "kobling",
+   "q": "SIPOC, BPMN og brugerrejse beskriver alle den samme proces. Hvorfor tre?",
+   "modelsvar": "Fordi de svarer på hver sit spørgsmål. SIPOC viser processen oppefra i syv trin og siger, hvem der leverer, og hvem der modtager. Den afgrænser opgaven. BPMN går ned i detaljen og viser rækkefølge, valg og hvem der gør hvad. Det er dér, man kan tælle 22 aktiviteter og se løkkerne. Brugerrejsen viser, hvordan det opleves af én person. Dér ser man, at det ikke er de mange klik i Excel, der gør mest ondt. Det er at vente på andre. Når tre forskellige billeder peger på de samme to steder, står konklusionen stærkere. Men jeg skal være ærlig om én ting. Alle tre bygger på den samme koordinator, så det er ikke tre uafhængige kilder. De er også uenige ét sted: brugerrejsen viser 'ret og klargør' som positivt, mens SIPOC kalder det spild. Det føles godt at have kontrol, men det er stadig omarbejde.",
+   "noegle": [
+    "SIPOC: afgrænsning",
+    "BPMN: rækkefølge, roller, beslutninger",
+    "Brugerrejse: oplevelse",
+    "Samme to smertepunkter",
+    "Samme kilde, så de beviser ikke hinanden"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvornår er SIPOC nok i sig selv?",
+     "a": "Når man skal vælge eller afgrænse en proces og blive enige om start og slut. Ikke når man skal finde løkker eller ventetid."
+    },
+    {
+     "q": "Hvilken rejse mangler?",
+     "a": "Freelancerens: venter, rykker, får planen og svarer. Vi lovede to målgrupper i underspørgsmål 3, men har kun koordinatorens rejse."
+    }
+   ]
+  },
+  {
+   "emne": "gap",
+   "type": "kobling",
+   "q": "Gap-analyse, digital modenhed og 5 Whys. Er det ikke det samme sagt tre gange?",
+   "modelsvar": "De overlapper, men de har hver sin rolle. 5 Whys kigger bagud og forklarer, hvorfor processen går i stå. Digital modenhed siger, hvor organisationen står i dag, og hvad der er et realistisk næste trin. Vi landede mellem generation 1 og 2 og satte generation 2 for processen som mål. Gap-analysen kigger fremad og siger, hvad der mangler for at komme derhen inden for processer, data, teknologi og mennesker. Den vigtigste indsigt fik vi, da vi lagde dem sammen: Data og teknologi kan langt hen ad vejen lukkes med software. Processer og mennesker kræver aftaler og oplæring. Kultur er den dimension, der trækker mest ned i modenhedsanalysen, og det er også dér, vores løsning kan mindst. Kritikken er, at gap-analysen gentager en del, og at bilaget har en rest af AI-tekst, vi skulle have fjernet.",
+   "noegle": [
+    "5 Whys: årsag",
+    "Modenhed: niveau og realistisk mål",
+    "Gap: hvad mangler",
+    "Data og teknologi kan løses med IT, processer og mennesker kræver aftaler",
+    "Kultur er laveste dimension"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor ikke generation 3?",
+     "a": "Springet fra 2 til 3 er en egentlig transformation og kræver mere end strøm til en proces. På seks måneder er det urealistisk."
+    },
+    {
+     "q": "Kan man vurdere én proces med modellen?",
+     "a": "Den er lavet til organisationer. Vi brugte organisationen som nulpunkt og satte målet for processen. Det er en tilpasning."
+    }
+   ]
+  },
+  {
+   "emne": "arkitektur-grundbegreber",
+   "type": "kobling",
+   "q": "I softwarearkitektur taler man om grænser. Hvor går grænserne hos The Bank Live, og er de kun tekniske?",
+   "modelsvar": "Nej, og det er noget af det mest interessante i sagen. Den tekniske grænse går ved SystemOne. Data kan kun komme ud som en fil, så et menneske har været integrationen mellem SystemOne, Excel og Outlook. Den organisatoriske grænse går mellem koordinator og produktion. Den ene har ansvaret, den anden har viden. De to grænser forstærker hinanden, og det er dér, ventetiden opstår. I løsningen har vi arbejdet med begge. Teknisk har vi samlet læsningen af filen ét sted, så den kan skiftes ud, hvis der kommer et API. Organisatorisk har vi givet produktionen sin egen del af systemet. Vi har også taget en uskreven konvention og gjort den tydelig. 'Intet svar betyder ja' var en vane, som højst stod som en linje i en mail. Nu er det en regel med en frist, og systemet viser, om et ja er rigtigt eller antaget.",
+   "noegle": [
+    "Teknisk grænse: SystemOne og filen",
+    "Organisatorisk grænse: koordinator og produktion",
+    "Mennesket var integrationen",
+    "Konventionen tavshed = ja gjort synlig med frist"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på en beslutning og en konvention?",
+     "a": "En beslutning er et valg, der er dyrt at lave om, som at bruge SystemOne. En konvention er en aftalt måde at gøre ting på, som at skrive \"TBC\"."
+    },
+    {
+     "q": "Hvem ejer data på hver side?",
+     "a": "SystemOne ejer showdata. The Back Office ejer hold, svar og opgaver."
+    }
+   ]
+  },
+  {
+   "emne": "dataarkitektur",
+   "type": "kobling",
+   "q": "SystemOne får et API. Hvad betyder det for jeres proces, jeres arkitektur og kundens forretning?",
+   "modelsvar": "For processen betyder det, at det første manuelle trin kan forsvinde. Koordinatoren skal ikke eksportere og uploade, og man behøver måske ikke vente til mandag. Så kan vi bevæge os væk fra batch og mod løbende flow. For arkitekturen betyder det, at læsningen af filen skiftes ud med et kald. Resten, altså matchning, forhåndsvisning og godkendelse, kan genbruges. Men rapporten er for skarp, når den siger, at det kun kræver en ændring i adapteren. Der skal også være login, håndtering af fejl, når API'et er nede, og en ny måde at matche på, hvis vi får rigtige id'er. For forretningen ændrer det ikke, hvad The Bank Live tjener penge på. Det giver til gengæld færre dobbeltrettelser, fordi en rettelse i SystemOne kan hentes automatisk. Leverandøren har kun sagt, at det er på planen for 2027. Omfang og dato er ikke fastlagt, så løsningen må ikke afhænge af det.",
+   "noegle": [
+    "Proces: upload væk, mulighed for flow",
+    "Arkitektur: læsningen skiftes, resten genbruges",
+    "\"Kun adapteren\" er for stærkt",
+    "Færre dobbeltrettelser: ret i SystemOne, og hent automatisk",
+    "Tidspunkt og omfang er ukendt"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Er der slet ikke noget API i dag?",
+     "a": "Der findes et til offentlige shows. Det dækker ikke de interne data, vi har brug for. Det burde stå i rapporten."
+    },
+    {
+     "q": "Har I prøvet det af?",
+     "a": "Efter afleveringen har vi lavet en demo mod et falsk SystemOne. Den er ikke en del af det, vi bliver bedømt på, og vi kender ikke det rigtige API."
+    }
+   ],
+   "faelde": "At blande demoen fra efter afleveringen sammen med den afleverede løsning."
+  },
+  {
+   "emne": "digital-modenhed",
+   "type": "kobling",
+   "q": "Hvordan hænger digital modenhed sammen med jeres valg af arkitektur?",
+   "modelsvar": "Modenheden sætter en grænse for, hvor avanceret løsningen må være. Vi vurderede The Bank Live til at ligge mellem generation 1 og 2. De har ét fælles hovedsystem, men de bruger Excel, print og mail ved siden af. Så giver det ikke mening at bygge en løsning, der kræver, at alt er integreret. Vi starter med en fil, som koordinatoren allerede kan trække, og agenten kan stadig printe, hvis det er nødvendigt. Arkitekturen er også holdt enkel: ét system med tre lag og én database i stedet for flere små services. Det passer til en lille organisation. Samtidig har vi gjort plads til næste skridt ved at samle importen ét sted. Man kan sige, at arkitekturen er bygget til generation 2 med en dør på klem. Den dør åbner sig dog kun, hvis kulturen følger med, og kultur fik det laveste tal.",
+   "noegle": [
+    "Mellem generation 1 og 2",
+    "Fil før API, print som overgang",
+    "Enkel arkitektur passer til lille organisation",
+    "Udskiftelig import som næste skridt",
+    "Kultur er flaskehalsen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Løfter jeres system i sig selv modenheden?",
+     "a": "Det løfter anvendelsen af it og data for én proces. Kultur og strategi løfter det ikke alene."
+    },
+    {
+     "q": "Hvad er et tegn på, at de er nået til generation 2?",
+     "a": "At runden køres i systemet uden Excel og print ved siden af, også når koordinatoren er på ferie."
+    }
+   ]
+  },
+  {
+   "emne": "bpmn",
+   "type": "kobling",
+   "q": "Stemmer jeres BPMN TO-BE-model overens med det system, I har bygget?",
+   "modelsvar": "I hovedtræk ja. Rundens syv trin i systemet følger modellen: upload, gennemgå, ret i SystemOne, send til agenter, agenternes tjek-up, agentrettelser og send til produktion. Men der er forskelle. Modellen har 12 aktiviteter fordelt på fire lanes. Systemet har syv trin, fordi flere aktiviteter er samlet, og fordi produktionens arbejde ligger på en side for sig bagefter. Den vigtigste forskel handler om et uafklaret hold. I modellen slutter det i 'afvent næste runde'. Hvis der ikke er ændringer ugen efter, når det aldrig tilbage til produktionen, når man læser modellen bogstaveligt. I systemet bliver showet liggende hos den produktionsansvarlige, indtil holdet er godkendt. Koden er altså bedre end modellen på det punkt. Vi burde have opdateret modellen med en vej tilbage eller en påmindelse. Det viser, at en model også skal testes, for eksempel ved at følge én sag hele vejen igennem.",
+   "noegle": [
+    "Syv trin i systemet mod 12 aktiviteter i modellen",
+    "Hul: uafklaret hold uden ændringer",
+    "Systemet lader showet blive hos produktionen",
+    "Modellen burde være opdateret"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan tester man en BPMN-model?",
+     "a": "Man vælger en konkret sag og følger den fra start til slut gennem alle valg, også de kedelige: intet svar, ingen ændringer, sygdom."
+    },
+    {
+     "q": "Hvad var kilden, når model og system var uenige?",
+     "a": "Vi satte TO-BE-modellen som facit i en af vores prompts. Hvor vi afveg, burde det være ført tilbage til modellen."
+    }
+   ]
+  },
+  {
+   "emne": "dataindsamling",
+   "type": "kritisk",
+   "q": "Hele løsningen hviler på, at produktionen overtager et ansvar. Hvad sker der, hvis de siger nej?",
+   "modelsvar": "Så falder den vigtigste gevinst væk. Vi har ikke talt med produktionen, og det er den største svaghed i vores undersøgelse. Grundlaget er koordinatorens ord. Koordinatoren foreslog selv flytningen, og på midtvejsmødet hørte vi om nye aftaler, hvor produktionen selv sender til holdene. De sagde også, at den del ikke var helt løst. Det er tegn på, at det kan lade sig gøre, men det er ikke et ja. Siger produktionen nej, kan systemet stadig bruges. En medarbejder kan have rollen som ansvarlig for en artist, og det kunne være koordinatoren. Så er der stadig mindre papir, færre rettelser i hånden og svar via link. Men flaskehalsen bliver, hvor den er. Derfor ville jeg i dag lave to interviews, før vi tegnede TO-BE: ét med en produktionsansvarlig og ét med en agent. Og jeg ville spørge, hvad de skal have ud af det, for ellers er det bare mere arbejde til dem.",
+   "noegle": [
+    "Største antagelse: produktionen vil have ansvaret",
+    "Belæg: koordinatorens forslag og nye aftaler i december",
+    "Løsningen kan bruges uden, men flaskehalsen består",
+    "Interview med produktion og agent burde være lavet"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad skulle produktionen få ud af det?",
+     "a": "Færre rykkere, overblik over svar ét sted og mulighed for at se dobbeltbookinger. Det er vores bud, og det skal testes."
+    },
+    {
+     "q": "Hvordan indfører man et nyt ansvar?",
+     "a": "Med en navngiven procesejer, en klar aftale med chefen, en pilot med få artister og en opfølgning efter få uger."
+    }
+   ],
+   "faelde": "At svare, at produktionen har sagt ja. Det har vi ikke belæg for."
+  },
+  {
+   "emne": "videnskabsteori",
+   "type": "kritisk",
+   "q": "Hvor sikker er du på tallene i rapporten?",
+   "modelsvar": "Jeg vil dele dem i tre. De tal, vi selv har talt, er sikre: 22 aktiviteter i dag, 12 i den nye model og 17, der ligger hos koordinatoren. Dem kan man tælle efter i bilagene. Så er der kundens skøn. Ti timer i en aktiv uge og tre uger pr. runde giver de 30 timer, vi skriver. Det er løse tal. Koordinatoren gættede først højere. Et enkelt sted har vi også gengivet det forkert. Vi skriver, at holdafklaring tager en uge til ti dage, men i interviewet bliver der sagt op til tre måneder. Vi har altså undervurderet problemet dér. Til sidst er der tal, som er mål og ikke resultater: 50 procent mindre arbejdstid og fem arbejdsdage. Dem har vi ikke målt. Derfor er vores konklusion om, hvor processen stopper, stærkere end vores konklusion om, hvor meget tid man sparer.",
+   "noegle": [
+    "Talte tal: 22, 12, 17",
+    "Skøn: 10 timer, 3 uger, 30 timer",
+    "Fejl: ti dage burde være op til tre måneder",
+    "Mål er ikke resultater",
+    "Konklusionen om stedet er stærkere end om tiden"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan kunne tallene blive bedre?",
+     "a": "Ved observation af én runde med tidspunkter for hvert trin. Undervisningen kalder observation den bedste kilde til adfærd."
+    },
+    {
+     "q": "Hvad med de 45 procent?",
+     "a": "De er regnet rigtigt som (22 minus 12) divideret med 22, men de handler om antal aktiviteter. Vores eget mål var 50 procent, så det blev ikke nået."
+    }
+   ]
+  },
+  {
+   "emne": "tows",
+   "type": "kritisk",
+   "q": "SystemOne planlægger selv en funktion, hvor crew kan bekræfte eller afvise shows. Er jeres løsning så ikke spildt?",
+   "modelsvar": "Det er en reel trussel, og rapporten burde have nævnt den. I mailen fra SystemOne står der, at de har en funktion på vej, hvor man kan se, hvem der er ledig, og hvor de kan svare ja eller nej. Det overlapper direkte med vores. Vi skriver om API og segmentering i diskussionen, men ikke om den. Mit svar er i to dele. For det første er der ingen dato, og problemet er der nu. For det andet er noget af det, vi har lavet, uafhængigt af system. At produktionen afstemmer holdet, og at runden har et fast stop, virker også i SystemOne. Vores proces og krav kan bruges som en bestillingsliste til leverandøren. Men kunden sagde også, at de helst vil have én platform. Så hvis funktionen kommer og er god nok, bør de overveje at bruge den. Derfor skal de ikke investere stort, før de har spurgt leverandøren igen.",
+   "noegle": [
+    "Overlap i Bilag 25, ikke nævnt i rapporten",
+    "Ingen dato, problemet er nu",
+    "Ny ansvarsfordeling virker uanset system",
+    "Kunden vil helst have én platform",
+    "Undgå stor investering uden afklaring"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvor hører det hjemme i SWOT?",
+     "a": "Som en trussel mod vores løsning og en mulighed for kunden. For The Bank Live er det en god nyhed."
+    },
+    {
+     "q": "Hvad ville du spørge leverandøren om?",
+     "a": "Hvornår første version kommer, om man kan vise shows til udvalgte, og om man kan få data ud igen."
+    }
+   ],
+   "faelde": "At afvise truslen. Den står i jeres eget bilag."
+  },
+  {
+   "emne": "ai-udvikling",
+   "type": "kritisk",
+   "q": "Hvad i det her projekt er jeres, og hvad er lavet af AI?",
+   "modelsvar": "Retningen er vores. Vi lavede interviewet, valgte metoderne, fandt smertepunkterne og bestemte, at ansvaret skulle flyttes. Koden er skrevet af Claude Code ud fra vores specifikationer, og det skriver vi åbent. Vi bestemte kravene og kontrollerede resultatet. To eksempler viser, hvorfor det var nødvendigt. Første udgave af reglerne beskrev kunden som en bank, fordi AI'en gættede ud fra navnet. Det fangede vi og rettede. Og vi brugte selv det forkerte ord for login med engangskode, og det blev rettet bagefter. I analysen brugte vi AI som sparring. Dér har vi en fejl. I bilagene om gap og kvalitetsattributter står der rester af AI-tekst, og vores egen regel var ingen copy-paste. Det burde have været renskrevet og stå i promptloggen. Derfor er min prøve på ejerskab enkel: Kan jeg forklare det uden papir? Det skal jeg kunne, også med koden.",
+   "noegle": [
+    "Gruppen: problem, metode, retning, krav, kontrol",
+    "AI: kode ud fra specifikationer",
+    "Bank-gættet som eksempel på kontrol",
+    "Indrøm AI-rester i Bilag 17 og 18",
+    "Ejerskab = kunne forklare"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Så vis mig det. Hvad sker der, når man henter listen over artister?",
+     "a": "Browseren kalder API'et. Backenden tjekker, om man er logget ind og medarbejder. Servicen beder repository'et om data, som henter dem med SQL. Svaret kommer tilbage som JSON."
+    },
+    {
+     "q": "Hvem testede AI'ens kode?",
+     "a": "AI skrev også testene, ud fra vores acceptkriterier. Det er en svaghed, for den kan gentage sin egen misforståelse. En brugertest mangler."
+    }
+   ],
+   "faelde": "At gå i forsvar. Sig kun det, der faktisk skete i gruppen, og aftal det med de andre på forhånd."
+  },
+  {
+   "emne": "sikkerhed",
+   "type": "kobling",
+   "q": "GDPR ligger nederst i jeres prioriteringsmatrix. Passer det med det system, I endte med at bygge?",
+   "modelsvar": "Nej, ikke længere. Da vi lavede matricen, vurderede vi GDPR som lille sandsynlighed og mindre alvorlig. Men det system, vi byggede, samler navn, mail, telefon og svar for omkring 500 freelancere. Så burde punktet være rykket op. Vi tog det mere alvorligt i udviklingen end i matricen. Freelancere kan kun se deres egne shows. De ser aldrig honorarer. Adgang bliver tjekket på serveren, engangskoder og sessioner gemmes kun som hash, og en administrator kan slette en person helt. Det, der mangler, er mest det organisatoriske: en frist for, hvornår data slettes, databehandleraftaler og en sikkerhedsgennemgang udefra. Vi havde selv et Must-krav om at dokumentere sikkerheden, og rapporten anbefaler gennemgangen før drift. Læringen er, at en SWOT er et øjebliksbillede. Når løsningen ændrer sig, skal man gå tilbage og spørge, om risikoen også har ændret sig.",
+   "noegle": [
+    "Matricen: lav sandsynlighed, lav alvor",
+    "Systemet: persondata om ca. 500",
+    "Gjort: rollestyring, hash, sletning, ingen honorar",
+    "Mangler: slettefrist, aftaler, sikkerhedsgennemgang",
+    "Analyser skal opdateres"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvem har ansvaret for data?",
+     "a": "The Bank Live er dataansvarlig, fordi de bestemmer formålet. Leverandører af hosting og mail er databehandlere."
+    },
+    {
+     "q": "Hvordan håndterede I selv persondata i projektet?",
+     "a": "Vi spurgte mundtligt om lov til AI-transskription, men først sidst i interviewet. Det burde være sket på forhånd og på skrift."
+    }
+   ]
+  },
+  {
+   "emne": "test-qa",
+   "type": "opfølgning",
+   "q": "Hvordan vil I om et halvt år kunne bevise, at løsningen har virket?",
+   "modelsvar": "Vi skal måle det samme før og efter. Først en baseline: tidspunkter for én eller to almindelige runder, som de køres i dag. Den mangler vi, og uden den kan vi ikke bevise noget. Derefter ville jeg følge tre tal. Gennemløbstiden fra rundens start, til produktionen har artisten, fordi ventetid er vores hovedfund. Antallet af faktuelle fejl i det, der er sendt ud, fordi korrekthed har veto. Og andelen af freelancere, der aktivt svarer, så vi ved, om linket bliver brugt. Tallene skal stå ved siden af hinanden. Falder tiden, mens fejlene stiger, er det ikke en succes. Og så ville jeg spørge folk. Koordinatoren sagde, at succes er at have styr på processen fra start til slut, og det kan man kun høre i en samtale. Vores mange automatiske tests viser, at systemet gør det, vi har skrevet. De viser ikke, at det hjælper kunden.",
+   "noegle": [
+    "Baseline før ibrugtagning",
+    "Gennemløbstid, fejl, aktive svar",
+    "Tal vurderes sammen",
+    "Samtale med brugerne",
+    "Verifikation er ikke validering"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på verifikation og validering?",
+     "a": "Verifikation: har vi bygget det rigtigt efter specifikationen? Validering: har vi bygget det rigtige for brugeren?"
+    },
+    {
+     "q": "Hvor mange tests har I?",
+     "a": "Ca. 400 i 28 filer. Over halvdelen kommer fra én tabel, der prøver hver rolles adgang til hvert kald. Der er ingen automatiske tests af brugerfladen."
+    }
+   ]
+  },
+  {
+   "emne": "vsa",
+   "type": "fravalg",
+   "q": "Hvilken metode fortryder du mest, at I ikke brugte?",
+   "modelsvar": "Value Stream Analysis. Vores hovedkonklusion er, at processen er langsom, fordi folk venter på hinanden. Value Stream er lavet til at vise netop det: hvor lang tid der arbejdes, og hvor lang tid der ventes, trin for trin. Vi talte aktiviteter i stedet, og antal trin siger ikke noget om tid. Selv med kundens skøn kunne vi have lavet et groft billede. Der bliver brugt omkring 30 timers arbejde på en runde, som strækker sig over tre uger. Så ser man straks, at det meste er ventetid. I rapporten begrunder vi fravalget med, at virksomheden ikke skulle ændres. Den begrundelse passer ikke, for metoden forbedrer en eksisterende proces. Den ærlige grund er, at vi ikke havde tider pr. trin, og at BPMN viste roller og valg bedre. I dag ville jeg have lavet begge dele: BPMN for at se hvem og en simpel tidslinje for at se hvor længe.",
+   "noegle": [
+    "VSA viser procestid og ventetid",
+    "Antal trin er ikke tid",
+    "Ca. 30 timer over tre uger",
+    "Rapportens begrundelse holder ikke",
+    "Manglende tider var den reelle hindring"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad ville I have fundet?",
+     "a": "Formentlig at ventetiden hos agent og produktion fylder langt mere end alt arbejdet tilsammen. Det er en forventning, ikke et resultat."
+    },
+    {
+     "q": "Er der en fravalgt metode, som var rigtig at fravælge?",
+     "a": "Ja, Business Model Patterns. Den bruges til at forny forretningsmodellen, og kunden ville bevare sin."
+    }
+   ]
+  },
+  {
+   "emne": "bmc",
+   "type": "kritisk",
+   "q": "Kan det betale sig? Hvad er forretningsværdien for The Bank Live?",
+   "modelsvar": "Det har vi ikke regnet på, og det mangler. Det eneste tal, vi har på gevinsten, er cirka 30 arbejdstimer pr. runde, og det er kundens skøn. Runderne kører højst cirka en gang om måneden, så besparelsen i timer er begrænset. Hvis man kun regner på timer, er det ikke sikkert, at systemet tjener sig ind. Jeg tror, at værdien ligger et andet sted. The Bank Live lever af tillid. Artisten betaler provision for, at tingene er i orden. Når planen kommer sent eller har fejl, går det ud over hold og omdømme. Og processen hænger i dag på én person. Den risiko forsvinder ikke med et regnskab over timer. I dag ville jeg lave en simpel business case med udvikling, hosting og oplæring på den ene side og sparede timer og færre fejl på den anden. Så kunne kunden sammenligne med at vente på leverandøren.",
+   "noegle": [
+    "Ingen business case i rapporten",
+    "30 timer pr. runde er et skøn",
+    "Værdi: tillid, omdømme, mindre afhængighed af én person",
+    "Omkostninger: udvikling, drift, oplæring",
+    "Sammenlign med at vente på SystemOne"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Ændrer løsningen forretningsmodellen?",
+     "a": "Nej. Den ændrer, hvordan de leverer, og ikke hvad de tjener på. The Back Office ville blive en ny nøgleressource."
+    },
+    {
+     "q": "I jeres BMC står der 15 til 20 procent i provision. Hvor kommer det tal fra?",
+     "a": "Tallet står kun i vores BMC. Rapporten skriver 'aftalt provision', og tallet er ikke nævnt i interviewet. Det burde have haft en kilde eller været markeret som en antagelse."
+    }
+   ],
+   "faelde": "At opfinde en besparelse i kroner."
+  },
+  {
+   "emne": "kvalitetsattributter",
+   "type": "kobling",
+   "q": "Lean vil have flow, men I har valgt en ugentlig runde. Hvordan forsvarer du det på tværs af fagene?",
+   "modelsvar": "Set fra lean er det en svaghed. En ugentlig runde er en batch, og batch giver ventetid. Et show, der bliver booket om tirsdagen, venter som regel til mandag. Men der er grunde fra de andre fag. Arkitekturen giver os kun data som en fil, og hver fil er manuelt arbejde. Vi kan altså ikke få løbende flow uden et API. Kvalitet spiller også ind. Korrekthed har veto, og når alle kigger på de samme data på samme tid, er der mindre risiko for, at en ændring bliver overset. Og så er der mennesker. En fast mandag er lettere at huske end tilfældige runder, og den stopper dødsspiralen, hvor nye shows hele tiden starter processen forfra. Så det er et bevidst kompromis med de vilkår, vi har nu. Rytmen er ikke testet. På midtvejsmødet blev det nævnt, at hver anden uge måske passer bedre. Det burde en pilot afgøre.",
+   "noegle": [
+    "Lean: batch giver ventetid",
+    "Teknik: data kommer som fil",
+    "Korrekthed og overblik",
+    "Stopper dødsspiralen",
+    "Rytmen er ikke testet"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad gør I med et hasteshow?",
+     "a": "TO-BE-modellen viser ingen vej til det. I systemet kan koordinatoren godt uploade en ny fil midt på ugen og starte en runde. Den undtagelse ville jeg tegne ind i modellen i dag."
+    },
+    {
+     "q": "Hvornår ville du skifte til flow?",
+     "a": "Når data kan hentes automatisk, og agenterne er vant til at svare digitalt. Så kan hver ændring sendes, når den opstår."
+    }
+   ]
+  },
+  {
+   "emne": "problemformulering",
+   "type": "kritisk",
+   "q": "Hvad var din egen rolle, og hvad kan du stå på mål for?",
+   "modelsvar": "Jeg havde rollen som forretningsudvikler. Jeg var især med til [indsæt dit eget konkrete bidrag, fx en model eller et møde]. Den vigtigste beslutning, jeg var med i, var [indsæt], og jeg var uenig med gruppen om [indsæt en ægte uenighed, og hvordan den blev løst]. Jeg står på mål for hele rapporten, også de dele, andre havde ført pennen på. AI skrev koden, så dér er min opgave at kunne forklare, hvad den gør, og hvorfor den er bygget sådan. Hvis du kigger i vores Git-historik, ser du næsten kun commits fra én konto med de andre som medforfattere. Det siger ikke, hvem der lavede hvad, for medforfatterne er en fast regel i projektet. Derfor vil jeg hellere fortælle det konkret. Det, jeg har lært mest af, er [indsæt].",
+   "noegle": [
+    "Din rolle i gruppen",
+    "Ét konkret bidrag og én beslutning",
+    "Hele gruppen står bag hele rapporten",
+    "Forklar Git-historikken ærligt",
+    "Hvad du lærte"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad synes du selv om at arbejde med Spec Kit?",
+     "a": "Jeg syntes, at det gav mange dokumenter, og det gør det. Men analysetrinnet fandt et reelt hul, hvor en freelancer kunne blive fjernet fra et show uden at få besked."
+    },
+    {
+     "q": "Holdt I jeres egne regler for brug af AI?",
+     "a": "De fleste. Reglen om ingen copy-paste brød vi, for der ligger rester af AI-tekst i to bilag."
+    }
+   ],
+   "faelde": "At opfinde bidrag eller tale de andre ned. Udfyld de kantede parenteser med det, der er sandt, og afstem med gruppen."
+  },
+  {
+   "emne": "problemformulering",
+   "type": "opfølgning",
+   "q": "Hvis I skulle starte forfra i morgen, hvad ville I så gøre anderledes?",
+   "modelsvar": "Tre ting. For det første ville jeg måle først. Vi har skøn på ventetiden, og derfor kan vi ikke dokumentere en forbedring. Én runde med et stopur havde gjort hele rapporten stærkere. For det andet ville jeg tale med flere. Vi flytter ansvar til produktionen og beder agenter og freelancere om at arbejde på en ny måde uden at have spurgt nogen af dem. Det burde være sket, før vi tegnede TO-BE. For det tredje ville jeg bygge mindre og tidligere. Vi har et stort system, men medarbejdere kan ikke logge ind i produktion. Jeg ville hellere have haft login og et enkelt flow helt færdigt og testet med en rigtig bruger. Det, jeg ville beholde, er rækkefølgen: forstå forretningen, tegn processen, find årsagen, og byg så. Den gjorde, at vi endte med at flytte ansvar og ikke bare lave en pænere tourplan.",
+   "noegle": [
+    "Mål først",
+    "Interview flere roller",
+    "Byg mindre, og bliv færdig med login og flow",
+    "Behold rækkefølgen fra forretning til kode"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er det vigtigste, du har lært?",
+     "a": "At det, man ser først, og det, der er årsagen, ikke altid er det samme. På overfladen ligner det bøvl med Excel, men årsagen er, hvem der har ansvaret."
+    },
+    {
+     "q": "Hvad er næste skridt for kunden?",
+     "a": "En aftale med produktionen og en lille pilot. Begge dele er billigere end at bygge videre på systemet."
+    }
+   ]
+  },
+  {
+   "emne": "bpm",
+   "type": "opfølgning",
+   "q": "Hvad er I mest tilfredse med i jeres projekt?",
+   "modelsvar": "At vi ikke lod os nøje med det første svar. Det ville have været nemt at se på Excel og papir og sige, at kunden mangler et system, der laver tourplaner. Men da vi tegnede processen, kunne vi se, at de fleste opgaver ligger ét sted, mens den viden, der mangler, ligger et andet sted. Det ændrede hele løsningen. Den nye proces handler først om, hvem der gør hvad, og først derefter om teknik. Jeg er også glad for, at man kan følge tingene. Man kan starte i en rodårsag og ende i en skærm i systemet. Og vi lyttede. Vi ville egentlig af med reglen om, at intet svar betyder ja. På midtvejsmødet ville kunden beholde den, og så gav vi den en frist og gjorde den synlig i stedet. Det, der trækker ned, er, at vi mangler en måling og flere stemmer end koordinatorens.",
+   "noegle": [
+    "Analysen ændrede løsningen",
+    "Ansvar før teknik",
+    "Sporbarhed fra årsag til skærm",
+    "Kundens input ændrede designet",
+    "Kort og ærligt om det, der mangler"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad i modellerne er du mest stolt af?",
+     "a": "Kontrasten mellem AS-IS og TO-BE. Koordinatoren går fra 17 til 5 aktiviteter efter min egen optælling i modellen, og uklare hold spærrer ikke længere for resten."
+    },
+    {
+     "q": "Og hvad i koden?",
+     "a": "At importen er alt eller intet. Man ser ændringerne først, og hvis data har flyttet sig imens, skal man kigge igen."
+    }
+   ],
+   "faelde": "At bruge hele svaret på ros. Vis også, at du kender svagheden."
+  }
+ ]
+}

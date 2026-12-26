@@ -1,0 +1,480 @@
+{
+ "eksamen": [
+  {
+   "emne": "sikkerhed",
+   "type": "kritisk",
+   "q": "Hvor ligger jeres secrets, og hvem kan læse dem lige nu?",
+   "modelsvar": "En secret er alt, der giver adgang, fx et password eller en nøgle. Vores ligger i en fil, der hedder .env, på vores egne maskiner. Filen er holdt ude af Git, og der ligger kun en eksempelfil i projektet med navnene, ikke de rigtige værdier. Så den, der henter koden, får ikke nøglerne med. Men det betyder ikke, at de er hemmelige på maskinen. Alle, der kan bruge Docker på min computer, kan få dem vist i klar tekst. Og har jeg en AI-agent kørende i mappen, kan den i princippet også læse filen. Til udvikling er det godt nok. Før drift skal de ligge i en tjeneste, der er lavet til det, en secrets manager, hvor man kan styre og se, hvem der har adgang.",
+   "noegle": [
+    "I .env på egne maskiner",
+    "Ikke i Git, kun eksempelfil",
+    "Alle med Docker-adgang kan læse dem",
+    "Secrets manager før drift"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad gør I, hvis en af dem slipper ud?",
+     "a": "Først tilbagekalder vi den og laver en ny. Så undersøger vi, om den er brugt, siger det til dem, det rammer, og rydder til sidst op i koden."
+    }
+   ],
+   "faelde": "Sig ikke, at .env gør dem sikre. Filen beskytter mod Git, ikke mod folk på maskinen.",
+   "kilde": "SWA Session 20, dagens spørgsmål"
+  },
+  {
+   "emne": "sikkerhed",
+   "type": "kritisk",
+   "q": "Et password er kommet på GitHub. Hvilke fire ting gør I, og i hvilken rækkefølge?",
+   "modelsvar": "Først tilbagekalder jeg passwordet og laver et nyt. Det er vigtigst, for så er det gamle værdiløst, uanset hvem der har set det. For det andet undersøger jeg, om nogen har brugt det, fx i loggen. For det tredje siger jeg det til dem, det går ud over, både holdet og kunden, hvis deres data er berørt. Til sidst fjerner jeg det fra koden og sørger for, at det ikke sker igen, fx ved at lægge filen i .gitignore. Mange starter med at slette det fra koden, men det hjælper ikke. Git gemmer historikken, så den gamle udgave ligger der stadig, og andre kan have en kopi. Man skal gå ud fra, at det er set, i det øjeblik det bliver lagt op.",
+   "noegle": [
+    "Tilbagekald først",
+    "Undersøg brug",
+    "Fortæl det til de berørte",
+    "Ryd op og forebyg til sidst"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor ikke bare slette det i en ny commit?",
+     "a": "Fordi den gamle commit stadig findes. Alle, der har hentet projektet, har den også."
+    }
+   ],
+   "kilde": "SWA Session 20, øvelse"
+  },
+  {
+   "emne": "sikkerhed",
+   "type": "kritisk",
+   "q": "Folk gemmer ofte secrets forkerte steder: i docker-compose-filen, i en slettet .env-fil, i en Dockerfile, i frontenden eller i README. Hvilket er det værste, og hvilket kan ikke reddes med en ny commit?",
+   "modelsvar": "De fem steder er direkte i docker-compose-filen, i en .env-fil, der blev lagt i Git og slettet igen, i en Dockerfile, i frontendens kode og i en adresse i README-filen. Det værste er frontenden. De andre kræver, at man har adgang til projektet eller den færdige pakke, men frontendens kode bliver sendt til alle, der åbner siden. Man kan bare trykke vis kilde. Den, der ikke kan reddes med en ny commit, er den slettede .env, for den ligger stadig i historikken. Den skal tilbagekaldes. Det samme gælder egentlig for alle fem, hvis de har været delt. Hos os har .env aldrig været lagt i Git, og frontenden har ingen nøgler, for den går altid gennem backenden.",
+   "noegle": [
+    "Frontend er værst: alle besøgende",
+    "Slettet .env ligger i historikken",
+    "Tilbagekald er løsningen",
+    "Hos os: .env aldrig i Git"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hjælper det at fjerne nøglen fra Dockerfilen bagefter?",
+     "a": "Ikke for den pakke, der allerede er delt. Nøglen ligger i det gamle image, så den skal tilbagekaldes."
+    }
+   ],
+   "kilde": "SWA Session 20, secrets-skattejagt"
+  },
+  {
+   "emne": "sikkerhed",
+   "type": "kritisk",
+   "q": "Jeres AI-agent har læst alle jeres secrets. Er de lækket?",
+   "modelsvar": "Man bør behandle det alvorligt. Når agenten læser en fil, bliver indholdet som regel sendt til den virksomhed, der driver modellen. Så har en tredjepart set dem. Det hjælper ikke, at agenten skjuler dem i sit svar, for den har allerede læst dem. Om det er en katastrofe, kommer an på, hvad det er. Er det et password til en testdatabase på min egen maskine, er skaden lille. Er det nøglen til kundens rigtige data, ville jeg skifte den. Læren er at forebygge: Agenten skal ikke have adgang til filer, den ikke har brug for, og rigtige nøgler skal slet ikke ligge på en udviklers maskine. Det er samme tanke som least privilege, altså kun at give den adgang, der er nødvendig.",
+   "noegle": [
+    "Indholdet er sendt til en tredjepart",
+    "At skjule det i svaret hjælper ikke",
+    "Skift rigtige nøgler",
+    "Least privilege"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Brugte I AI-agenter i projektet?",
+     "a": "Ja, fx Claude Code. Derfor er spørgsmålet også relevant for os, og kun udviklingsværdier hører til i vores .env."
+    }
+   ],
+   "kilde": "SWA Session 20"
+  },
+  {
+   "emne": "sikkerhed",
+   "type": "forklar",
+   "q": "Hvad er forskellen på 401 og 403, og hvor møder man dem hos jer?",
+   "modelsvar": "401 betyder: Jeg ved ikke, hvem du er. 403 betyder: Jeg ved godt, hvem du er, men du må ikke. Tænk på en lufthavn. Passet viser, hvem du er. Boardingkortet viser, hvilket fly du må gå om bord på. Uden pas er det 401, med pas men forkert fly er det 403. Hos os får man 401, hvis man kalder listen over artister uden at være logget ind. Er man logget ind som freelancer, får man 403, for listen er kun for medarbejdere. Det vigtige er, at det bliver tjekket på serveren og ikke kun ved at skjule en knap. En, der kender adressen, kan jo kalde den direkte og gå uden om skærmen.",
+   "noegle": [
+    "401: hvem er du?",
+    "403: det må du ikke",
+    "Pas og boardingkort",
+    "Tjekkes på serveren"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor er navnet på 401 forvirrende?",
+     "a": "Den hedder Unauthorized, men handler om, at man ikke er logget ind. Det er 403, der handler om rettigheder."
+    }
+   ],
+   "kilde": "SWA Session 10"
+  },
+  {
+   "emne": "terminal-linux",
+   "type": "kritisk",
+   "q": "En AI-agent har kørt kommandoer i terminalen for dig. Tag to af dem, og forklar, hvad de gjorde. Hvorfor er det vigtigt, at du kan kontrollere dem?",
+   "modelsvar": "Agenten har ikke nogen magisk adgang. Den skriver de samme kommandoer, som jeg selv kunne skrive. Typisk starter den med at finde ud af, hvor den er, med pwd, og hvad der ligger der, med ls. Så læser den filer med cat, retter noget og kører testene. Det er vigtigt, at jeg kan læse med, fordi den arbejder med mine rettigheder. Skriver den rm -r, bliver en mappe slettet, og der er ikke nogen papirkurv. Jeg behøver ikke kunne alle kommandoer udenad, men jeg skal kunne se, om den kun læser, eller om den ændrer eller sletter noget. Er jeg i tvivl, slår jeg kommandoen op, før jeg siger ja. Det er mig, der har ansvaret, ikke agenten.",
+   "noegle": [
+    "Samme kommandoer som et menneske",
+    "pwd, ls, cat læser; rm sletter",
+    "Den arbejder med mine rettigheder",
+    "Ansvaret er mit"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad gør sudo?",
+     "a": "Den kører en kommando som administrator. Der skal man være ekstra opmærksom, for så er der næsten ingen grænser."
+    }
+   ],
+   "kilde": "SWA Session 2, øvelse"
+  },
+  {
+   "emne": "terminal-linux",
+   "type": "forklar",
+   "q": "Hvad fortæller rettighederne rwxr-x--- om en fil i Linux?",
+   "modelsvar": "Det fortæller, hvem der må hvad. R er read, altså læse, w er write, altså ændre, og x er execute, altså køre filen som et program. De ni tegn skal læses i tre grupper med tre i hver. Den første gruppe er ejeren, den anden er en gruppe af brugere, og den sidste er alle andre. Her har ejeren alle tre. Gruppen har læse og køre, men en streg i midten, så de må ikke ændre. Alle andre har tre streger og må ingenting. Med kommandoen chmod kan man ændre det. Skriver man fx chmod +x på et script, kan det køres. Tanken er den samme som i sikkerhed generelt: Giv kun den adgang, der er brug for.",
+   "noegle": [
+    "Læse, skrive, køre",
+    "Ejer, gruppe, alle andre",
+    "Streg betyder nej",
+    "chmod ændrer det"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Et nyt script vil ikke starte og siger permission denied. Hvad prøver du?",
+     "a": "Jeg ser på rettighederne med ls -l og giver det x med chmod, hvis det mangler, og jeg stoler på scriptet."
+    }
+   ],
+   "kilde": "SWA Session 2"
+  },
+  {
+   "emne": "git",
+   "type": "forklar",
+   "q": "Du sletter et password fra koden og laver en ny commit i Git. Er det væk?",
+   "modelsvar": "Nej. Git er bygget til at huske. Hver commit er et billede af projektet, og de gamle billeder bliver liggende. Så passwordet er væk i den nyeste udgave, men alle kan gå en udgave tilbage og læse det. Og har andre hentet projektet, har de også hele historikken på deres egen maskine. Det er netop det, der gør Git stærkt, for man kan altid gå tilbage, men her arbejder det imod én. Derfor er den eneste rigtige løsning at gøre passwordet ugyldigt og lave et nyt. Bagefter kan man rydde op. Det bedste er, at det aldrig kommer ind. Derfor står vores fil med nøgler i .gitignore, som er listen over det, Git skal lade være med at tage med.",
+   "noegle": [
+    "Historikken bliver liggende",
+    "Alle kloner har den også",
+    "Gør passwordet ugyldigt",
+    "Forebyg med .gitignore"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på Git og GitHub?",
+     "a": "Git er værktøjet på min maskine, der gemmer historikken. GitHub er et sted på nettet, hvor man deler den."
+    }
+   ],
+   "kilde": "SWA Session 2 og 20"
+  },
+  {
+   "emne": "bash-http",
+   "type": "forklar",
+   "q": "Du har en logfil fra en webserver. Hvordan finder du i Bash de fem IP-adresser, der har besøgt siden mest?",
+   "modelsvar": "Jeg kæder små værktøjer sammen, så det ene giver sit resultat videre til det næste. Først klipper jeg adressen ud af hver linje med cut. Så sorterer jeg med sort, så de ens adresser står lige efter hinanden. Så tæller jeg dem med uniq og tilvalget c. Derefter sorterer jeg igen, nu efter antal med det største øverst. Til sidst tager jeg de fem første med head. Den lodrette streg imellem hedder en pipe, og det er den, der sender resultatet videre. Fælden er den første sortering. Uniq opdager kun ens linjer, der står lige efter hinanden, så springer man den over, bliver tallene forkerte, uden at man får en fejl.",
+   "noegle": [
+    "Klip, sortér, tæl, sortér, tag fem",
+    "Pipe sender resultatet videre",
+    "Sortér før uniq",
+    "Fejlen er stille"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor er det nyttigt at kunne?",
+     "a": "Fordi man kan undersøge en stor fil på få sekunder uden at bygge et program, fx når noget er gået galt."
+    }
+   ],
+   "kilde": "SWA Session 3"
+  },
+  {
+   "emne": "bash-http",
+   "type": "forklar",
+   "q": "Hvordan ved GitHub, at et kald kommer fra dig, og hvor ligger dit token?",
+   "modelsvar": "GitHub ved det på grund af et token, som jeg sender med i kaldet. Det ligger i en linje, der hedder Authorization, og foran står ordet Bearer. Det betyder ihændehaver. Det virker som en biografbillet: Den, der har den, kommer ind, og ingen spørger, hvem man er. GitHub kan altså ikke se forskel på mig og en, der har stjålet mit token. Derfor må det aldrig stå i scriptet, for scriptet bliver tit delt. Jeg lægger det i en miljøvariabel på min egen maskine, og scriptet henter det derfra. Et godt token har også en udløbsdato og kun de rettigheder, der er brug for. Så er skaden mindre, hvis det slipper ud.",
+   "noegle": [
+    "Token i Authorization",
+    "Bearer er ihændehaver",
+    "I en miljøvariabel, ikke i scriptet",
+    "Udløb og få rettigheder"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan ved jeres eget system, hvem man er?",
+     "a": "Efter login får browseren et tilfældigt nummer i en cookie. Den sender nummeret med hver gang, og serveren slår det op."
+    }
+   ],
+   "kilde": "SWA Session 3"
+  },
+  {
+   "emne": "netvaerk",
+   "type": "forklar",
+   "q": "Du trykker Enter i browseren, og siden vises. Hvad sker der på netværket undervejs?",
+   "modelsvar": "Først skal navnet laves om til en adresse. Jeg skriver github.com, og DNS fungerer som en telefonbog og giver mig IP-adressen. Så finder beskeden vej gennem nettet til den maskine. Når den er fremme, siger portnummeret, hvilket program den skal til, for der kan køre mange på samme maskine. IP-adressen er altså gadenavnet, og porten er lejlighedsnummeret. Programmet læser kaldet, laver arbejdet og spørger måske en database. Så går svaret samme vej retur, og browseren viser det. Det kan gå galt ved hvert eneste skridt. Navnet kan mangle, maskinen kan være nede, der kan mangle et program på porten, eller svaret kan gå tabt på vejen hjem.",
+   "noegle": [
+    "DNS: navn til adresse",
+    "IP finder maskinen",
+    "Port finder programmet",
+    "Alt kan fejle undervejs"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad betyder connection refused?",
+     "a": "At maskinen svarede, men at der ikke er noget program på den port. Ved timeout får man slet intet svar."
+    }
+   ],
+   "kilde": "SWA Session 4, spørgsmål til øvelsen"
+  },
+  {
+   "emne": "netvaerk",
+   "type": "kritisk",
+   "q": "Et netværkskald får intet svar. Hvorfor kan klienten ikke se, om svaret gik tabt, eller om serveren aldrig gjorde arbejdet?",
+   "modelsvar": "Fordi begge dele ser ens ud for klienten, nemlig som stilhed. Forestil dig en betaling. Jeg sender et kald, kortet bliver trukket, men svaret forsvinder på vejen tilbage. Jeg venter og giver op. I en anden situation kom mit kald aldrig frem. Jeg venter og giver også op dér. Jeg kan ikke vide, hvad der skete. Prøver jeg bare igen, risikerer jeg at trække kortet to gange. Løsningen er tre ting sammen: en grænse for, hvor længe man venter, et nyt forsøg og en server, der kan genkende det samme kald, fx på et unikt nummer. Hos os er importen lavet, så den samme fil to gange ikke giver dubletter. Dér er det ufarligt at prøve igen.",
+   "noegle": [
+    "Begge dele er stilhed",
+    "Nyt forsøg kan give dobbelt arbejde",
+    "Timeout, nyt forsøg og genkendelse",
+    "Vores import tåler gentagelse"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvor kan I selv mangle at vide, hvad der skete?",
+     "a": "Ved mails. Er data gemt, men mailen fejler, står det i loggen, men den bliver ikke sendt igen automatisk."
+    }
+   ],
+   "kilde": "SWA Session 4, spørgsmål til øvelsen"
+  },
+  {
+   "emne": "netvaerk",
+   "type": "fordele-ulemper",
+   "q": "Hvad giver DNS jer, som en fast IP-adresse i koden ikke gør?",
+   "modelsvar": "Et navn, der bliver ved med at passe. En IP-adresse hører til en bestemt maskine. Skifter man server, får man tit en ny adresse, og så skal alle programmer med den gamle adresse rettes. Bruger man et navn, ændrer man det ét sted, i DNS, og alle andre kan fortsætte. Det er ligesom at ringe til en person i telefonbogen i stedet for at huske nummeret. Et navn kan også pege på flere maskiner, så trafikken bliver delt. Bagsiden er, at der er et led mere, som kan fejle, og at en ændring kan være lidt tid om at slå igennem. Vi bruger samme tanke i Docker, hvor vores backend finder databasen på navnet db og ikke på en adresse.",
+   "noegle": [
+    "Navnet er stabilt",
+    "Rettes ét sted",
+    "Kan pege på flere maskiner",
+    "Vores backend bruger navnet db"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er localhost?",
+     "a": "Et navn for den maskine, man selv er på. Inde i en container betyder det containeren selv og ikke computeren."
+    }
+   ],
+   "kilde": "SWA Session 4, spørgsmål til øvelsen"
+  },
+  {
+   "emne": "docker",
+   "type": "forklar",
+   "q": "Hvorfor skriver man databasens servicenavn og ikke localhost, når backend skal finde databasen i Docker Compose?",
+   "modelsvar": "Fordi localhost betyder mig selv. Hver container opfører sig som sin egen lille computer. Når backenden siger localhost, leder den inde i sin egen container, og dér er der ingen database. Docker Compose laver et fælles netværk, hvor delene kan finde hinanden på navn. I undervisningen hed databasen mongo. Hos os hedder den db, så backenden kalder db på port 5432. Det forvirrer, fordi det er anderledes udefra. Min browser kører på computeren og ikke i Docker, så den bruger localhost og den port, der er åbnet udad. Så reglen er: Inde mellem containerne bruger man servicenavnet, og udefra bruger man localhost.",
+   "noegle": [
+    "localhost er containeren selv",
+    "Compose giver fælles netværk med navne",
+    "Hos os: db på port 5432",
+    "Udefra bruger man localhost"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Kan man nå jeres database udefra?",
+     "a": "Ikke direkte. Den har ingen åben port på computeren, så den nås inde fra Docker-netværket."
+    }
+   ],
+   "kilde": "SWA Session 5"
+  },
+  {
+   "emne": "docker",
+   "type": "korrekt?",
+   "q": "Er depends_on i Docker Compose nok til at sikre, at databasen er klar, når backenden starter?",
+   "modelsvar": "Ikke alene. Som standard venter depends_on kun på, at databasens container er startet. Men startet er ikke det samme som klar. En database bruger nogle sekunder på at gøre sig færdig, ligesom en butik, hvor lyset er tændt, men døren ikke er låst op endnu. Går backenden i gang for tidligt, fejler den. Løsningen er et healthcheck, altså et lille spørgsmål, der bliver stillet igen og igen: Er du klar? Det har vi. Vores database bliver spurgt hvert andet sekund, og backenden venter, til svaret er ja. Man kan også lade backenden prøve igen nogle gange, og det er godt i drift, hvor databasen kan forsvinde et øjeblik, selv om den var klar ved start.",
+   "noegle": [
+    "Startet er ikke klar",
+    "Healthcheck spørger, om den er klar",
+    "Backend venter på service_healthy",
+    "Nye forsøg hjælper også i drift"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Venter alle jeres dele på noget?",
+     "a": "Nej. Backenden venter på, at databasen er klar, og at mailserveren Mailpit er startet. Frontenden venter på, at backenden er startet. Resten starter for sig selv."
+    }
+   ],
+   "kilde": "SWA Session 5"
+  },
+  {
+   "emne": "docker",
+   "type": "forklar",
+   "q": "Hvad er forskellen på et image og en container?",
+   "modelsvar": "Et image er opskriften, og en container er kagen. Imaget er en færdig pakke med programmet og alt, det skal bruge, og den ændrer sig ikke. En container er det, man får, når man starter pakken. Man kan starte mange fra det samme image, ligesom man kan bage mange kager efter samme opskrift. Smider man containeren ud, forsvinder det, der blev skrevet inde i den, men imaget er der stadig. Derfor skal data, man vil beholde, ligge udenfor i en volume. Det er som et køleskab, der bliver stående, selv om kagen er væk. Hos os ligger databasens data i en volume, så vi kan stoppe og starte uden at miste shows og svar.",
+   "noegle": [
+    "Image er opskrift, container er kage",
+    "Mange containere fra ét image",
+    "Volume bevarer data",
+    "Vores database har en volume"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Er en volume en backup?",
+     "a": "Nej. Den overlever, at containeren bliver slettet, men ikke at disken går i stykker, eller at man sletter volumen."
+    }
+   ],
+   "kilde": "SWA Session 5"
+  },
+  {
+   "emne": "cloud",
+   "type": "kritisk",
+   "q": "En startup, et hospital og en webshop med Black Friday skal vælge mellem egne servere og cloud. Hvad vil du råde dem til?",
+   "modelsvar": "Der er ikke ét rigtigt svar, så jeg ser på, hvad der betyder mest for hver. Startuppen er to personer, der skal hurtigt i gang. De skal ikke købe servere, så cloud, gerne en løsning hvor de kun kommer med koden. Hospitalet har patientdata. Dér vejer kontrol og lovgivning tungest, så egne servere eller en cloud med stramme krav til, hvor data ligger. Det kan godt være cloud, men det skal undersøges først. Webshoppen har brug for meget kraft få dage om året. Køber de servere til Black Friday, står de stille resten af tiden, så cloud passer bedst. Prisen for cloud er, at man bliver afhængig af leverandøren og betaler løbende.",
+   "noegle": [
+    "Startup: cloud, hurtigt i gang",
+    "Hospital: kontrol og lovgivning",
+    "Webshop: kapacitet op og ned",
+    "Pris: afhængighed og løbende betaling"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad med The Bank Live?",
+     "a": "Rapporten anbefaler Azure, fordi de allerede bruger Microsoft 365. Vi har ikke sat det op, løsningen kører lokalt."
+    }
+   ],
+   "kilde": "SWA Session 5, diskussion"
+  },
+  {
+   "emne": "cloud",
+   "type": "forklar",
+   "q": "Forklar IaaS, PaaS og SaaS, og sæt SystemOne og jeres egen løsning ind.",
+   "modelsvar": "Det handler om, hvor meget man selv vil passe. Med IaaS lejer man en tom maskine og passer alt oven på den selv. Med PaaS kommer man med sin kode, og leverandøren passer maskiner og opdateringer. Med SaaS bruger man bare et færdigt program. Tænk på pizza: IaaS er at købe dejen og bage selv, PaaS er at få den leveret, og SaaS er at gå på restaurant. SystemOne er SaaS. Kunden logger ind og bruger det, men kan ikke lave om på det, og det er netop grunden til, at vi måtte nøjes med en fil. Vores egen løsning kører kun lokalt. Skulle den i drift, ville jeg foreslå PaaS, for kunden har ikke folk til at passe servere.",
+   "noegle": [
+    "IaaS: lej maskinen",
+    "PaaS: kom med koden",
+    "SaaS: brug det færdige",
+    "SystemOne er SaaS, vores kører lokalt"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er ulempen ved SaaS?",
+     "a": "Man bestemmer ikke selv. Mangler der en funktion eller et API, må man vente på leverandøren."
+    }
+   ],
+   "kilde": "SWA Session 5, Rapport 5.1 og 9.5"
+  },
+  {
+   "emne": "arkitektur-grundbegreber",
+   "type": "kritisk",
+   "q": "Er det arkitektur eller implementation: valget af programmeringssprog og navnet på en mappe?",
+   "modelsvar": "Valget af sprog er arkitektur i de fleste systemer. Skifter man det, skal næsten alt skrives om, og det bestemmer, hvilke biblioteker og hvilke folk man kan bruge. Navnet på en mappe er normalt implementation. Det kan rettes hurtigt med et værktøj, og ingen brugere opdager det. Men der er en gråzone. Hvis andre firmaer har bygget deres kode op omkring mappens navn, bliver det pludselig dyrt at ændre, og så nærmer det sig arkitektur. Så jeg bruger to spørgsmål: Hvor ondt gør det at lave om? Og hvor meget andet bygger på det? Hos os er PostgreSQL og selve rundeforløbet arkitektur, mens navnet på en knap er implementation.",
+   "noegle": [
+    "Sprog: dyrt at ændre",
+    "Mappenavn: normalt implementation",
+    "Afhænger af, hvem der bygger på det",
+    "To spørgsmål: pris og afhængighed"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Er der et facit?",
+     "a": "Nej, det er en vurdering. Det vigtige er, at man kan begrunde den."
+    }
+   ],
+   "kilde": "SWA Session 6, afstemning"
+  },
+  {
+   "emne": "kvalitetsattributter",
+   "type": "fordele-ulemper",
+   "q": "Tag ét arkitekturvalg i jeres løsning. Hvilken kvalitet køber det jer, og hvad koster det?",
+   "modelsvar": "Jeg vælger forhåndsvisningen i importen. Når koordinatoren uploader en fil, bliver intet gemt med det samme. Systemet viser først, hvilke shows der er nye, og hvad der er ændret, og så skal koordinatoren godkende. Det køber korrekthed, for et menneske ser ændringerne, før de rammer resten af processen. Det koster effektivitet, for der er et ekstra trin, og det koster også kode, for systemet skal opdage, hvis noget ændrer sig imellem visning og godkendelse. Var det det værd? Ja, synes jeg, for en forkert dato kan betyde, at en musiker ikke møder op, og et ekstra klik er billigt. Det følger også det, vi skrev i rapporten, nemlig at korrekthed vinder over effektivitet.",
+   "noegle": [
+    "Forhåndsvisning før der gemmes",
+    "Køber korrekthed",
+    "Koster et trin og mere kode",
+    "Det værd: forkert dato er dyr"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvornår ville det ikke være det værd?",
+     "a": "Hvis der kom filer hvert minut, eller fejlene var ligegyldige. Så ville et menneske i vejen kun være til besvær."
+    }
+   ],
+   "kilde": "SWA Session 7, Worth it?"
+  },
+  {
+   "emne": "lagdelt",
+   "type": "opfølgning",
+   "q": "Forestil dig, at du starter som ny udvikler på jeres projekt i morgen. Hvilken ene ting i koden ville du foreslå at ændre?",
+   "modelsvar": "Jeg ville lave en automatisk kontrol af lagene. Lige nu er reglen om, at afhængigheder peger nedad, noget, vi har aftalt. Den holder næsten, men der er enkelte steder, hvor den ikke gør, fx filen, der henter shows, som bruger en liste oppe fra logikken. Sådan noget opdager man kun, hvis man leder. Et lille tjek, der læser filernes importer, kunne køre sammen med vores tests og sige stop, når nogen bryder reglen. Jeg ville starte med at flytte den ene liste til et fælles sted, så tjekket kan blive grønt. Det er en lille opgave, som beskytter det, vi selv siger er vigtigt i rapporten, og den er især nyttig, når AI skriver en del af koden.",
+   "noegle": [
+    "Automatisk kontrol af importer",
+    "I dag er reglen kun en aftale",
+    "Flyt feltlisten først",
+    "Nyttigt når AI skriver kode"
+   ],
+   "opfoelgning": [],
+   "kilde": "SWA Session 8, øvelse"
+  },
+  {
+   "emne": "lagdelt",
+   "type": "forklar",
+   "q": "I undervisningen skulle I få en lagdelt note-app til at gemme sine data et andet sted. Hvor er den ene linje, der bestemmer det, og hvilke filer skal ikke røres?",
+   "modelsvar": "I note-appen står linjen øverst i server.js, som er præsentationslaget. Det er den linje, der henter filen, som gemmer noterne. Skifter man den, skifter man fra hukommelse til et fremmed API eller MongoDB. Det virker kun, fordi alle udgaver lover de samme tre funktioner: hent alle, hent én og opret. Resten af server.js skal ikke røres, og heller ikke frontenden. Hvis man bliver nødt til at rette dér, er det et tegn på, at noget om databasen er sluppet op gennem lagene. Bagefter så vi et logiklag blive sat ind imellem, og så flyttede linjen derned, så server.js slet ikke kender datalaget. Hos os er det ikke én linje, for vi har mange filer i datalaget, men tanken er den samme: SQL ligger kun dér.",
+   "noegle": [
+    "Linjen ligger øverst i server.js",
+    "Alle udgaver lover det samme",
+    "Resten af server.js og frontenden røres ikke",
+    "Med et logiklag flytter linjen derned",
+    "Hos os: SQL kun i datalaget"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor hører det til i logiklaget at fjerne mellemrum i en titel?",
+     "a": "Fordi det er en regel om noter. Den skal gælde, uanset hvor noten kommer fra, og hvor den bliver gemt."
+    },
+    {
+     "q": "Det fremmede API sender et ekstra felt, userId. Sender du det videre?",
+     "a": "Nej, jeg fjerner det i datalaget. Ellers begynder resten at regne med noget, som kun findes hos dem."
+    }
+   ],
+   "kilde": "SWA Session 9, øvelse"
+  },
+  {
+   "emne": "rest",
+   "type": "kritisk",
+   "q": "GitHub svarer 404 og ikke 403, når man spørger efter et privat projekt, man ikke har adgang til. Hvorfor det?",
+   "modelsvar": "Fordi 403 ville afsløre noget. Siger man, at du ikke må se projektet, har man samtidig sagt, at det findes. Det kan være nok til, at en nysgerrig ved, at et firma arbejder på noget hemmeligt. Med 404 kan man ikke se forskel på et projekt, der ikke findes, og et, man ikke må se. Så her vælger GitHub sikkerhed over den mest præcise kode. Vi har brugt samme tanke ved login for freelancere. Beder man om en engangskode, svarer systemet altid det samme, 202, uanset om mailen er kendt eller ej. Ellers kunne man prøve sig frem og finde ud af, hvem der arbejder for The Bank Live. Prisen er, at en, der har tastet forkert, ikke får at vide, hvad der er galt.",
+   "noegle": [
+    "403 afslører, at det findes",
+    "404 skjuler forskellen",
+    "Hos os: altid 202 ved engangskode",
+    "Pris: mindre hjælp til brugeren"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvornår får man 405?",
+     "a": "Når adressen findes, men metoden ikke må bruges dér, fx hvis man prøver at slette noget, der kun kan læses."
+    }
+   ],
+   "kilde": "SWA Session 10, øvelse"
+  },
+  {
+   "emne": "api-kontrakt",
+   "type": "kritisk",
+   "q": "I undervisningen prøvede I at ødelægge en anden gruppes API. Hvornår er et fejlsvar fra et API brugbart for klienten?",
+   "modelsvar": "Når klienten kan gøre noget ud fra det. Det kræver to ting: den rigtige statuskode og en besked, der siger, hvad der er galt. Mangler titlen, skal svaret være 400 og sige, at titlen mangler. Så kan klienten sætte en rød ramme om feltet. Findes noten ikke, skal det være 404. Får man 500 og Noget gik galt, ved klienten ikke, om den skal rette noget eller bare prøve igen. Hos os har alle fejl samme form, med en kode til programmet og en besked på dansk til brugeren. Så frontenden kan reagere på koden og vise beskeden. Fejlene er altså en del af aftalen og ikke noget, man finder på bagefter, og derfor kan det også ødelægge en klient, hvis man ændrer dem.",
+   "noegle": [
+    "Rigtig statuskode",
+    "Besked, der siger hvad der er galt",
+    "Ens form på alle fejl",
+    "Fejl er en del af kontrakten"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Skal man skrive alt i fejlen?",
+     "a": "Nej. Man skal hjælpe brugeren, men ikke fortælle om databasen eller koden bagved. Det kan misbruges."
+    }
+   ],
+   "kilde": "SWA Session 11, fejljagt"
+  },
+  {
+   "emne": "vektor-soegning",
+   "type": "kritisk",
+   "q": "I note-app'en fra undervisningen er Qdrant, databasen bag den semantiske søgning, stoppet. Hvad virker stadig, og hvad skal der til for at få det hele tilbage?",
+   "modelsvar": "Man kan stadig se sine noter og oprette nye, for de ligger i MongoDB, som er sandheden. Det, der ikke virker, er søgning på betydning. En ny note bliver gemt, men den kommer ikke med i søgeindekset. Når Qdrant er startet igen, mangler den note stadig i søgningen, for ingen har lagt den ind. Derfor bygger appen indekset op igen ud fra MongoDB, når backenden starter. Bliver Qdrant helt slettet, gælder det samme, så laver man bare alle tallene igen. Den anden vej går det ikke. Mister man MongoDB, kan man ikke lave noterne igen ud fra tallene. Det viser forskellen på en sandhedskilde og en kopi, og det er den vigtigste pointe i øvelsen.",
+   "noegle": [
+    "Noter virker, søgning gør ikke",
+    "Ny note mangler i indekset",
+    "Indekset bygges igen ved opstart",
+    "Kan ikke gå den anden vej"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvor bør grænsen for et godt nok resultat ligge?",
+     "a": "I logiklaget, vil jeg sige, for det er en regel om søgningen. Datalaget sender bare tallet videre."
+    }
+   ],
+   "kilde": "SWA Session 19, Ødelæg det"
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "eksamen": [
+  {
+   "emne": "lagdelt",
+   "type": "forklar",
+   "q": "En freelancer får en mail, åbner linket og svarer 'Kan ikke'. Følg det igennem lagene i jeres kode.",
+   "modelsvar": "Linket i mailen indeholder et langt, tilfældigt nummer. Siden sender nummeret og svaret til backend. Der er ikke noget login her, for nummeret er selve adgangen. Ruten tager imod kaldet og giver det videre til servicen, hvor reglerne ligger. Den tjekker, at linket findes, ikke er brugt og ikke er ældre end syv dage. Den tjekker også, at de shows, der svares på, hører til linket, og at der er skrevet en grund, når svaret er nej. Så gemmer den det hele i én transaktion gennem repositoryet, som er det eneste lag, der taler med databasen. Når svaret er gemt, lukkes linket. Først derefter sender systemet en mail til produktionslederen om afslaget. Rækkefølgen er vigtig: Fejler mailen, er svaret stadig gemt, og afslaget ligger som en opgave. Databasen har også selv en regel om, at et nej skal have en grund. Så selv hvis koden havde en fejl, kunne der ikke gemmes et tomt afslag.",
+   "noegle": [
+    "Linkets nummer giver adgangen",
+    "Rute, service med regler, repository",
+    "Alt gemmes i én transaktion",
+    "Mail først bagefter",
+    "Databasen håndhæver også reglen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor ligger reglerne i servicen og ikke i ruten?",
+     "a": "Fordi en freelancer også kan svare, når vedkommende er logget ind. Begge veje bruger samme service, så reglen kun står ét sted."
+    },
+    {
+     "q": "Hvad sker der, hvis man klikker på linket to gange?",
+     "a": "Anden gang får man at vide, at linket er brugt, og at man kan logge ind for at se sine shows."
+    }
+   ],
+   "faelde": "At springe servicen over. Det er dér, forretningsreglerne ligger."
+  },
+  {
+   "emne": "arkitektur-grundbegreber",
+   "type": "korrekt?",
+   "q": "I kalder det en lagdelt arkitektur med tre lag. Mener I lag i koden eller dele, der kører hver for sig?",
+   "modelsvar": "Det er et godt spørgsmål, for vi har begge dele, og rapporten blander dem sammen. Tiers er dele, der kører hver for sig. Dem har vi tre af: frontend i browseren, backend og database. Layers er lag inde i koden. Dem har vi også tre af, men kun inde i backend: ruter, der tager imod kaldet, services med forretningslogikken og repositories, der taler med databasen. Så hvis I spørger, om vi har tre lag, er det rigtige svar ja, inde i backend. Hele systemet er tre dele. Figuren i rapporten har også nogle fejl. Den viser blandt andet svar gå ned i datalaget, og Mailpit mangler. Den burde vi have rettet. Selve princippet holder i koden: Et lag kalder som hovedregel kun laget under sig, og SQL til forretningsdata ligger kun i repositories. Der er små undtagelser, for eksempel at nogle services bruger en fælles fejltype fra http-delen. Det gør ingen skade, men det er ikke helt rent.",
+   "noegle": [
+    "Tier: kører hver for sig",
+    "Layer: lag inde i koden",
+    "Tre af hver, men forskellige ting",
+    "Indrøm at rapporten blander dem",
+    "SQL kun i repositories"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad får I ud af lagene?",
+     "a": "Vi kan ændre ét sted uden at røre resten. Skifter vi database, er det repositories, vi skal ind i."
+    },
+    {
+     "q": "Er det en monolit?",
+     "a": "Ja, backend er ét program, der sættes i drift samlet. Den er delt op i moduler indeni, så det er en modulær monolit."
+    }
+   ],
+   "faelde": "At forsvare figuren. Forklar hellere, hvad der skulle have stået."
+  },
+  {
+   "emne": "dataarkitektur",
+   "type": "forklar",
+   "q": "Hvad sker der, når koordinatoren uploader CSV-filen fra SystemOne? Og hvad nu, hvis det går galt halvvejs?",
+   "modelsvar": "Vi har delt det i to trin. Først en forhåndsvisning. Systemet læser filen, sammenligner med det, vi allerede har, og viser, hvad der er nyt, og hvad der er ændret. Her bliver intet gemt. Først når koordinatoren godkender, bliver det skrevet. Skrivningen sker i en transaktion. Det betyder alt eller intet. Går det galt ved show nummer 40, bliver de første 39 også rullet tilbage, så vi aldrig står med en halv import. Der er også en sikring mellem de to trin. Forhåndsvisningen giver et fingeraftryk af planen. Når man godkender, regner systemet planen ud igen. Har en kollega ændret noget imens, passer fingeraftrykket ikke, og man får besked om at se det igennem på ny. Uploader man den samme fil to gange, sker der ingenting anden gang. Det har vi testet. Det, vi ikke har testet, er to, der godkender i præcis samme øjeblik. Der er en lås i koden til det, men ingen test, der beviser den.",
+   "noegle": [
+    "To trin: forhåndsvisning og godkendelse",
+    "Transaktion: alt eller intet",
+    "Fingeraftryk fanger ændringer imens",
+    "Samme fil to gange giver ingen ændringer",
+    "Ærlig om det, der ikke er testet"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er en transaktion?",
+     "a": "En samling ændringer, som databasen enten gennemfører alle sammen eller slet ikke."
+    },
+    {
+     "q": "Hvordan ved I, at to shows er det samme?",
+     "a": "Vi sammenligner setup, startdato, venue og by. Passer kun to af dem, viser vi det som et muligt match, og koordinatoren bestemmer."
+    }
+   ],
+   "faelde": "At sige, at importen er fuldautomatisk. Koordinatoren godkender altid."
+  },
+  {
+   "emne": "domaenemodel",
+   "type": "kobling",
+   "q": "Forklar jeres datamodel. Hvad er forskellen på en artist, et setup og et show?",
+   "modelsvar": "En artist er navnet, publikum kender. En artist kan optræde på flere måder, for eksempel som fuldt band eller som en mindre udgave. Det kalder vi et setup. Et show er en konkret optræden på en dato og et sted, og det hører til ét setup. Så det går fra artist til setup til show, og hver artist kan have mange setups, og hvert setup mange shows. Freelancere er koblet på to måder. De kan være fast med i et setup, og de kan være sat på et bestemt show. Begge dele er mange-til-mange: En freelancer kan være på mange shows, og et show har mange freelancere. Det løser man med en tabel imellem, som binder de to sammen. Når vi sætter crew på et show, gemmer vi oplysningerne for netop det show. Ændrer det faste hold sig senere, skal gamle shows ikke ændre sig med. Det er en kopi med vilje, og ikke en fejl i modellen.",
+   "noegle": [
+    "Artist, setup, show",
+    "Én-til-mange",
+    "Mange-til-mange med en tabel imellem",
+    "Kopi på showet med vilje"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er en fremmednøgle?",
+     "a": "En kolonne, der peger på en række i en anden tabel. Databasen sikrer, at rækken findes."
+    },
+    {
+     "q": "Hvorfor er begrebet setup vigtigt?",
+     "a": "Fordi crew følger setuppet og ikke artisten. Uden det kunne vi ikke foreslå det rigtige hold til et show."
+    }
+   ]
+  },
+  {
+   "emne": "dataarkitektur",
+   "type": "korrekt?",
+   "q": "Vis mig et sted i jeres datamodel, hvor samme oplysning står to gange. Er det en fejl?",
+   "modelsvar": "Det kan jeg godt. Et setup har et fast hold af freelancere. Når de bliver sat på et show, gemmer vi også på selve showet, hvem der er med, og hvilken rolle de har. Så det står to steder. Det er ikke en fejl, for de to ting betyder noget forskelligt. Det ene er, hvem der normalt spiller med. Det andet er, hvem der blev aftalt til netop det show. Skifter holdet til foråret, skal shows fra efteråret ikke ændre sig. Ellers er det en god hovedregel, at en oplysning kun står ét sted. Det kaldes normalisering, og tredje normalform er det niveau, man normalt går efter. Artistens navn står for eksempel kun i artist-tabellen, og resten peger på den. Vores model følger det stort set, med nogle bevidste undtagelser som historik og log. Ulempen ved undtagelserne er, at man skal vide, hvilken udgave der gælder. Rapporten nævner ikke normalformer, og det burde den have gjort.",
+   "noegle": [
+    "Fast hold mod hold på et show",
+    "To betydninger, ikke en fejl",
+    "Hovedregel: hver oplysning ét sted",
+    "Tredje normalform med bevidste undtagelser",
+    "Rapporten nævner det ikke"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad går galt, hvis man ikke normaliserer?",
+     "a": "Man retter det ene sted og glemmer det andet. Så er data uenige, og ingen ved, hvad der er rigtigt."
+    },
+    {
+     "q": "Kender du et andet eksempel på en god kopi?",
+     "a": "En faktura. Den skal vise prisen, da man købte, også selv om prisen ændres bagefter."
+    }
+   ],
+   "faelde": "At sige, at alt er på tredje normalform."
+  },
+  {
+   "emne": "dataarkitektur",
+   "type": "kobling",
+   "q": "Giv mig et eksempel på en regel, som jeres database selv håndhæver. Hvorfor ikke bare gøre det i koden?",
+   "modelsvar": "Et godt eksempel er ugens runde. Databasen tillader kun én runde ad gangen, der ikke er sendt til agenterne endnu. Den sikrer også, at trinnene kommer i rækkefølge, så man ikke kan sende noget ud, før gennemgangen er færdig. Vi tjekker det også i koden, for dér kan vi give en venlig besked. Men koden kan have en fejl, eller to personer kan trykke samtidig. Så er databasen den sidste vagt, for alt skal forbi den. Det er en af grundene til, at vi valgte PostgreSQL. Vores data hænger tæt sammen: Et show hører til et setup, og et setup hører til en artist. Databasen kan nægte at slette en artist, der stadig har setups. MongoDB kan også validere data og lave transaktioner, men den holder ikke selv øje med sammenhænge mellem dokumenter på samme måde. Den ville passe bedre, hvis data havde meget skiftende form. Den sammenligning mangler i rapporten, og den burde have været med.",
+   "noegle": [
+    "Kun én runde ad gangen, før den er sendt",
+    "Koden giver beskeden, databasen er sidste vagt",
+    "To personer på samme tid",
+    "Relationer og fremmednøgler",
+    "MongoDB: skiftende form"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Er det ikke dobbeltarbejde at tjekke to steder?",
+     "a": "Lidt, men de har hver sit formål. Koden hjælper brugeren, og databasen beskytter data."
+    },
+    {
+     "q": "Hvad er en fremmednøgle?",
+     "a": "En kolonne, der peger på en række i en anden tabel. Databasen sikrer, at den række findes."
+    }
+   ],
+   "faelde": "At sige, at MongoDB ikke kan lave transaktioner. Det kan den godt."
+  },
+  {
+   "emne": "sikkerhed",
+   "type": "forklar",
+   "q": "Hvordan logger en freelancer ind, og hvordan kan systemet huske vedkommende bagefter?",
+   "modelsvar": "Freelanceren skriver sin mail og får en kode på seks cifre. Koden gælder i ti minutter og kan kun bruges én gang. Systemet svarer det samme, uanset om mailen findes, så man ikke kan bruge siden til at finde ud af, hvem der er freelancer. Man har fem forsøg, og så skal man bede om en ny kode. Når koden er rigtig, laver systemet en session. Det er et langt, tilfældigt nummer, som lægges i en cookie i browseren. Hver gang browseren kalder, følger cookien med, og backend slår nummeret op og ser, hvem det er. Cookien kan ikke læses af JavaScript på siden, og databasen gemmer kun et fingeraftryk af nummeret. Stjæler nogen databasen, kan de altså ikke logge ind med den. Efter otte timer uden aktivitet udløber den. Svagheden er, at det hele hviler på mailen. Kan en anden læse freelancerens mail, kan de også logge ind. Det er en afvejning mellem sikkerhed og et login, folk faktisk bruger.",
+   "noegle": [
+    "Kode på mail, ti minutter, én gang",
+    "Samme svar uanset om mailen findes",
+    "Session i en cookie",
+    "Kun fingeraftryk i databasen",
+    "Svaghed: afhænger af mailkontoen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor ikke et JWT?",
+     "a": "Med en session i databasen kan vi lukke adgangen med det samme. Et JWT gælder normalt, til det udløber."
+    },
+    {
+     "q": "Hvorfor ikke bare en adgangskode?",
+     "a": "Freelancere logger sjældent ind og ville glemme den. Så skulle vi også gemme og nulstille adgangskoder."
+    }
+   ],
+   "faelde": "At kalde det totrinslogin. Der er kun ét trin: adgang til mailen."
+  },
+  {
+   "emne": "ibrugtagning",
+   "type": "opfølgning",
+   "q": "I får fire uger mere til at gøre systemet klar til drift. Hvad laver du, og i hvilken rækkefølge?",
+   "modelsvar": "Jeg begynder med det, der spærrer for alt andet, og det er login. Medarbejdere kan i dag kun bruge et udviklingslogin, og det er spærret i produktion. Så første uge går med Microsoft-login. Det kræver også noget af kunden, så den aftale skal på plads med det samme. Uge to er stedet, det skal køre: hosting, HTTPS, en rigtig produktionsopsætning og backup, som vi også prøver at gendanne. Samme uge tager vi mail. Rapporten siger, at mail bare er en indstilling, men koden kan ikke logge ind på en mailserver endnu, så der skal en lille ændring til. Uge tre er sikkerhed. En uden for gruppen gennemgår systemet, og vi aftaler, hvor længe persondata gemmes. Uge fire er en prøve med koordinatoren og én agent, mens den gamle måde kører ved siden af. Planen er mit bud og ikke noget, der står i rapporten. Om fire uger er nok, afhænger mest af, hvor hurtigt kunden og en ekstern kan hjælpe.",
+   "noegle": [
+    "Microsoft-login først",
+    "Hosting, HTTPS og afprøvet backup",
+    "Mail kræver en kodeændring",
+    "Ekstern sikkerhedsgennemgang",
+    "Prøve med få brugere"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Opgaven kræver, at det er klar til produktion. Har I så opfyldt den?",
+     "a": "Ikke fuldt ud. Vi har et system, der er klar til at blive gjort driftsklart. Afsnit 9.5 siger åbent, hvad vi har holdt udenfor."
+    },
+    {
+     "q": "Hvorfor er et volume ikke en backup?",
+     "a": "Det ligger på samme maskine. Går den tabt, eller sletter nogen data ved en fejl, er der ingen kopi."
+    }
+   ],
+   "faelde": "At begynde med nye funktioner. Det er grundlaget, der mangler."
+  },
+  {
+   "emne": "rest",
+   "type": "opfølgning",
+   "q": "I har arbejdet videre efter afleveringen med et API til SystemOne. Hvad har I lavet, og hvad lærte I?",
+   "modelsvar": "Lad mig først sige, at det ikke er en del af afleveringen. Det er en prototype i en separat gren. Vi har ikke adgang til et rigtigt API, så vi har lavet en efterligning af SystemOne, der kører ved siden af. Idéen er, at når der sker en ændring, sender SystemOne en lille besked til os. Det kaldes en webhook, og jeg tænker på den som en dørklokke: Den siger kun, at der er noget nyt. Så henter vores system selv de aktuelle data. Beskeden er underskrevet, så vi kan se, at den ikke kommer fra en fremmed. Rettelser bliver også skrevet tilbage. Vi lærte to ting. Udskiftningspunktet virkede: Den nye kode leverer samme format som CSV-læsningen, så meget kunne genbruges. Men resten af arbejdet var større, end man skulle tro. Og så er der et vigtigt forbehold. Vi har selv fundet på, hvordan API'et ser ud. Det rigtige kan være helt anderledes, så prototypen viser idéen og beviser ikke, at integrationen virker.",
+   "noegle": [
+    "Ikke en del af afleveringen",
+    "Efterligning af SystemOne",
+    "Webhook som dørklokke",
+    "Underskrift på beskeden",
+    "Forbehold: API'et er vores gæt"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor sender beskeden ikke bare alle data med?",
+     "a": "Beskeder kan komme dobbelt eller i forkert rækkefølge. Henter vi selv det aktuelle, får vi altid den nyeste udgave."
+    },
+    {
+     "q": "Passer det med jeres egne regler?",
+     "a": "Nej. Vores regler siger, at vi aldrig skriver til SystemOne. Skal det bruges rigtigt, skal reglen ændres først, og der skal skrives en spec."
+    }
+   ],
+   "faelde": "At blande prototypen sammen med det afleverede. Sig altid først, hvilken version du taler om."
+  },
+  {
+   "emne": "spec-driven",
+   "type": "kritisk",
+   "q": "I har skrevet en constitution med regler, som koden skal følge. Giv mig en regel, der bliver overholdt, og en, der ikke gør.",
+   "modelsvar": "En regel, der bliver overholdt, er, at værdier fra brugeren altid sendes adskilt fra selve SQL-kommandoen. Den beskytter mod injection. Man kan tjekke den ved at søge efter SQL i koden, og næsten alt ligger i repositories. Undtagelserne er et helbredstjek og opdateringen af databasen ved start. En regel, der ikke helt bliver overholdt, er den om små filer. Vi har skrevet, at en fil bør holde sig på omkring 200 linjer. Tre filer i datalaget er større, og den største er på 240. Den største blev fundet af Converge, som sammenligner koden med vores krav, men det fund lukkede vi aldrig. Det er en blød grænse, så det er ikke farligt, men så skulle vi have skrevet hvorfor. En mere alvorlig er reglen om persondata. Der står, at der skal være en fast regel for sletning. Man kan slette en freelancer i systemet, men der er ingen fast frist. Det lærer mig, at regler kun virker, hvis nogen følger op på dem, og det gælder også, når det er AI, der skriver koden.",
+   "noegle": [
+    "Overholdt: værdier sendes adskilt fra SQL",
+    "Brudt: filer på højst ca. 200 linjer",
+    "Fund fra Converge ikke lukket",
+    "Alvorligere: ingen fast slettefrist",
+    "Regler kræver opfølgning"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvor står reglerne?",
+     "a": "I en fil, der hedder constitution. Den ligger sammen med koden, og AI'en læser den, før den arbejder."
+    },
+    {
+     "q": "Hvordan kunne I håndhæve det bedre?",
+     "a": "Et automatisk tjek i CI kunne fejle, når en fil bliver for lang. Så skulle ingen huske det."
+    }
+   ],
+   "faelde": "At sige, at alle regler er fulgt."
+  },
+  {
+   "emne": "test-qa",
+   "type": "korrekt?",
+   "q": "I skriver, at I har omkring 400 tests. Hvad beviser de, og hvad beviser de ikke?",
+   "modelsvar": "De beviser, at backend gør det, vi har bedt om. De fleste kalder vores API og bruger en rigtig PostgreSQL-database, så vi også fanger fejl i selve databasen. Tallet lyder højt, og jeg vil gerne forklare det. Lidt over halvdelen kommer fra én tabel, der går alle vores API-kald igennem og tjekker, hvem der må hvad. Det er nyttigt, men det er mange små tjek af samme slags. Af de mere spændende er der for eksempel en, der viser, at samme CSV-fil to gange ikke giver ændringer, og en, der viser, at man ikke kan omgå grænsen for forkerte koder ved at sende fem på én gang. De beviser ikke, at frontenden virker, for den har vi kun prøvet i hånden. Vi har heller ikke målt, hvordan systemet klarer mange brugere. Og testene viser ikke, om vi har bygget det rigtige. Det kan kun kunden svare på. Skulle vi tilføje noget, ville det være en test, der klikker hele vejen igennem ugens runde.",
+   "noegle": [
+    "Tester API og rigtig database",
+    "Over halvdelen er rettighedstjek",
+    "Et konkret eksempel",
+    "Ingen automatisk test af frontend",
+    "Tests siger ikke, om det er det rigtige"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor en rigtig database og ikke en efterligning?",
+     "a": "En efterligning opfører sig, som vi tror. Den rigtige afslører fejl i SQL og i databasens regler."
+    },
+    {
+     "q": "Hvornår kører testene?",
+     "a": "Når en udvikler starter dem, og automatisk på GitHub, når kode pushes til main."
+    }
+   ],
+   "faelde": "At bruge antallet som bevis for kvalitet."
+  },
+  {
+   "emne": "netvaerk",
+   "type": "opfølgning",
+   "q": "Hvad sker der i jeres system, hvis mailserveren er nede, når koordinatoren sender ugens tjek ud?",
+   "modelsvar": "Arbejdet går ikke tabt, men mailen gør. Vi gemmer først i databasen, at runden er sendt til agenterne, og bagefter sender vi mailen. Rækkefølgen er valgt med vilje. Havde vi gjort det omvendt, kunne en agent få en mail om noget, der aldrig blev gemt. Er mailserveren nede, bliver fejlen skrevet i loggen, og agenten kan stadig se opgaven, når vedkommende logger ind. Problemet er, at mailen ikke bliver sendt igen af sig selv. Hvis agenten venter på en mail, opdager ingen det, før fristen nærmer sig. Det er en reel svaghed, for vores proces bygger på, at folk får besked. I dag ville vi lægge mailen i en kø i databasen i samme transaktion som resten. Så kunne et lille job prøve igen, til det lykkedes, og koordinatoren kunne se, hvis noget hang. Man skal bare huske, at samme mail så kan komme to gange. Det er til at leve med. At den aldrig kommer, er værre.",
+   "noegle": [
+    "Gem først, send bagefter",
+    "Fejl skrives i loggen, opgaven ses stadig",
+    "Svaghed: ingen ny afsendelse",
+    "Forbedring: kø i databasen",
+    "Hellere to mails end ingen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor ikke sende mailen inde i transaktionen?",
+     "a": "En mail kan ikke rulles tilbage. Fejler databasen bagefter, er mailen allerede sendt."
+    },
+    {
+     "q": "Hvem kigger i loggen i dag?",
+     "a": "Ingen fast. I drift skal der være overvågning, der giver besked om fejl."
+    }
+   ]
+  }
+ ]
+}

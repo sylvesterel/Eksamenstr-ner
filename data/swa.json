@@ -1,0 +1,2558 @@
+{
+ "emner": [
+  {
+   "id": "arkitektur-grundbegreber",
+   "fag": "SWA",
+   "titel": "Arkitekturens grundbegreber: beslutninger, grænser og konventioner",
+   "status": "valgt",
+   "kort": "Arkitektur er de beslutninger, der er sværest at lave om, og de består af beslutninger, grænser og konventioner.",
+   "hvad": "Et system har mange små valg og få store. De store valg er arkitekturen: dem, det gør ondt at ændre, og som resten bygger på. Man beskriver dem med tre ord: decisions (beslutninger), boundaries (grænser) og conventions (konventioner). Tænk på et hus: valget af beton er en beslutning, væggen mellem to lejligheder er en grænse, og at alle sætter affald ud om torsdagen er en konvention.",
+   "bruges_til": "At forstå et system, man ikke kender, og at forklare sine egne valg. Man kan bruge det på både software og en organisation, og man behøver ikke kunne læse koden linje for linje.",
+   "saadan": [
+    "Find de dele (komponenter), systemet består af, og hvad hver del har ansvar for.",
+    "Find grænserne: hvor mødes to dele, og hvad sendes hen over?",
+    "Find konventionerne: hvilke regler følger alle, også dem ingen har skrevet ned?",
+    "Find beslutningerne: hvad ville være dyrt at lave om, og hvad bygger resten på?",
+    "Tjek hvert udsagn mod noget konkret: en fil, et interview eller et dokument.",
+    "Spørg til sidst: hvad fik vi ud af valget, og hvad kostede det?"
+   ],
+   "begreber": [
+    {
+     "term": "Arkitektur",
+     "def": "De beslutninger i et system, der er sværest at ændre, og som man ville ønske, man havde truffet tidligt."
+    },
+    {
+     "term": "Decision (beslutning)",
+     "def": "Et valg, der binder systemet, fx hvilken database eller hvilket hovedsystem man bygger på."
+    },
+    {
+     "term": "Boundary (grænse)",
+     "def": "Stedet, hvor ét ansvar stopper og et andet begynder. Den kan være teknisk, fx en filoverførsel, eller organisatorisk, fx mellem to afdelinger."
+    },
+    {
+     "term": "Convention (konvention)",
+     "def": "En regel, som alle følger, uden at systemet tvinger dem til det, fx faste skrivemåder."
+    },
+    {
+     "term": "Component (komponent)",
+     "def": "En del af systemet med ét tydeligt ansvar, fx frontend, backend eller database."
+    },
+    {
+     "term": "Contract (kontrakt)",
+     "def": "Det, de to sider af en grænse lover hinanden: hvad man må spørge om, og hvad man får tilbage."
+    },
+    {
+     "term": "Implementation",
+     "def": "De mindre valg, der let kan ændres senere, fx navnet på en mappe eller en variabel."
+    },
+    {
+     "term": "AS-IS og TO-BE",
+     "def": "AS-IS er, hvordan det er i dag. TO-BE er, hvordan det skal være bagefter."
+    },
+    {
+     "term": "Autoritativ kilde",
+     "def": "Det system, der har ret, når to systemer viser noget forskelligt."
+    },
+    {
+     "term": "SaaS",
+     "def": "Software as a Service: færdig software, man lejer og bruger over nettet, men ikke selv kan bygge om."
+    }
+   ],
+   "fordele": [
+    "Få ord, som kan forklares til både udviklere og kunder.",
+    "Virker på et system, man aldrig har set før.",
+    "Fanger også det organisatoriske, ikke kun teknikken.",
+    "Tvinger én til at sige, hvorfor noget er, som det er."
+   ],
+   "ulemper": [
+    "Siger ikke, om en beslutning er god. Det kræver kvalitetsattributter.",
+    "Grænsen mellem de tre begreber kan være flydende. En CSV-fil er både en grænse og en slags kontrakt.",
+    "Skjulte konventioner er svære at finde, fordi ingen har skrevet dem ned.",
+    "Kortet bliver kun så godt som den adgang, man har til systemet."
+   ],
+   "foelger_op": [
+    {
+     "id": "kvalitetsattributter",
+     "tekst": "Fortæller, om beslutningerne er gode: hvad køber de, og hvad koster de?"
+    },
+    {
+     "id": "lagdelt",
+     "tekst": "Er én bestemt måde at sætte grænser inde i et system."
+    },
+    {
+     "id": "api-kontrakt",
+     "tekst": "Gør løftet hen over en grænse præcist."
+    },
+    {
+     "id": "gap",
+     "tekst": "Viser afstanden fra den nuværende arkitektur til den ønskede."
+    }
+   ],
+   "eksempel": "I undervisningen kiggede man på værktøjet mistral-vibe. At det er skrevet i Python, og at kommandolinjen og editor-delen er adskilt, er svært at lave om og derfor arkitektur. Om en mappe hedder backend eller provider, er tæt på at være ligegyldigt.",
+   "vores": {
+    "hvor": "Rapport afsnit 3.5, 5.1 og 8.2, Figur 2 og Figur 5, Bilag 26 + 27 i mappen",
+    "gjorde": "Vi kortlagde den del af The Bank Lives systemer, der handler om tourplaner. Beslutninger: SystemOne er hovedsystem og autoritativ kilde, og Outlook er kanalen. Grænser: data kommer kun ud som en CSV-fil, og der er en organisatorisk grænse mellem koordinator og produktion. Konventioner: faste skrivemåder i SystemOne, og at tavshed fra en freelancer betyder ja. Derefter tegnede vi et TO-BE-diagram for vores egen løsning.",
+    "korrekt": [
+     "Vi brugte pensums tre begreber direkte og knyttede dem til tidspunkter i interviewet.",
+     "Vi fandt også en organisatorisk grænse, ikke kun de tekniske.",
+     "Kortlægningen fik betydning: CSV-grænsen formede importen, og vi beholdt konventionen om, at tavshed er ja, efter at kunden bekræftede den på midtvejsmødet.",
+     "Vi afgrænsede åbent til den proces, vi kunne dokumentere."
+    ],
+    "kritik": [
+     {
+      "punkt": "AS-IS-diagrammet tegner SystemOne inde i boksen The Bank Live, selv om det er en ekstern SaaS.",
+      "forsvar": "Ja, systemgrænsen er tegnet forkert. SystemOne ejes og drives af en anden virksomhed, og netop derfor kan vi ikke bare få et API. Teksten i 5.1.1 siger det rigtigt. I dag ville vi flytte boksen udenfor."
+     },
+     {
+      "punkt": "I TO-BE-diagrammet går freelancernes svar direkte ind i datalaget, Mailpit mangler, og der står Node 24.",
+      "forsvar": "Det er fejl i tegningen. I koden går svaret gennem frontend, API og logik, før det gemmes. Mailpit er med i Docker Compose, og koden bruger Node 26. Vi burde have tjekket diagrammet mod koden til sidst."
+     },
+     {
+      "punkt": "Vi brugte beslutninger, grænser og konventioner på kundens landskab, men lavede ikke samme opdeling for vores egen løsning.",
+      "forsvar": "Det er rigtigt, det mangler. Mundtligt ville jeg sige: Beslutningerne er tre lag, REST-API og PostgreSQL. Grænserne er browser mod API, API mod database og filen fra SystemOne. Konventionerne er faste filnavne, ét fejlformat og reglerne i vores constitution."
+     },
+     {
+      "punkt": "Rapporten siger, at SystemOne ikke har et API, men vores egen mail i Bilag 25 nævner et, der er lavet til shows.",
+      "forsvar": "Det burde vi have skrevet mere præcist. Der findes et til shows, men ikke et, der dækker alt det, vi har brug for. Vi burde også have undersøgt, om det kunne erstatte en del af eksporten."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag26-arkitektur-1.jpg",
+    "bilag26-arkitektur-2.jpg"
+   ],
+   "kilder": [
+    "SWA Session 6: Intro to Software Architecture",
+    "Rapport afsnit 3.5, 5.1 og 8.2",
+    "Bilag 26 + 27 i mappen (arkitekturdiagrammer)",
+    "Bilag 25 (dialog med SystemOne)"
+   ]
+  },
+  {
+   "id": "kvalitetsattributter",
+   "fag": "SWA",
+   "titel": "Kvalitetsattributter og scenarier",
+   "status": "valgt",
+   "kort": "Kvalitetsattributter siger ikke, hvad systemet gør, men hvor godt det gør det, og de skal kunne måles.",
+   "hvad": "To systemer kan have præcis de samme funktioner, og alligevel er det ene godt og det andet ubrugeligt. Forskellen er kvalitetsattributterne: er det hurtigt, sikkert, oppe, billigt og let at ændre? De trækker i hver sin retning, så man kan ikke få dem alle. Derfor vælger man de vigtigste og siger højt, hvad man giver afkald på.",
+   "bruges_til": "At vælge og forsvare en arkitektur. De gør også bløde ønsker som hurtigt og sikkert til noget, man kan teste.",
+   "saadan": [
+    "Vælg de få attributter, der betyder mest for netop dette system.",
+    "Skriv et scenarie for hver med seks felter: kilde, hændelse, omgivelser, del af systemet, svar og mål.",
+    "Sørg for, at målet er et tal, et ja/nej eller en klar grænse.",
+    "Find konflikterne: hvor koster den ene attribut på den anden?",
+    "Bestem, hvem der vinder ved konflikt.",
+    "Mål før og efter, så man kan se, om det lykkedes."
+   ],
+   "begreber": [
+    {
+     "term": "Kvalitetsattribut",
+     "def": "En egenskab ved et system, der siger, hvor godt det løser sin opgave, fx hvor hurtigt eller sikkert det er."
+    },
+    {
+     "term": "Performance",
+     "def": "Hvor hurtigt systemet svarer."
+    },
+    {
+     "term": "Scalability (skalerbarhed)",
+     "def": "Om systemet kan følge med, når der kommer mange flere brugere eller data."
+    },
+    {
+     "term": "Availability (tilgængelighed)",
+     "def": "Om systemet er oppe og kan bruges, når man har brug for det."
+    },
+    {
+     "term": "Security (sikkerhed)",
+     "def": "At kun de rigtige kan se og ændre data, og at data er til at stole på. Består af fortrolighed, integritet og tilgængelighed."
+    },
+    {
+     "term": "Maintainability (vedligeholdbarhed)",
+     "def": "Hvor let og billigt det er at ændre systemet senere."
+    },
+    {
+     "term": "Cost (omkostning)",
+     "def": "Hvad det koster at bygge og drive systemet."
+    },
+    {
+     "term": "Trade-off (afvejning)",
+     "def": "At man betaler for én god egenskab med en anden, fx mere sikkerhed mod lidt langsommere svar."
+    },
+    {
+     "term": "Scenarie",
+     "def": "En konkret beskrivelse af en kvalitet i seks felter: kilde, hændelse, omgivelser, del af systemet, svar og mål."
+    },
+    {
+     "term": "Stimulus (hændelse)",
+     "def": "Det, der sker i et scenarie, fx at en bruger uploader en fil."
+    },
+    {
+     "term": "Response measure (mål)",
+     "def": "Det tal eller ja/nej, der afgør, om scenariet er opfyldt, fx svar på under 200 millisekunder."
+    },
+    {
+     "term": "Baseline (før-måling)",
+     "def": "Hvordan det står til i dag, målt før man ændrer noget. Uden den kan man ikke bevise en forbedring."
+    }
+   ],
+   "fordele": [
+    "Gør uklare ønsker konkrete og målbare.",
+    "Viser, hvor kunden og udviklerne er uenige.",
+    "Giver en begrundelse for arkitekturvalg.",
+    "Gør afvejninger synlige i stedet for skjulte."
+   ],
+   "ulemper": [
+    "Et tal uden en måling er bare et ønske.",
+    "Vælger man alle attributter, har man ikke prioriteret.",
+    "Kunder taler sjældent i de ord, så man skal oversætte.",
+    "Det tager tid at skrive gode scenarier."
+   ],
+   "foelger_op": [
+    {
+     "id": "lagdelt",
+     "tekst": "Et valg, der især køber vedligeholdbarhed."
+    },
+    {
+     "id": "test-qa",
+     "tekst": "Tests kan vise, om målene i scenarierne holder."
+    },
+    {
+     "id": "cloud",
+     "tekst": "Et valg, der især handler om skalering, tilgængelighed og pris."
+    },
+    {
+     "id": "kravspecifikation",
+     "tekst": "Målene kan skrives ind som krav, der kan følges op på."
+    }
+   ],
+   "eksempel": "Fra undervisningen: En bruger (kilde) skriver vibe (hændelse) på en to år gammel laptop med varm cache (omgivelser). Programmet (del af systemet) viser prompten (svar) på under 1,5 sekund (mål). To udviklere kan ikke være uenige om, hvorvidt det er opfyldt.",
+   "vores": {
+    "hvor": "Rapport afsnit 7.3, Bilag 18",
+    "gjorde": "Vi valgte tre: effektivitet, korrekthed og gennemsigtighed. De kommer fra kundens egne ønsker i interviewet. Korrekthed har veto over effektivitet, fordi en forkert dato kan koste en freelancer arbejde. Bilag 18 har mål som højst fem arbejdsdage for 15 planer, 50 % mindre arbejdstid pr. plan og 95 % af kosmetiske fejl rettet automatisk.",
+    "korrekt": [
+     "Vi valgte få og byggede dem på interviewet.",
+     "Vi sagde klart, hvem der vinder ved konflikt. Vetoet er en ægte afvejning.",
+     "Målene er konkrete tal og ikke bare tillægsord.",
+     "Vi skrev selv, at vi mangler tal for fejl i den nuværende proces."
+    ],
+    "kritik": [
+     {
+      "punkt": "De tre er ikke pensums seks. Effektivitet og gennemsigtighed er nærmere mål for processen end for systemet.",
+      "forsvar": "Det er en rimelig kritik. Vi brugte kundens ord og burde have oversat dem. Korrekthed ligger tættest på integritet. Arkitekturen bygger i praksis på to af pensums: vedligeholdbarhed gennem lagene og sikkerhed gennem adgangstjek på serveren. Det burde have stået i 7.3."
+     },
+     {
+      "punkt": "Bilag 18 bruger ordet scenarie, men mangler de seks felter.",
+      "forsvar": "Ja. Vi har en situation og nogle mål, men ikke hændelse, omgivelser og hvilken del af systemet det handler om. I dag ville vi skrive mindst ét fuldt scenarie, fx om en ændret showdato ved import."
+     },
+     {
+      "punkt": "Ingen af målene er målt, og der er ingen før-måling.",
+      "forsvar": "Korrekt, så vi kan ikke bevise en forbedring på 50 %. Næste skridt er en pilot: tag tid på én runde i dag og én runde i systemet, og tæl fejl begge gange."
+     },
+     {
+      "punkt": "Målet om at rette 95 % af de kosmetiske fejl automatisk hviler på krav F19, som ikke blev bygget.",
+      "forsvar": "Det mål kan ikke være nået. Vi ensretter mellemrum, datoer og beløb, men ikke forkortelser. Da F19 røg ud, skulle vi have ændret målet."
+     },
+     {
+      "punkt": "Bilag 18 har en sætning med I mangler nogle målinger, som ligner tekst fra en AI.",
+      "forsvar": "Den skulle være skrevet om, og det var en fejl i vores korrektur. Bilaget nævner, at vi brugte Claude til at finde tidsstempler, og 3.6 beskriver vores brug af AI generelt. Har AI også hjulpet med teksten, burde det have stået der."
+     }
+    ]
+   },
+   "billeder": [],
+   "kilder": [
+    "SWA Session 7: Quality Attributes",
+    "Rapport afsnit 7.3",
+    "Bilag 18 (kvalitetsattributter)",
+    "Bilag 15 (krav F19 og F25)"
+   ]
+  },
+  {
+   "id": "lagdelt",
+   "fag": "SWA",
+   "titel": "Lagdelt arkitektur (3-lagsarkitektur)",
+   "status": "valgt",
+   "kort": "Koden deles i lag med hvert sit ansvar, og hvert lag må kun kende lagene under sig.",
+   "hvad": "Tænk på en restaurant. Tjeneren tager imod bestillingen, køkkenet bestemmer, hvordan retten laves, og lageret finder varerne. Gæsten går ikke selv ud på lageret. På samme måde har koden et præsentationslag, der tager imod, et logiklag med reglerne og et datalag, der henter og gemmer. Reglen er, at afhængigheder peger nedad: et lag må kende det under sig, men ikke det over sig.",
+   "bruges_til": "At holde orden i almindelige forretningssystemer, hvor man henter, behandler og gemmer data. Det gør koden lettere at forstå, teste og ændre, især for nye udviklere.",
+   "saadan": [
+    "Præsentationslaget tager imod kaldet, tjekker adgang og sender svaret.",
+    "Logiklaget indeholder reglerne og bestemmer rækkefølgen.",
+    "Datalaget er det eneste, der taler med databasen.",
+    "Hvert lag må kun importere fra laget under sig. Data må gerne komme op igen som svar.",
+    "Tjek reglen ved at læse filernes importer, ikke ved at se på mappenavne.",
+    "Hold øje med de tre fejl: genvejen, regler i det forkerte lag og lag, der ikke laver noget."
+   ],
+   "begreber": [
+    {
+     "term": "Lag (layer)",
+     "def": "En vandret opdeling af koden, hvor hvert lag har ét ansvar."
+    },
+    {
+     "term": "Tier",
+     "def": "En del, der kører for sig selv, fx browser, server og database. Lag handler om koden, tiers om hvad der kører hvor."
+    },
+    {
+     "term": "Præsentationslag",
+     "def": "Laget, der tager imod kald og sender svar. Hos os er det route-filerne."
+    },
+    {
+     "term": "Logiklag",
+     "def": "Laget med forretningens regler. Hos os er det service-filerne."
+    },
+    {
+     "term": "Datalag (persistence)",
+     "def": "Laget, der henter og gemmer data. Hos os er det repository-filerne med SQL."
+    },
+    {
+     "term": "Afhængighed nedad",
+     "def": "Et lag må kende laget under sig, men laget under må ikke kende det over. Det handler om, hvem der kender hvem, ikke om hvilken vej data løber."
+    },
+    {
+     "term": "Strict og relaxed",
+     "def": "Strict: man må kun tale med laget lige under. Relaxed: man må springe et lag over."
+    },
+    {
+     "term": "The shortcut (genvejen)",
+     "def": "Fejlen, hvor præsentationslaget går direkte til databasen, så regler og kontrol bliver sprunget over."
+    },
+    {
+     "term": "The God-domain",
+     "def": "Fejlen, hvor al forretningslogik hober sig op i store controllere i stedet for i logiklaget."
+    },
+    {
+     "term": "The anaemic stack",
+     "def": "Fejlen, hvor lagene findes som mapper, men hver lille ændring alligevel rammer dem alle."
+    },
+    {
+     "term": "Import",
+     "def": "En linje øverst i en fil, der siger, hvilke andre filer den bruger. Importerne beviser, hvilken vej afhængighederne peger."
+    },
+    {
+     "term": "Composition root",
+     "def": "Det ene sted, hvor man samler delene og bestemmer, hvilke konkrete udgaver der bruges."
+    }
+   ],
+   "fordele": [
+    "Let at forstå, fordi mønstret er kendt af de fleste.",
+    "Regler kan testes uden browser.",
+    "Man kan ændre i ét lag uden at røre resten, hvis grænserne holdes.",
+    "Én tydelig plads til adgangstjek og regler."
+   ],
+   "ulemper": [
+    "Flere filer og nogle kald, der bare sender videre.",
+    "En ny oplysning på skærmen rammer ofte alle lag.",
+    "Reglen bliver let brudt, fordi mapper ikke håndhæver noget.",
+    "Logiklaget kender stadig datalaget, så databasen er ikke helt til at skifte ud."
+   ],
+   "foelger_op": [
+    {
+     "id": "rest",
+     "tekst": "Er det sprog, præsentationslaget taler med omverdenen."
+    },
+    {
+     "id": "test-qa",
+     "tekst": "Lagene gør det muligt at teste regler for sig."
+    }
+   ],
+   "eksempel": "I undervisningens note-app bliver databasen skiftet ved at lave én ny fil i datalaget og ændre én linje. De andre filer rører man ikke, fordi alle udgaver lover de samme tre funktioner: hent alle, hent én og opret.",
+   "vores": {
+    "hvor": "Rapport afsnit 3.5, 8.1 og 8.2, Figur 5, krav A1 og A4-A6 i Bilag 15",
+    "gjorde": "Backenden er delt i routes, services og repositories. Åbner man artistoversigten, sender frontenden GET /api/artists. artists.route.js tjekker adgangen, artists.service.js beder datalaget om artisterne, og repositories/artists.js kører SQL mod PostgreSQL. Svaret kommer tilbage som JSON.",
+    "korrekt": [
+     "Ingen route-fil går direkte til datalaget, så genvejen er undgået dér.",
+     "Rapporten forklarer rigtigt, at afhængigheder peger nedad, mens data kommer tilbage som svar.",
+     "Vi fulgte ét konkret kald gennem alle lag.",
+     "Vi skrev ærligt, at vi ikke har undersøgt, om et helt lag kan skiftes ud."
+    ],
+    "kritik": [
+     {
+      "punkt": "Rapporten bruger ordet lag om to ting: i 3.5 er det frontend, backend og database, i 8.1 er det tre lag inde i backenden.",
+      "forsvar": "Ja, vi blander lag og tiers. Vi har begge dele: tre dele, der kører hver for sig, og tre lag inde i backenden. Præsentationslaget i 8.1 er altså routes, ikke React. Det burde vi have skilt ad."
+     },
+     {
+      "punkt": "Koden bryder reglen enkelte steder. Datalagets fil for shows henter en feltliste fra logikken, og login-tjekket går direkte til datalaget.",
+      "forsvar": "Hovedreglen holder, men ikke hundrede procent. Feltlisten skulle ligge et fælles sted. Login-tjekket er en bevidst genvej, fordi det kører på hvert kald, men en lille service ville være renere."
+     },
+     {
+      "punkt": "Logiklaget kaster fejl med HTTP-koder, så det kender til web.",
+      "forsvar": "Det er rigtigt. Vi valgte det enkle. I en streng udgave ville servicen sige findes ikke, og præsentationslaget ville oversætte det til 404."
+     },
+     {
+      "punkt": "Valget begrundes mest med, at opgaven krævede tre lag.",
+      "forsvar": "Kravet var udgangspunktet, men det passer også: ét team, én kunde og ret få regler. Vi burde have skrevet, hvad vi betaler for det, nemlig flere filer pr. ændring."
+     },
+     {
+      "punkt": "I artistoversigten laver logiklaget reelt ingenting.",
+      "forsvar": "Det er rigtigt, det sender bare videre. Vi beholder det for ens struktur. I andre funktioner, fx importen, ligger der regler, lås og transaktion i laget."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag26-arkitektur-2.jpg"
+   ],
+   "kilder": [
+    "SWA Session 8: Layered Architecture",
+    "SWA Session 9: Layered Architecture hands-on",
+    "Rapport afsnit 3.5, 8.1 og 8.2",
+    "Koden på main: backend/src/artists og backend/src/repositories"
+   ]
+  },
+  {
+   "id": "rest",
+   "fag": "SWA",
+   "titel": "REST-API",
+   "status": "valgt",
+   "kort": "REST er en måde at lave API'er på, hvor hver ting har en adresse, og få faste metoder siger, hvad man vil med den.",
+   "hvad": "Et API er en dør ind til et system for andre programmer. REST er en stil for, hvordan døren ser ud. Hver ting, fx en artist, er en ressource med sin egen adresse. Metoden siger, hvad man vil: hente, oprette, ændre eller slette. Statuskoden siger, hvordan det gik. Fordi alle gør det på samme måde, kan man regne et nyt API ud uden at læse en hel manual.",
+   "bruges_til": "At lade frontend, mobilapps og andre systemer tale med en backend på en måde, som de fleste udviklere allerede kender.",
+   "saadan": [
+    "Find ressourcerne, og giv dem navneord som adresse: /artists, ikke /getArtists.",
+    "Brug flertal for samlinger og et id for én: /artists/7.",
+    "Vælg metode: GET henter, POST opretter, PUT erstatter, PATCH retter en del, DELETE sletter.",
+    "Svar med den rigtige statuskode: 2xx gik godt, 4xx er klientens fejl, 5xx er serverens fejl.",
+    "Lad hvert kald have alt med, så serveren ikke skal huske det forrige.",
+    "Giv fejl et fast format, så klienten kan bruge dem."
+   ],
+   "begreber": [
+    {
+     "term": "API",
+     "def": "En aftalt måde, hvorpå et program kan bede et andet program om noget."
+    },
+    {
+     "term": "Ressource",
+     "def": "En ting, API'et handler om, fx en artist eller et show. Den har sin egen adresse."
+    },
+    {
+     "term": "Endpoint",
+     "def": "En metode og en adresse tilsammen, fx GET /api/artists."
+    },
+    {
+     "term": "Stateless",
+     "def": "Hvert kald har alt med, der skal bruges. Serveren behøver ikke huske, hvad du gjorde før."
+    },
+    {
+     "term": "Cacheable",
+     "def": "Et svar fortæller, om det må gemmes og genbruges, så man sparer kald."
+    },
+    {
+     "term": "Uniform interface",
+     "def": "At alt bruges på samme måde: adresser, metoder og statuskoder."
+    },
+    {
+     "term": "Idempotent",
+     "def": "At gøre det samme to gange giver samme resultat som én gang. Som at trykke to gange på elevatorknappen."
+    },
+    {
+     "term": "Statuskode",
+     "def": "Et tal i svaret, der siger, hvordan det gik. 200 er godt, 404 er findes ikke, 500 er fejl på serveren."
+    },
+    {
+     "term": "401 og 403",
+     "def": "401: jeg ved ikke, hvem du er. 403: jeg ved godt, hvem du er, men du må ikke."
+    },
+    {
+     "term": "409 Conflict",
+     "def": "Det, du beder om, passer ikke med, hvordan tingene er lige nu, fx fordi nogen har ændret data imens."
+    },
+    {
+     "term": "JSON",
+     "def": "Et enkelt tekstformat til data, som både mennesker og programmer kan læse."
+    },
+    {
+     "term": "HATEOAS",
+     "def": "At svaret indeholder links til, hvad man kan gøre bagefter. Næsten ingen API'er gør det i praksis."
+    },
+    {
+     "term": "Client-server",
+     "def": "At brugerfladen og data er skilt ad, så de kan ændres hver for sig."
+    }
+   ],
+   "fordele": [
+    "Kendt af næsten alle udviklere.",
+    "Bygger på HTTP, som virker overalt.",
+    "Frontend og backend kan ændres hver for sig.",
+    "Let at prøve af med simple værktøjer."
+   ],
+   "ulemper": [
+    "Handlinger som godkend og send passer dårligt ind i navneord.",
+    "Man henter tit for meget eller skal lave flere kald.",
+    "Stilen håndhæves ikke, så mange REST-API'er er det kun delvist.",
+    "Serveren kan ikke af sig selv give klienten besked om nyt."
+   ],
+   "foelger_op": [
+    {
+     "id": "api-kontrakt",
+     "tekst": "Handler om, hvordan man ændrer API'et uden at ødelægge noget."
+    },
+    {
+     "id": "openapi",
+     "tekst": "Skriver API'et ned, så mennesker og maskiner kan læse det."
+    },
+    {
+     "id": "sikkerhed",
+     "tekst": "Afgør, hvem der må kalde hvad."
+    },
+    {
+     "id": "netvaerk",
+     "tekst": "Forklarer, hvorfor idempotens er vigtigt, når svar går tabt."
+    }
+   ],
+   "eksempel": "På GitHub giver man et projekt en stjerne med PUT og fjerner den med DELETE. Gør man det to gange, er resultatet det samme. Derfor er det ufarligt at prøve igen, hvis nettet hakkede.",
+   "vores": {
+    "hvor": "Rapport afsnit 8.2 og 8.4, krav A4 i Bilag 15",
+    "gjorde": "Frontenden taler kun med backenden gennem et REST-API. GET /api/artists svarer 200 med en liste i JSON, 401 hvis man ikke er logget ind, og 403 hvis man ikke har adgang. Alle fejl har samme form med en kode og en besked på dansk.",
+    "korrekt": [
+     "Ressourcerne er navneord i flertal: artists, shows, rounds og freelancers.",
+     "Vi skelner rigtigt mellem 401 og 403.",
+     "Vi bruger 409, når data er ændret, siden koordinatoren så forhåndsvisningen.",
+     "Databasen kan kun nås gennem API'et."
+    ],
+    "kritik": [
+     {
+      "punkt": "Flere adresser er handlinger, fx approve, send og sync.",
+      "forsvar": "Ja, det er ikke ren REST. En godkendelse er et skridt i processen med regler bag, ikke bare et felt, der skifter værdi. Vi valgte det, der var lettest at læse. Et alternativ var at oprette en godkendelse som en ressource."
+     },
+     {
+      "punkt": "API'et er ikke helt stateless, fordi login ligger som en session i databasen.",
+      "forsvar": "Det er rigtigt. Til gengæld kan vi lukke en session med det samme, hvis en medarbejder stopper. Selve serveren husker ikke, hvem der er logget ind, så to servere kan dele databasen."
+     },
+     {
+      "punkt": "Rapporten viser kun ét eksempel, og det er den letteste slags kald.",
+      "forsvar": "Det kunne vi have gjort bedre. Importen er et stærkere eksempel: forhåndsvisning, godkendelse og 409, hvis noget er ændret imens. Det kan jeg godt gennemgå nu."
+     },
+     {
+      "punkt": "Rapportens fire trin i 8.2 springer login, validering og rettigheder over.",
+      "forsvar": "Ja, det er en forenkling. I koden bliver sessionen tjekket først, så bliver kaldet holdt op mod kontrakten, og så bliver rollen tjekket. Først derefter hentes data."
+     }
+    ]
+   },
+   "billeder": [],
+   "kilder": [
+    "SWA Session 10: REST API Architecture 1",
+    "Rapport afsnit 8.2 og 8.4",
+    "Ud over pensum: https://developer.mozilla.org/en-US/docs/Glossary/Idempotent",
+    "Koden på main: backend/src/app.js og backend/src/http"
+   ]
+  },
+  {
+   "id": "api-kontrakt",
+   "fag": "SWA",
+   "titel": "API-kontrakt, breaking changes og versionering",
+   "status": "valgt",
+   "kort": "Kontrakten er alt det, en klient skal vide for at bruge et API uden at ringe til dem, der har lavet det.",
+   "hvad": "Når andre bruger dit API, stoler de på, at det bliver ved med at opføre sig ens. Det løfte er kontrakten: adresser, feltnavne, typer, statuskoder og fejl. Ændrer du noget, som en klient regner med, går klienten i stykker, uden at nogen har rørt den. Det kaldes en breaking change. Selve koden er hurtig at ændre. Det dyre er at få alle klienterne med.",
+   "bruges_til": "At kunne udvikle et API videre, mens andre bruger det, og at to teams kan arbejde hver for sig.",
+   "saadan": [
+    "Skriv ned, hvad klienten må regne med, også fejlene.",
+    "Spørg ved hver ændring: virker en gammel klient stadig, uden at nogen rører den?",
+    "Tilføj hellere end at fjerne eller omdøbe.",
+    "Gør nye felter valgfri eller giv dem en standardværdi.",
+    "Skal noget alligevel brydes, så lav en ny version ved siden af den gamle.",
+    "Giv klienterne tid og besked, før den gamle bliver lukket."
+   ],
+   "begreber": [
+    {
+     "term": "API-kontrakt",
+     "def": "Alt det, klienter regner med: adresser, metoder, felter, typer, statuskoder og fejl."
+    },
+    {
+     "term": "Klient",
+     "def": "Det program, der bruger API'et, fx en hjemmeside eller en app."
+    },
+    {
+     "term": "Breaking change",
+     "def": "En ændring, der får en eksisterende klient til at gå i stykker, selv om den ikke er ændret."
+    },
+    {
+     "term": "Non-breaking change",
+     "def": "En ændring, som gamle klienter ikke mærker, fx et ekstra felt i svaret."
+    },
+    {
+     "term": "Versionering",
+     "def": "At have flere udgaver af et API på samme tid, fx /v1 og /v2, så gamle klienter kan blive på den gamle."
+    },
+    {
+     "term": "Tilføj, fjern ikke",
+     "def": "At sende både det gamle og det nye felt i en periode, så ingen klienter går i stykker."
+    },
+    {
+     "term": "Standardværdi",
+     "def": "Den værdi, API'et bruger, når klienten ikke sender feltet. Gør et nyt felt valgfrit."
+    },
+    {
+     "term": "Fejlformat",
+     "def": "En fast form på fejl, fx en kode og en besked, så klienten kan reagere rigtigt."
+    },
+    {
+     "term": "Pagination",
+     "def": "At dele en lang liste op i sider, fx 10 ad gangen."
+    },
+    {
+     "term": "Bagudkompatibel",
+     "def": "At en ny version stadig virker for dem, der bruger den gamle måde."
+    }
+   ],
+   "fordele": [
+    "Teams kan arbejde uden at vente på hinanden.",
+    "Klienter går ikke pludselig i stykker.",
+    "Fejl bliver til noget, klienten kan bruge.",
+    "Gør det synligt, hvornår en ændring er dyr."
+   ],
+   "ulemper": [
+    "Man bærer rundt på gamle felter og versioner.",
+    "Man kender sjældent alle sine klienter.",
+    "Det tager tid at holde kontrakten ajour.",
+    "For tidlig versionering er arbejde uden gevinst."
+   ],
+   "foelger_op": [
+    {
+     "id": "openapi",
+     "tekst": "Skriver kontrakten ned i et format, som kan kontrolleres automatisk."
+    },
+    {
+     "id": "test-qa",
+     "tekst": "Kontrakttests fanger brud, før klienten gør."
+    },
+    {
+     "id": "rest",
+     "tekst": "Er den stil, kontrakten beskriver."
+    }
+   ],
+   "eksempel": "En udvikler synes, at feltet body bør hedde content, og lader en AI omdøbe det på et halvt minut. Koden er pæn, men klienten leder stadig efter body og viser tomme noter. Løsningen er at sende begge felter i en periode.",
+   "vores": {
+    "hvor": "Rapport afsnit 5.1.2, 8.3 og 8.4",
+    "gjorde": "Kontrakten mellem frontend og backend ligger i filen openapi.yaml, og alle fejl har samme form. Der er også en kontrakt, vi ikke ejer: formen på filen fra SystemOne. Vi samlede læsningen af den ét sted, så en ændring rammer så lidt som muligt.",
+    "korrekt": [
+     "Kontrakten er skrevet ned og ligger sammen med koden.",
+     "Fejl er en del af kontrakten og har et fast format.",
+     "Vi så filen fra SystemOne som den vigtigste grænse og isolerede den."
+    ],
+    "kritik": [
+     {
+      "punkt": "Der er ingen version i adressen, kun /api, mens undervisningen brugte /v1.",
+      "forsvar": "Det er et fravalg, der holder i dag, fordi vi ejer den eneste klient og udgiver begge dele samtidig. Men får andre adgang, skal versionen på først. Den er billig at sætte på nu og dyr at sætte på senere."
+     },
+     {
+      "punkt": "Konklusionen siger, at et API fra SystemOne kun kræver en ændring i adapteren.",
+      "forsvar": "Det er formuleret for skarpt. Læsningen af filen ligger ét sted, så det er dér, man skifter. Men et API giver også nye spørgsmål: login, fejl når det er nede, og hvornår vi henter. Jeg ville skrive primært i stedet for kun."
+     },
+     {
+      "punkt": "Vi har ikke skrevet, hvad der sker, hvis SystemOne ændrer en kolonne i filen.",
+      "forsvar": "Det burde have stået der. Importen læser og kontrollerer rækkerne først og viser fejl med rækkenummer, før noget gemmes. Så man opdager det, men processen står stille, til læseren er rettet."
+     }
+    ]
+   },
+   "billeder": [],
+   "kilder": [
+    "SWA Session 11: REST API Architecture 2",
+    "Rapport afsnit 5.1.2, 8.3, 8.4 og kapitel 11",
+    "Ud over pensum: https://opensource.zalando.com/restful-api-guidelines/"
+   ]
+  },
+  {
+   "id": "openapi",
+   "fag": "SWA",
+   "titel": "OpenAPI og Swagger UI",
+   "status": "valgt",
+   "kort": "OpenAPI er en standard for at skrive API-kontrakten ned i en fil, som både mennesker og maskiner kan læse.",
+   "hvad": "Det er let at sige, at man har en kontrakt, men den skal stå et sted. En OpenAPI-fil beskriver hvert endpoint: hvad man sender, hvad man får tilbage, og hvilke fejl der kan komme. Swagger UI laver filen om til en hjemmeside, hvor man kan læse og prøve kaldene. Filen er kun noget værd, hvis den passer med koden.",
+   "bruges_til": "At dokumentere et API, lade frontend og backend arbejde samtidig og automatisk afvise kald, der ikke passer.",
+   "saadan": [
+    "Beskriv systemet kort: navn, version og adresse.",
+    "List hvert endpoint med metode og adresse.",
+    "Beskriv, hvad man sender, og hvilken form svaret har.",
+    "Skriv mindst ét fejlsvar for hvert endpoint.",
+    "Vis filen i Swagger UI, og lad andre prøve den.",
+    "Kontrollér, at filen og koden siger det samme, helst automatisk."
+   ],
+   "begreber": [
+    {
+     "term": "OpenAPI",
+     "def": "En standard for at beskrive et REST-API i en fil. Filen kan læses af både mennesker og programmer."
+    },
+    {
+     "term": "Swagger UI",
+     "def": "En hjemmeside, der viser en OpenAPI-fil, så man kan læse og prøve endpoints."
+    },
+    {
+     "term": "Insomnia",
+     "def": "Et program til at sende kald til et API uden at have en frontend."
+    },
+    {
+     "term": "Paths",
+     "def": "Den del af filen, der lister alle adresser og metoder."
+    },
+    {
+     "term": "Schema",
+     "def": "Beskrivelsen af, hvordan data ser ud: hvilke felter, hvilke typer og hvad der er påkrævet."
+    },
+    {
+     "term": "Response",
+     "def": "Beskrivelsen af et svar: statuskode og indhold. Fejlsvar skal med."
+    },
+    {
+     "term": "Request-validering",
+     "def": "At serveren holder hvert indkommende kald op mod filen og afviser det, der ikke passer."
+    },
+    {
+     "term": "Svar-validering",
+     "def": "At serveren også holder sine egne svar op mod filen. Det gør vores løsning ikke."
+    },
+    {
+     "term": "Drift (afstand)",
+     "def": "Når filen og koden langsomt kommer til at sige noget forskelligt."
+    },
+    {
+     "term": "$ref",
+     "def": "En henvisning i filen, så man beskriver en form én gang og genbruger den."
+    }
+   ],
+   "fordele": [
+    "Ét sted at slå op for alle.",
+    "Kan bruges til at afvise forkerte kald automatisk.",
+    "Frontend og backend kan arbejde samtidig.",
+    "Kan prøves direkte i browseren."
+   ],
+   "ulemper": [
+    "En forkert fil er værre end ingen, fordi folk stoler på den.",
+    "Skal holdes ajour ved hver ændring.",
+    "Siger ikke hvorfor eller i hvilken rækkefølge man skal kalde.",
+    "Store filer bliver svære at overskue."
+   ],
+   "foelger_op": [
+    {
+     "id": "test-qa",
+     "tekst": "Kan kontrollere, at koden holder det, filen lover."
+    },
+    {
+     "id": "api-kontrakt",
+     "tekst": "Forklarer, hvilke ændringer i filen der er farlige."
+    },
+    {
+     "id": "ai-udvikling",
+     "tekst": "AI kan skrive filen hurtigt, men nogen skal tjekke den."
+    }
+   ],
+   "eksempel": "I undervisningen lod man en AI skrive filen til note-appen og byttede med en anden gruppe. Opgaven var at finde mindst ét sted, hvor filen og API'et ikke sagde det samme.",
+   "vores": {
+    "hvor": "Rapport afsnit 8.4 og 9.3",
+    "gjorde": "Filen openapi.yaml beskriver endpoints, metoder, svar og statuskoder. Den vises i Swagger UI, som kører som sin egen service i Docker Compose. Backenden holder alle indkommende kald op mod filen og svarer 400, hvis de ikke passer.",
+    "korrekt": [
+     "Filen bruges aktivt i koden og er ikke kun dokumentation.",
+     "Den ligger samme sted som koden og følger med i Git.",
+     "Fejlsvar er beskrevet, ikke kun de gode svar."
+    ],
+    "kritik": [
+     {
+      "punkt": "Kun kaldene bliver kontrolleret, ikke svarene.",
+      "forsvar": "Rigtigt. Sender vi et felt for meget, opdager systemet det ikke. I dag ville vi slå kontrol af svar til, når testene kører. Så fanger vi fejlen uden at gøre driften langsommere."
+     },
+     {
+      "punkt": "Der er små huller i filen, fx mangler fejlkoden gone på listen, selv om koden kan sende den.",
+      "forsvar": "Det viser netop, hvorfor svar også skal kontrolleres. Det er en lille fejl, men en klient, der stoler på listen, ville ikke kende koden."
+     },
+     {
+      "punkt": "Knappen Try it out i Swagger UI virker ikke mod vores backend.",
+      "forsvar": "Swagger UI kører på sin egen adresse, og filen angiver kun /api, så kaldet rammer ikke backenden. Backenden tillader desuden kun kald fra frontendens adresse. Som dokumentation virker siden fint. I udvikling kunne vi skrive den fulde adresse i filen og tillade begge adresser."
+     },
+     {
+      "punkt": "Rapporten skriver, at kald valideres, men ikke at svar ikke gør.",
+      "forsvar": "Det burde stå der. Sætningen er rigtig, men læseren kan tro, at det går begge veje."
+     }
+    ]
+   },
+   "billeder": [],
+   "kilder": [
+    "SWA Session 12: OpenAPI",
+    "SWA Session 19: spec/swagger.json",
+    "Rapport afsnit 8.4 og 9.3",
+    "Koden på main: backend/openapi.yaml og backend/src/app.js"
+   ]
+  },
+  {
+   "id": "dataarkitektur",
+   "fag": "SWA",
+   "titel": "Dataarkitektur: relationel database og sandhedskilde",
+   "status": "valgt",
+   "kort": "Dataarkitektur handler om, hvor data bor, hvilken form de har, og hvem der har ret, når to steder er uenige.",
+   "hvad": "Når samme oplysning findes to steder, kan de blive uenige. Derfor udpeger man en sandhedskilde (source of truth), og resten er kopier. Tommelfingerreglen er: kan det bygges igen ud fra noget andet, er det en kopi. Man vælger også form. En relationel database har tabeller, der peger på hinanden og kan håndhæve regler. En dokumentdatabase gemmer hele pakker af data og er friere i formen.",
+   "bruges_til": "At sikre, at data er rigtige, kan findes igen og ikke modsiger hinanden, og at vælge en database, der passer til opgaven.",
+   "saadan": [
+    "Find de ting, der skal gemmes, og hvordan de hænger sammen.",
+    "Vælg databasetype ud fra sammenhænge, regler og hvordan data læses.",
+    "Udpeg én sandhedskilde for hver slags data.",
+    "Skriv hver oplysning ét sted (tredje normalform), og peg på den fra andre tabeller.",
+    "Læg de vigtigste regler i databasen, så dårlige data bliver afvist.",
+    "Skriv til sandhedskilden først og til kopier bagefter."
+   ],
+   "begreber": [
+    {
+     "term": "Source of truth (sandhedskilde)",
+     "def": "Det sted, der har ret, når to steder er uenige. Kopier kan bygges igen ud fra den."
+    },
+    {
+     "term": "Relationel database",
+     "def": "En database med tabeller, der hænger sammen, fx PostgreSQL og MySQL."
+    },
+    {
+     "term": "Dokumentdatabase",
+     "def": "En database, der gemmer hele dokumenter med fri form, fx MongoDB. Hører til NoSQL."
+    },
+    {
+     "term": "Primary key",
+     "def": "Et entydigt nummer for hver række, ligesom et kundenummer."
+    },
+    {
+     "term": "Foreign key (fremmednøgle)",
+     "def": "Et felt, der peger på en række i en anden tabel. Databasen afviser at pege på noget, der ikke findes."
+    },
+    {
+     "term": "Constraint",
+     "def": "En regel i databasen, fx at slutdato ikke må ligge før startdato."
+    },
+    {
+     "term": "Transaktion",
+     "def": "Flere ændringer, der enten alle bliver gemt eller slet ikke."
+    },
+    {
+     "term": "Tredje normalform (3NF)",
+     "def": "Hver oplysning står ét sted, og hver kolonne afhænger kun af tabellens nøgle."
+    },
+    {
+     "term": "Denormalisering",
+     "def": "Bevidst at gemme en dublet for at læse hurtigere. Prisen er, at den skal holdes ajour."
+    },
+    {
+     "term": "Migration",
+     "def": "En nummereret fil, der ændrer databasens opbygning, så alle får samme udgave."
+    },
+    {
+     "term": "Eventual consistency",
+     "def": "To steder er ikke enige med det samme, men bliver det senere."
+    },
+    {
+     "term": "Koblingstabel",
+     "def": "En tabel imellem to andre, når mange hører til mange, fx freelancere og shows."
+    }
+   ],
+   "fordele": [
+    "Regler i databasen gælder, også når koden har en fejl.",
+    "Klart, hvem der har ret ved uenighed.",
+    "Retter man ét sted, er det rettet overalt.",
+    "En transaktion forhindrer halve ændringer."
+   ],
+   "ulemper": [
+    "Faste tabeller gør det tungere at ændre formen.",
+    "Mange tabeller giver mere komplicerede forespørgsler.",
+    "Kopier kan være forældede.",
+    "Constraints sikrer gyldige data, ikke rigtige data."
+   ],
+   "foelger_op": [
+    {
+     "id": "vektor-soegning",
+     "tekst": "Et ekstra indeks, der kan søge på betydning."
+    },
+    {
+     "id": "lagdelt",
+     "tekst": "Sørger for, at kun ét lag taler med databasen."
+    },
+    {
+     "id": "sikkerhed",
+     "tekst": "Afgør, hvem der må se og slette data."
+    },
+    {
+     "id": "domaenemodel",
+     "tekst": "Tegner begreberne, før de bliver til tabeller."
+    }
+   ],
+   "eksempel": "I undervisningens note-app er MongoDB sandhedskilden, og søgeindekset Qdrant er en kopi. Slettes indekset, bygges det igen ud fra noterne. Slettes noterne, kan man ikke lave dem igen ud fra indekset.",
+   "vores": {
+    "hvor": "Rapport afsnit 5.1.1, 8.3, 8.5 og 8.6, prompt om 3NF i 9.2.3 og Bilag 22",
+    "gjorde": "Vi valgte PostgreSQL med tabeller som artist, setup og show, der peger på hinanden. Et show skal høre til et setup, og slutdatoen må ikke ligge før startdatoen. SystemOne er sandhedskilde for showdata, og vi gemmer en lokal kopi. Rettelser bliver til en liste, så koordinatoren kan føre dem ind i SystemOne.",
+    "korrekt": [
+     "Relationel passer, fordi artister, hold, shows og freelancere hænger tæt sammen.",
+     "Vigtige regler ligger i databasen og ikke kun i koden.",
+     "Vi udpegede én sandhedskilde for showdata.",
+     "Vi skrev selv, at constraints mindsker risikoen, men ikke sikrer rigtige data."
+    ],
+    "kritik": [
+     {
+      "punkt": "Samme fejl skal rettes både i The Back Office og i SystemOne.",
+      "forsvar": "Ja, dobbeltarbejdet er ikke væk. Det er blevet synligt: hver rettelse står på en liste, og næste import lukker den, når SystemOne passer. Et API, vi kan læse fra, kan fjerne det, hvis fejlen fremover rettes i SystemOne og hentes automatisk. Vil vi rette i The Back Office, skal vi også have lov til at skrive til SystemOne."
+     },
+     {
+      "punkt": "Rapporten begrunder PostgreSQL med, at vi kendte den, og sammenligner ikke med MongoDB.",
+      "forsvar": "Vi har ikke dokumenteret en sammenligning. Den faglige grund er, at data hænger sammen, og at en forkert dato er alvorlig. Så skal databasen selv kunne afvise den, og en import skal lykkes helt eller slet ikke."
+     },
+     {
+      "punkt": "Rapporten siger ikke i 8.5, at databasen er bygget efter 3NF.",
+      "forsvar": "Det nævnes kun i forbindelse med prompten i 9.2.3. Databasen følger det i hovedtræk. Holdet bliver dog kopieret til hvert show med vilje, så gamle shows ikke ændrer sig, når det faste hold gør."
+     },
+     {
+      "punkt": "Konklusionen kalder holdvalg og svar for en kopi fra SystemOne.",
+      "forsvar": "Det er skrevet forkert. Showdata er kopien. Holdvalg og svar opstår hos os, og dér er vi selv sandhedskilden. Derfor skal vi have backup før drift."
+     }
+    ]
+   },
+   "billeder": [],
+   "kilder": [
+    "SWA Session 18 og 19: Dataarkitektur",
+    "Rapport afsnit 8.3, 8.5 og 8.6",
+    "Bilag 22 (prompt om fundamentet)",
+    "Ud over pensum: relationel mod dokument og normalformer er almen faglig viden"
+   ]
+  },
+  {
+   "id": "vektor-soegning",
+   "fag": "SWA",
+   "titel": "Vektorsøgning og embeddings",
+   "status": "pensum",
+   "kort": "Tekst laves om til tal, så en database kan finde det, der betyder næsten det samme, selv om ordene er forskellige.",
+   "hvad": "En almindelig database sammenligner bogstaver. Søger du på motion, finder den kun sider, hvor ordet står. En vektordatabase sammenligner betydning. En AI-model laver hver tekst om til en liste af tal, en embedding. Tekster, der betyder noget lignende, får tal, der ligger tæt på hinanden. At søge er så bare at finde de nærmeste.",
+   "bruges_til": "Søgning i fri tekst, anbefalinger og at finde lignende ting, når folk bruger forskellige ord om det samme.",
+   "saadan": [
+    "Vælg en model, og lav hver tekst om til en liste af tal.",
+    "Gem tallene i en vektordatabase med samme id som originalen.",
+    "Lav søgeordet om til tal med den samme model.",
+    "Bed databasen om de nærmeste punkter.",
+    "Sæt selv en grænse for, hvor tæt noget skal være på for at tælle.",
+    "Skift aldrig model uden at bygge hele indekset om."
+   ],
+   "begreber": [
+    {
+     "term": "Embedding",
+     "def": "En liste af tal, som en model laver ud af en tekst. Ens betydning giver tal, der ligger tæt."
+    },
+    {
+     "term": "Vektor",
+     "def": "En liste af tal, der kan ses som et punkt eller en pil i et koordinatsystem."
+    },
+    {
+     "term": "Vektordatabase",
+     "def": "En database bygget til at finde de punkter, der ligger tættest på et andet, fx Qdrant."
+    },
+    {
+     "term": "Dimension",
+     "def": "Hvor mange tal der er i listen. Det bestemmes af modellen, ikke af tekstens længde."
+    },
+    {
+     "term": "Cosine similarity",
+     "def": "Et mål for, om to pile peger samme vej. 1 betyder præcis samme retning."
+    },
+    {
+     "term": "Score threshold",
+     "def": "Den grænse, man selv sætter for, hvornår et resultat er godt nok til at blive vist."
+    },
+    {
+     "term": "Collection og point",
+     "def": "Vektordatabasens ord for tabel og række. Et point har id, tal og ekstra data."
+    },
+    {
+     "term": "LIKE-søgning",
+     "def": "Almindelig søgning i en SQL-database, der leder efter præcis de samme bogstaver."
+    },
+    {
+     "term": "Ollama",
+     "def": "Et program, der kører AI-modeller på ens egen maskine, fx til at lave embeddings."
+    },
+    {
+     "term": "Indeks",
+     "def": "En afledt kopi, der gør det hurtigt at finde noget. Den kan altid bygges igen."
+    }
+   ],
+   "fordele": [
+    "Finder det rigtige, selv om ordene er andre.",
+    "Tåler forskellig rækkefølge og synonymer.",
+    "Samme idé virker på tekst, billeder og musik.",
+    "Kan ligge ved siden af den database, man har."
+   ],
+   "ulemper": [
+    "Giver altid et svar, også når intet passer.",
+    "Svært at forklare, hvorfor noget blev fundet.",
+    "Dårlig til præcise datoer, navne og numre.",
+    "Kræver en model og et indeks, der skal holdes ajour."
+   ],
+   "foelger_op": [
+    {
+     "id": "dataarkitektur",
+     "tekst": "Forklarer, hvorfor indekset er en kopi og ikke sandheden."
+    },
+    {
+     "id": "lagdelt",
+     "tekst": "Viser, hvor den nye kode skal ligge."
+    }
+   ],
+   "eksempel": "På tavlen er den ene akse drikker og den anden motion. Kaffe og espresso ligger tæt nede til højre, løb og yoga oppe til venstre. Sætter man cappuccino ind, lander den ved kaffen, selv om ingen har skrevet, at de hører sammen.",
+   "billeder": [],
+   "kilder": [
+    "SWA Session 18: Dataarkitektur 1",
+    "SWA Session 19: Dataarkitektur 2",
+    "Ud over pensum: https://qdrant.tech/articles/what-is-a-vector-database/"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "emne": "arkitektur-grundbegreber",
+   "niveau": 1,
+   "q": "I softwarearkitektur skelner man mellem arkitektur og implementation. Hvad gør en beslutning til arkitektur?",
+   "valg": [
+    "At den er truffet af den mest erfarne udvikler på holdet",
+    "At den er skrevet ned i et dokument, som kunden har godkendt",
+    "At den er dyr at lave om, og at andet bygger på den",
+    "At den handler om kode og ikke om, hvordan folk arbejder"
+   ],
+   "svar": 2,
+   "forklaring": "Arkitektur er de valg, der gør ondt at ændre senere. Det er fristende at tro, at den skal være dokumenteret eller godkendt, men mange arkitekturvalg står ingen steder og binder alligevel systemet.",
+   "kilde": "SWA Session 6"
+  },
+  {
+   "emne": "arkitektur-grundbegreber",
+   "niveau": 1,
+   "q": "Arkitektur beskrives i undervisningen med decisions, boundaries og conventions. Hvad er en boundary?",
+   "valg": [
+    "Et sted, hvor ét ansvar stopper og et andet tager over",
+    "Et valg, som det er dyrt at lave om på et senere tidspunkt",
+    "En øvre grænse for, hvor mange brugere systemet kan klare",
+    "En regel, som alle følger, uden at nogen tvinger dem"
+   ],
+   "svar": 0,
+   "forklaring": "En boundary er mødestedet mellem to dele. Reglen, som alle følger, er en konvention, og det dyre valg er en beslutning. De tre ord bliver tit blandet sammen.",
+   "kilde": "SWA Session 6"
+  },
+  {
+   "emne": "arkitektur-grundbegreber",
+   "niveau": 2,
+   "q": "Hos The Bank Live tæller det som et ja, når en freelancer ikke svarer. Er den regel en komponent, en konvention, en grænse eller en beslutning i softwarearkitekturens begreber?",
+   "valg": [
+    "En komponent, for den har ét tydeligt ansvar i hele processen",
+    "En konvention, for alle følger den, uden at systemet kræver det",
+    "En grænse, for den skiller freelancerne fra resten af kontoret",
+    "En beslutning, for den er bygget ind i SystemOne fra leverandøren"
+   ],
+   "svar": 1,
+   "forklaring": "Det er en uskreven regel, som folk følger, altså en konvention. Man kunne tro, det var en beslutning i systemet, men SystemOne håndhæver den ikke. I beholdt den, efter kunden bekræftede den på midtvejsmødet.",
+   "kilde": "Rapport 3.5 og 5.1"
+  },
+  {
+   "emne": "arkitektur-grundbegreber",
+   "niveau": 2,
+   "q": "I rapporten beskriver I grænser (boundaries) i The Bank Lives nuværende arkitektur. Hvilken af dem går mellem mennesker og ikke mellem systemer?",
+   "valg": [
+    "Den mellem jeres backend og databasen",
+    "Den mellem SystemOne og filen i CSV-format",
+    "Den mellem Excel og den printede tourplan",
+    "Den mellem koordinatoren og produktionen"
+   ],
+   "svar": 3,
+   "forklaring": "Mellem koordinator og produktion skifter ansvaret mellem mennesker, ikke mellem systemer. CSV-filen er den vigtigste tekniske grænse, for den er vejen ud af SystemOne.",
+   "kilde": "Rapport 5.1"
+  },
+  {
+   "emne": "arkitektur-grundbegreber",
+   "niveau": 1,
+   "q": "Hvad viser et arkitekturdiagram AS-IS, og hvad viser et arkitekturdiagram TO-BE?",
+   "valg": [
+    "AS-IS viser, hvordan det er nu, og TO-BE viser det ønskede",
+    "AS-IS viser hele firmaet, og TO-BE viser kun en enkelt afdeling",
+    "AS-IS viser organisationen, og TO-BE viser den tekniske del",
+    "AS-IS viser det planlagte, og TO-BE viser det, der blev bygget"
+   ],
+   "svar": 0,
+   "forklaring": "As is betyder som det er, og to be betyder som det skal blive. Begge kan vise både teknik og organisation, så det er ikke dér, forskellen ligger.",
+   "kilde": "Rapport 5.1 og 8.2"
+  },
+  {
+   "emne": "arkitektur-grundbegreber",
+   "niveau": 3,
+   "q": "I jeres AS-IS-arkitekturdiagram står SystemOne inde i rammen 'The Bank Live'. Hvis rammen skal vise, hvad kunden selv ejer, hvorfor er det så en fejl?",
+   "valg": [
+    "SystemOne er en database og ikke et helt system",
+    "SystemOne bliver først taget i brug i TO-BE",
+    "SystemOne bliver kun brugt af produktionen",
+    "SystemOne ejes og drives af en anden virksomhed"
+   ],
+   "svar": 3,
+   "forklaring": "SystemOne er en ekstern SaaS, så det skal ligge uden for en ramme, der viser, hvad kunden ejer. I kan ikke selv ændre det eller kræve et API. Trello og Outlook står også inde i rammen, så I bør kunne forklare, hvad den betyder.",
+   "kilde": "Bilag 26 + 27 i mappen, Rapport 5.1.1"
+  },
+  {
+   "emne": "arkitektur-grundbegreber",
+   "niveau": 3,
+   "q": "En udvikler vil omdøbe mappen 'backend' til 'provider'. En anden vil udskifte virksomhedens hovedsystem. Hvad er arkitektur, og hvad er implementation?",
+   "valg": [
+    "Begge er arkitektur, for de ændrer på systemets opbygning",
+    "Det første er implementation, det andet er arkitektur",
+    "Det første er arkitektur, det andet er en konvention",
+    "Begge er implementation, for de kan laves med et værktøj"
+   ],
+   "svar": 1,
+   "forklaring": "Et mappenavn kan ændres på en formiddag. Et nyt hovedsystem rammer data, arbejdsgange og alt, der er koblet på. Det er fristende at kalde alt med struktur for arkitektur, men testen er prisen for at fortryde.",
+   "kilde": "SWA Session 6"
+  },
+  {
+   "emne": "arkitektur-grundbegreber",
+   "niveau": 2,
+   "q": "Hvordan kommer showdata i dag fra SystemOne over i tourplanen i Excel hos The Bank Live?",
+   "valg": [
+    "En kobling, som medarbejderne selv har programmeret",
+    "Outlook henter data og sender dem videre til Excel",
+    "Koordinatoren henter en CSV-fil og retter den i hånden",
+    "SystemOne sender selv data til Excel hver eneste nat"
+   ],
+   "svar": 2,
+   "forklaring": "Der er ingen teknisk forbindelse mellem SystemOne og Excel, så koordinatoren er selv broen. Man siger derfor, at det manuelle arbejde er integrationen. De andre svar forudsætter en automatisk kobling, og den findes ikke.",
+   "kilde": "Rapport 5.1"
+  },
+  {
+   "emne": "arkitektur-grundbegreber",
+   "niveau": 3,
+   "q": "I rapporten deler I beskrivelsen af kundens arkitektur op i decisions, boundaries og conventions. Hvad laver I ikke den opdeling for?",
+   "valg": [
+    "Kundens valg af SystemOne som hovedsystem",
+    "Jeres egen løsning, The Back Office",
+    "Grænsen mellem koordinator og produktion",
+    "Reglen om, at tavshed fra freelancere er et ja"
+   ],
+   "svar": 1,
+   "forklaring": "Afsnittet om jeres egen løsning beskriver lag, API og database, men ikke de tre begreber. De andre tre ting er med: SystemOne er en decision, grænsen til produktionen er en boundary, og tavshed er en convention. En censor kan bede jer lave opdelingen mundtligt.",
+   "kilde": "Rapport 3.5, 5.1 og 8.2"
+  },
+  {
+   "emne": "kvalitetsattributter",
+   "niveau": 1,
+   "q": "Hvad beskriver en kvalitetsattribut i softwarearkitektur?",
+   "valg": [
+    "Hvem der har ansvar for hver opgave",
+    "Hvornår de enkelte dele bliver færdige",
+    "Hvor godt systemet gør det, det skal",
+    "Hvilke funktioner systemet skal have"
+   ],
+   "svar": 2,
+   "forklaring": "Kvalitetsattributter handler om egenskaber som hurtighed og sikkerhed. Funktioner er noget andet: to systemer kan have de samme funktioner og alligevel være meget forskellige i kvalitet.",
+   "kilde": "SWA Session 7"
+  },
+  {
+   "emne": "kvalitetsattributter",
+   "niveau": 1,
+   "q": "Hvad er en trade-off mellem to kvalitetsattributter?",
+   "valg": [
+    "At man betaler for én god egenskab med en anden",
+    "At man fjerner en funktion, som ingen bruger",
+    "At man lader kunden vælge mellem to designs",
+    "At man udskyder et krav til den næste version"
+   ],
+   "svar": 0,
+   "forklaring": "En trade-off er en afvejning, fx mere sikkerhed mod lidt langsommere svar. At udskyde et krav er prioritering, og det koster ikke nødvendigvis på en anden egenskab.",
+   "kilde": "SWA Session 7"
+  },
+  {
+   "emne": "kvalitetsattributter",
+   "niveau": 2,
+   "q": "Hvilket af disse mål kan man bruge til at afgøre, om et systems performance er god nok?",
+   "valg": [
+    "Listen skal opleves som hurtig, også når der er travlt",
+    "Listen skal være lige så god som i kundens gamle system",
+    "Listen skal bygges med den nyeste og hurtigste teknik",
+    "Listen er vist på under to sekunder ved 50 brugere"
+   ],
+   "svar": 3,
+   "forklaring": "Et godt mål har et tal og en situation, så to personer når samme svar. De andre lyder fornuftige, men man kan blive uenige om, hvornår de er opfyldt.",
+   "kilde": "SWA Session 7"
+  },
+  {
+   "emne": "kvalitetsattributter",
+   "niveau": 2,
+   "q": "Hvilke seks felter består et kvalitetsscenarie af?",
+   "valg": [
+    "Aktør, forløb, startkrav, slutkrav, undtagelse og mål",
+    "Kilde, hændelse, omgivelser, del af systemet, svar og mål",
+    "Kunde, problem, løsning, pris, tidsplan og ansvarlig",
+    "Input, proces, output, fejl, logning og genopretning"
+   ],
+   "svar": 1,
+   "forklaring": "De seks felter gør en vag kvalitet testbar. Aktør, forløb og startkrav minder om en use case, som beskriver en funktion og ikke, hvor godt den virker.",
+   "kilde": "SWA Session 7"
+  },
+  {
+   "emne": "kvalitetsattributter",
+   "niveau": 2,
+   "q": "I jeres rapport har kvalitetsattributten korrekthed veto over effektivitet. Hvad betyder det i praksis?",
+   "valg": [
+    "Kunden kan stoppe projektet, hvis der findes fejl i data",
+    "I måler først effektivitet, når alle data er kontrolleret",
+    "Er de to i konflikt, vælger I det rigtige frem for det hurtige",
+    "Effektivitet er fjernet fra listen over det, I går efter"
+   ],
+   "svar": 2,
+   "forklaring": "Vetoet siger, hvem der vinder. Derfor viser importen en forhåndsvisning, selv om det koster et ekstra klik. Effektivitet er stadig et mål, den må bare vige ved konflikt.",
+   "kilde": "Rapport 7.3"
+  },
+  {
+   "emne": "kvalitetsattributter",
+   "niveau": 3,
+   "q": "I har et mål om, at arbejdstiden pr. tourplan skal falde med mindst 50 %, men kun koordinatorens skøn over tiden i dag. Hvad skal der til for at bevise, at målet er nået?",
+   "valg": [
+    "At måle tiden pr. plan før og efter ibrugtagning",
+    "At tælle processens trin før og efter ændringen",
+    "At få kunden til at godkende målet før ibrugtagning",
+    "At sætte målet lavere, så det er lettere at nå"
+   ],
+   "svar": 0,
+   "forklaring": "En forbedring kræver to målinger, der kan sammenlignes. Et skøn er et udgangspunkt, men ikke et bevis. Færre trin betyder heller ikke nødvendigvis mindre arbejdstid.",
+   "kilde": "Rapport 7.3 og Bilag 18"
+  },
+  {
+   "emne": "kvalitetsattributter",
+   "niveau": 3,
+   "q": "Jeres backend er delt i tre lag, som ligger i samme program. Hvilken kvalitetsattribut bliver bedre af den opdeling?",
+   "valg": [
+    "Tilgængelighed, for et lag kan gå ned uden de andre",
+    "Performance, for et kald skal gennem flere led",
+    "Skalerbarhed, for lagene kan køre på hver sin server",
+    "Vedligeholdbarhed, for ændringer kan holdes ét sted"
+   ],
+   "svar": 3,
+   "forklaring": "Lagene samler ansvar, så en ændring er lettere at finde og lave. Jeres tre lag ligger i samme program, så de kan hverken skaleres eller gå ned hver for sig. Ekstra led gør heller ikke noget hurtigere.",
+   "kilde": "SWA Session 7 og 8, Rapport 8.1"
+  },
+  {
+   "emne": "kvalitetsattributter",
+   "niveau": 3,
+   "q": "Et af jeres kvalitetsmål er, at 95 % af de kosmetiske fejl i data rettes automatisk, fx forkortede navne på spillesteder. Hvad gør den afleverede løsning, når et spillested er forkortet i filen?",
+   "valg": [
+    "Den gemmer navnet, som det står i filen",
+    "Den retter navnet ud fra en liste over steder",
+    "Den afviser hele filen, til navnet er rettet",
+    "Den spørger koordinatoren om det rigtige navn"
+   ],
+   "svar": 0,
+   "forklaring": "Automatisk rensning stod i kravene, men blev valgt fra. Importen ensretter mellemrum, datoer og beløb, men ikke forkortelser. Derfor er målet ikke nået.",
+   "kilde": "Bilag 15 og 18"
+  },
+  {
+   "emne": "kvalitetsattributter",
+   "niveau": 1,
+   "q": "Et system har mange gode funktioner, men er nede hver mandag morgen. Hvilken kvalitetsattribut lever systemet ikke op til?",
+   "valg": [
+    "Skalerbarhed",
+    "Performance",
+    "Tilgængelighed",
+    "Vedligeholdbarhed"
+   ],
+   "svar": 2,
+   "forklaring": "Tilgængelighed handler om, hvorvidt systemet er oppe, når man skal bruge det. Skalerbarhed kan være årsagen, hvis mandagen er travl, men det, brugeren mangler, er et system, der er oppe.",
+   "kilde": "SWA Session 7"
+  },
+  {
+   "emne": "lagdelt",
+   "niveau": 1,
+   "q": "Hvad er hovedreglen for afhængigheder i lagdelt arkitektur?",
+   "valg": [
+    "Et lag må kende laget over sig, men ikke det under sig",
+    "Ingen lag må kende hinanden, de deler kun en database",
+    "Alle lag må kende hinanden, når de ligger i samme program",
+    "Et lag må kende laget under sig, men ikke det over sig"
+   ],
+   "svar": 3,
+   "forklaring": "Afhængigheder peger nedad. Det fristende er at sige, at lag slet ikke må kende hinanden, men så kunne de ikke arbejde sammen.",
+   "kilde": "SWA Session 8"
+  },
+  {
+   "emne": "lagdelt",
+   "niveau": 1,
+   "q": "Jeres backend er delt i routes, services og repositories. Hvilket lag indeholder forretningens regler?",
+   "valg": [
+    "Routes",
+    "Services",
+    "Repositories",
+    "Migrations"
+   ],
+   "svar": 1,
+   "forklaring": "Services er logiklaget. Routes tager imod kald og tjekker adgang, og repositories henter og gemmer. Migrations er filer, der opbygger databasen, ikke et lag.",
+   "kilde": "Rapport 8.1"
+  },
+  {
+   "emne": "lagdelt",
+   "niveau": 2,
+   "q": "I lagdelt arkitektur skal afhængigheder pege nedad, men data kommer op fra databasen til skærmen. Bryder det reglen?",
+   "valg": [
+    "Ja, men det er tilladt, fordi databasen ikke tæller som et lag",
+    "Nej, for data må kun løbe opad, når brugeren er logget ind",
+    "Nej, reglen handler om, hvem der kender hvem, ikke om svaret",
+    "Ja, og derfor skal svaret sendes uden om logiklaget i stedet"
+   ],
+   "svar": 2,
+   "forklaring": "Datalaget svarer bare den, der spurgte, uden at vide hvem det er. Mange blander dataens vej sammen med afhængighedens retning, men det er importerne i koden, der afgør det.",
+   "kilde": "SWA Session 8, Rapport 8.2"
+  },
+  {
+   "emne": "lagdelt",
+   "niveau": 2,
+   "q": "I lagdelt arkitektur må et lag ikke kende laget over sig. Hvad skal man kigge efter for at se, om koden overholder det?",
+   "valg": [
+    "Hvordan lagene er tegnet i diagrammet",
+    "Hvilke andre filer hver fil importerer",
+    "Hvor lang tid et kald tager gennem lagene",
+    "Hvad mapperne med de tre lag hedder"
+   ],
+   "svar": 1,
+   "forklaring": "Importerne viser, hvem der kender hvem. Mappenavne og diagrammer viser kun hensigten. Jeres eget diagram har fx fejl, som koden ikke har.",
+   "kilde": "SWA Session 9"
+  },
+  {
+   "emne": "lagdelt",
+   "niveau": 2,
+   "q": "I en lagdelt backend lader en udvikler en route hente direkte i databasen for at spare tid. Hvad hedder den fejl, og hvad er faren?",
+   "valg": [
+    "Genvejen: regler og kontrol i logiklaget bliver sprunget over",
+    "God-domain: al logik hober sig op i de store route-filer",
+    "Anaemic stack: lagene findes, men hver ændring rammer alle",
+    "Relaxed lag: databasen kan ikke længere bruge transaktioner"
+   ],
+   "svar": 0,
+   "forklaring": "Undervisningen kalder det the shortcut. God-domain handler om for meget logik i controlleren. Relaxed betyder, at man bevidst tillader at springe et lag over, og det påvirker ikke transaktioner.",
+   "kilde": "SWA Session 8"
+  },
+  {
+   "emne": "lagdelt",
+   "niveau": 3,
+   "q": "Jeres rapport kalder to opdelinger for tre lag: først frontend, backend og database, og senere routes, services og repositories. Hvilken af dem er tiers, altså dele der kører hver for sig, og hvilken er lag i koden?",
+   "valg": [
+    "Den første er lag i koden, og den anden er tiers",
+    "Begge er tiers, for alle delene kører hver for sig",
+    "Begge er lag i koden, for alt ligger i ét program",
+    "Den første er tiers, og den anden er lag i koden"
+   ],
+   "svar": 3,
+   "forklaring": "Frontend, backend og database kører som tre dele. Routes, services og repositories ligger alle inde i backenden. Rapporten kalder begge dele lag, og det er en uklarhed, I bør kunne rydde op i mundtligt.",
+   "kilde": "Rapport 3.5 og 8.1"
+  },
+  {
+   "emne": "lagdelt",
+   "niveau": 3,
+   "q": "Jeres system er lagdelt og bruger PostgreSQL. Hvad skal ændres, hvis databasen skal skiftes ud med MySQL?",
+   "valg": [
+    "Kun frontenden skal ændres, for den viser data fra databasen",
+    "Alle tre lag skal ændres, for services skriver også selv SQL",
+    "Datalaget og migrationerne skal ændres, resten bør kunne blive",
+    "Kun adressen på databasen skal ændres, for SQL er ens overalt"
+   ],
+   "svar": 2,
+   "forklaring": "SQL ligger i datalaget, så det meste af ændringen kan holdes dér. PostgreSQL og MySQL har forskelle i sproget, så det er ikke bare en adresse. Helt rent er det ikke: jeres fejlhåndtering kender også en fejlkode fra PostgreSQL.",
+   "kilde": "Rapport 8.1, SWA Session 8"
+  },
+  {
+   "emne": "lagdelt",
+   "niveau": 3,
+   "q": "I jeres artistoversigt sender servicelaget bare kaldet videre til repository-laget. Hvad får I ud af at beholde servicelaget alligevel?",
+   "valg": [
+    "Databasen kan ikke se, hvilken bruger der spørger",
+    "Svaret kan sendes som JSON, og det kan det ellers ikke",
+    "Kaldet bliver hurtigere, fordi vejen bliver delt op",
+    "Koden er ens overalt, og nye regler har et fast sted"
+   ],
+   "svar": 3,
+   "forklaring": "Laget koster lidt ekstra kode nu, men gør koden ens og giver plads til regler senere. Det gør ikke noget hurtigere. En streng kritiker vil med rette kalde det et lag, der ikke laver noget her.",
+   "kilde": "SWA Session 8, Rapport 8.2"
+  },
+  {
+   "emne": "lagdelt",
+   "niveau": 1,
+   "q": "Et nyt felt skal gemmes og vises på skærmen i et system med lagdelt arkitektur. Hvilke lag skal typisk ændres?",
+   "valg": [
+    "Ofte dem alle, for feltet skal igennem hvert lag",
+    "Kun datalaget, for resten følger selv med",
+    "Kun præsentationslaget, for feltet skal vises",
+    "Kun logiklaget, for det ligger mellem de andre"
+   ],
+   "svar": 0,
+   "forklaring": "Feltet skal tit med i database, logik og præsentation. Det er en kendt ulempe ved lag: Ændringer i regler kan holdes ét sted, men et nyt felt går på tværs.",
+   "kilde": "SWA Session 8"
+  },
+  {
+   "emne": "rest",
+   "niveau": 1,
+   "q": "Du designer et REST-API, hvor adresser er navneord, og metoden siger, hvad der skal ske. Hvilket kald henter én bestemt artist?",
+   "valg": [
+    "GET /artists/7",
+    "GET /artist-by-id-7",
+    "POST /artists/get/7",
+    "GET /getArtist/7"
+   ],
+   "svar": 0,
+   "forklaring": "Adressen er et navneord, og metoden er udsagnsordet. I getArtist står handlingen i adressen, selv om GET allerede siger, at man henter.",
+   "kilde": "SWA Session 10"
+  },
+  {
+   "emne": "rest",
+   "niveau": 2,
+   "q": "Hvad betyder det, at et HTTP-kald er idempotent?",
+   "valg": [
+    "At svaret altid kommer tilbage inden for en fast tid",
+    "At serveren husker, hvad brugeren gjorde sidste gang",
+    "At det kun kan udføres én gang for hver bruger",
+    "At gøre det to gange giver samme resultat som én gang"
+   ],
+   "svar": 3,
+   "forklaring": "Det er ufarligt at prøve igen. Det betyder ikke, at det er forbudt at gøre det to gange, tværtimod. PUT og DELETE er tænkt idempotente, POST er det normalt ikke.",
+   "kilde": "SWA Session 10"
+  },
+  {
+   "emne": "rest",
+   "niveau": 2,
+   "q": "Et REST-API er stateless. Hvorfor gør det det lettere at sætte flere servere op?",
+   "valg": [
+    "Serverne deler en fælles hukommelse om hver bruger",
+    "Enhver server kan svare, for kaldet har alt med",
+    "Brugeren bliver altid sendt til den samme server",
+    "Serverne slipper for at tjekke, hvem brugeren er"
+   ],
+   "svar": 1,
+   "forklaring": "Når kaldet har alt med, er det lige meget, hvilken server der tager det. Man skal stadig vise, hvem man er, faktisk hver gang. Stateless handler om samtalen, ikke om at data ikke gemmes.",
+   "kilde": "SWA Session 10"
+  },
+  {
+   "emne": "rest",
+   "niveau": 2,
+   "q": "Koordinatoren godkender en import i jeres system, men data er ændret, siden forhåndsvisningen blev lavet. Hvilken HTTP-statuskode svarer jeres API med?",
+   "valg": [
+    "409, for det passer ikke med, hvordan data er nu",
+    "403, for koordinatoren mangler rettigheder",
+    "200, for den nyeste import vinder altid",
+    "400, for kaldet har en forkert opbygning"
+   ],
+   "svar": 0,
+   "forklaring": "409 betyder konflikt med den nuværende tilstand. Kaldet er skrevet rigtigt, så 400 passer ikke. Pointen er, at ingen skal komme til at gemme noget andet end det, de så.",
+   "kilde": "Koden på main, Rapport 8.3"
+  },
+  {
+   "emne": "rest",
+   "niveau": 3,
+   "q": "Et REST-API skal være stateless, men jeres login gemmes som en session i databasen. Hvorfor er jeres API så ikke helt stateless?",
+   "valg": [
+    "Svaret bliver sendt som JSON og ikke som en færdig side",
+    "Serveren skal slå sessionen op, for kaldet har ikke alt med",
+    "Frontend og backend er delt op og kører hver for sig",
+    "Data om shows bliver gemt i en database og ikke i kaldet"
+   ],
+   "svar": 1,
+   "forklaring": "Stateless betyder, at serveren ikke skal huske noget om samtalen mellem to kald. En session er netop sådan en hukommelse. Til gengæld kan I lukke adgangen med det samme. At gemme shows i en database er helt i orden.",
+   "kilde": "SWA Session 10, koden på main"
+  },
+  {
+   "emne": "rest",
+   "niveau": 3,
+   "q": "Undervisningens regel er, at en adresse i et REST-API er et navneord. Jeres API har adresser, der slutter på 'approve' og 'send'. Følger de reglen?",
+   "valg": [
+    "Nej, men det kan forsvares, når kaldet er et procestrin",
+    "Ja, for adressen siger tydeligt, hvad der skal ske",
+    "Nej, og derfor skal kaldene sendes med GET i stedet",
+    "Ja, for reglen gælder kun, når man henter data"
+   ],
+   "svar": 0,
+   "forklaring": "'Approve' og 'send' er handlinger, så adresserne afviger fra reglen. Det kan forsvares, når et skridt har regler bag sig. GET er kun til at hente og ville gøre det værre. Reglen gælder alle adresser.",
+   "kilde": "SWA Session 10, koden på main"
+  },
+  {
+   "emne": "rest",
+   "niveau": 1,
+   "q": "Hvad fortæller en HTTP-statuskode, der begynder med 5?",
+   "valg": [
+    "At klienten skal lede efter svaret et andet sted",
+    "At kaldet lykkedes, men at svaret er helt tomt",
+    "At klienten har sendt noget, som er forkert",
+    "At serveren fejlede, selv om kaldet kan være fint"
+   ],
+   "svar": 3,
+   "forklaring": "5xx er serverens fejl og 4xx er klientens. Forskellen er vigtig, for ved 5xx kan man prøve igen, men ved 4xx skal man som regel rette kaldet.",
+   "kilde": "SWA Session 10"
+  },
+  {
+   "emne": "rest",
+   "niveau": 3,
+   "q": "REST har en idé, der hedder HATEOAS, og som de fleste kendte API'er ikke følger. Hvad skal et svar indeholde ifølge den?",
+   "valg": [
+    "En statuskode, der viser, om kaldet gik godt",
+    "Et versionsnummer, der viser, hvor nyt API'et er",
+    "Links, der viser, hvad man kan gøre bagefter",
+    "En dato, der viser, hvornår data sidst er ændret"
+   ],
+   "svar": 2,
+   "forklaring": "Tanken er, at klienten kan finde vej ved at følge links, ligesom på en hjemmeside. Det bliver sjældent brugt, og det er heller ikke med i jeres løsning. Statuskoder bruger næsten alle, men det er ikke HATEOAS.",
+   "kilde": "SWA Session 10"
+  },
+  {
+   "emne": "api-kontrakt",
+   "niveau": 1,
+   "q": "Hvad er en breaking change i et API?",
+   "valg": [
+    "En ændring, der gør, at serveren skal genstartes bagefter",
+    "En ændring, der kun kan ses inde i serverens egen kode",
+    "En ændring, der får en uændret klient til at gå i stykker",
+    "En ændring, der tager mere end en dag for udviklerne"
+   ],
+   "svar": 2,
+   "forklaring": "Testen er, om en gammel klient stadig virker, uden at nogen rører den. Hvor lang tid det tager at kode, er lige meget. En enkelt linje kan være nok.",
+   "kilde": "SWA Session 11"
+  },
+  {
+   "emne": "api-kontrakt",
+   "niveau": 1,
+   "q": "Hvilken ændring i et API er normalt ufarlig for eksisterende klienter?",
+   "valg": [
+    "At tilføje et ekstra felt i svaret",
+    "At omdøbe et felt, så det er tydeligere",
+    "At kræve et felt, der før var valgfrit",
+    "At lave et id om fra tal til tekst"
+   ],
+   "svar": 0,
+   "forklaring": "Gamle klienter overser bare et nyt felt. De tre andre ændrer noget, klienten allerede regner med, og så går den i stykker.",
+   "kilde": "SWA Session 11"
+  },
+  {
+   "emne": "api-kontrakt",
+   "niveau": 2,
+   "q": "AI kan ændre koden i et API på et halvt minut. Hvorfor er ændringen alligevel dyr?",
+   "valg": [
+    "Fordi API'er skal godkendes af en myndighed",
+    "Fordi AI skriver kode, der er langsom at køre",
+    "Fordi hver ændring kræver en ny database",
+    "Fordi alle, der bruger det, skal følge med"
+   ],
+   "svar": 3,
+   "forklaring": "Koden er billig, koordineringen er dyr. Man kender tit ikke alle klienterne, og en app på en telefon bliver ikke opdateret, bare fordi serveren gør.",
+   "kilde": "SWA Session 11"
+  },
+  {
+   "emne": "api-kontrakt",
+   "niveau": 2,
+   "q": "Et felt i jeres API hedder 'body', men kunden vil have det omdøbt til 'content'. Hvordan gør man det uden at ødelægge klienterne?",
+   "valg": [
+    "Omdøber feltet med det samme og skriver det i dokumentationen",
+    "Sender begge felter i en periode og fjerner det gamle senere",
+    "Sender content til nye brugere og et tomt svar til de gamle",
+    "Lader feltet hedde body, men skriver content i fejlbeskederne"
+   ],
+   "svar": 1,
+   "forklaring": "Tilføj først, fjern senere. En note i dokumentationen hjælper ikke en klient, der allerede kører og leder efter body.",
+   "kilde": "SWA Session 11"
+  },
+  {
+   "emne": "api-kontrakt",
+   "niveau": 2,
+   "q": "I importerer shows fra en CSV-fil fra SystemOne. Hvad sker der i jeres system, hvis SystemOne omdøber en af de kolonner, importen bruger?",
+   "valg": [
+    "Filen bliver afvist, for importen mangler en kolonne",
+    "Filen bliver læst, for importen gætter det nye navn",
+    "Kolonnen bliver sprunget over, og resten bliver gemt",
+    "SystemOne får besked og retter selv navnet tilbage"
+   ],
+   "svar": 0,
+   "forklaring": "Jeres import leder efter bestemte kolonnenavne og siger til, hvis et mangler. Derfor virker filens format som en API-kontrakt, I ikke selv styrer, og et nyt navn er en breaking change for jer.",
+   "kilde": "Rapport 5.1.2 og 8.3"
+  },
+  {
+   "emne": "api-kontrakt",
+   "niveau": 3,
+   "q": "Jeres API har intet versionsnummer i adressen. Hvornår får I brug for at have en gammel og en ny version kørende på samme tid?",
+   "valg": [
+    "Når I skifter fra en udgave af Node til en nyere udgave",
+    "Når antallet af freelancere bliver større end forventet",
+    "Når databasen får flere tabeller, end den har i dag",
+    "Når andre end jeres egen frontend begynder at bruge det"
+   ],
+   "svar": 3,
+   "forklaring": "I dag ejer I den eneste klient og kan udgive begge dele sammen. Med fremmede klienter kan I ikke det. Tabeller, Node og antal brugere kan ændres, uden at klienten mærker det.",
+   "kilde": "SWA Session 11, Rapport 8.4"
+  },
+  {
+   "emne": "api-kontrakt",
+   "niveau": 3,
+   "q": "I konklusionen skriver I, at et API fra SystemOne kun kræver en ændring i jeres importadapter. Hvad skal I også håndtere, som I slipper for med en CSV-fil?",
+   "valg": [
+    "En ny database, for et API kan ikke gemme i den gamle",
+    "En ny frontend, for den gamle kan kun vise CSV-filer",
+    "Login til API'et, og at det kan være nede eller fejle",
+    "Et nyt login til freelancerne, for de skal bruge API'et"
+   ],
+   "svar": 2,
+   "forklaring": "Adapteren er det rette sted til ændringen, så påstanden har en kerne af sandhed. Men et API kræver adgang, kan være nede og skal hentes på et tidspunkt. Derfor er ordet 'kun' for stærkt. Database og frontend kan blive.",
+   "kilde": "Rapport 8.3 og kapitel 11"
+  },
+  {
+   "emne": "api-kontrakt",
+   "niveau": 3,
+   "q": "En klient glemmer at sende en titel, og API'et svarer 500 med teksten 'Noget gik galt'. Hvilken statuskode burde det have svaret med, og hvorfor?",
+   "valg": [
+    "503, for serveren er nede og skal startes igen",
+    "400, for fejlen er klientens egen og kan rettes",
+    "401, for klienten skal logge ind og prøve igen",
+    "404, for titlen findes ikke i databasen endnu"
+   ],
+   "svar": 1,
+   "forklaring": "500 siger, at serveren fejlede, så klienten prøver måske bare igen. 400 med en besked om titlen gør fejlen brugbar. Fejl er en del af kontrakten.",
+   "kilde": "SWA Session 11"
+  },
+  {
+   "emne": "api-kontrakt",
+   "niveau": 1,
+   "q": "Hvad hører med til en API-kontrakt?",
+   "valg": [
+    "Priser, tidsplan og navne på udviklere",
+    "Adresser, felter, statuskoder og fejl",
+    "Tabeller, indekser og databasens navn",
+    "Mapper, filnavne og valg af kodesprog"
+   ],
+   "svar": 1,
+   "forklaring": "Kontrakten er det, klienten kan se og regne med. Tabeller og mapper er indre detaljer, som man gerne må ændre, så længe ydersiden er den samme.",
+   "kilde": "SWA Session 11"
+  },
+  {
+   "emne": "openapi",
+   "niveau": 1,
+   "q": "Hvad er OpenAPI, og hvad er Swagger UI?",
+   "valg": [
+    "OpenAPI er til test, og Swagger UI er til drift",
+    "OpenAPI er den gamle udgave af Swagger UI",
+    "OpenAPI er beskrivelsen, og Swagger UI viser den",
+    "OpenAPI er serveren, og Swagger UI er klienten"
+   ],
+   "svar": 2,
+   "forklaring": "OpenAPI er en standard for filen. Swagger UI er en hjemmeside, der læser filen. Navnene bliver blandet sammen, fordi standarden engang hed Swagger.",
+   "kilde": "SWA Session 12"
+  },
+  {
+   "emne": "openapi",
+   "niveau": 1,
+   "q": "Jeres backend bruger OpenAPI-filen, mens den kører. Hvad bruger den filen til?",
+   "valg": [
+    "At afvise kald, der ikke passer med filen",
+    "At afgøre, hvilke brugere der har adgang",
+    "At oprette de tabeller, databasen mangler",
+    "At gøre svarene mindre, før de bliver sendt"
+   ],
+   "svar": 0,
+   "forklaring": "Filen kan læses af en maskine, så backenden kan holde hvert kald op mod den. Adgang bliver tjekket for sig, og tabellerne kommer fra migrationerne.",
+   "kilde": "SWA Session 12, Rapport 8.4"
+  },
+  {
+   "emne": "openapi",
+   "niveau": 2,
+   "q": "AI har skrevet en OpenAPI-fil til jeres API på få sekunder. Hvad skal I kontrollere, før andre stoler på filen?",
+   "valg": [
+    "At den er kortere end koden, så den er let at læse",
+    "At den ikke afslører, at den er skrevet af en AI",
+    "At den er skrevet i samme kodesprog som API'et",
+    "At den passer med det, API'et faktisk svarer"
+   ],
+   "svar": 3,
+   "forklaring": "En flot, forkert beskrivelse er farlig, fordi folk stoler på den. Afstanden mellem fil og kode opdager man ellers først, når noget går galt. Længde og kodesprog er uden betydning for, om den er rigtig.",
+   "kilde": "SWA Session 12"
+  },
+  {
+   "emne": "openapi",
+   "niveau": 2,
+   "q": "En medarbejder er logget ind og sender et kald, hvor et felt har et forkert format i forhold til OpenAPI-filen. Hvad sker der med kaldet i jeres system?",
+   "valg": [
+    "Det bliver afvist med 401, og brugeren skal logge ind igen",
+    "Det bliver rettet til, så det passer, og kører så videre",
+    "Det bliver afvist med 400, før reglerne når at køre",
+    "Det bliver gemt, men markeret, så koordinatoren kan se det"
+   ],
+   "svar": 2,
+   "forklaring": "Kontrollen sker tidligt, så logikken kun ser kald med rigtig form. 401 handler om login, og det er allerede tjekket her. I retter ikke stille på, hvad klienten har sendt.",
+   "kilde": "Rapport 8.4, koden på main"
+  },
+  {
+   "emne": "openapi",
+   "niveau": 3,
+   "q": "Jeres backend kontrollerer indgående kald mod OpenAPI-filen, men ikke sine egne svar. Hvilken fejl opdager den derfor ikke?",
+   "valg": [
+    "At et kald mangler et felt, som filen kræver",
+    "At en bruger kalder uden at være logget ind",
+    "At en dato i et kald slet ikke findes",
+    "At et svar har en anden form, end filen lover"
+   ],
+   "svar": 3,
+   "forklaring": "Laver I en fejl i et svar, siger filen ét og koden noget andet, uden at nogen får besked. De andre fejl ligger i kaldet, og dem fanger jeres login og kontrollen af kald.",
+   "kilde": "Koden på main"
+  },
+  {
+   "emne": "openapi",
+   "niveau": 3,
+   "q": "Hvordan kan man automatisk opdage, at en OpenAPI-fil og API'ets kode ikke længere passer sammen?",
+   "valg": [
+    "Lade en udvikler læse hele filen igennem en gang om året",
+    "Lade tests kalde API'et og holde svarene op mod filen",
+    "Lade frontenden skjule de felter, som den ikke kender",
+    "Lade Swagger UI vise filen med farver ud for hvert kald"
+   ],
+   "svar": 1,
+   "forklaring": "En test siger til hver gang, den kører. Swagger UI viser kun, hvad der står i filen, og kan ikke se, om det passer. En gennemlæsning er ikke automatisk, og skjulte felter gemmer bare fejlen.",
+   "kilde": "SWA Session 12"
+  },
+  {
+   "emne": "openapi",
+   "niveau": 2,
+   "q": "Hvorfor skal fejlsvar også stå i en OpenAPI-fil?",
+   "valg": [
+    "Så klienten kan planlægge, hvad den gør ved hver fejl",
+    "Så serveren ved, hvornår den skal stoppe med at svare",
+    "Så fejlene ikke længere behøver en statuskode i svaret",
+    "Så brugeren kan se, hvem der har lavet fejlen i koden"
+   ],
+   "svar": 0,
+   "forklaring": "Klienten skal kunne skelne mellem fx ikke logget ind og ugyldig dato. Statuskoden er stadig med, og filen styrer ikke, hvornår serveren svarer.",
+   "kilde": "SWA Session 12"
+  },
+  {
+   "emne": "openapi",
+   "niveau": 1,
+   "q": "Hvad står under paths i en OpenAPI-fil?",
+   "valg": [
+    "De adresser og metoder, man kan kalde",
+    "De mapper, som serverens kode ligger i",
+    "De brugere, som har adgang til API'et",
+    "De tabeller, som svarene bliver hentet fra"
+   ],
+   "svar": 0,
+   "forklaring": "Paths er listen over endpoints. Ordet ligner stien til en mappe, men filen fortæller intet om, hvordan koden er organiseret.",
+   "kilde": "SWA Session 12"
+  },
+  {
+   "emne": "dataarkitektur",
+   "niveau": 1,
+   "q": "Hvad betyder 'source of truth' i dataarkitektur?",
+   "valg": [
+    "Det sted, der fik sine data senest i dag",
+    "Det sted, hvor data bliver læst allerhurtigst",
+    "Det sted, der har ret, når to steder er uenige",
+    "Det sted, hvor der ligger flest data i alt"
+   ],
+   "svar": 2,
+   "forklaring": "Det handler om, hvem man tror på. Den nyeste, hurtigste eller største samling kan sagtens være en kopi. Tommelfingerreglen er, at en kopi kan bygges igen ud fra sandheden.",
+   "kilde": "SWA Session 18 og 19"
+  },
+  {
+   "emne": "dataarkitektur",
+   "niveau": 1,
+   "q": "Hvad gør en fremmednøgle (foreign key) i en relationel database?",
+   "valg": [
+    "Sikrer, at hver række har sit eget nummer",
+    "Sikrer, at en række peger på noget, der findes",
+    "Sikrer, at data kun kan læses med en kode",
+    "Sikrer, at to tabeller har samme kolonner"
+   ],
+   "svar": 1,
+   "forklaring": "Et show kan fx ikke pege på et setup, der ikke findes. Det entydige nummer er en primary key. Ordet nøgle har ikke noget med adgangskoder at gøre.",
+   "kilde": "Rapport 8.5"
+  },
+  {
+   "emne": "dataarkitektur",
+   "niveau": 2,
+   "q": "I valgte en relationel database til The Back Office. Hvad er det ved jeres data, der gør, at den passer godt?",
+   "valg": [
+    "De har ingen fast form, så hver række kan se ud på sin måde",
+    "De hænger tæt sammen, og reglerne skal kunne håndhæves",
+    "De bliver aldrig ændret, når de først er blevet gemt",
+    "De er mest lange tekster, der skal søges på betydning"
+   ],
+   "svar": 1,
+   "forklaring": "Artister, hold, shows og freelancere peger på hinanden, og en forkert dato er alvorlig. Fri form er dokumentdatabasens styrke, og søgning på betydning er vektordatabasens. I skriver også, at I kendte databasen, men det handler om jer og ikke om data.",
+   "kilde": "Rapport 8.5"
+  },
+  {
+   "emne": "dataarkitektur",
+   "niveau": 2,
+   "q": "Når jeres system importerer 50 shows, sker det i én databasetransaktion. Hvorfor?",
+   "valg": [
+    "Så rækkerne bliver gemt hurtigst muligt efter hinanden",
+    "Så koordinatoren kan rette rækkerne, mens de bliver gemt",
+    "Så alle rækker bliver gemt, eller slet ingen af dem",
+    "Så SystemOne automatisk får besked, når importen er slut"
+   ],
+   "svar": 2,
+   "forklaring": "Går noget galt ved række 30, skal man ikke stå med halve data. Hastighed er ikke formålet, og SystemOne får ingen besked fra jer.",
+   "kilde": "Rapport 8.3 og 8.6, koden på main"
+  },
+  {
+   "emne": "dataarkitektur",
+   "niveau": 2,
+   "q": "Hvor mange steder skal den samme oplysning stå i en database, der følger tredje normalform (3NF), og hvorfor?",
+   "valg": [
+    "Tre steder, så den ikke kan gå tabt",
+    "To steder, så man kan se, om de er ens",
+    "Ét sted pr. bruger, så alle har deres egen",
+    "Ét sted i alt, så den kun skal rettes dér"
+   ],
+   "svar": 3,
+   "forklaring": "Står en mail to steder, kan de blive uenige. Tretallet er bare navnet på det tredje trin i en række regler, ikke et antal kopier eller kolonner.",
+   "kilde": "Rapport 9.2.3, Bilag 22"
+  },
+  {
+   "emne": "dataarkitektur",
+   "niveau": 3,
+   "q": "SystemOne er source of truth for shows, og jeres system har en kopi. Hvilke data er jeres eget system source of truth for?",
+   "valg": [
+    "Holdvalg, freelancernes svar og runder",
+    "Showets dato, tidspunkt og spillested",
+    "Alt, der bliver vist i The Back Office",
+    "Ingenting, for alt kommer fra SystemOne"
+   ],
+   "svar": 0,
+   "forklaring": "Holdvalg, svar og runder opstår hos jer og findes ikke andre steder. Derfor kan de ikke hentes igen, og derfor er backup vigtig. Konklusionen i rapporten er formuleret upræcist på det punkt.",
+   "kilde": "Rapport 8.3 og kapitel 11"
+  },
+  {
+   "emne": "dataarkitektur",
+   "niveau": 3,
+   "q": "I dag rettes en fejl både i SystemOne og i jeres kopi. Forestil dig, at jeres system selv henter shows gennem et API, der kun kan læse fra SystemOne. Hvor skal en forkert dato så rettes?",
+   "valg": [
+    "I jeres system, og så sender API'et den til SystemOne",
+    "Begge steder, for API'et kan ikke opdatere en kopi",
+    "I SystemOne, og så henter jeres system selv rettelsen",
+    "Kun i jeres system, for SystemOne bruges ikke mere"
+   ],
+   "svar": 2,
+   "forklaring": "Et API, der kun kan læse, flytter data én vej: fra SystemOne til jer. Retter man ved kilden, følger kopien med. Vil man rette i jeres system og få det ind i SystemOne, skal API'et også kunne skrive.",
+   "kilde": "Rapport 8.3 og kapitel 10"
+  },
+  {
+   "emne": "dataarkitektur",
+   "niveau": 3,
+   "q": "I jeres database bliver holdet kopieret til showet i stedet for bare at pege på artistens faste hold. Hvorfor er det fornuftigt?",
+   "valg": [
+    "Så et gammelt show ikke ændrer sig, når det faste hold gør",
+    "Så freelanceren kan rette det faste hold via sit eget show",
+    "Så databasen fylder mindre, når der kommer mange shows",
+    "Så reglen om, at alt kun må stå ét sted, bliver overholdt"
+   ],
+   "svar": 0,
+   "forklaring": "Kopien er et øjebliksbillede af, hvem der var på netop det show. Det bryder faktisk idéen om ét sted, men med vilje. Det fylder mere, ikke mindre.",
+   "kilde": "Koden på main, Rapport 8.5"
+  },
+  {
+   "emne": "dataarkitektur",
+   "niveau": 1,
+   "q": "I jeres projekt ligger en mappe med migrationer til databasen. Hvad indeholder hver fil?",
+   "valg": [
+    "Brugere, der skal flyttes til et andet system",
+    "Trin, der ændrer databasens opbygning",
+    "En kopi af alle data fra den seneste nat",
+    "Data, som er blevet afvist af databasen"
+   ],
+   "svar": 1,
+   "forklaring": "Migrationerne gør, at alle får samme opbygning i samme rækkefølge. Ordet kan andre steder betyde, at man flytter data til et nyt system, men det er ikke det, filerne gør.",
+   "kilde": "Rapport 8.5"
+  },
+  {
+   "emne": "vektor-soegning",
+   "niveau": 1,
+   "q": "Hvad er en embedding i semantisk søgning?",
+   "valg": [
+    "En liste over de ord, der står flest gange i teksten",
+    "En kode, der låser teksten, så den ikke kan læses",
+    "En kort opsummering af teksten, skrevet af en AI",
+    "En liste af tal, der beskriver en teksts betydning"
+   ],
+   "svar": 3,
+   "forklaring": "Modellen laver tekst om til tal, så betydning kan sammenlignes. Den tæller ikke ord. Netop derfor kan to tekster uden fælles ord ligge tæt.",
+   "kilde": "SWA Session 18"
+  },
+  {
+   "emne": "vektor-soegning",
+   "niveau": 1,
+   "q": "Hvordan kan semantisk søgning finde en side om løb, når man søger på 'motion', og ordet ikke står på siden?",
+   "valg": [
+    "Siden er på forhånd mærket med ordet motion",
+    "De to teksters tal ligger tæt på hinanden",
+    "Databasen har en ordbog med alle synonymer",
+    "Søgningen retter automatisk stavefejl i ordet"
+   ],
+   "svar": 1,
+   "forklaring": "Betydningen er lavet om til tal, og søgningen finder de nærmeste. Ingen har skrevet synonymer eller mærkater ind.",
+   "kilde": "SWA Session 18"
+  },
+  {
+   "emne": "vektor-soegning",
+   "niveau": 2,
+   "q": "Du bruger semantisk søgning og søger på 'rumfart' i noter om kaffe og løb. Der er ikke sat en grænse for, hvor god scoren skal være. Hvilke noter får du?",
+   "valg": [
+    "De nærmeste noter, men med en lav score",
+    "Alle noter i den rækkefølge, de er oprettet",
+    "Ingen, for ordet er ukendt for databasen",
+    "Ingen, for ingen af noterne handler om det"
+   ],
+   "svar": 0,
+   "forklaring": "Der er altid noget, der er tættest på. Derfor skal man selv sætte en grænse for, hvornår et resultat er godt nok. Uden den får man også svar, der ikke passer.",
+   "kilde": "SWA Session 18"
+  },
+  {
+   "emne": "vektor-soegning",
+   "niveau": 2,
+   "q": "Hvorfor skal søgeordet gennem den samme embedding-model som noterne i semantisk søgning?",
+   "valg": [
+    "Fordi den samme model er den billigste at bruge",
+    "Fordi databasen kun kan gemme én slags tekst",
+    "Fordi modellen husker, hvad brugeren har søgt på",
+    "Fordi tal fra to modeller ikke kan sammenlignes"
+   ],
+   "svar": 3,
+   "forklaring": "Hver model har sit eget kort over betydning. Det er som at bruge koordinater fra ét kort på et andet. Prisen er ikke grunden.",
+   "kilde": "SWA Session 18 og 19"
+  },
+  {
+   "emne": "vektor-soegning",
+   "niveau": 2,
+   "q": "I undervisningens note-app lå noterne i MongoDB og deres embeddings i Qdrant. Hvad mister man, hvis Qdrant bliver slettet?",
+   "valg": [
+    "Alle noter, for teksterne lå kun i Qdrant",
+    "De nyeste noter, for de bliver gemt i Qdrant først",
+    "Kun søgeindekset, og det kan laves igen fra noterne",
+    "Intet, for MongoDB har også en kopi af alle embeddings"
+   ],
+   "svar": 2,
+   "forklaring": "MongoDB er sandhedskilden, og Qdrant er et søgeindeks. Forsvinder Qdrant, laver man bare tallene igen ud fra noterne. Den omvendte vej går ikke.",
+   "kilde": "SWA Session 19"
+  },
+  {
+   "emne": "vektor-soegning",
+   "niveau": 3,
+   "q": "I undervisningens note-app gemmes en ny note i MongoDB, før den gemmes i Qdrant. Hvorfor i den rækkefølge?",
+   "valg": [
+    "Så kan man søge på noten, før den er blevet gemt nogen steder",
+    "MongoDB er langsomst, så den skal have længst tid til at gemme",
+    "Qdrant kan kun læse noter, der ligger i en anden database",
+    "Fejler det andet skridt, er noten stadig gemt det rigtige sted"
+   ],
+   "svar": 3,
+   "forklaring": "Sandheden først, kopien bagefter. Gør man det omvendt, kan søgningen vise en note, der ikke findes. Hastighed spiller ingen rolle for rækkefølgen.",
+   "kilde": "SWA Session 19"
+  },
+  {
+   "emne": "vektor-soegning",
+   "niveau": 3,
+   "q": "Forestil jer semantisk søgning i The Back Office. Til hvilken opgave er en almindelig søgning bedre, fordi et resultat enten er rigtigt eller forkert?",
+   "valg": [
+    "Til at søge i beskeder, skrevet i fri tekst",
+    "Til at finde lignende ønsker fra freelancere",
+    "Til at finde alle shows på en bestemt dato",
+    "Til at finde noter, der ligner en ny note"
+   ],
+   "svar": 2,
+   "forklaring": "En dato er enten rigtig eller forkert, så dér er en almindelig søgning bedst. De andre handler om fri tekst, hvor folk bruger forskellige ord. I har ikke brugt vektorsøgning i løsningen.",
+   "kilde": "SWA Session 18, egen vurdering ud fra pensum"
+  },
+  {
+   "emne": "vektor-soegning",
+   "niveau": 3,
+   "q": "Undervisningens note-app skifter til en ny embedding-model, der laver 768 tal i stedet for 1024. Hvad skal man gøre?",
+   "valg": [
+    "Sænke grænsen for score, så de nye noter kan komme med",
+    "Bygge hele indekset op igen med den nye model",
+    "Kun bruge den nye model på noter, der kommer til nu",
+    "Fylde de nye lister op med nuller, til de har 1024 tal"
+   ],
+   "svar": 1,
+   "forklaring": "Antallet passer ikke, og tallene betyder noget andet. Nuller løser kun længden, ikke betydningen. Man laver alle tallene igen ud fra de oprindelige tekster.",
+   "kilde": "SWA Session 19"
+  }
+ ],
+ "eksamen": [
+  {
+   "emne": "arkitektur-grundbegreber",
+   "type": "forklar",
+   "q": "I beskriver kundens arkitektur med beslutninger, grænser og konventioner. Prøv at forklare de tre ord med eksempler fra The Bank Live.",
+   "modelsvar": "En beslutning er et valg, der er dyrt at lave om, og som andet bygger på. Hos The Bank Live er det, at SystemOne er hovedsystemet, og at det er dér, sandheden ligger. En grænse er stedet, hvor ét ansvar stopper og et andet begynder. Den vigtigste tekniske grænse er CSV-filen, for det var den eneste vej, vi havde til at få data ud. Der er også en organisatorisk grænse mellem koordinatoren og produktionen. En konvention er en regel, folk følger, uden at systemet tvinger dem. Her er det, at tavshed fra en freelancer betyder ja. Det brugte vi til noget: Grænsen formede vores import, og konventionen beholdt vi, efter at kunden bekræftede den på midtvejsmødet. Så kortlægningen var ikke bare en beskrivelse, den påvirkede løsningen.",
+   "noegle": [
+    "Beslutning: dyr at ændre, SystemOne som hovedsystem",
+    "Grænse: CSV-filen og koordinator over for produktion",
+    "Konvention: tavshed er ja",
+    "Kortlægningen påvirkede løsningen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er så ikke arkitektur?",
+     "a": "Det, der let kan ændres, fx navnet på en mappe eller farven på en knap. Det er implementation."
+    }
+   ],
+   "faelde": "Sig ikke, at tavshed er ja er en regel i SystemOne. Det er noget, folk gør, og systemet håndhæver det ikke."
+  },
+  {
+   "emne": "arkitektur-grundbegreber",
+   "type": "korrekt?",
+   "q": "Er jeres AS-IS-arkitekturdiagram tegnet rigtigt?",
+   "modelsvar": "Ikke helt. Hovedtrækkene er rigtige: Man kan se, at data går fra SystemOne til Excel, bliver printet og kommer tilbage som PDF, og at de stiplede linjer er manuelt arbejde. Men der er fejl. SystemOne står inde i boksen The Bank Live, og det er en ekstern SaaS, som en anden virksomhed ejer. Det skulle ligge udenfor, for det er netop grunden til, at vi ikke bare kan ændre det. Pilen med tourplanen går også direkte fra SystemOne til artistholdet, selv om vores tekst siger, at det går via Outlook. Og agenten, der godkender, står kun i en boks med tekst og er ikke tegnet som en aktør. I dag ville vi rette de tre ting og gå diagrammet igennem mod interviewet til sidst.",
+   "noegle": [
+    "Hovedforløbet er rigtigt",
+    "SystemOne skal ligge uden for grænsen",
+    "Mailen går via Outlook ifølge teksten",
+    "Agenten mangler som aktør"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor er det så vigtigt, hvor boksen står?",
+     "a": "Fordi en grænse viser, hvem der bestemmer. Det inden for grænsen kan kunden ændre. Det udenfor må man indrette sig efter."
+    },
+    {
+     "q": "Hvorfor kun tourplan-processen?",
+     "a": "Det var den, vi havde data om, og som problemet handlede om. Resten af systemerne står nederst uden forbindelser."
+    }
+   ],
+   "faelde": "Forsvar ikke diagrammet blindt. Peg selv på fejlen først."
+  },
+  {
+   "emne": "arkitektur-grundbegreber",
+   "type": "kobling",
+   "q": "Hvordan hænger kundens nuværende arkitektur sammen med den løsning, I har bygget?",
+   "modelsvar": "Den røde tråd er CSV-grænsen. I dag trækker koordinatoren en fil ud af SystemOne og arbejder videre i Excel, print og PDF. Vi ændrede ikke på SystemOne, for det ejer kunden ikke. I stedet lagde vi os lige efter grænsen: Filen bliver uploadet i The Back Office, og derfra foregår resten ét sted. Vi beholdt også beslutningen om, at SystemOne har ret, så retter man et show hos os, kommer rettelsen på en liste, der skal føres ind i SystemOne. Den organisatoriske grænse flytter vi derimod, for i vores løsning er det produktionen, der vælger holdet. Det kræver, at kunden også beslutter det. Så vi har respekteret de grænser, vi ikke bestemmer over, og foreslået at flytte den, som var den egentlige årsag til ventetiden.",
+   "noegle": [
+    "CSV-grænsen er bindeleddet",
+    "SystemOne forbliver autoritativ",
+    "Rettelser føres tilbage manuelt",
+    "Den organisatoriske grænse flyttes i løsningen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Har I så fjernet det manuelle arbejde?",
+     "a": "Ikke alt. Der skal stadig uploades en fil og føres rettelser tilbage. Men Excel-skabelonen er væk, og print er ikke længere nødvendigt. En agent, der helst vil have papir, kan stadig få en printside."
+    }
+   ]
+  },
+  {
+   "emne": "arkitektur-grundbegreber",
+   "type": "kritisk",
+   "q": "Find én komponent, én grænse og én konvention i arkitekturen i jeres eget system.",
+   "modelsvar": "En komponent er backenden. Den har ét ansvar, nemlig at modtage kald, bruge reglerne og gemme data. En grænse er API'et mellem frontend og backend. På den ene side er det, brugeren ser, og på den anden side er reglerne og databasen, og frontenden kan ikke komme uden om API'et. En konvention er vores filnavne: Filer, der tager imod kald, ender på route, de fleste filer med regler ender på service, og filer, der taler med databasen, ligger i mappen repositories. Intet tvinger os til det, men vi følger det, så en ny udvikler hurtigt kan finde rundt. Den opdeling står ikke i rapporten, hvor vi kun bruger de tre ord om kunden, og det burde vi have gjort for vores egen løsning også.",
+   "noegle": [
+    "Komponent: backenden",
+    "Grænse: API'et",
+    "Konvention: faste filnavne",
+    "Mangler i rapporten"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er sværest at ændre hos jer?",
+     "a": "Databasens opbygning og selve rundeforløbet, for næsten alt andet bygger på dem."
+    }
+   ],
+   "kilde": "SWA Session 6, øvelse del 6"
+  },
+  {
+   "emne": "kvalitetsattributter",
+   "type": "forklar",
+   "q": "Hvad er en kvalitetsattribut, og hvilke har I valgt?",
+   "modelsvar": "En kvalitetsattribut siger ikke, hvad systemet kan, men hvor godt det gør det. To systemer kan begge sende tourplaner, men det ene kan være langsomt og fyldt med fejl. Vi har valgt tre. Effektivitet, så planerne kommer hurtigere ud. Korrekthed, så data stemmer med SystemOne. Og gennemsigtighed, så folk kan se status uden at ringe og spørge. De kommer alle fra interviewet med koordinatoren. Det vigtigste er, at korrekthed har veto: Hvis noget er hurtigere, men giver risiko for en forkert dato, så vælger vi det langsomme. En forkert dato kan betyde, at en musiker ikke møder op. Vi brugte kundens ord. I undervisningen hedder de fx performance, sikkerhed og vedligeholdbarhed, og vores korrekthed ligger tættest på integritet, som er en del af sikkerhed.",
+   "noegle": [
+    "Hvor godt, ikke hvad",
+    "Effektivitet, korrekthed, gennemsigtighed",
+    "Korrekthed har veto",
+    "Kommer fra interviewet"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvor ser man vetoet i systemet?",
+     "a": "I importen. Koordinatoren får en forhåndsvisning med gamle og nye værdier og skal godkende, før noget bliver gemt."
+    }
+   ]
+  },
+  {
+   "emne": "kvalitetsattributter",
+   "type": "kritisk",
+   "q": "I skriver, at arbejdstiden pr. tourplan skal falde med 50 procent. Hvordan ved I, om I har nået det?",
+   "modelsvar": "Det ved vi ikke. Vi har ikke målt, hvor lang tid en plan tager i dag, og derfor kan vi ikke bevise en forbedring. Tallet er et mål, ikke et resultat. Vi skriver selv i Bilag 18, at vi mangler tal for den nuværende proces, men vi burde have sagt det tydeligere i rapporten. I dag ville vi gøre det i en pilot. Først tager vi tid på én runde på den gamle måde og tæller fejl og rykkere. Så kører vi en tilsvarende runde i The Back Office og måler det samme. Først dér kan man tale om 50 procent. Et af målene ved vi, at vi ikke når: 95 procent af de kosmetiske fejl skulle rettes automatisk, men den funktion blev valgt fra.",
+   "noegle": [
+    "Ingen før-måling",
+    "Målet er ikke et resultat",
+    "Pilot: mål én runde før og efter",
+    "95 %-målet hang på F19, som ikke blev bygget"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor satte I så et tal?",
+     "a": "Fordi et tal kan afvises, og det kan bedre ikke. Men det skal følges af en måling, og den mangler."
+    }
+   ],
+   "faelde": "Sig aldrig, at løsningen har halveret arbejdstiden."
+  },
+  {
+   "emne": "kvalitetsattributter",
+   "type": "korrekt?",
+   "q": "I et bilag har I beskrevet jeres kvalitetsattributter med scenarier. Er det kvalitetsscenarier, sådan som I har lært det?",
+   "modelsvar": "Nej, ikke fuldt ud. Et scenarie har seks felter: hvem der gør noget, hvad der sker, under hvilke forhold, hvilken del af systemet det rammer, hvad systemet svarer, og hvordan man måler det. Vi har en situation og nogle mål, men resten mangler. Skulle jeg lave ét nu, ville jeg tage importen. Koordinatoren uploader en fil, hvor et kendt show har fået ny dato. Det sker på en normal arbejdsdag midt i en runde. Delen er importen. Svaret er, at systemet genkender showet og viser den gamle og nye dato, før noget gemmes. Målet er nul dubletter og nul ændringer, som koordinatoren ikke har set. Så kan to personer teste det og nå frem til det samme.",
+   "noegle": [
+    "Seks felter",
+    "Vi har situation og mål, ikke resten",
+    "Eksempel med ændret dato i importen",
+    "Mål: nul dubletter"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er et dårligt mål?",
+     "a": "At systemet skal være hurtigt og brugervenligt. Man kan ikke teste det, og alle forstår noget forskelligt ved det."
+    }
+   ]
+  },
+  {
+   "emne": "kvalitetsattributter",
+   "type": "kritisk",
+   "q": "Forestil jer, at jeres løsning blev leveret helt uden fejl. Kunne den stadig være et dårligt produkt?",
+   "modelsvar": "Ja, sagtens. Fejlfri betyder kun, at den gør det, vi har bedt den om. Den kunne være langsom, ligge nede, når koordinatoren skal sende planer, være usikker, dyr i drift eller umulig at ændre, når SystemOne får et API. Det er alt sammen kvaliteter og ikke funktioner. Hos os er det mest nærliggende eksempel login. Koden kan virke perfekt, men medarbejderne kan ikke logge ind i en rigtig drift, før Microsoft-login er sat op. Et andet eksempel er backup: Freelancernes svar findes kun hos os, så uden backup er et diskproblem alvorligt, selv om der ikke er en eneste fejl i koden. Derfor skal man vælge kvaliteterne bevidst og ikke kun tælle funktioner.",
+   "noegle": [
+    "Fejlfri er ikke det samme som god",
+    "Hurtighed, oppetid, sikkerhed, pris, ændringer",
+    "Login mangler før drift",
+    "Backup mangler før drift"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilken kvalitet har I bygget mest på?",
+     "a": "Vedligeholdbarhed gennem lagene og sikkerhed gennem adgangstjek på serveren. Det burde have stået i 7.3."
+    }
+   ],
+   "kilde": "SWA Session 7"
+  },
+  {
+   "emne": "lagdelt",
+   "type": "forklar",
+   "q": "Tag mig med gennem jeres lag. Hvad sker der, når jeg åbner artistoversigten?",
+   "modelsvar": "Tænk på en restaurant med tjener, køkken og lager. Browseren sender et kald, GET /api/artists, til backenden. Først bliver det tjekket, om du er logget ind, og om du må se listen. Det sker ved døren i præsentationslaget, som hos os hedder routes. Så går opgaven videre til logiklaget, services, hvor reglerne ligger. Netop her er der næsten ingen regler, så laget beder bare datalaget om artisterne. Datalaget, som ligger i mappen repositories, er det eneste, der taler med databasen. Det henter artisterne, og svaret går samme vej tilbage og ender som en liste i din browser. Pointen er, at hvert lag kun kender det, der ligger under. Databasen ved ikke, at der findes en hjemmeside.",
+   "noegle": [
+    "Routes tager imod og tjekker adgang",
+    "Services har reglerne",
+    "Repositories taler med databasen",
+    "Hvert lag kender kun det under sig"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad sker der, hvis jeg ikke er logget ind?",
+     "a": "Så stopper kaldet i starten med koden 401, og vi når aldrig databasen."
+    },
+    {
+     "q": "Hvad hvis jeg er logget ind som freelancer?",
+     "a": "Så får du 403. Systemet ved, hvem du er, men du må ikke se listen."
+    }
+   ],
+   "faelde": "Lag i backenden er ikke det samme som frontend, backend og database. Det sidste hedder tiers."
+  },
+  {
+   "emne": "lagdelt",
+   "type": "korrekt?",
+   "q": "Er reglen i lagdelt arkitektur om, at afhængigheder peger nedad, faktisk overholdt i jeres kode?",
+   "modelsvar": "I hovedtræk ja, men ikke hundrede procent. Man tjekker det ved at se, hvad filerne importerer. Ingen af vores route-filer går direkte til datalaget, så den klassiske genvej har vi undgået. Men der er undtagelser. Filen, der henter shows fra databasen, bruger en liste over felter, som ligger oppe i logikken, så dér peger pilen opad. Tjekket af login går direkte til datalaget uden om en service. Og logiklaget kaster fejl med webkoder, fx 404, så det ved, at der er en hjemmeside. Ingen af delene gør systemet ustabilt, men de gør det sværere at skifte et lag ud. Den første ville jeg rette ved at flytte listen til et fælles sted.",
+   "noegle": [
+    "Tjek importerne",
+    "Ingen route går til datalaget",
+    "Shows-filen peger opad",
+    "Login-tjek går uden om services"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan kunne man forhindre det?",
+     "a": "Med et værktøj, der læser importerne og stopper koden, hvis reglen brydes. Det havde vi ikke."
+    }
+   ],
+   "faelde": "Påstå ikke, at reglen er fuldt overholdt. Undtagelserne kan ses i koden."
+  },
+  {
+   "emne": "lagdelt",
+   "type": "fordele-ulemper",
+   "q": "Hvorfor lagdelt arkitektur, og hvad har det kostet jer?",
+   "modelsvar": "Det første ærlige svar er, at opgaven stillede krav om tre lag. Men jeg synes også, det passer. Vi er et lille hold med én kunde, og systemet handler mest om at hente, behandle og gemme data. Lagene giver os orden: Reglerne ligger ét sted, kan testes for sig, og en ny udvikler genkender opbygningen. Prisen er flere filer. Skal der et nyt felt på et show, rammer det både databasen, datalaget, måske logikken og skærmen. Nogle gange laver et lag heller ikke noget, som i artistoversigten. For en løsning i vores størrelse mener jeg, at lagdelt er et rimeligt valg.",
+   "noegle": [
+    "Krav i opgaven, men passer også",
+    "Orden, test og genkendelighed",
+    "Pris: ændringer rammer flere lag"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilken kvalitet køber I?",
+     "a": "Mest vedligeholdbarhed. Det gør ikke systemet hurtigere."
+    }
+   ]
+  },
+  {
+   "emne": "lagdelt",
+   "type": "kritisk",
+   "q": "Lad os sige, at I skal skifte PostgreSQL ud med MySQL i morgen. Hvad skal ændres?",
+   "modelsvar": "Jeg forventer, at det kan holdes i bunden af systemet. Datalaget skal igennem, for det er dér, al SQL ligger, og PostgreSQL og MySQL er ikke helt ens. Filerne, der bygger databasen op, migrationerne, skal også skrives om, og det samme gælder forbindelsen og databasen i Docker Compose. Routes og frontend burde ikke mærke noget, for de ved ikke, hvilken database der er. Logiklaget burde også kunne blive, men jeg ville kontrollere det, fordi det styrer transaktionerne. Det er en forventning. Vi har ikke prøvet det, og vi skriver også selv i rapporten, at vi ikke har undersøgt at skifte et lag ud. Testene ville være det, der viser, om forudsigelsen holder.",
+   "noegle": [
+    "SQL ligger i datalaget",
+    "Migrationer og forbindelse skal ændres",
+    "Routes og frontend bør kunne blive",
+    "En forventning, ikke testet"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilke filer må ikke ændres, hvis I har gjort det rigtigt?",
+     "a": "Filerne i præsentationslaget og i frontenden. Hvis de skal ændres, har databasen lækket op gennem lagene."
+    }
+   ],
+   "kilde": "SWA Session 8, øvelse"
+  },
+  {
+   "emne": "rest",
+   "type": "forklar",
+   "q": "Hvad er et REST-API? Forklar det, så en, der ikke koder, kan være med.",
+   "modelsvar": "Et API er en dør, som andre programmer kan gå ind ad. REST er en fælles måde at indrette døren på, så alle kan finde ud af den. Hver ting får sin egen adresse, fx artists for alle artister og artists/7 for nummer syv. Så er der nogle få udsagnsord: GET henter, POST opretter, PATCH retter, og DELETE sletter. Til sidst kommer der en kode tilbage, der siger, hvordan det gik. 200 er fint, 401 betyder, at du skal logge ind, og 404 betyder, at det ikke findes. Hos os taler hjemmesiden kun med systemet gennem sådan en dør. Den kan ikke gå uden om og direkte i databasen, og derfor kan vi kontrollere adgangen ét sted.",
+   "noegle": [
+    "En fælles måde at lave døre på",
+    "Ting har adresser, metoder er udsagnsord",
+    "Statuskoder siger, hvordan det gik",
+    "Frontenden går kun gennem API'et"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er JSON?",
+     "a": "Et enkelt tekstformat til data. Det er det, der bliver sendt frem og tilbage gennem døren."
+    }
+   ]
+  },
+  {
+   "emne": "rest",
+   "type": "korrekt?",
+   "q": "Er jeres API egentlig RESTful?",
+   "modelsvar": "I hovedtræk ja, men ikke rent. Vi har adresser med navneord i flertal, vi bruger metoderne rigtigt, og vi har meningsfulde statuskoder. Der er tre steder, hvor vi afviger. For det første har vi handlinger i adressen, fx godkend og send. Det er skridt i en proces med regler bag, så vi valgte det tydelige frem for det rene. For det andet er vi ikke helt stateless, for login ligger som en session i databasen, som bliver slået op ved hvert kald. Fordelen er, at vi kan lukke en session med det samme. For det tredje sender vi ikke links med i svaret om, hvad man kan gøre bagefter, men det gør næsten ingen i praksis.",
+   "noegle": [
+    "Navneord, metoder og koder er på plads",
+    "Handlinger i adressen afviger",
+    "Session gør det ikke helt stateless",
+    "Ingen HATEOAS"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad vinder man ved stateless?",
+     "a": "At enhver server kan svare på kaldet. Hos os ligger sessionen i den fælles database, så flere servere kan stadig dele den."
+    }
+   ],
+   "faelde": "Sig ikke bare ja. Et ja med tre forbehold er meget stærkere."
+  },
+  {
+   "emne": "rest",
+   "type": "kobling",
+   "q": "Giv mig et eksempel på en statuskode, der gør en forskel for koordinatoren.",
+   "modelsvar": "Det bedste eksempel er 409, som betyder konflikt. Koordinatoren uploader en fil fra SystemOne og får en forhåndsvisning af, hvad der bliver ændret. Imens kan en kollega nå at rette et af de samme shows. Trykker koordinatoren så på godkend, passer forhåndsvisningen ikke længere. Uden et tjek ville systemet gemme noget andet end det, koordinatoren så. Vores API opdager det og svarer 409, og så skal man lave en ny forhåndsvisning. Det hænger direkte sammen med, at korrekthed har veto: Vi vil hellere bede om et ekstra klik end gemme en forkert dato. Koden er derfor ikke kun teknik, den beskytter en beslutning, som et menneske har taget.",
+   "noegle": [
+    "409 er konflikt",
+    "Data er ændret siden forhåndsvisningen",
+    "Systemet beder om en ny forhåndsvisning",
+    "Hænger sammen med vetoet"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor ikke 400?",
+     "a": "Fordi kaldet er skrevet rigtigt. Det er situationen, der har ændret sig, og det er dét, 409 siger."
+    }
+   ]
+  },
+  {
+   "emne": "rest",
+   "type": "forklar",
+   "q": "Hvad vil det sige, at et HTTP-kald er idempotent, og hvorfor er det rart, når netværket driller?",
+   "modelsvar": "Idempotent betyder, at man kan gøre det samme flere gange, og resultatet er det samme som efter én gang. Det er som at trykke på elevatorknappen to gange. Elevatoren kommer stadig kun én gang. Det er rart, fordi et svar kan gå tabt på nettet. Så ved man ikke, om serveren nåede at gøre arbejdet. Er kaldet idempotent, prøver man bare igen. I undervisningen brugte vi stjerner på GitHub: Giver man et projekt en stjerne to gange, har det stadig én stjerne fra dig. Hos os er importen et godt eksempel. Uploader man præcis den samme fil igen, genkender systemet showene og finder nul ændringer, så der kommer ikke dubletter.",
+   "noegle": [
+    "Samme resultat efter én og flere gange",
+    "Gør det sikkert at prøve igen",
+    "GitHub-stjerne som eksempel",
+    "Vores import: samme fil giver nul ændringer"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Er POST idempotent?",
+     "a": "Normalt ikke. Opretter man to gange, får man typisk to af dem, medmindre serveren selv holder øje."
+    }
+   ],
+   "kilde": "SWA Session 10, øvelse"
+  },
+  {
+   "emne": "api-kontrakt",
+   "type": "forklar",
+   "q": "AI kan ændre et API på 30 sekunder. Hvorfor betragtes det så stadig som dyrt at ændre et API?",
+   "modelsvar": "Fordi koden er den billige del. Det dyre er alle dem, der bruger API'et. I undervisningen omdøbte vi et felt fra body til content. Det tog et halvt minut, og koden var pæn, men klienten gik i stykker, for den ledte stadig efter body. Var klienten en app på 10.000 telefoner, skulle alle opdatere, og det bestemmer vi ikke. AI kan altså skrive ændringen, men den kan ikke ringe rundt til klienterne, og tit ved man slet ikke, hvem de er. Derfor tilføjer man hellere end at fjerne, eller man laver en ny version ved siden af den gamle. I vores løsning er det billigt lige nu, fordi vi ejer den eneste klient, nemlig vores egen frontend.",
+   "noegle": [
+    "Koden er billig, koordineringen er dyr",
+    "Man styrer ikke klienterne",
+    "Tilføj hellere end at fjerne",
+    "Hos os er der kun én klient"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er en breaking change?",
+     "a": "En ændring, der får en gammel klient til at gå i stykker, uden at nogen har rørt den."
+    },
+    {
+     "q": "Hvordan ville I omdøbe et felt?",
+     "a": "Sende begge navne i en periode, bede klienterne skifte og fjerne det gamle bagefter."
+    }
+   ],
+   "kilde": "SWA Session 11, dagens spørgsmål"
+  },
+  {
+   "emne": "api-kontrakt",
+   "type": "kritisk",
+   "q": "I konkluderer, at et kommende API fra SystemOne kun kræver en ændring i adapteren. Er det rigtigt?",
+   "modelsvar": "Det er skrevet for skarpt. Kernen er rigtig: Vi har samlet læsningen af filen ét sted, og det er det eneste sted i importen, der ved, at data kommer fra en fil. Så det er dér, man skifter, og sammenligning, forhåndsvisning og godkendelse kan i udgangspunktet blive. Men et API er mere end en anden slags fil. Vi skal logge ind hos SystemOne, vi skal bestemme, hvornår vi henter, og vi skal gøre noget fornuftigt, når det er nede. Der skal også ændres på skærmen, for i dag beder den om en fil. Vi kender heller ikke formen på deres API endnu. I dag ville jeg skrive, at ændringen primært ligger i adapteren, og nævne resten.",
+   "noegle": [
+    "Læsningen er samlet ét sted",
+    "Login, tidspunkt og fejl kommer til",
+    "Skærmen skal også ændres",
+    "Primært, ikke kun"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Fjerner det dobbeltrettelserne?",
+     "a": "Ja, hvis man retter i SystemOne og lader systemet hente rettelsen. Vil man rette i The Back Office, kræver det, at vi også må skrive til SystemOne."
+    }
+   ],
+   "faelde": "Hold den afleverede løsning og jeres senere demo adskilt, hvis demoen bliver nævnt."
+  },
+  {
+   "emne": "api-kontrakt",
+   "type": "fravalg",
+   "q": "Der er ikke noget versionsnummer i jeres API. Hvorfor ikke?",
+   "modelsvar": "Vi har ikke skrevet en begrundelse i rapporten, så det her er mit forsvar i dag. En version er til for klienter, man ikke selv styrer. Vi har kun én klient, vores egen frontend, og den ligger i samme projekt og bliver udgivet sammen med backenden. Ændrer vi et felt, retter vi begge steder på samme tid. Så en version ville ikke have beskyttet nogen. Det ændrer sig, hvis fx et andet system hos kunden skal hente data fra os. Så kan vi ikke længere rette begge sider. Derfor ville jeg i dag sætte v1 på fra starten, som vi gjorde i undervisningen. Det koster næsten ingenting nu, men er besværligt at indføre, når andre først er koblet på.",
+   "noegle": [
+    "Kun én klient, som vi selv ejer",
+    "Udgives sammen",
+    "Bliver et problem med fremmede klienter",
+    "Billigt nu, dyrt senere"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er alternativet til v1 i adressen?",
+     "a": "At man aldrig bryder noget, men kun tilføjer. Nogle store firmaer foretrækker det. Det er ud over pensum."
+    }
+   ]
+  },
+  {
+   "emne": "api-kontrakt",
+   "type": "kritisk",
+   "q": "Kunden til note-app'en fra undervisningen siger: Noter skal have tags, og id'er skal være tekst i stedet for tal. Hvilken af de to ændringer er farlig, og hvordan leverer I dem?",
+   "modelsvar": "Den med id'er er den farlige. Tags er noget nyt, og gør man dem valgfrie, opdager en gammel klient det ikke engang. Den overser bare et felt, den ikke kender. Skifter id'et fra tal til tekst, ændrer vi noget, alle klienter allerede bruger. De har måske gemt gamle id'er, og de forventer et tal. Det er en breaking change. Tags ville jeg levere med det samme. Id'erne ville jeg levere i en ny version ved siden af den gamle, eller sende det nye id som et ekstra felt i en periode. Reglen, jeg bruger, er: Virker en gammel klient stadig, hvis ingen rører den? Hvis ja, er det ufarligt. Hvis nej, skal der en plan til.",
+   "noegle": [
+    "Tags er ufarlige, hvis de er valgfrie",
+    "Nyt id-format er breaking",
+    "Ny version eller ekstra felt",
+    "Test: virker den gamle klient stadig?"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad med sider på 10 noter ad gangen?",
+     "a": "Det bryder, hvis det bliver standard, for så mangler klienten noter. Gør man det valgfrit, er det ufarligt."
+    }
+   ],
+   "kilde": "SWA Session 11, forandringskort"
+  },
+  {
+   "emne": "openapi",
+   "type": "kritisk",
+   "q": "AI skrev jeres OpenAPI-fil på få sekunder. Passer den med koden, og hvem opdager det, hvis den ikke gør?",
+   "modelsvar": "Det korte svar er, at ingen opdager det af sig selv. En AI kan lave en fil, der ser helt rigtig ud, men hvor et felt hedder noget andet end i koden. Den, der opdager det, er typisk klienten, og det er for sent. Derfor skal filen kontrolleres mod det kørende API. I vores løsning går halvdelen automatisk. Hvert kald til backenden bliver holdt op mod filen, og passer det ikke, svarer vi 400. Men vi kontrollerer ikke vores egne svar. Så sender vi et felt for meget eller et forkert navn, er der ingen, der siger til. I dag ville vi slå den kontrol til, når testene kører. Så bliver fejlen fundet hos os og ikke hos brugeren.",
+   "noegle": [
+    "Ser rigtig ud er ikke nok",
+    "Vi kontrollerer kald",
+    "Vi kontrollerer ikke svar",
+    "Lad tests holde svar op mod filen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor ikke have den slået til hele tiden?",
+     "a": "Det koster lidt tid ved hvert svar, og en lille afvigelse kan blive til en fejl for brugeren. I test er det kun os, der mærker det."
+    }
+   ],
+   "kilde": "SWA Session 12, dagens spørgsmål"
+  },
+  {
+   "emne": "openapi",
+   "type": "forklar",
+   "q": "Hvad er forskellen på OpenAPI, Swagger og jeres API?",
+   "modelsvar": "API'et er selve døren, altså det kørende program, der svarer på kald. OpenAPI er en standard for at beskrive døren i en fil: hvilke adresser der er, hvad man skal sende, og hvad man får tilbage, også når det går galt. Swagger UI er en hjemmeside, der læser filen og viser den pænt, så man kan slå op i den. Man kan sammenligne det med et hus: API'et er huset, OpenAPI er plantegningen, og Swagger UI er rammen, tegningen hænger i. Vores tegning ligger i filen openapi.yaml sammen med koden, og Swagger UI kører som sin egen del i Docker Compose. Backenden bruger også selv filen til at afvise kald, der ikke passer.",
+   "noegle": [
+    "API er programmet",
+    "OpenAPI er beskrivelsen",
+    "Swagger UI viser den",
+    "Backenden bruger filen til kontrol"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Kan man prøve kaldene i jeres Swagger UI?",
+     "a": "Nej. Swagger UI kører for sig selv og er ikke koblet til backenden, og backenden tillader kun kald fra frontendens adresse. Man kan læse dokumentationen."
+    }
+   ],
+   "faelde": "Sig ikke, at Swagger er jeres API. Det er kun visningen."
+  },
+  {
+   "emne": "openapi",
+   "type": "fordele-ulemper",
+   "q": "Hvad har I fået ud af at have en OpenAPI-fil, og hvad er bagsiden?",
+   "modelsvar": "Vi har fået ét sted, hvor det står, hvad frontenden må regne med. Det er rart, når tre personer og nogle AI-værktøjer arbejder i samme projekt, for alle kan slå op i det samme. Og fordi en maskine kan læse filen, bruger vi den som vagt ved døren: Kald med forkert form kommer ikke ind til reglerne. Bagsiden er, at filen skal følge med. Ændrer man koden og glemmer filen, står der noget forkert, og en forkert vejledning er værre end ingen. Vi har selv et lille eksempel: Koden kan sende en fejl, der hedder gone, men den mangler på listen i filen. Det er ikke farligt, men viser, hvorfor kontrollen skal være automatisk.",
+   "noegle": [
+    "Ét fælles sted at slå op",
+    "Bruges til at afvise kald",
+    "Skal holdes ajour",
+    "Eksempel: gone mangler"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvem har glæde af den, når I kun har én frontend?",
+     "a": "Os selv, når vi ændrer noget, og den næste udvikler, der overtager koden."
+    }
+   ]
+  },
+  {
+   "emne": "dataarkitektur",
+   "type": "forklar",
+   "q": "Hvorfor har I valgt PostgreSQL?",
+   "modelsvar": "I rapporten skriver vi blandt andet, at vi kendte den i forvejen. Det er sandt, men det er ikke det stærkeste argument. Det faglige argument er, at vores data hænger sammen. En artist har et eller flere setups, fx band eller DJ-set, med hver sit faste hold, et show hører til et setup, og en freelancer kan være på mange shows. Det passer godt til tabeller, der peger på hinanden. Samtidig skal databasen kunne sige nej. Et show kan ikke pege på et setup, der ikke findes, og slutdatoen må ikke ligge før startdatoen. Og en import skal lykkes helt eller slet ikke. Det kan man også bygge i andre databaser, men i en relationel database er det grundtanken.",
+   "noegle": [
+    "Data hænger sammen",
+    "Databasen kan afvise ugyldige data",
+    "Import er alt eller intet",
+    "Kendskab er et svagt argument alene"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Betyder reglerne, at data altid er rigtige?",
+     "a": "Nej. De sikrer, at data er gyldige. En forkert dato kan stadig være en gyldig dato."
+    },
+    {
+     "q": "Hvad er et setup?",
+     "a": "En fast opstilling for en artist, fx band eller DJ-set, med sit eget faste hold. En artist kan have flere. Et show får setuppets hold som udgangspunkt."
+    }
+   ]
+  },
+  {
+   "emne": "dataarkitektur",
+   "type": "fravalg",
+   "q": "I undervisningen brugte I MongoDB. Hvorfor bruger I den ikke her?",
+   "modelsvar": "Vi har ikke sammenlignet dem i rapporten, så det her er min begrundelse nu. MongoDB er en dokumentdatabase. Den gemmer hele pakker af data og er god, når formen varierer, eller når man altid henter hele pakken på én gang. Undervisningens noter er et godt eksempel, for en note står alene. Hos os er det omvendt. Den samme freelancer er på mange shows, og det samme setup bliver brugt igen og igen. Gemte vi det som pakker, ville samme oplysning ligge mange steder, eller også skulle vi selv holde styr på henvisningerne. MongoDB kan godt håndtere både henvisninger og transaktioner, så det er ikke umuligt. Den relationelle passer bare bedre til formen på vores data.",
+   "noegle": [
+    "Ikke diskuteret i rapporten",
+    "Dokumenter er gode til selvstændige pakker",
+    "Vores data deles på kryds",
+    "Ikke umuligt, men passer dårligere"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvornår ville du vælge MongoDB?",
+     "a": "Hvis formen skifter meget, fx beskeder eller logs, der hver især står alene."
+    }
+   ],
+   "faelde": "Sig ikke, at I undersøgte MongoDB og valgte den fra. Det står der ikke noget om."
+  },
+  {
+   "emne": "dataarkitektur",
+   "type": "kritisk",
+   "q": "Data ligger både i SystemOne og hos jer. Hvem har ret, når de er uenige?",
+   "modelsvar": "Det kommer an på, hvilke data det er. Handler det om selve showet, fx dato og sted, har SystemOne ret. Vi har kun en kopi, som kan hentes igen. Handler det om, hvem der er valgt til holdet, og hvad freelancerne har svaret, er det os, der har ret, for de data findes kun hos os. Ulempen er, at retter koordinatoren en dato i The Back Office, skal den også rettes i SystemOne. Dobbeltarbejdet er der altså stadig, men vi har gjort det synligt med en liste over rettelser, der mangler. I konklusionen kommer vi til at kalde holdvalg og svar for en kopi fra SystemOne. Det er en fejl i formuleringen, for det er showdata, der er kopien.",
+   "noegle": [
+    "SystemOne har ret om shows",
+    "Vi har ret om hold og svar",
+    "Dobbeltrettelse består, men er synlig",
+    "Fejlformulering i konklusionen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad betyder det for backup?",
+     "a": "At vores egne data skal sikres før drift. Shows kan hentes igen, men svarene kan ikke."
+    }
+   ]
+  },
+  {
+   "emne": "dataarkitektur",
+   "type": "korrekt?",
+   "q": "Er jeres database på tredje normalform?",
+   "modelsvar": "I hovedtræk ja. Tredje normalform betyder kort sagt, at hver oplysning står ét sted. En freelancers mail står fx kun hos freelanceren, og et show peger på personen i stedet for at gentage mailen. Så skal den kun rettes ét sted. Men vi afviger med vilje nogle steder. Når et show får et hold, kopierer vi holdet over fra artistens faste setup. Det ligner en dublet, men det er et øjebliksbillede. Skifter det faste hold til næste år, skal et gammelt show ikke ændre sig. Rapporten burde have forklaret det bedre. Vi nævner 3NF, hvor vi viser vores prompt i 9.2.3, men ikke i afsnittet om databasen, og det er dér, man ville lede efter det.",
+   "noegle": [
+    "Hver oplysning ét sted",
+    "Holdet kopieres bevidst til showet",
+    "Øjebliksbillede, ikke en fejl",
+    "Mangler i afsnit 8.5"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er faren ved dubletter, man ikke har planlagt?",
+     "a": "At man retter det ene sted og glemmer det andet. Så ved man ikke længere, hvad der er rigtigt."
+    }
+   ]
+  },
+  {
+   "emne": "lagdelt",
+   "type": "forklar",
+   "q": "Er jeres backend en modular monolith?",
+   "modelsvar": "Næsten. Den er en monolith, fordi hele backenden er ét program, der bliver udgivet samlet. Den er delvist modulær, for koden ligger i mapper efter funktion: artister, shows, runder, bemanding og så videre. Så man kan finde alt om runder ét sted. Men i en rigtig modular monolith har hvert modul sin egen dør og sine egne tabeller, og de andre må ikke gå uden om døren. Hos os ligger al databasekode i én fælles mappe, og nogle af mapperne bruger hinanden på kryds. Rapporten bruger ikke ordet, vi kalder det lagdelt, og det er også det rigtigste navn. Ville man et skridt videre, skulle man først give hvert modul sit eget datalag.",
+   "noegle": [
+    "Ét program, udgives samlet",
+    "Mapper efter funktion",
+    "Datalaget er fælles",
+    "Lagdelt er det rigtigste navn"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Kan noget være både lagdelt og en modular monolith?",
+     "a": "Ja. Det ene deler vandret i lag, det andet deler lodret i områder. Man kan have lag inde i hvert modul."
+    }
+   ]
+  },
+  {
+   "emne": "vektor-soegning",
+   "type": "forklar",
+   "q": "Hvordan kan semantisk søgning finde siden om løb, når man søger på motion, og ordet ikke står på siden?",
+   "modelsvar": "Fordi den ikke sammenligner bogstaver, men betydning. En AI-model laver hver tekst om til en lang liste af tal. Listen fungerer som en adresse på et kort. Tekster om løb, yoga og motion får adresser i samme kvarter, og kaffe og espresso bor et helt andet sted. Søger man på motion, bliver ordet også lavet om til en adresse, og databasen finder dem, der bor tættest på. Den har altså ikke en liste med synonymer, og ingen har skrevet, at løb er motion. Det har modellen lært af store mængder tekst. En ulempe er, at der altid er en nærmeste nabo. Søger man på noget helt andet, får man stadig et svar, så man skal selv bestemme, hvor tæt der skal være.",
+   "noegle": [
+    "Betydning, ikke bogstaver",
+    "Tekst bliver til tal",
+    "Nærmeste nabo på kortet",
+    "Der er altid et svar, så sæt en grænse"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Betyder rækkefølgen noget, fx billig kaffe og kaffe billig?",
+     "a": "Kun lidt. De betyder næsten det samme og ligger tæt. En almindelig tekstsøgning ville se dem som to forskellige tekster."
+    }
+   ],
+   "kilde": "SWA Session 18, dagens spørgsmål"
+  },
+  {
+   "emne": "vektor-soegning",
+   "type": "kobling",
+   "q": "Hvad skal der til, for at note-app'en fra undervisningen kan finde noten om espresso, når man søger på kaffe?",
+   "modelsvar": "Der skal tre nye ting til. En model, der kan lave tekst om til tal. En database, der kan finde de nærmeste tal, i undervisningen Qdrant. Og lidt ny kode i logiklaget, der styrer rækkefølgen. Når en note bliver oprettet, gemmer vi den først i MongoDB, som er sandheden. Bagefter laver vi tallene og lægger dem i Qdrant med samme id. Når nogen søger på kaffe, laver vi også det ord om til tal, spørger Qdrant om de nærmeste og viser noterne. Rækkefølgen er vigtig. Går Qdrant ned, er noten stadig gemt, og indekset kan bygges igen. Gjorde vi det omvendt, kunne man finde en note, der slet ikke findes.",
+   "noegle": [
+    "Model, vektordatabase og logik",
+    "MongoDB først, Qdrant bagefter",
+    "Samme id begge steder",
+    "Indekset kan bygges igen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor samme id?",
+     "a": "Så ved man, hvilken note et resultat hører til, og en rettelse eller sletning rammer det rigtige sted."
+    },
+    {
+     "q": "Hvad skal brugeren have at vide, hvis Qdrant er nede?",
+     "a": "At noten er gemt, men måske ikke kan findes i søgningen lige nu."
+    }
+   ],
+   "kilde": "SWA Session 19, dagens spørgsmål"
+  },
+  {
+   "emne": "vektor-soegning",
+   "type": "fravalg",
+   "q": "Kunne I have brugt vektorsøgning i The Back Office?",
+   "modelsvar": "Ikke til det, løsningen handler om nu. Koordinatoren leder efter en bestemt artist, dato eller status, og dér skal svaret være præcist. En almindelig database er bedst til det. Vektorsøgning svarer på, hvad der ligner, og det nytter ikke, hvis man skal bruge showet den 14. juni og får det den 15. Det kunne give mening, hvis der kom mange noter eller beskeder i fri tekst, fx hvis man ville finde tidligere ønsker, der minder om et nyt. Så kunne indekset ligge ved siden af PostgreSQL som en kopi. Men så skal man også tænke på persondata, for teksterne skal gennem en model. Vi har ikke diskuteret det i rapporten, så det er min vurdering.",
+   "noegle": [
+    "Shows kræver præcise svar",
+    "Vektorsøgning finder det, der ligner",
+    "Mulig nytte: fri tekst",
+    "Husk persondata"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Kan man køre modellen selv?",
+     "a": "Ja, i undervisningen kørte den på egen maskine med Ollama. Så forlader teksten ikke maskinen."
+    }
+   ]
+  }
+ ]
+}

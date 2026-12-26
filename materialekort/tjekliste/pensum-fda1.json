@@ -1,0 +1,390 @@
+[
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/1. Intro og BMC AS-IS.pdf",
+  "sider": 26,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede + net",
+  "indhold": "Semesterplan, læringsmål, definition af forretningsmodel, BMC's ni klodser med AS-IS-rækkefølge og kvalitetstjek",
+  "mangler": "Tre links i slides uden gennemgang",
+  "loest": "Slået op: katalog.kea.dk/course/4111302/2025-2026 (fagets læringsmål), https://www.strategyzer.com/business-models-the-toolkit-to-design-a-disruptive-company (BMC-værktøj og eksempler), https://www.strategyzer.com/library/what-is-a-business-model (definition og ni klodser)",
+  "emner": [
+   "bmc"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/2. AI og dataetik + Industri 4.0 og Business Environment.pdf",
+  "sider": 10,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede + net",
+  "indhold": "Industri 4.0-gruppearbejde, BME-figur og kobling til PESTEL, Porter og markedsanalyse",
+  "mangler": "Link til værktøjsbibliotek; PESTEL og Porter kun nævnt",
+  "loest": "Slået op: https://www.strategyzer.com/library?type=Tools (liste over værktøjer og skabeloner); PESTEL/Porter forklaret kort som almen viden",
+  "emner": [
+   "industri-4",
+   "bm-environment",
+   "dataetik"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/2. Oplæg om dataetik & dataetisk råd på EK.pdf",
+  "sider": 17,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede + net",
+  "indhold": "Dataetik vs. jura, fire trin, dataetisk råd i virksomhed, principper for generativ AI",
+  "mangler": "Slide 15 har kun tekst i billede; henviser til guiden 'Dataetik – sådan gør du'",
+  "loest": "Slide 15 læst som billede. Dataetisk Råd slået op på https://lex.dk/Dataetisk_R%C3%A5d. Selve guiden kunne ikke åbnes (ft.dk afviste, dataetiskraad.dk svarede 429); listen over principper stammer kun fra søgeresultater og er mærket usikker",
+  "emner": [
+   "dataetik"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/3. Business Model patterns, situationsanalyse og strategi.pdf",
+  "sider": 25,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "SWOT-regler, prioriteringsmatricer, TOWS og de ni mønsterfamilier",
+  "mangler": "Slide 21 kalder Revenue Differentiators 'frontstage' – modsiger slide 20 og bogen",
+  "loest": "Afklaret ud fra slide 20 og Business Model Patterns.pdf: hører under Profit Formula",
+  "emner": [
+   "situationsanalyse",
+   "swot",
+   "prioriteringsmatrix",
+   "tows",
+   "bm-patterns"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/4. Value proposition canvas og BMC TO-BE.pdf",
+  "sider": 19,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "VPC-rækkefølge, fit, BMC TO-BE-rækkefølge, krav til AI-koncept og præsentation",
+  "mangler": "Rækkefølgen af BMC-klodser afviger lidt fra forelæsning 1",
+  "loest": "Afvigelsen er beskrevet i materialekortet",
+  "emner": [
+   "vpc",
+   "bmc-to-be"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Business Model Design space 2023 - Digital.pdf",
+  "sider": 30,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Kortdæk til BME-workshop med trigger-spørgsmål til de fire områder",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "bm-environment"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Business Model Design space 2023 - itslearning.pdf",
+  "sider": 30,
+  "status": "dublet",
+  "metode": "OCR + set som billede",
+  "indhold": "Dublet af 'Business Model Design space 2023 - Digital.pdf' (samme sidetal; alle sider sammenlignet som miniaturer og viser samme indhold)",
+  "mangler": "Uden tekstlag",
+  "loest": "Teksten læst i originalen",
+  "emner": [
+   "bm-environment"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Business Model Patterns.pdf",
+  "sider": 25,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Uddrag af The Invincible Company: innovationsrisici, project scorecard og mønstre med eksempler",
+  "mangler": "Skæv scanning og dobbeltfotos; kun uddrag – frontstage-familierne er ikke med",
+  "loest": "Siderne set som billede; frontstage-familierne kendes fra forelæsning 3 slide 20",
+  "emner": [
+   "bm-patterns"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Business Model Patterns.pdf - itslearning.pdf",
+  "sider": 25,
+  "status": "dublet",
+  "metode": "OCR + set som billede",
+  "indhold": "Dublet af 'Business Model Patterns.pdf' (samme sidetal; alle sider sammenlignet som miniaturer og viser samme indhold)",
+  "mangler": "Uden tekstlag",
+  "loest": "Teksten læst i originalen",
+  "emner": [
+   "bm-patterns"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Business_model_generation_BMC.pdf",
+  "sider": 24,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Business Model Generation s. 20-41: de ni byggeklodser",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "bmc"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Business_model_generation_BMC.pdf - itslearning.pdf",
+  "sider": 24,
+  "status": "dublet",
+  "metode": "OCR + set som billede",
+  "indhold": "Dublet af 'Business_model_generation_BMC.pdf' (samme sidetal; alle sider sammenlignet som miniaturer og viser samme indhold)",
+  "mangler": "Uden tekstlag",
+  "loest": "Teksten læst i originalen",
+  "emner": [
+   "bmc"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Business_model_generation_BME.pdf",
+  "sider": 12,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Business Model Generation s. 200-209: omverdenens fire områder med farmaeksempel",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "bm-environment"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Business_model_generation_BME.pdf - itslearning.pdf",
+  "sider": 12,
+  "status": "dublet",
+  "metode": "OCR + set som billede",
+  "indhold": "Dublet af 'Business_model_generation_BME.pdf' (samme sidetal; alle sider sammenlignet som miniaturer og viser samme indhold)",
+  "mangler": "Uden tekstlag",
+  "loest": "Teksten læst i originalen",
+  "emner": [
+   "bm-environment"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Den 4. industrielle revolution.pdf",
+  "sider": 13,
+  "status": "læst",
+  "metode": "OCR",
+  "indhold": "Klaus Schwab s. 17-37: fire revolutioner, megatrends, bekymringer, tipping points",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "industri-4"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Den 4. industrielle revolution.pdf - itslearning.pdf",
+  "sider": 13,
+  "status": "dublet",
+  "metode": "OCR + set som billede",
+  "indhold": "Dublet af 'Den 4. industrielle revolution.pdf' (samme sidetal; alle sider sammenlignet som miniaturer og viser samme indhold)",
+  "mangler": "Uden tekstlag",
+  "loest": "Teksten læst i originalen",
+  "emner": [
+   "industri-4"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Moderne_markedsforing.pdf",
+  "sider": 13,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Kap. 11: opsamling på situationsanalysen, SWOT-regler, prioriteringsmatricer og TOWS",
+  "mangler": "Henviser til kap. 4-10, som ikke er i mappen",
+  "loest": "PESTEL, Porter og intern analyse forklaret kort i materialekortet",
+  "emner": [
+   "situationsanalyse",
+   "swot",
+   "prioriteringsmatrix",
+   "tows"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Moderne_markedsforing.pdf - itslearning.pdf",
+  "sider": 13,
+  "status": "dublet",
+  "metode": "OCR + set som billede",
+  "indhold": "Dublet af 'Moderne_markedsforing.pdf' (samme sidetal; alle sider sammenlignet som miniaturer og viser samme indhold)",
+  "mangler": "Uden tekstlag",
+  "loest": "Teksten læst i originalen",
+  "emner": [
+   "situationsanalyse",
+   "swot",
+   "prioriteringsmatrix",
+   "tows"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/ValuePropositionDesign.pdf",
+  "sider": 27,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Value Proposition Design: value map, kundeprofil, typiske fejl, tre slags fit, B2B-roller",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "vpc"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/ValuePropositionDesign.pdf - itslearning.pdf",
+  "sider": 27,
+  "status": "dublet",
+  "metode": "OCR + set som billede",
+  "indhold": "Dublet af 'ValuePropositionDesign.pdf' (samme sidetal; alle sider sammenlignet som miniaturer og viser samme indhold)",
+  "mangler": "Uden tekstlag",
+  "loest": "Teksten læst i originalen",
+  "emner": [
+   "vpc"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Value proposition canvas.png",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Tomt Value Proposition Canvas fra Strategyzer",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "vpc"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/EN-1P-it-architecture-roles-SAP-LeanIX.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Plakat: business, enterprise, solution og technical architect",
+  "mangler": "Skydere for teknologi/strategi findes kun grafisk",
+  "loest": "Aflæst fra billedet",
+  "emner": [
+   "it-roller"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/EN-1P-it-architecture-roles-SAP-LeanIX.pdf - itslearning.pdf",
+  "sider": 1,
+  "status": "dublet",
+  "metode": "OCR + set som billede",
+  "indhold": "Dublet af 'EN-1P-it-architecture-roles-SAP-LeanIX.pdf' (samme sidetal; alle sider sammenlignet som miniaturer og viser samme indhold)",
+  "mangler": "Uden tekstlag",
+  "loest": "Teksten læst i originalen",
+  "emner": [
+   "it-roller"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/designing-crystal-clear-business-model-canvases.pdf - itslearning.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Syv punkter til kvalitetssikring af en BMC",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "bmc"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Gruppeopgave 1 - itslearning.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "OCR",
+  "indhold": "Opgavebeskrivelse til Ønskeskyen-forløbet",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "bmc",
+   "bmc-to-be",
+   "swot",
+   "tows",
+   "vpc"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Gruppeopgave 2 - itslearning.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "OCR",
+  "indhold": "Anden variant af Ønskeskyen-opgaven med PESTEL, individuel SWOT og lean business case",
+  "mangler": "Indeholder en lærerkommentar; ser ud til at være udkast/ældre version",
+  "loest": "",
+  "emner": [
+   "bmc",
+   "bmc-to-be",
+   "swot",
+   "tows"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Forberedelse af scoping-møde.pdf - itslearning.pdf",
+  "sider": 3,
+  "status": "læst",
+  "metode": "OCR",
+  "indhold": "Forberedelse af spørgsmål og skema til procesinfo ved scoping-møde",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "bpm",
+   "dataindsamling"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Forretningsdesign og analytics oversigt over teori og metode.pdf",
+  "sider": 1,
+  "status": "læst + suppleret",
+  "metode": "tekst + net",
+  "indhold": "Oversigt over fagets tre emneområder og metoder",
+  "mangler": "LEAP og Business operating model nævnes uden forklaring",
+  "loest": "Operating model: '5. BPMN intro 1.pdf' slide 7 samt https://en.wikipedia.org/wiki/Operating_model og https://umbrex.com/resources/frameworks/organization-frameworks/ashridge-polism-operating-model-canvas/. LEAP: sandsynligvis 'LEAP – The Business Model Game' (TU Graz-syllabus på tugraz.at og https://thehub.io/startups/leap-the-business-model-game), men ikke bekræftet – skal afklares med underviser/gruppe",
+  "emner": [
+   "bmc",
+   "bmc-to-be",
+   "operating-model",
+   "vpc",
+   "bm-environment",
+   "bm-patterns",
+   "industri-4",
+   "swot",
+   "prioriteringsmatrix",
+   "tows"
+  ]
+ },
+ {
+  "fil": "Aflevering fra semester/Case Rejsekort.pdf",
+  "sider": 18,
+  "status": "læst + suppleret",
+  "metode": "OCR + set som billede + net",
+  "indhold": "Gruppens SU-aflevering: brugerrejse om auto check-ud",
+  "mangler": "To links (Reddit og Trustpilot)",
+  "loest": "https://dk.trustpilot.com/review/checkud.rejsekort.dk?page=5 slået op (score 1,2 af 5, klager over check-ud). Reddit-tråden kunne ikke åbnes og blev ikke fundet ved søgning; kun titlen kendes fra linket",
+  "emner": [
+   "brugerrejse",
+   "dataindsamling",
+   "moscow"
+  ]
+ },
+ {
+  "fil": "Aflevering fra semester/Ny Case Ønskeskyen.pdf",
+  "sider": 20,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Gruppens FDA-aflevering: BMC, BME, SWOT, prioritering, TOWS, pattern, VPC, BMC TO-BE og AI-koncept",
+  "mangler": "Slide 19 (Ønskesky Curate) har tomme kort i filen",
+  "loest": "Konceptet forstået ud fra slide 3, 18 og 20",
+  "emner": [
+   "bmc",
+   "bm-environment",
+   "swot",
+   "prioriteringsmatrix",
+   "tows",
+   "bm-patterns",
+   "vpc",
+   "bmc-to-be",
+   "industri-4"
+  ]
+ }
+]

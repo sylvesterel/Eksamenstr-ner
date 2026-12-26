@@ -1,0 +1,1360 @@
+{
+ "emner": [
+  {
+   "id": "udviklingsmetoder",
+   "fag": "SU",
+   "titel": "Udviklingsmetoder: vandfald, V-model og agilt",
+   "status": "pensum",
+   "kort": "En procesmodel er en fast måde at organisere udviklingen på: planstyret, når krav er kendte, og agilt, når krav ændrer sig.",
+   "hvad": "Alle metoder dækker de samme aktiviteter: planlægning, analyse, design, implementering, test og vedligehold. Forskellen er rækkefølgen, og hvor tit man får feedback. Vandfald tager faserne én gang. V-modellen kobler hver fase til en test. Scrum gentager det hele i korte sprints, der hver leverer noget, der virker.",
+   "bruges_til": "At vælge en arbejdsform, der passer til, hvor sikre kravene er, og hvor dyre fejl er.",
+   "saadan": [
+    "Vurdér, hvor stabile kravene er",
+    "Vurdér, hvor dyre fejl er, og om der er krav til dokumentation",
+    "Vurdér, om kunden kan give løbende feedback",
+    "Vælg planstyret, agilt eller en blanding",
+    "Aftal roller, møder og hvad ”færdig” betyder"
+   ],
+   "begreber": [
+    {
+     "term": "SDLC",
+     "def": "Livscyklussen for software: planlægning, analyse, design, implementering, test og vedligehold."
+    },
+    {
+     "term": "Informationssystem",
+     "def": "Software, hardware, data og mennesker, der arbejder sammen om at håndtere information."
+    },
+    {
+     "term": "Vandfaldsmodel",
+     "def": "Faserne kommer efter hinanden, og man bliver færdig med én, før den næste starter."
+    },
+    {
+     "term": "V-model",
+     "def": "Hver udviklingsfase har en tilsvarende test, fx krav og accepttest eller moduldesign og enhedstest."
+    },
+    {
+     "term": "Scrum",
+     "def": "Agil proces med korte sprints, hvor teamet hver gang leverer et inkrement og lærer af feedback."
+    },
+    {
+     "term": "Sprint",
+     "def": "En fast periode på typisk 1-4 uger, der ender med noget, der kan vises frem."
+    },
+    {
+     "term": "Product Owner",
+     "def": "Den rolle i Scrum, der ejer og prioriterer product backlog."
+    },
+    {
+     "term": "Product backlog",
+     "def": "Den prioriterede liste over alt, der ønskes i produktet."
+    },
+    {
+     "term": "Retrospective",
+     "def": "Møde efter sprintet, hvor teamet forbedrer sin egen måde at arbejde på."
+    },
+    {
+     "term": "Spiralmodel",
+     "def": "Gentagne runder, der hver starter med at vurdere risici. Passer til store og usikre projekter."
+    },
+    {
+     "term": "Inkrementel udvikling",
+     "def": "Systemet leveres i dele, der hver især virker."
+    }
+   ],
+   "fordele": [
+    "Fælles sprog om, hvem der gør hvad hvornår",
+    "Planstyret giver overblik og dokumentation",
+    "Agilt giver hurtig feedback og plads til ændringer"
+   ],
+   "ulemper": [
+    "Vandfald opdager forkerte krav sent",
+    "Agilt kræver en kunde, der har tid",
+    "En metode kan blive et ritual uden værdi"
+   ],
+   "foelger_op": [
+    {
+     "id": "user-stories",
+     "tekst": "Er den typiske form for krav i Scrum"
+    },
+    {
+     "id": "test-qa",
+     "tekst": "V-modellen viser, hvilken test der hører til hvilken fase"
+    },
+    {
+     "id": "spec-driven",
+     "tekst": "Kombinerer en skrevet spec med korte forløb pr. feature"
+    },
+    {
+     "id": "devops",
+     "tekst": "Forlænger den agile tanke helt ud i drift"
+    }
+   ],
+   "eksempel": "Et sygehus skal have software til en strålekanon: stabile krav, og fejl er farlige, så V-modellen passer. En ny app til festivalgæster har usikre krav, så korte sprints med brugere passer bedre.",
+   "billeder": [],
+   "kilder": [
+    "Introduction to systems development, slide 22-42",
+    "Lek 3, slide 14-15",
+    "Uddybning af spiral og inkrementel: en.wikipedia.org/wiki/Software_development_process (ud over pensum)"
+   ]
+  },
+  {
+   "id": "domaenemodel",
+   "fag": "SU",
+   "titel": "Domænemodel, UML og klassediagram",
+   "status": "pensum",
+   "kort": "En domænemodel viser forretningens begreber og deres relationer i brugernes sprog, mens et klassediagram viser softwarens klasser.",
+   "hvad": "Domænemodellen laves i analysen. Den viser virkelige ting som gæst, booking og værelse med attributter, relationer og antal, men uden datatyper og metoder. Klassediagrammet laves i designet og tilføjer datatyper, synlighed, metoder og tekniske klasser. Begge tegnes med UML, som er et visuelt sprog og ikke en metode.",
+   "bruges_til": "At få et fælles ordforråd med kunden, før man designer database og kode, og at opdage misforståelser, mens de er billige.",
+   "saadan": [
+    "Find begreberne: se efter navneord i teksten",
+    "Tilføj attributter, der beskriver begreberne",
+    "Tilføj associationer: se efter udsagnsord",
+    "Tilføj multiplicitet: se efter ord som en, flere og mindst én",
+    "Læs hver streg som to sætninger, og tjek dem med kunden"
+   ],
+   "begreber": [
+    {
+     "term": "Domænemodel",
+     "def": "Et billede af forretningens begreber og relationer, lavet i analysen og uden metoder og datatyper."
+    },
+    {
+     "term": "Klassediagram",
+     "def": "Et designdiagram over softwarens klasser med datatyper, synlighed, metoder og relationer."
+    },
+    {
+     "term": "UML",
+     "def": "Et visuelt sprog til diagrammer om software. Det er ikke en proces eller en metode."
+    },
+    {
+     "term": "Association",
+     "def": "En streg mellem to begreber, der viser en relation, og som får navn efter et udsagnsord."
+    },
+    {
+     "term": "Multiplicitet",
+     "def": "Hvor mange objekter der indgår i en relation, fx 1, 0..1, 0..* eller 1..*."
+    },
+    {
+     "term": "Generalisering",
+     "def": "En ”er en”-relation, tegnet med en hul trekant mod det generelle begreb."
+    },
+    {
+     "term": "Associationsklasse",
+     "def": "En klasse for data, der hører til selve relationen, fx en karakter på en tilmelding."
+    },
+    {
+     "term": "Fremmednøgle",
+     "def": "En kolonne, der peger på en række i en anden tabel. Ved én til mange ligger den på mange-siden."
+    },
+    {
+     "term": "Koblingstabel",
+     "def": "En tabel, der forbinder to tabeller med en mange til mange-relation."
+    }
+   ],
+   "fordele": [
+    "Fanger forskelle i sprogbrug tidligt",
+    "Kan læses af folk uden teknisk baggrund",
+    "Er et godt grundlag for databasen"
+   ],
+   "ulemper": [
+    "Viser ikke proces eller rækkefølge",
+    "Kræver tid med folk, der kender forretningen",
+    "Kan blive for detaljeret til at være nyttig"
+   ],
+   "foelger_op": [
+    {
+     "id": "dataarkitektur",
+     "tekst": "Begreberne bliver til tabeller, nøgler og normalformer"
+    },
+    {
+     "id": "kravspecifikation",
+     "tekst": "Modellen kan afsløre begreber, som kravene bruger forskelligt"
+    },
+    {
+     "id": "spec-driven",
+     "tekst": "Kan bruges til at kontrollere den datamodel, AI foreslår i Plan-trinnet"
+    }
+   ],
+   "eksempel": "Hotel fra undervisningen: Gæst 1–* Booking *–1 Værelse 1..*–1 Værelsestype. Prisen er en associationsklasse mellem værelsestype og sæson, fordi den afhænger af begge. ØVEFORSLAG TIL THE BANK LIVE (et bud, ikke fra rapporten): Artist 1–* Setup 1–* Show, Show *–* Freelancer med Bemanding (spurgt hvornår, svar, begrundelse) som associationsklasse, og Show 1–* Rettelse.",
+   "billeder": [],
+   "kilder": [
+    "Lecture 12, slide 5-29",
+    "Introduction to systems development, slide 43-44",
+    "softengbook.org/chapter4",
+    "agilemodeling.com/artifacts/classDiagram.htm",
+    "Aggregering og komposition: tutorialspoint.com/uml (ud over pensum)"
+   ]
+  },
+  {
+   "id": "ibrugtagning",
+   "fag": "SU",
+   "titel": "Ibrugtagning og drift",
+   "status": "pensum",
+   "kort": "Ibrugtagning er et projekt med en dato, hvor rigtige brugere går i gang med rigtige data, mens drift holder systemet kørende bagefter.",
+   "hvad": "Et system, der kører hos udvikleren, er ikke det samme som et system, folk kan regne med. Før go-live skal data, integrationer, hemmeligheder, brugere og support være på plads. Man vælger en strategi efter, hvor farlige fejl er. Bagefter kræver drift en ejer, overvågning, backup og en vej tilbage.",
+   "bruges_til": "At beslutte, om et system er klar, hvordan det indføres med lav risiko, og hvem der passer på det bagefter.",
+   "saadan": [
+    "Gennemgå en go-live-tjekliste med evidens for hvert punkt",
+    "Vælg strategi: big bang, parallel, faseopdelt eller pilot",
+    "Flyt og kontrollér data",
+    "Oplær brugerne, og aftal support",
+    "Aftal ejer, overvågning, backup og rollback",
+    "Beslut go eller no-go",
+    "Vedligehold og videreudvikl"
+   ],
+   "begreber": [
+    {
+     "term": "Go-live",
+     "def": "Det tidspunkt, hvor rigtige brugere tager systemet i brug med rigtige data."
+    },
+    {
+     "term": "Drift",
+     "def": "Arbejdet med at holde et system kørende: overvågning, support, backup og opdateringer."
+    },
+    {
+     "term": "Big bang",
+     "def": "Det gamle system slukkes, og det nye tændes samme dag. Høj risiko."
+    },
+    {
+     "term": "Parallel drift",
+     "def": "Gammelt og nyt system kører samtidig i en periode. Lav risiko, men dobbelt arbejde."
+    },
+    {
+     "term": "Faseopdelt indførelse",
+     "def": "Systemet indføres én del ad gangen. Middel risiko."
+    },
+    {
+     "term": "Pilot",
+     "def": "En lille gruppe brugere tager systemet i brug først. Lav risiko og god læring."
+    },
+    {
+     "term": "Rollback",
+     "def": "At gå tilbage til den forrige version, der virkede."
+    },
+    {
+     "term": "Runbook",
+     "def": "En trin for trin-vejledning til drift og til det, man gør, når noget fejler."
+    },
+    {
+     "term": "Incident",
+     "def": "En hændelse, hvor noget ikke virker. Målet er at få det op at køre hurtigt."
+    },
+    {
+     "term": "Problem (ITIL)",
+     "def": "Den bagvedliggende årsag til en eller flere incidents."
+    },
+    {
+     "term": "SLA",
+     "def": "En aftale om serviceniveau, fx oppetid og svartid."
+    },
+    {
+     "term": "Adaptiv vedligeholdelse",
+     "def": "At tilpasse systemet til en ændret omverden, fx en ny lov eller et nyt API."
+    },
+    {
+     "term": "Korrigerende vedligeholdelse",
+     "def": "At rette fejl i et system, der er i brug."
+    },
+    {
+     "term": "Forebyggende vedligeholdelse",
+     "def": "At undgå problemer senere, fx med refactoring og opdaterede biblioteker."
+    }
+   ],
+   "fordele": [
+    "En pilot eller parallel drift begrænser skaden ved fejl",
+    "En tjekliste gør beslutningen til evidens og ikke mavefornemmelse",
+    "En klar ejer betyder, at nogen handler, når det fejler"
+   ],
+   "ulemper": [
+    "Parallel drift giver dobbelt arbejde",
+    "En pilot forsinker den fulde gevinst",
+    "Oplæring og support bliver let glemt i planen"
+   ],
+   "foelger_op": [
+    {
+     "id": "devops",
+     "tekst": "Gør udgivelser små, automatiske og mindre farlige"
+    },
+    {
+     "id": "cloud",
+     "tekst": "Her vælges, hvor systemet skal køre"
+    },
+    {
+     "id": "sikkerhed",
+     "tekst": "Skal være på plads, før rigtige persondata kommer ind"
+    },
+    {
+     "id": "test-qa",
+     "tekst": "Accepttest er den sidste test før go-live"
+    }
+   ],
+   "eksempel": "Et hotel får nyt bookingsystem. I en pilot bruger receptionen det kun til én etage i to uger. Går det galt, rammer det få gæster, og hotellet kan gå tilbage til det gamle.",
+   "billeder": [],
+   "kilder": [
+    "Lecture 12, slide 30-51",
+    "Lec 11, slide 50-51"
+   ]
+  },
+  {
+   "id": "use-cases",
+   "fag": "SU",
+   "titel": "Use cases",
+   "status": "pensum",
+   "kort": "En use case er en tekst om, hvordan en aktør når et mål med systemet, både når det lykkes, og når noget går anderledes.",
+   "hvad": "En use case samler flere scenarier med samme brugermål. Hovedforløbet viser det normale, og udvidelserne viser undtagelserne. Den beskriver systemet udefra og nævner ikke knapper eller kode. Værdien ligger i teksten. Diagrammet er kun en indholdsfortegnelse.",
+   "bruges_til": "At fange funktionelle krav og især undtagelser, når kravene er ret stabile, eller forløbet er vigtigt at få helt rigtigt.",
+   "saadan": [
+    "Find aktørerne og deres mål",
+    "Skriv hovedforløbet som korte, nummererede trin",
+    "Spørg ved hvert trin, hvad der kan gå anderledes",
+    "Skriv undtagelserne som udvidelser med nummer, fx 6a",
+    "Tilføj forudsætning, garanti og trigger, hvis det hjælper",
+    "Hold teksten kort, og uddyb der, hvor risikoen er størst"
+   ],
+   "begreber": [
+    {
+     "term": "Aktør",
+     "def": "En rolle uden for systemet, som bruger det. Kan også være et andet system."
+    },
+    {
+     "term": "Primær aktør",
+     "def": "Den aktør, hvis mål use casen skal opfylde."
+    },
+    {
+     "term": "Main success scenario",
+     "def": "Det normale forløb i en use case, hvor aktøren når sit mål."
+    },
+    {
+     "term": "Extension",
+     "def": "En afvigelse fra hovedforløbet, fx at betalingen bliver afvist."
+    },
+    {
+     "term": "Include",
+     "def": "Når en use case bruger en anden use case som et af sine trin."
+    },
+    {
+     "term": "Pre-condition",
+     "def": "Det, der skal være sandt, før use casen kan begynde."
+    },
+    {
+     "term": "Scenarie",
+     "def": "Ét bestemt forløb af trin mellem bruger og system."
+    },
+    {
+     "term": "Sea level",
+     "def": "Det niveau, hvor en use case svarer til ét brugermål, som typisk kan nås på få minutter til en halv time."
+    },
+    {
+     "term": "System boundary",
+     "def": "Rammen i et use case-diagram, der viser, hvad der er en del af systemet."
+    }
+   ],
+   "fordele": [
+    "Tvinger en til at tænke på undtagelser",
+    "Viser et helt forløb og ikke kun et enkelt ønske",
+    "Kan læses af både brugere og udviklere"
+   ],
+   "ulemper": [
+    "Tager længere tid at skrive og ajourføre",
+    "Bliver let for detaljeret",
+    "Dækker kun funktionelle krav"
+   ],
+   "foelger_op": [
+    {
+     "id": "test-qa",
+     "tekst": "Hovedforløb og udvidelser kan laves direkte om til testscenarier"
+    },
+    {
+     "id": "user-stories",
+     "tekst": "En use case kan deles i mindre stories til planlægning"
+    },
+    {
+     "id": "domaenemodel",
+     "tekst": "Navneordene i teksten er kandidater til begreber"
+    }
+   ],
+   "eksempel": "Køb et produkt: Kunden vælger varer, går til kassen, skriver adresse, ser prisen og betaler, og systemet bekræfter. Udvidelse 6a: Kortet afvises. Kunden kan prøve igen eller afbryde.",
+   "billeder": [],
+   "kilder": [
+    "UML Distilled, kap. 9",
+    "Lek 3, slide 11-13",
+    "softengbook.org/chapter3"
+   ]
+  },
+  {
+   "id": "devops",
+   "fag": "SU",
+   "titel": "DevOps, CI/CD og miljøer",
+   "status": "pensum",
+   "kort": "DevOps er en kultur og teknisk tilgang, hvor udvikling og drift arbejder sammen om små, automatiske og sikre udgivelser.",
+   "hvad": "Før var udvikling og drift to afdelinger, og problemerne dukkede først op lige før go-live. DevOps samler ansvaret, også efter udgivelsen. Kernen er automatisering: hver ændring bygges og testes med det samme og kan flyttes gennem ens miljøer til produktion. Overvågning giver viden til næste runde.",
+   "bruges_til": "At udgive tit og i små bidder, så fejl bliver opdaget tidligt og er lette at rulle tilbage.",
+   "saadan": [
+    "Versionér al kode og konfiguration",
+    "Integrér små ændringer ofte",
+    "Byg og test automatisk ved hver ændring",
+    "Flyt det samme image gennem test og staging til produktion",
+    "Udgiv med et tryk eller automatisk",
+    "Overvåg, og brug det, I lærer"
+   ],
+   "begreber": [
+    {
+     "term": "DevOps",
+     "def": "En kultur, hvor udvikling og drift deler ansvaret for produktet og automatiserer vejen til produktion."
+    },
+    {
+     "term": "Continuous integration",
+     "def": "Hver ændring bliver bygget og testet automatisk, når den lægges ind i den fælles kode."
+    },
+    {
+     "term": "Continuous delivery",
+     "def": "Hver ændring er klar til produktion, men et menneske trykker på knappen."
+    },
+    {
+     "term": "Continuous deployment",
+     "def": "Hver ændring, der består testene, går automatisk i produktion."
+    },
+    {
+     "term": "Feature flag",
+     "def": "En kontakt i koden, så en ny funktion kan ligge i produktion, men være slukket."
+    },
+    {
+     "term": "Staging",
+     "def": "Et miljø, der ligner produktion og bruges til den sidste afprøvning."
+    },
+    {
+     "term": "Canary release",
+     "def": "En ny version gives først til få brugere, så fejl rammer få."
+    },
+    {
+     "term": "Merge hell",
+     "def": "Store konflikter, der opstår, når grene har udviklet sig hver for sig for længe."
+    },
+    {
+     "term": "Trunk-based development",
+     "def": "Alle arbejder tæt på én hovedgren og lægger små ændringer ind ofte."
+    }
+   ],
+   "fordele": [
+    "Hurtig feedback på hver ændring",
+    "Små udgivelser er lettere at rette og rulle tilbage",
+    "Færre overraskelser ved go-live"
+   ],
+   "ulemper": [
+    "Kræver gode automatiske test",
+    "Koster tid og værktøjer at sætte op",
+    "Fuld automatisk udgivelse passer ikke til alle systemer"
+   ],
+   "foelger_op": [
+    {
+     "id": "ibrugtagning",
+     "tekst": "DevOps gør go-live til en mindre begivenhed, men brugere og data skal stadig være klar"
+    },
+    {
+     "id": "docker",
+     "tekst": "Det samme image kan køre i alle miljøer"
+    },
+    {
+     "id": "git",
+     "tekst": "Versionsstyring er forudsætningen for CI"
+    },
+    {
+     "id": "cloud",
+     "tekst": "Her bygges staging og produktion typisk"
+    }
+   ],
+   "eksempel": "En udvikler retter en fejl. Serveren bygger og tester ændringen på få minutter, lægger den på staging, og en kollega godkender, at den går i produktion. Det er continuous delivery.",
+   "billeder": [],
+   "kilder": [
+    "Lecture 12, slide 32-36",
+    "softengbook.org/chapter10"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "emne": "udviklingsmetoder",
+   "niveau": 1,
+   "q": "I V-modellen hører hver udviklingsfase sammen med en test. Hvilken test hører til kravanalysen?",
+   "valg": [
+    "Enhedstest",
+    "Accepttest",
+    "Systemtest",
+    "Integrationstest"
+   ],
+   "svar": 1,
+   "forklaring": "Kravene øverst til venstre måles med accepttest øverst til højre. Systemtest er fristende, men hører sammen med systemdesignet.",
+   "kilde": "Introduction to systems development, slide 41"
+  },
+  {
+   "emne": "udviklingsmetoder",
+   "niveau": 1,
+   "q": "Hvad skal et sprint i Scrum ende med?",
+   "valg": [
+    "Et inkrement, der virker og kan vises frem",
+    "En komplet kravspecifikation til næste sprint",
+    "En rapport over timer og fejl til ledelsen",
+    "En godkendt plan for resten af projektet"
+   ],
+   "svar": 0,
+   "forklaring": "Hvert sprint leverer noget brugbart, så man kan få feedback. Dokumenter og planer kan være med, men er ikke målet.",
+   "kilde": "Lek 3, slide 14-15"
+  },
+  {
+   "emne": "udviklingsmetoder",
+   "niveau": 1,
+   "q": "Hvad kendetegner et informationssystem i forhold til software alene?",
+   "valg": [
+    "Det kan kun bruges internt i en virksomhed",
+    "Det er altid forbundet med en stor database",
+    "Det er bygget til at behandle følsomme data",
+    "Det omfatter også mennesker, data og hardware"
+   ],
+   "svar": 3,
+   "forklaring": "Software er kun programmerne. Et informationssystem omfatter også de mennesker, data og maskiner, der arbejder sammen.",
+   "kilde": "Introduction to systems development, slide 26"
+  },
+  {
+   "emne": "udviklingsmetoder",
+   "niveau": 2,
+   "q": "I et projekt er kravene stabile, fejl er farlige, og myndighederne kræver dokumentation. Hvilken af disse udviklingsmetoder er lavet til den situation?",
+   "valg": [
+    "Vibe coding",
+    "Korte sprints uden spec",
+    "Smid væk-prototyping",
+    "V-modellen"
+   ],
+   "svar": 3,
+   "forklaring": "V-modellen kobler hver fase til en test og giver dokumentation. Korte forløb uden spec passer til usikre krav, hvor man skal lære undervejs.",
+   "kilde": "Introduction to systems development, slide 41"
+  },
+  {
+   "emne": "udviklingsmetoder",
+   "niveau": 2,
+   "q": "Hvorfor viser man et kørende resultat efter hvert korte sprint i agil udvikling?",
+   "valg": [
+    "For at bruge mindre tid på planlægning samlet set",
+    "For at give udviklerne ro uden forstyrrelser",
+    "For hurtigt at opdage, om man er på rette vej",
+    "For at slippe for at involvere kunden løbende"
+   ],
+   "svar": 2,
+   "forklaring": "Kort feedback betyder mindre spildt arbejde. Arbejdsro og mindre mødetid er derimod fordele ved lange sprints.",
+   "kilde": "Lek 3, slide 15"
+  },
+  {
+   "emne": "udviklingsmetoder",
+   "niveau": 2,
+   "q": "Et Scrum-team er uenigt om, hvilken funktion der skal stå øverst i product backlog. Hvem beslutter det?",
+   "valg": [
+    "Scrum Master",
+    "Product Owner",
+    "Udviklingsteamet",
+    "Den mest erfarne udvikler"
+   ],
+   "svar": 1,
+   "forklaring": "Product Owner prioriterer product backlog. Scrum Master hjælper processen. Teamet vælger, hvor meget der kan nås i sprintet, og planlægger selv arbejdet i det.",
+   "kilde": "Introduction to systems development, slide 40"
+  },
+  {
+   "emne": "udviklingsmetoder",
+   "niveau": 3,
+   "q": "Hvordan var udviklingen af The Back Office organiseret ifølge jeres rapport?",
+   "valg": [
+    "Én feature ad gangen, hver med spec, plan og tasks",
+    "Scrum med faste roller, sprints og retrospectives",
+    "Vandfald, hvor alle krav lå fast fra begyndelsen",
+    "V-model med en testfase for hver designfase"
+   ],
+   "svar": 0,
+   "forklaring": "I byggede seks features med Spec Kit, og hver har sin egen mappe med spec, plan og tasks. Rapporten nævner hverken Scrum-roller eller sprints, og kravene ændrede sig undervejs.",
+   "kilde": "Rapport afsnit 9.1; specs/ på main"
+  },
+  {
+   "emne": "udviklingsmetoder",
+   "niveau": 3,
+   "q": "Hvorfor er et misforstået krav typisk dyrere i et vandfaldsforløb end i et agilt?",
+   "valg": [
+    "Det opdages først, når meget allerede er bygget",
+    "Det kan ikke rettes, når designet er godkendt",
+    "Det kræver altid en helt ny kontrakt med kunden",
+    "Det bliver skjult, fordi vandfald ikke har test"
+   ],
+   "svar": 0,
+   "forklaring": "I vandfald ser kunden først noget sent. Vandfald har både test og mulighed for at gå tilbage, men det koster mere, jo længere man er nået.",
+   "kilde": "Introduction to systems development, slide 39"
+  },
+  {
+   "emne": "domaenemodel",
+   "niveau": 1,
+   "q": "Hvad hører ikke hjemme i en domænemodel?",
+   "valg": [
+    "Navne på relationer",
+    "Begreber og attributter",
+    "Antal i relationerne",
+    "Metoder og datatyper"
+   ],
+   "svar": 3,
+   "forklaring": "Domænemodellen er analyse i brugernes sprog. Metoder og datatyper er designvalg og kommer i klassediagrammet.",
+   "kilde": "Lecture 12, slide 6-7"
+  },
+  {
+   "emne": "domaenemodel",
+   "niveau": 1,
+   "q": "I en domænemodel er der en streg mellem Gæst og Booking, og ved Booking står der 0..*. Hvad betyder det?",
+   "valg": [
+    "En gæst skal have mindst én booking for at findes",
+    "En booking kan høre til ingen eller mange gæster",
+    "En gæst kan have ingen, én eller mange bookinger",
+    "En booking kan oprettes, før gæsten er kendt"
+   ],
+   "svar": 2,
+   "forklaring": "Tallet ved Booking læses fra gæstens side. ”Mindst én” ville være 1..*, og hvor mange gæster en booking har, står i den anden ende.",
+   "kilde": "Lecture 12, slide 10"
+  },
+  {
+   "emne": "domaenemodel",
+   "niveau": 1,
+   "q": "Hvordan viser man i et UML-klassediagram, at en cocktail er en slags produkt?",
+   "valg": [
+    "Med en fyldt rombe mod Cocktail",
+    "Med en hul trekant mod Produkt",
+    "Med en stiplet linje mod Cocktail",
+    "Med stjerner i begge ender af linjen"
+   ],
+   "svar": 1,
+   "forklaring": "Det er generalisering, ”er en”. En fyldt rombe er komposition, og en stiplet linje bruges bl.a. til associationsklasser.",
+   "kilde": "Lecture 12, slide 18 og 23"
+  },
+  {
+   "emne": "domaenemodel",
+   "niveau": 2,
+   "q": "Du laver en domænemodel ud fra teksten: 'Hvert hold har flere spillere, og en spiller hører til ét hold.' Hvordan finder du associationen?",
+   "valg": [
+    "Man ser på navneordene ”hold” og ”spiller”",
+    "Man ser på udsagnsordene ”har” og ”hører til”",
+    "Man ser på antalsordene ”flere” og ”ét”",
+    "Man ser på, hvilke tabeller der allerede findes"
+   ],
+   "svar": 1,
+   "forklaring": "Udsagnsord giver associationer. Navneord giver begreber, og antalsord giver multiplicitet. Tabeller hører til designet.",
+   "kilde": "Lecture 12, slide 9"
+  },
+  {
+   "emne": "domaenemodel",
+   "niveau": 2,
+   "q": "Du laver en domænemodel for et hotel. Prisen afhænger af både værelsestype og sæson. Hvor hører prisen hjemme?",
+   "valg": [
+    "I en associationsklasse mellem de to",
+    "Som attribut på værelsestypen alene",
+    "Som attribut på sæsonen alene",
+    "Som attribut på hver enkelt gæst"
+   ],
+   "svar": 0,
+   "forklaring": "Prisen hører til kombinationen. Lægger man den på værelsestypen, kan den kun have én pris hele året.",
+   "kilde": "Lecture 12, slide 19 og 22"
+  },
+  {
+   "emne": "domaenemodel",
+   "niveau": 2,
+   "q": "I en domænemodel har én artist mange setups. Hvor skal fremmednøglen ligge, når modellen bliver til en relationel database?",
+   "valg": [
+    "I tabellen artist",
+    "I en koblingstabel",
+    "I begge tabeller",
+    "I tabellen setup"
+   ],
+   "svar": 3,
+   "forklaring": "Ved én til mange ligger nøglen på mange-siden. En koblingstabel bruges ved mange til mange.",
+   "kilde": "Lecture 12, slide 26"
+  },
+  {
+   "emne": "domaenemodel",
+   "niveau": 3,
+   "q": "Spec Kit lavede en datamodel med tabeller til jer, men I lavede ingen domænemodel. Hvilket arbejde sprang I over?",
+   "valg": [
+    "At beskrive, hvilke nøgler der forbinder tabellerne",
+    "At opdele data, så tabellerne kom på tredje normalform",
+    "At beskrive forretningens begreber uafhængigt af tabeller",
+    "At samle data fra alle features i den samme database"
+   ],
+   "svar": 2,
+   "forklaring": "En domænemodel er analyse og viser begreberne i forretningens eget sprog. En datamodel er design. Nøgler, tredje normalform og en fælles database har I, men ingen model af selve forretningen.",
+   "kilde": "Lecture 12, slide 27"
+  },
+  {
+   "emne": "domaenemodel",
+   "niveau": 3,
+   "q": "Du laver en domænemodel for jeres system. En freelancer svarer ja eller nej til hvert show. Hvor hører svaret hjemme?",
+   "valg": [
+    "På freelanceren, for det er freelanceren, der svarer",
+    "På relationen mellem freelancer og show",
+    "På showet, for det er showet, der skal bemandes",
+    "På artisten, for det er artisten, der er arbejdsgiver"
+   ],
+   "svar": 1,
+   "forklaring": "Svaret gælder én freelancer til ét show, ligesom en karakter gælder én studerende på ét hold. Lå det på freelanceren, kunne der kun være ét svar i alt.",
+   "kilde": "Lecture 12, slide 19; specs/003-bemanding/data-model.md"
+  },
+  {
+   "emne": "ibrugtagning",
+   "niveau": 1,
+   "q": "Hvornår sker ibrugtagning af et it-system, og hvornår sker drift?",
+   "valg": [
+    "Ibrugtagning har en dato, og drift fortsætter bagefter",
+    "Ibrugtagning er for brugere, og drift er for kunder",
+    "Ibrugtagning er test, og drift er selve udviklingen",
+    "Ibrugtagning er valgfri, og drift er lovpligtig"
+   ],
+   "svar": 0,
+   "forklaring": "Go-live er et projekt med en slutning. Drift varer, så længe systemet bruges.",
+   "kilde": "Lecture 12, slide 31"
+  },
+  {
+   "emne": "ibrugtagning",
+   "niveau": 1,
+   "q": "Hvad kendetegner en pilot, når et nyt it-system skal tages i brug?",
+   "valg": [
+    "Alle brugere skifter til det nye samme dag",
+    "Gammelt og nyt system kører side om side",
+    "Systemet indføres én funktion ad gangen",
+    "Én gruppe brugere tager systemet i brug først"
+   ],
+   "svar": 3,
+   "forklaring": "Piloten begrænser antallet af brugere. Én funktion ad gangen er faseopdelt, og side om side er parallel drift.",
+   "kilde": "Lecture 12, slide 37"
+  },
+  {
+   "emne": "ibrugtagning",
+   "niveau": 1,
+   "q": "Hvad er en runbook i it-drift?",
+   "valg": [
+    "En log over alle ændringer, der er lavet i koden",
+    "En aftale med kunden om oppetid og svartid",
+    "En plan for, hvornår nye funktioner bliver udgivet",
+    "En vejledning til drift, og hvad man gør ved fejl"
+   ],
+   "svar": 3,
+   "forklaring": "Runbooken bruges af den, der skal holde systemet kørende. En aftale om oppetid er en SLA.",
+   "kilde": "Lecture 12, slide 39 og 42"
+  },
+  {
+   "emne": "ibrugtagning",
+   "niveau": 2,
+   "q": "ITIL skelner mellem en incident og et problem. En server går ned hver mandag, I genstarter den, og senere finder I en hukommelsesfejl. Hvad er hvad?",
+   "valg": [
+    "Nedbruddet er et problem, og fejlen er en incident",
+    "Nedbruddet er en change, og fejlen er en incident",
+    "Nedbruddet er en incident, og fejlen er et problem",
+    "Nedbruddet er en SLA, og fejlen er et problem"
+   ],
+   "svar": 2,
+   "forklaring": "En incident handler om at få det til at køre igen. Problemet er årsagen bag. Genstarter man kun, kommer nedbruddet igen.",
+   "kilde": "Lecture 12, slide 42"
+  },
+  {
+   "emne": "ibrugtagning",
+   "niveau": 2,
+   "q": "Vedligeholdelse deles i korrigerende, adaptiv, perfektiv og forebyggende. Forestil dig, at SystemOne lukker for filudtræk, så jeres import skal laves om for stadig at virke. Hvilken type er det?",
+   "valg": [
+    "Korrigerende",
+    "Adaptiv",
+    "Forebyggende",
+    "Perfektiv"
+   ],
+   "svar": 1,
+   "forklaring": "Omverdenen har ændret sig, og systemet må tilpasses for at blive ved med at virke. Perfektiv ville være en forbedring, som ikke er nødvendig.",
+   "kilde": "Lecture 12, slide 44"
+  },
+  {
+   "emne": "ibrugtagning",
+   "niveau": 2,
+   "q": "Ved parallel drift kører det gamle og det nye system samtidig. Hvilken ulempe giver det brugerne?",
+   "valg": [
+    "Brugerne skal lave arbejdet to gange",
+    "Fejl i det nye system rammer alle på én gang",
+    "Man kan ikke gå tilbage til det gamle system",
+    "Kun en lille gruppe får erfaring med systemet"
+   ],
+   "svar": 0,
+   "forklaring": "Risikoen er lav, fordi det gamle system stadig kører. Prisen er dobbelt arbejde. At fejl rammer alle på én gang, gælder big bang.",
+   "kilde": "Lecture 12, slide 37"
+  },
+  {
+   "emne": "ibrugtagning",
+   "niveau": 2,
+   "q": "Et team tager backup af databasen hver nat. Hvad skal de også gøre for at kunne stole på den?",
+   "valg": [
+    "Prøve at gendanne data fra den",
+    "Gemme den i samme database",
+    "Tage den to gange i døgnet",
+    "Give alle brugere adgang til den"
+   ],
+   "svar": 0,
+   "forklaring": "En backup, man aldrig har prøvet at gendanne, kan være ubrugelig. Hyppigere backup hjælper ikke, hvis den ikke kan læses ind.",
+   "kilde": "Lecture 12, slide 39"
+  },
+  {
+   "emne": "ibrugtagning",
+   "niveau": 3,
+   "q": "I kalder The Back Office produktionsklart inden for opgavens rammer. Hvad mangler ifølge jeres konklusion, før systemet kan sættes i drift?",
+   "valg": [
+    "Automatiske test af backenden, så fejl i import bliver fundet",
+    "En samlet Docker-opsætning, så hele systemet kan startes",
+    "Et API fra SystemOne, så showdata kan hentes uden en fil",
+    "Hosting, mailserver, Microsoft-login og sikkerhedsgennemgang"
+   ],
+   "svar": 3,
+   "forklaring": "Konklusionen nævner netop de fire ting. Test og Docker har I allerede. API'et er ikke nødvendigt, for importen sker med en fil.",
+   "kilde": "Rapport afsnit 9.5 og kapitel 11"
+  },
+  {
+   "emne": "ibrugtagning",
+   "niveau": 3,
+   "q": "Hvilken forhindring for at gå live hos The Bank Live er organisatorisk og ikke teknisk?",
+   "valg": [
+    "At frontenden mangler automatiske test",
+    "At mails kun bliver fanget lokalt i Mailpit",
+    "At produktionen skal sige ja til det nye ansvar",
+    "At medarbejdere ikke kan logge ind med Microsoft"
+   ],
+   "svar": 2,
+   "forklaring": "Løsningen flytter holdafstemningen til produktionen, som I ikke har interviewet. Det kræver en aftale mellem mennesker. Test, mailserver og login er tekniske opgaver.",
+   "kilde": "Rapport afsnit 3.7 og kapitel 11"
+  },
+  {
+   "emne": "use-cases",
+   "niveau": 1,
+   "q": "Hvad er en use case ifølge bogen UML Distilled?",
+   "valg": [
+    "Et diagram med tændstikmænd og ellipser",
+    "En tekst om, hvordan en aktør når et mål",
+    "En liste over tekniske krav til systemet",
+    "En test, som brugerne udfører før go-live"
+   ],
+   "svar": 1,
+   "forklaring": "Værdien ligger i teksten. Diagrammet med tændstikmænd er kun et overblik over use cases.",
+   "kilde": "Lek 3, slide 11; UML Distilled, kap. 9"
+  },
+  {
+   "emne": "use-cases",
+   "niveau": 1,
+   "q": "Hvad er en aktør i en use case?",
+   "valg": [
+    "En bestemt person med navn og stilling",
+    "En rolle, der bruger systemet udefra",
+    "En udvikler, som bygger funktionen",
+    "En klasse, som udfører et trin i koden"
+   ],
+   "svar": 1,
+   "forklaring": "Aktøren er en rolle, og samme person kan have flere. Det kan også være et andet system, der bruger det, man bygger.",
+   "kilde": "UML Distilled, kap. 9"
+  },
+  {
+   "emne": "use-cases",
+   "niveau": 1,
+   "q": "Hvad beskriver en extension i en use case?",
+   "valg": [
+    "Det, der sker, når forløbet afviger fra det normale",
+    "Den funktion, der skal bygges i en senere version",
+    "Den del af systemet, der ligger uden for grænsen",
+    "Det mål, som en sekundær aktør har med systemet"
+   ],
+   "svar": 0,
+   "forklaring": "Et eksempel er ”6a: Kortet afvises”. Navnet lyder som en ny funktion, men det er en variation i samme forløb.",
+   "kilde": "UML Distilled, kap. 9"
+  },
+  {
+   "emne": "use-cases",
+   "niveau": 2,
+   "q": "Flere use cases begynder med, at brugeren logger ind. Hvordan undgår man at beskrive det hver gang?",
+   "valg": [
+    "Lav login til en extension under hver use case",
+    "Lav login til en aktør, som starter hver use case",
+    "Lav login til et diagram og fjern det fra teksten",
+    "Lav login til en use case, som de andre inkluderer"
+   ],
+   "svar": 3,
+   "forklaring": "Include bruges til trin, der går igen. En extension er en afvigelse, og login er en fast del af forløbet.",
+   "kilde": "UML Distilled, kap. 9"
+  },
+  {
+   "emne": "use-cases",
+   "niveau": 2,
+   "q": "Et trin i en use case skal vise, hvem der gør hvad, uden at beskrive skærm eller kode. Hvilket af disse trin følger den regel?",
+   "valg": [
+    "Koordinatoren klikker på den grønne knap til højre",
+    "Systemet kalder POST /api/rounds og får status 200",
+    "Koordinatoren godkender de ændrede shows",
+    "De ændrede shows bliver godkendt på en god måde"
+   ],
+   "svar": 2,
+   "forklaring": "Trinnet viser, hvem der gør hvad, uden skærm og kode. ”Bliver godkendt” skjuler, hvem der handler.",
+   "kilde": "UML Distilled, kap. 9"
+  },
+  {
+   "emne": "use-cases",
+   "niveau": 2,
+   "q": "Cockburn inddeler use cases i niveauer, hvor 'sea level' er ét mål for brugeren. Hvilken af disse ligger på sea level?",
+   "valg": [
+    "Kontrollér, om filen har de rigtige kolonner",
+    "Driv en succesfuld bookingforretning",
+    "Importér ugens shows fra en ny fil",
+    "Gem en række i tabellen med shows"
+   ],
+   "svar": 2,
+   "forklaring": "Sea level er ét mål, som brugeren kan nå i ét hug. Kontrol af kolonner er et undertrin, og at drive en forretning er langt over systemets niveau.",
+   "kilde": "UML Distilled, kap. 9"
+  },
+  {
+   "emne": "use-cases",
+   "niveau": 3,
+   "q": "I skrev en user story om at importere shows. Hvad kunne en use case have givet jer i stedet?",
+   "valg": [
+    "En hurtigere måde at prioritere importen på",
+    "Et samlet forløb med alle undtagelser ét sted",
+    "En kortere tekst, som er lettere at ændre",
+    "En bedre begrundelse for importens værdi"
+   ],
+   "svar": 1,
+   "forklaring": "Udvidelser som manglende kolonner og tvivlsomme match ville være samlet. Prioritering, korthed og værdi er netop styrker ved user stories.",
+   "kilde": "UML Distilled, kap. 9; softengbook.org/chapter3"
+  },
+  {
+   "emne": "use-cases",
+   "niveau": 3,
+   "q": "En medstuderende har kun tegnet et use case-diagram og ikke skrevet nogen tekst til. Hvad kan man så ikke se?",
+   "valg": [
+    "Hvilke trin aktøren går igennem for at nå målet",
+    "Hvilke aktører der bruger systemet udefra",
+    "Hvilke use cases hver aktør er forbundet med",
+    "Hvilke use cases der ligger inde i systemet"
+   ],
+   "svar": 0,
+   "forklaring": "Diagrammet viser aktører, use cases og systemets grænse. Selve forløbet og undtagelserne står i teksten, og derfor er teksten det vigtigste.",
+   "kilde": "UML Distilled, kap. 9"
+  },
+  {
+   "emne": "devops",
+   "niveau": 1,
+   "q": "Hvad er continuous integration (CI)?",
+   "valg": [
+    "Hver ændring bliver sendt automatisk til brugerne",
+    "Hver ændring bliver godkendt af driftsafdelingen",
+    "Hver ændring bliver samlet til én stor udgivelse",
+    "Hver ændring bliver bygget og testet automatisk"
+   ],
+   "svar": 3,
+   "forklaring": "CI handler om at samle og teste ofte. At sende automatisk til brugerne er continuous deployment.",
+   "kilde": "Lecture 12, slide 35"
+  },
+  {
+   "emne": "devops",
+   "niveau": 1,
+   "q": "Hvem eller hvad beslutter, at en ny version bliver udgivet, ved continuous delivery og ved continuous deployment?",
+   "valg": [
+    "Delivery: det sker automatisk. Deployment: et menneske",
+    "Delivery: kunden. Deployment: den, der skrev koden",
+    "Delivery: et testmiljø. Deployment: ledelsen",
+    "Delivery: et menneske. Deployment: det sker automatisk"
+   ],
+   "svar": 3,
+   "forklaring": "Begge har automatiske test. Ved delivery er alt klart, og nogen trykker på knappen. Ved deployment sker det af sig selv.",
+   "kilde": "Lecture 12, slide 35; softengbook.org/chapter10"
+  },
+  {
+   "emne": "devops",
+   "niveau": 1,
+   "q": "Hvad bruges et staging-miljø til i softwareudvikling?",
+   "valg": [
+    "At skrive ny kode uden at forstyrre de andre udviklere",
+    "At gemme en kopi af produktionens data som backup",
+    "At afprøve systemet en sidste gang i et miljø, der ligner produktion",
+    "At vise kunden systemet, efter at det er taget i brug"
+   ],
+   "svar": 2,
+   "forklaring": "Staging ligger lige før produktion. Ny kode skrives i udviklingsmiljøet, og en backup er noget andet.",
+   "kilde": "Lecture 12, slide 36"
+  },
+  {
+   "emne": "devops",
+   "niveau": 2,
+   "q": "En ny funktion er lagt i produktion, men brugerne må først se den på fredag. Hvad kan holde den skjult indtil da?",
+   "valg": [
+    "En ny branch",
+    "Et feature flag",
+    "En rollback",
+    "En runbook"
+   ],
+   "svar": 1,
+   "forklaring": "Koden er udgivet, men slukket, til man tænder den. En branch, der venter til fredag, giver en større og mere risikabel sammenlægning.",
+   "kilde": "Lecture 12, slide 35"
+  },
+  {
+   "emne": "devops",
+   "niveau": 2,
+   "q": "Hvorfor bør man bruge det samme Docker-image i test, staging og produktion?",
+   "valg": [
+    "Så det, der er testet, også er det, der kører",
+    "Så alle miljøer kan dele den samme database",
+    "Så hemmeligheder kan ligge fast inde i imaget",
+    "Så produktion ikke behøver egen konfiguration"
+   ],
+   "svar": 0,
+   "forklaring": "Bygger man nyt til hvert miljø, kan der snige sig forskelle ind. Konfiguration og hemmeligheder skal netop ligge uden for imaget, fordi de er forskellige.",
+   "kilde": "Lecture 12, slide 36"
+  },
+  {
+   "emne": "devops",
+   "niveau": 2,
+   "q": "To udviklere har arbejdet på hver sin Git-branch i seks uger, og nu passer koden ikke sammen. Hvilken arbejdsgang i continuous integration skal forhindre det?",
+   "valg": [
+    "At lægge små ændringer sammen ofte",
+    "At teste grundigt på hver sin branch",
+    "At skrive længere beskrivelser til commits",
+    "At vente med at lægge sammen til staging"
+   ],
+   "svar": 0,
+   "forklaring": "Det kaldes merge hell. Jo længere man venter, jo større bliver konflikterne. Test på hver sin branch viser ikke, om de passer sammen.",
+   "kilde": "softengbook.org/chapter10"
+  },
+  {
+   "emne": "devops",
+   "niveau": 3,
+   "q": "I jeres projekt kører GitHub automatisk lint og test, når I pusher til main, men intet bliver udrullet. Hvad har I så?",
+   "valg": [
+    "Continuous delivery",
+    "Continuous deployment",
+    "Continuous monitoring",
+    "Continuous integration"
+   ],
+   "svar": 3,
+   "forklaring": "I bygger og tester automatisk. Delivery kræver, at en ændring er klar til produktion med ét tryk, og I har intet staging- eller produktionsmiljø.",
+   "kilde": "Lecture 12, slide 35; .github/workflows/ci.yml"
+  },
+  {
+   "emne": "devops",
+   "niveau": 3,
+   "q": "I jeres projekt kører lint og test automatisk, men intet bliver udrullet. Hvad skal I tilføje for at komme videre mod continuous delivery?",
+   "valg": [
+    "Et manuelt møde, før hver ny branch oprettes",
+    "En anden CI-tjeneste i stedet for GitHub Actions",
+    "Et image fra CI, der lægges på et staging-miljø",
+    "En regel om at slå testene fra før hver udgivelse"
+   ],
+   "svar": 2,
+   "forklaring": "Der mangler et miljø, som ligner produktion, og et fast image at flytte. Direkte udgivelse er continuous deployment og for tidligt uden brugertest og overvågning.",
+   "kilde": "Lecture 12, slide 34-36"
+  }
+ ],
+ "eksamen": [
+  {
+   "emne": "udviklingsmetoder",
+   "type": "kritisk",
+   "q": "Hvilken udviklingsmetode har I brugt? Det står ikke i rapporten.",
+   "modelsvar": "Det er rigtigt, og det burde have stået der. Vi arbejdede trinvist med én funktion ad gangen. Hver funktion fik sin egen spec, plan og opgaver i Spec Kit, og derefter blev den bygget og testet. Hvert forløb ligner et lille vandfald, men samlet er det inkrementelt, fordi systemet voksede i seks dele, og vi rettede kursen undervejs. Midtvejsmødet med kunden er et godt eksempel, for det gav ønsker, som vi byggede i den sidste feature. Det var ikke Scrum. Vi skrev minisprints i vores aftaler ved projektstart, men rapporten beskriver ikke faste roller, sprint review eller retrospective. Fordelen ved vores måde var, at krav og kode fulgtes ad. Ulempen var, at kunden kun så resultater én gang undervejs. Med korte sprints og en demo hver uge havde vi måske opdaget tidligere, hvad agenten og produktionen havde brug for.",
+   "noegle": [
+    "Indrøm, at det mangler i rapporten",
+    "Inkrementelt, én feature ad gangen",
+    "Lille vandfald pr. feature",
+    "Ikke Scrum",
+    "Kun ét møde med feedback undervejs"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på iterativt og inkrementelt?",
+     "a": "Inkrementelt: man lægger dele til. Iterativt: man forbedrer det samme gennem flere runder."
+    },
+    {
+     "q": "Hvad er en Product Owner?",
+     "a": "Den, der ejer og prioriterer listen over ønsker i Scrum."
+    }
+   ],
+   "faelde": "At sige ”vi brugte Scrum”. Det kan I ikke vise."
+  },
+  {
+   "emne": "udviklingsmetoder",
+   "type": "fordele-ulemper",
+   "q": "Sammenlign vandfald og Scrum. Hvornår ville du vælge hvad?",
+   "modelsvar": "I vandfald tager man faserne én gang: krav, design, kode, test og drift. Fordelen er overblik, faste aftaler og god dokumentation. Ulempen er, at kunden først ser noget sent, så et misforstået krav bliver dyrt. I Scrum arbejder man i sprints på typisk en til fire uger, og hvert sprint ender med noget, der virker. Fordelen er hurtig feedback, og at man kan ændre retning. Ulempen er, at det kræver en kunde med tid, og at det kan være svært at love pris og indhold på forhånd. Jeg ville vælge vandfald eller V-modellen, når krav er stabile, og fejl er farlige, fx medicinsk udstyr. Jeg ville vælge Scrum, når man skal lære undervejs. Hos The Bank Live ændrede forståelsen sig efter hvert møde, og kunden var selv begyndt at ændre processen. Dér passer det agile bedst, men med skrevne krav til de dele, der har med persondata at gøre.",
+   "noegle": [
+    "Faser én gang mod korte sprints",
+    "Feedback sent mod tidligt",
+    "Krav til kundens tid",
+    "Stabile krav mod usikre krav",
+    "Valg for The Bank Live begrundet"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Er korte sprints altid bedst?",
+     "a": "Nej. Lange sprints giver mere arbejdsro og mindre tid til møder."
+    },
+    {
+     "q": "Hvad betyder det, at Scrum er empirisk?",
+     "a": "At man styrer efter det, man ser og lærer, i stedet for en fast plan."
+    }
+   ]
+  },
+  {
+   "emne": "udviklingsmetoder",
+   "type": "kobling",
+   "q": "Forklar V-modellen. Hvor er jeres projekt stærkt, og hvor er det svagt, hvis man måler det op mod den?",
+   "modelsvar": "V-modellen er et vandfald, der er bøjet op, så hver fase får sin egen test. Krav hører sammen med accepttest, systemdesign med systemtest, arkitektur med integrationstest og moduldesign med enhedstest. Kodningen ligger i bunden. Idéen er, at man planlægger testen samtidig med fasen, så man ikke først tænker på test til sidst. Vi er stærke i midten. Vi har mange integrationstest, som kalder API'et mod en rigtig database, og nogle få enhedstest af ren logik. Vi er svage øverst. Vi har klikket frontendens flows igennem i hånden, men vi har ikke målt ydelse eller lavet en sikkerhedsgennemgang, som hører til systemtest. Og accepttesten med rigtige brugere mangler helt. Det er uheldigt, for det er netop dér, man finder ud af, om kravene var rigtige. Så V'et viser meget klart, hvor vores næste arbejde ligger.",
+   "noegle": [
+    "Fase og test i par",
+    "Test planlægges samtidig med fasen",
+    "Stærk på integration",
+    "Svag på system- og accepttest",
+    "Øverst afgøres det, om kravene var rigtige"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilket par er let at bytte om på?",
+     "a": "System- og accepttest. Accepttest hører til kravene, systemtest til systemdesignet."
+    }
+   ]
+  },
+  {
+   "emne": "domaenemodel",
+   "type": "kritisk",
+   "q": "I har ingen domænemodel i rapporten, selvom det er et læringsmål. Hvorfor ikke, og hvad har I mistet?",
+   "modelsvar": "Det er en mangel, og jeg vil ikke lade, som om vi valgte den fra med en begrundelse, for den står ikke i rapporten. Det, der skete, er, at vi gik fra BPMN, brugerrejse og user stories direkte til datamodellen, som Spec Kit laver i Plan-trinnet. Den beskriver tabeller, nøgler og regler. Det er design. En domænemodel er analyse og skal laves først, i kundens sprog. Vi mistede en fælles ordliste. Hos The Bank Live betyder ord som show, setup, tourplan, hold og runde noget bestemt. Hvis vi havde tegnet dem på én side og læst stregerne højt for koordinatoren, kunne vi have opdaget misforståelser, før AI designede tabellerne. Der er dog nogle ting, som hjalp os: Datamodellen er i tredje normalform, og begreberne kommer fra kundens egne filer. Men ingen har godkendt modellen mod forretningen. Jeg vil gerne tegne den for dig nu.",
+   "noegle": [
+    "Indrøm manglen uden at opfinde en begrundelse",
+    "Sprang fra krav til datamodel",
+    "Analyse mod design",
+    "Mistet: fælles ordforråd kontrolleret med kunden",
+    "Tilbyd at tegne den"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Så tegn den.",
+     "a": "ET BUD, ikke fra rapporten: Artist 1 til mange Setup, Setup 1 til mange Show. Show og Freelancer er mange til mange med Bemanding imellem, hvor svaret ligger. Show 1 til mange Rettelse. En medarbejder kan være agent for mange artister."
+    },
+    {
+     "q": "Hvorfor ligger svaret på Bemanding?",
+     "a": "Fordi det gælder én freelancer til ét show, ligesom en karakter gælder én studerende på ét fag."
+    },
+    {
+     "q": "Hvad er forskellen på den og data-model.md?",
+     "a": "Domænemodellen har begreber og relationer. data-model.md har også datatyper, nøgler og tekniske kolonner."
+    }
+   ],
+   "faelde": "At kalde data-model.md en domænemodel."
+  },
+  {
+   "emne": "domaenemodel",
+   "type": "forklar",
+   "q": "Hvad er forskellen på en domænemodel og et klassediagram, og hvordan kommer man til en database?",
+   "modelsvar": "En domænemodel viser forretningens begreber og hvordan de hænger sammen, i brugernes sprog. Den bliver lavet i analysen og har ingen metoder og datatyper. Et klassediagram viser softwarens klasser. Det bliver lavet i designet og tilføjer datatyper, metoder, synlighed og tekniske klasser. Man finder domænemodellen i fire trin: navneord bliver til begreber, egenskaber til attributter, udsagnsord til relationer og antalsord til multiplicitet. Så læser man hver streg som to sætninger, fx en gæst har nul til mange bookinger, og en booking hører til én gæst. Til databasen bliver en klasse til en tabel og en attribut til en kolonne. Ved én til mange lægger man en fremmednøgle på mange-siden. Ved mange til mange laver man en koblingstabel. I vores database ligger artistens nøgle på setup, og freelancere og shows er forbundet med en koblingstabel.",
+   "noegle": [
+    "Analyse mod design",
+    "Hvad klassediagrammet tilføjer",
+    "Fire trin fra tekst til model",
+    "Læs stregen som to sætninger",
+    "Oversættelse til tabeller"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er en associationsklasse?",
+     "a": "Data, der hører til relationen. Prisen på et hotelværelse hører til kombinationen af værelsestype og sæson."
+    },
+    {
+     "q": "Er UML en metode?",
+     "a": "Nej, det er et visuelt sprog. Det siger ikke, hvad man skal gøre hvornår."
+    }
+   ]
+  },
+  {
+   "emne": "domaenemodel",
+   "type": "kritisk",
+   "q": "Hvem kontrollerede AI'ens datamodel mod forretningen? Hvilke beslutninger tog AI, som kunden burde have taget?",
+   "modelsvar": "Vi holdt løsningen op mod vores BPMN TO-BE, men vi har ikke skrevet ned, hvem der gennemgik selve datamodellen, og The Bank Live har ikke set den. Et par valg i modellen er i virkeligheden forretningsregler. Et eksempel er, hvornår to rækker er det samme show. Systemet sammenligner flere felter, fordi en dato kan flytte sig. Den regel bør koordinatoren sige god for, for en forkert sammenkobling giver en forkert plan. Et andet er, at et svar bliver overskrevet, hvis freelanceren svarer igen, så man kun ser det seneste. Vil produktionen kunne se, at nogen har ombestemt sig? Et tredje er, hvor længe persondata gemmes. Der er ingen fast frist, kun manuel sletning. Dem ville jeg tage med til kunden som tre korte spørgsmål og ikke som et diagram fuldt af tabeller. En domænemodel ville have gjort det nemmere at have den samtale tidligt.",
+   "noegle": [
+    "Løsningen er holdt op mod BPMN, men kunden har ikke set datamodellen",
+    "Regel for samme show",
+    "Svar bliver overskrevet",
+    "Frist for sletning mangler",
+    "Tag forretningsregler til kunden som spørgsmål"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor er det farligt, at AI tager valgene?",
+     "a": "De ligner tekniske detaljer, så ingen opdager, at de ændrer, hvordan forretningen arbejder."
+    },
+    {
+     "q": "Hvordan kan AI hjælpe her?",
+     "a": "Den kan tegne modellen hurtigt, fx i Mermaid. Mennesker skal afgøre, om den er rigtig."
+    }
+   ],
+   "faelde": "At sige, at 3NF beviser, at modellen er rigtig. Den kan være pænt normaliseret og stadig have forkerte begreber."
+  },
+  {
+   "emne": "ibrugtagning",
+   "type": "kritisk",
+   "q": "Jeres system kører med docker compose up. Kunne The Bank Live bruge det i morgen?",
+   "modelsvar": "Nej, ikke til rigtig drift. At det starter med én kommando, viser, at delene passer sammen, men det er en udviklingsopsætning. Der mangler hosting, en rigtig mailserver, login med Microsoft, en produktionsopsætning, backup og en uafhængig sikkerhedsgennemgang. Det tekniske er kun den ene halvdel. Der er heller ingen aftale om, hvem der ejer systemet, hvem man ringer til, når det fejler, eller hvordan brugerne bliver lært op. Og vigtigst: Løsningen giver produktionen et nyt ansvar, og dem har vi ikke talt med. Rapporten siger produktionsklar inden for rammerne af opgaven. Jeg ville i dag sige det tydeligere: Koden er forberedt til drift, men miljøet og organisationen er ikke. Det, de kunne gøre ret hurtigt, er en lille pilot med få artister, når login, mail, backup og sikkerhed er på plads.",
+   "noegle": [
+    "Klart nej",
+    "Teknisk: hosting, mail, login, backup og sikkerhed",
+    "Organisatorisk: ejer, support og oplæring",
+    "Produktionen er ikke spurgt",
+    "Pilot som vej frem"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad betyder produktionsklar?",
+     "a": "At rigtige brugere kan regne med systemet med rigtige data, og at nogen kan holde det kørende."
+    },
+    {
+     "q": "Hvad er forskellen på ibrugtagning og drift?",
+     "a": "Ibrugtagning er et projekt med en dato. Drift fortsætter, så længe systemet lever."
+    }
+   ],
+   "faelde": "At forsvare ordet ”produktionsklar” i stedet for at sige, hvad der mangler."
+  },
+  {
+   "emne": "ibrugtagning",
+   "type": "opfølgning",
+   "q": "Skal jeres system gå live hos The Bank Live, go eller no-go? Nævn de tre største blokeringer, og vælg en strategi for ibrugtagning.",
+   "modelsvar": "Mit svar er no-go til fuld drift i dag. De tre største blokeringer er efter min mening disse. Den første er sikkerhed og login, fordi systemet har persondata og fortrolige honorarer. Den anden er et driftsmiljø med hosting, rigtig mail og en backup, som vi har prøvet at gendanne. Den tredje er organisatorisk: Produktionen skal sige ja til at overtage holdafstemningen, og nogen skal eje systemet. Når det er på plads, ville jeg vælge en pilot: koordinatoren, én agent, én produktionsansvarlig og nogle få artister. I de første runder kunne den gamle proces køre ved siden af som kontrol. Risikoen er lav, og vi får den måling, vi mangler. Ulempen er dobbelt arbejde for en koordinator, der allerede har travlt, så perioden skal være kort. Big bang ville jeg undgå, fordi én forkert dato kan koste en freelancer et job.",
+   "noegle": [
+    "No-go med begrundelse",
+    "Sikkerhed og login",
+    "Driftsmiljø med testet backup",
+    "Produktionens ja og en ejer",
+    "Pilot, kort parallel periode"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvem beslutter go eller no-go?",
+     "a": "The Bank Live. Vi leverer evidensen og en anbefaling."
+    },
+    {
+     "q": "Hvad er de fire strategier?",
+     "a": "Big bang, parallel, faseopdelt og pilot."
+    }
+   ],
+   "faelde": "At præsentere strategien som noget fra rapporten. Det er dit eget bud."
+  },
+  {
+   "emne": "ibrugtagning",
+   "type": "kobling",
+   "q": "Hvad sker der, når jeres system er taget i brug? Hvilken slags vedligeholdelse får det brug for?",
+   "modelsvar": "Efter go-live begynder driften. Nogen skal overvåge, om systemet kører, hjælpe brugerne, tage backup og opdatere. Man deler vedligeholdelse i fire slags. Korrigerende er at rette fejl, fx hvis et show bliver koblet forkert. Adaptiv er at følge med omverdenen. Den bliver stor hos os, for når SystemOne får et API, skal importen skiftes ud. Perfektiv er forbedringer, som brugerne ønsker, fx at få shows direkte i sin kalender. Forebyggende er at undgå problemer senere, fx at dele den fil, som vores egen kontrol siger er for lang, og at opdatere biblioteker. I drift skelner man også mellem en incident og et problem. Hvis importen fejler en mandag, er det en incident, og den skal løses hurtigt. Fejler den hver mandag, er årsagen et problem, som man skal finde. Hos os mangler der en ejer og en runbook, så der er ingen, der kan gøre det endnu.",
+   "noegle": [
+    "Drift: overvågning, support og backup",
+    "Fire slags vedligeholdelse med egne eksempler",
+    "API-skiftet er adaptivt",
+    "Incident mod problem",
+    "Ejer og runbook mangler"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er en SLA?",
+     "a": "En aftale om serviceniveau, fx hvor meget oppetid kunden kan regne med."
+    },
+    {
+     "q": "Hvad er rollback?",
+     "a": "At gå tilbage til den forrige version, hvis den nye fejler."
+    }
+   ]
+  },
+  {
+   "emne": "use-cases",
+   "type": "fravalg",
+   "q": "Hvorfor brugte I user stories og ikke use cases, og hvad kunne en use case have givet jer?",
+   "modelsvar": "Rapporten begrunder ikke valget, så det her er min egen forklaring. User stories passede til os, fordi vores forståelse ændrede sig undervejs, og fordi Spec Kit starter med dem. De er korte og lette at rette. En use case beskriver et helt forløb: Hvem er aktøren, hvad er det normale forløb, og hvad kan gå anderledes? Det kunne vi have brugt til importen. Aktøren er koordinatoren, og målet er at få ugens shows ind uden dubletter. Udvidelserne ville være: Filen mangler kolonner, et show ligner et andet, eller en runde er allerede i gang. De undtagelser fandt vi først i specs og i gennemgangen. Med en use case havde vi tænkt på dem samlet og tidligere. Prisen er, at use cases tager længere tid at skrive og ajourføre. Jeg ville lave én til importen og nøjes med user stories til resten.",
+   "noegle": [
+    "Valget er ikke begrundet i rapporten",
+    "Stories passer til skiftende krav og Spec Kit",
+    "Use case: aktør, hovedforløb og udvidelser",
+    "Eksempel på importen",
+    "Koster mere tid"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Er et use case-diagram nok?",
+     "a": "Nej. Diagrammet er en indholdsfortegnelse, og værdien ligger i teksten."
+    },
+    {
+     "q": "Nævner studieordningen use cases?",
+     "a": "Ja, faget handler om at omsætte brugerrejser og processer til krav og use cases."
+    }
+   ],
+   "faelde": "At opfinde en begrundelse, som står i rapporten. Det gør den ikke."
+  },
+  {
+   "emne": "use-cases",
+   "type": "forklar",
+   "q": "Forklar, hvad en use case består af. Brug gerne et eksempel fra The Back Office.",
+   "modelsvar": "En use case er en tekst om, hvordan en aktør når et mål med systemet. Jeg tager et eksempel, som jeg selv har lavet til i dag: Freelanceren svarer på et show. Den primære aktør er freelanceren. Forudsætningen er, at den produktionsansvarlige har sendt en forespørgsel. Hovedforløbet er: Freelanceren skriver sin mail, logger ind med en engangskode, ser sine shows, svarer ja, og systemet gemmer svaret. Så kommer udvidelserne. Hvis koden er forkert eller udløbet, beder freelanceren om en ny. Man kan også svare direkte fra linket i mailen uden login. Hvis freelanceren svarer nej, skal der skrives en grund, og den produktionsansvarlige kan finde en afløser. Hvert trin viser, hvem der gør noget, og ikke hvilken knap der trykkes på. En aktør er en rolle og kan også være et andet system. Flere use cases kan dele et trin, fx login. Det kaldes include.",
+   "noegle": [
+    "Aktør og mål",
+    "Forudsætning",
+    "Hovedforløb i trin",
+    "Udvidelser for afvigelser",
+    "Ingen knapper og kode",
+    "Include"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er sea level?",
+     "a": "Et niveau, hvor use casen svarer til ét mål, som brugeren kan nå på få minutter til en halv time."
+    },
+    {
+     "q": "Hvordan bruger man den til test?",
+     "a": "Hovedforløbet bliver én test, og hver udvidelse bliver en mere."
+    }
+   ],
+   "faelde": "At tegne et diagram med tændstikmænd og tro, at det er selve use casen."
+  },
+  {
+   "emne": "devops",
+   "type": "forklar",
+   "q": "Hvad er DevOps, og hvad er forskellen på continuous integration, delivery og deployment?",
+   "modelsvar": "DevOps er en måde at arbejde på, hvor dem, der udvikler, og dem, der driver systemet, deler ansvaret. Før var det to afdelinger. Driften så først systemet lige før go-live, og så dukkede problemerne op. Med DevOps udgiver man små ændringer tit og automatiserer vejen. Continuous integration betyder, at hver ændring bliver bygget og testet automatisk. Continuous delivery betyder, at hver ændring også er klar til at komme i produktion, men et menneske trykker på knappen. Continuous deployment går et skridt videre: Består ændringen testene, går den i produktion af sig selv. Fordelen er hurtig feedback, og at små udgivelser er nemme at rulle tilbage. Ulempen er, at det kræver gode test og tid til at sætte op. Med et feature flag kan man også lægge ny kode i produktion og vente med at tænde for den.",
+   "noegle": [
+    "Fælles ansvar for udvikling og drift",
+    "CI: byg og test hver ændring",
+    "Delivery: menneske trykker",
+    "Deployment: automatisk",
+    "Kræver gode test"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Er DevOps et værktøj?",
+     "a": "Nej, det er kultur og praksis. Værktøjerne hjælper."
+    },
+    {
+     "q": "Hvad er merge hell?",
+     "a": "Store konflikter, når grene har levet for længe hver for sig."
+    }
+   ],
+   "faelde": "At bytte om på delivery og deployment."
+  },
+  {
+   "emne": "devops",
+   "type": "kobling",
+   "q": "Hvor langt er I med CI/CD, og hvad ville næste skridt være?",
+   "modelsvar": "Vi har CI, men ikke CD. Når der laves en pull request eller pushes til main, starter GitHub Actions hele systemet med Docker, kører lint og kører testene. Rene ændringer i dokumenter springes over for at spare på ressourcerne. Men der bliver ikke udrullet noget, for vi har kun udviklingsmiljøet. Et bud på næste skridt er at bygge ét fast image i CI og lægge det på et staging-miljø, fx i Azure, som vi anbefaler til hosting. Det skal være det samme image, der går videre til produktion, så det, vi har testet, også er det, der kører. Et menneske skal godkende udgivelsen. Så har vi continuous delivery. Jeg ville ikke vælge fuld automatisk udgivelse til The Bank Live. De udgiver ikke dagligt, frontenden har ingen automatiske test, og en fejl kan sende forkerte datoer til freelancere. Overvågning og en plan for rollback skal på plads først.",
+   "noegle": [
+    "CI ja, CD nej",
+    "Hvad workflowet gør",
+    "Fast image og staging",
+    "Menneskelig godkendelse",
+    "Hvorfor ikke fuld automatik"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor samme image alle steder?",
+     "a": "Så der ikke sniger sig forskelle ind mellem det testede og det, der kører."
+    },
+    {
+     "q": "Hvor skal hemmelighederne ligge?",
+     "a": "Uden for imaget, som miljøvariabler eller i platformens egen løsning."
+    }
+   ],
+   "faelde": "At kalde GitHub Actions for CI/CD, når intet bliver udrullet."
+  }
+ ]
+}

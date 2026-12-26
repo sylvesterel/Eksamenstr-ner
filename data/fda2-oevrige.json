@@ -1,0 +1,976 @@
+{
+ "emner": [
+  {
+   "id": "vsa",
+   "fag": "FDA",
+   "titel": "Value Stream Analysis / Mapping (VSA/VSM)",
+   "status": "fravalgt",
+   "kort": "En value stream-analyse kortlægger hele strømmen fra bestilling til kunde og viser, hvor meget af tiden der er arbejde, og hvor meget der er ventetid.",
+   "hvad": "Man tegner et kort med tre lag: information øverst, materialer eller sager i midten og en tidslinje nederst. For hvert trin skriver man arbejdstid, og mellem trinnene skriver man ventetid. Så kan man se, hvor stor en del af den samlede tid der giver værdi. Man tegner først den nuværende tilstand og derefter den ønskede.",
+   "bruges_til": "Til at finde ventetid, køer og flaskehalse i en proces, der gentages. Den er også god til at måle før og efter en ændring.",
+   "saadan": [
+    "Vælg én type produkt eller sag.",
+    "Følg den gennem hele strømmen, og tegn den nuværende tilstand.",
+    "Mål arbejdstid i trinnene og ventetid imellem dem.",
+    "Markér spild og flaskehalse.",
+    "Tegn den ønskede tilstand.",
+    "Lav en handlingsplan."
+   ],
+   "begreber": [
+    {
+     "term": "Lead time (gennemløbstid)",
+     "def": "Tiden fra start, til kunden har resultatet, inklusive al ventetid."
+    },
+    {
+     "term": "Cycle time",
+     "def": "Den tid, der faktisk arbejdes i et trin."
+    },
+    {
+     "term": "VA %",
+     "def": "Værdiskabende tid divideret med gennemløbstiden."
+    },
+    {
+     "term": "WIP",
+     "def": "Work in progress: sager, der er begyndt, men ikke færdige."
+    },
+    {
+     "term": "Current state map",
+     "def": "Kort over strømmen, som den er i dag."
+    },
+    {
+     "term": "Future state map",
+     "def": "Kort over strømmen, som man ønsker den."
+    },
+    {
+     "term": "Tidslinje",
+     "def": "Nederste lag i kortet, hvor ventetid og arbejdstid vises hver for sig."
+    }
+   ],
+   "fordele": [
+    "Gør ventetid synlig i tal.",
+    "Ser hele strømmen og ikke kun én afdeling.",
+    "God til at måle før og efter.",
+    "Peger på den største flaskehals."
+   ],
+   "ulemper": [
+    "Kræver målte tider.",
+    "Passer dårligere, når hver sag er forskellig.",
+    "Viser ikke roller og beslutninger så godt som BPMN.",
+    "Er udviklet til produktion og skal tilpasses kontorarbejde."
+   ],
+   "foelger_op": [
+    {
+     "id": "waste",
+     "tekst": "Sætter navn på de typer spild, som kortet viser."
+    },
+    {
+     "id": "five-whys",
+     "tekst": "Finder årsagen til den største ventetid."
+    },
+    {
+     "id": "bpmn",
+     "tekst": "Viser de roller og beslutninger, som kortet mangler."
+    }
+   ],
+   "eksempel": "I undervisningens hæfte ligger sagen stille i 14 dage i alt, mens der kun arbejdes på den i 585 sekunder. Næsten hele gennemløbstiden er altså ventetid.",
+   "fravalg": {
+    "hvorfor": "Rapporten (afsnit 3.3.3) fravælger den sammen med forretningsmodellerne, fordi formålet var at optimere den eksisterende proces. Det er et svagt argument, for metoden er netop lavet til det. Et bedre argument er, at vi ikke havde målte tider, og at problemet især var ansvar og beslutninger, som BPMN viser bedre.",
+    "kunne_have_givet": "En tidslinje for én tourplan: agentens godkendelse på 5 minutter til 5 dage, holdafstemning fra en uge til flere måneder og kun få timers egentligt arbejde. Det ville have vist vores hovedpointe om ventetid i ét billede og givet et tal at måle den nye proces op imod.",
+    "hvornaar": "Når ventetid er hovedproblemet, sagerne ligner hinanden, og man kan måle tiderne, fx når The Back Office har logget datoer i nogle måneder."
+   },
+   "billeder": [],
+   "kilder": [
+    "FDA PL LEAN Booklet, s. 30-31",
+    "FDA 6 Lean Simulation Game, slide 15-18",
+    "6sigma.us: Lean Problem Solving (Peterka)",
+    "Rapport 3.3.3"
+   ]
+  },
+  {
+   "id": "capability",
+   "fag": "FDA",
+   "titel": "Capability mapping",
+   "status": "fravalgt",
+   "kort": "Capability mapping viser, hvad en virksomhed skal kunne, uafhængigt af hvem der gør det, og hvordan det gøres.",
+   "hvad": "En business capability er en evne, virksomheden skal have for at nå sine mål. Den består af mennesker, processer og teknologi tilsammen. En proces beskriver hvordan, mens en capability beskriver hvad. Derfor ændrer kapabiliteter sig sjældent, selv om systemer og afdelinger gør. Man samler dem i et hierarkisk kort og kobler systemer på.",
+   "bruges_til": "Til at planlægge IT og investeringer på tværs af hele virksomheden. Man kan se huller, overlap og systemer, der gør det samme.",
+   "saadan": [
+    "Start med virksomhedens strategiske mål.",
+    "Find 5-10 overordnede kapabiliteter.",
+    "Bryd dem ned i to til tre niveauer.",
+    "Sørg for, at de ikke overlapper, og at intet mangler.",
+    "Vurdér og prioritér dem.",
+    "Kobl applikationer på, og find huller og dubletter."
+   ],
+   "begreber": [
+    {
+     "term": "Business capability",
+     "def": "Noget, virksomheden skal kunne for at nå et resultat. Navngives med et navneord, fx Holdafstemning."
+    },
+    {
+     "term": "Capability map",
+     "def": "Hierarkisk kort over en virksomheds kapabiliteter."
+    },
+    {
+     "term": "Proces mod capability",
+     "def": "Processen er hvordan, og kapabiliteten er hvad."
+    },
+    {
+     "term": "Robusthed",
+     "def": "At en evne bliver i virksomheden, selv om en bestemt person rejser eller bliver syg."
+    },
+    {
+     "term": "Application landscape",
+     "def": "Overblik over systemer, koblet til de kapabiliteter de støtter."
+    },
+    {
+     "term": "IT-roadmap",
+     "def": "Plan for, hvilke systemer og ændringer der kommer hvornår."
+    }
+   ],
+   "fordele": [
+    "Fælles sprog mellem forretning og IT.",
+    "Stabilt, også når organisationen ændrer sig.",
+    "Afslører overlap og huller i systemerne.",
+    "God støtte til store investeringer."
+   ],
+   "ulemper": [
+    "Abstrakt og svært at gøre konkret for medarbejdere.",
+    "Viser ikke flow, tid eller problemer.",
+    "Kan ikke måles direkte, kun gennem processerne bag.",
+    "Tungt for en lille virksomhed med ét problem."
+   ],
+   "foelger_op": [
+    {
+     "id": "digital-modenhed",
+     "tekst": "Kan vurdere, hvor moden hver evne er."
+    },
+    {
+     "id": "gap",
+     "tekst": "Viser forskellen mellem den nuværende og den ønskede evne."
+    },
+    {
+     "id": "bpmn",
+     "tekst": "Beskriver, hvordan en evne udføres i praksis."
+    }
+   ],
+   "eksempel": "Fra pensum: 'Available-to-Promise', altså at kunne love en leveringstid, er en capability. 'Tjek lagerbeholdning' er et trin i en proces, der støtter den.",
+   "fravalg": {
+    "hvorfor": "Rapporten (afsnit 3.3.4) vurderer, at digital modenhed og gap-analyse passer bedre til et projekt, der er afgrænset til én proces. Det holder, for capability mapping giver mest, når man ser på hele virksomheden.",
+    "kunne_have_givet": "Kapabiliteten 'Holdafstemning' ville have vist, at evnen reelt ligger hos produktionen, selv om ansvaret ligger hos koordinatoren. Den ville også vise, at evnen til at lave tourplaner ikke er robust, når den hænger på én person.",
+    "hvornaar": "Når virksomheden skal vælge et system for hele huset, lægge en IT-roadmap eller slås sammen med en anden."
+   },
+   "billeder": [],
+   "kilder": [
+    "FDA 8. BPMN to-be, slide 3-4 og 8-9",
+    "SAP LeanIX: What is Business Capability",
+    "LeanIX: Business Capabilities vs Business Processes (Naab)",
+    "IT Advisory: 5 grunde til at tænke kapabiliteter",
+    "Rapport 3.3.4"
+   ]
+  },
+  {
+   "id": "lean",
+   "fag": "FDA",
+   "titel": "Lean",
+   "status": "pensum",
+   "kort": "Lean handler om at give kunden mest mulig værdi med mindst muligt spild gennem jævnt flow og løbende forbedring.",
+   "hvad": "Lean kommer fra Toyota. Det er mere end en samling værktøjer. Det er en måde at tænke på, hvor man starter med kundens værdi, ser på hele strømmen og fjerner det, der står i vejen for et jævnt flow. Medarbejderne spiller en stor rolle, fordi de kender arbejdet bedst. I bogen Dette er lean beskrives det som en strategi, hvor flow kommer før det at holde alle beskæftiget.",
+   "bruges_til": "Til at gøre processer hurtigere og mere stabile uden bare at få folk til at løbe stærkere.",
+   "saadan": [
+    "Definér værdi set fra kunden.",
+    "Kortlæg værdistrømmen.",
+    "Skab flow uden køer og store bunker.",
+    "Lad kunden trække arbejdet igennem (pull).",
+    "Forbedr hele tiden, og stræb efter perfektion."
+   ],
+   "begreber": [
+    {
+     "term": "Muda",
+     "def": "Spild: arbejde, der ikke giver kunden værdi."
+    },
+    {
+     "term": "Mura",
+     "def": "Ujævnhed: arbejdet kommer i ryk i stedet for jævnt."
+    },
+    {
+     "term": "Muri",
+     "def": "Overbelastning af mennesker eller systemer."
+    },
+    {
+     "term": "Kaizen",
+     "def": "Små, løbende forbedringer i hverdagen."
+    },
+    {
+     "term": "Floweffektivitet",
+     "def": "Hvor stor en del af gennemløbstiden der giver værdi for den enkelte sag."
+    },
+    {
+     "term": "Ressourceeffektivitet",
+     "def": "Hvor stor en del af tiden medarbejdere og maskiner er i brug."
+    },
+    {
+     "term": "Pull",
+     "def": "Man går først i gang, når næste led har brug for det."
+    },
+    {
+     "term": "Jidoka",
+     "def": "Stop ved fejl, så de ikke bliver sendt videre."
+    },
+    {
+     "term": "Gemba",
+     "def": "Der, hvor arbejdet faktisk foregår."
+    },
+    {
+     "term": "Batch",
+     "def": "En bunke sager, der behandles samlet. Giver ofte ventetid."
+    }
+   ],
+   "fordele": [
+    "Kortere ventetid for kunden.",
+    "Mindre spild og færre fejl.",
+    "Bruger medarbejdernes viden.",
+    "Virker også uden store investeringer."
+   ],
+   "ulemper": [
+    "Kræver tålmodighed og ledelse, der bakker op.",
+    "Kan misbruges til bare at spare.",
+    "Skal tilpasses, når arbejdet er forskelligt fra gang til gang.",
+    "For lidt luft i systemet gør det sårbart."
+   ],
+   "foelger_op": [
+    {
+     "id": "waste",
+     "tekst": "Finder spildet i den konkrete proces."
+    },
+    {
+     "id": "vsa",
+     "tekst": "Kortlægger strømmen med tider."
+    },
+    {
+     "id": "five-whys",
+     "tekst": "Finder årsagen til problemerne."
+    },
+    {
+     "id": "bpm",
+     "tekst": "Er rammen for at styre og forbedre processer på tværs."
+    }
+   ],
+   "eksempel": "I Dette er lean tog et bileftersyn hos Toyota op til en uge, selv om der højst var tre timers arbejde. Et fast team og faste standarder fik det ned på 45 minutter.",
+   "billeder": [],
+   "kilder": [
+    "FDA Dette er lean, s. 70-77, 98-109 og 118-125",
+    "FDA The Lean Toolbox, s. 4-17 og 27-35",
+    "FDA PL LEAN Booklet",
+    "FDA 6 Lean Simulation Game, slide 2 og 15-18"
+   ]
+  },
+  {
+   "id": "digital-transformation",
+   "fag": "FDA",
+   "titel": "Digital transformation: data og arkitektur",
+   "status": "pensum",
+   "kort": "Digital transformation er grundlæggende ændringer i, hvordan en organisation skaber værdi ved hjælp af data og teknologi, og ikke bare nye systemer.",
+   "hvad": "Pensum er kapitler fra Pernille Kræmmergaards bog. Om data er pointen, at man skal gå fra kun at beskrive, hvad der er sket, til at kunne forudsige og anbefale. Det kræver styr på kvalitet, adgang og etik. Om arkitektur er rådet at være bundsolid indadtil og fleksibel udadtil. En stabil kerne skal være på plads, før man bygger hurtige løsninger udenpå.",
+   "bruges_til": "Til at vurdere, om en virksomheds data og systemer er klar til det, den gerne vil, og til at lægge en rækkefølge for ændringerne.",
+   "saadan": [
+    "Find ud af, hvad data skal bruges til i forretningen.",
+    "Få styr på kvalitet, betydning, adgang og etik.",
+    "Standardisér kernen, fx det system, der er kilden til data.",
+    "Byg fleksible løsninger uden på kernen.",
+    "Aftal, hvem der har ret til at beslutte hvad (IT-governance)."
+   ],
+   "begreber": [
+    {
+     "term": "System of record",
+     "def": "Det system, der er den officielle kilde til bestemte data."
+    },
+    {
+     "term": "Enterprise platform",
+     "def": "Den stabile, indadvendte del med drift, sikkerhed og fast styring."
+    },
+    {
+     "term": "Engagement platform",
+     "def": "Den fleksible, udadvendte del, hvor man møder brugere og hurtigt kan ændre."
+    },
+    {
+     "term": "Ambidekstralitet",
+     "def": "At kunne mestre både stabil drift og hurtig fornyelse på samme tid."
+    },
+    {
+     "term": "Deskriptiv analyse",
+     "def": "Viser, hvordan tilstanden er."
+    },
+    {
+     "term": "Diagnosticerende analyse",
+     "def": "Forklarer, hvad der skete, og hvorfor."
+    },
+    {
+     "term": "Prædiktiv analyse",
+     "def": "Forudsiger, hvad der sandsynligvis sker."
+    },
+    {
+     "term": "Præskriptiv analyse",
+     "def": "Anbefaler, hvad man bør gøre."
+    },
+    {
+     "term": "Data lake",
+     "def": "Rå data fra mange kilder uden et bestemt formål på forhånd."
+    },
+    {
+     "term": "Data warehouse",
+     "def": "Strukturerede data, der er gjort klar til bestemte formål."
+    },
+    {
+     "term": "IT-governance",
+     "def": "Hvem der har ret til at træffe hvilke beslutninger om IT."
+    }
+   ],
+   "fordele": [
+    "Kobler teknologi til strategi og kultur.",
+    "Viser, hvorfor kernen skal være stabil først.",
+    "Får etik og ansvar for data med."
+   ],
+   "ulemper": [
+    "Skrevet mest med store organisationer i tankerne.",
+    "Meget overordnet og giver ikke en færdig opskrift.",
+    "Faserne kan virke, som om alle skal samme vej."
+   ],
+   "foelger_op": [
+    {
+     "id": "digital-modenhed",
+     "tekst": "Placerer organisationen på de fem generationer."
+    },
+    {
+     "id": "dataarkitektur",
+     "tekst": "Viser, hvordan data konkret skal ligge og flyde."
+    },
+    {
+     "id": "arkitektur-grundbegreber",
+     "tekst": "Giver begreberne til at beskrive kernen og lagene udenpå."
+    }
+   ],
+   "eksempel": "Bogen bruger Vestas: Sensordata fra møllerne hjælper med at vælge placering og skifte dele, før de går i stykker.",
+   "billeder": [],
+   "kilder": [
+    "FDA Digital transformation, data (Kræmmergaard 2019), s. 109-119",
+    "FDA Digital transformation, arkitektur (Kræmmergaard 2019), s. 93-107"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "emne": "vsa",
+   "niveau": 1,
+   "q": "Hvad viser et value stream map, som en BPMN-model ikke viser direkte?",
+   "valg": [
+    "Beskeder mellem parter",
+    "Arbejdstid og ventetid",
+    "Beslutninger og veje",
+    "Roller og ansvar"
+   ],
+   "svar": 1,
+   "forklaring": "Tidslinjen er det særlige ved metoden. Roller, beslutninger og beskeder er netop det, BPMN er god til.",
+   "kilde": "FDA PL LEAN Booklet, s. 30-31"
+  },
+  {
+   "emne": "vsa",
+   "niveau": 1,
+   "q": "Hvad betyder 'lead time' i en value stream-analyse?",
+   "valg": [
+    "Den tid, en leder bruger på at godkende",
+    "Den tid, der arbejdes aktivt i ét bestemt trin",
+    "Hele tiden fra start til kunden har resultatet",
+    "Tiden mellem to kunders bestillinger"
+   ],
+   "svar": 2,
+   "forklaring": "Lead time tæller også ventetid. Den aktive arbejdstid i et trin er cycle time, og de to bliver ofte forvekslet.",
+   "kilde": "FDA PL LEAN Booklet, s. 30-31"
+  },
+  {
+   "emne": "vsa",
+   "niveau": 2,
+   "q": "I en value stream-analyse tager en sag 10 dage. Der arbejdes på den i én dag, og hele den dag giver værdi. Hvad er den værdiskabende andel (VA %)?",
+   "valg": [
+    "90 %",
+    "1 %",
+    "11 %",
+    "10 %"
+   ],
+   "svar": 3,
+   "forklaring": "Værdiskabende tid divideret med gennemløbstid er 1 ud af 10. De 90 % er ventetiden.",
+   "kilde": "FDA 6 Lean Simulation Game, slide 17-18"
+  },
+  {
+   "emne": "vsa",
+   "niveau": 2,
+   "q": "Hvad er det første skridt, når man laver en value stream-analyse?",
+   "valg": [
+    "Vælge én type sag at følge",
+    "Fjerne det største spild",
+    "Tegne den ønskede tilstand",
+    "Skrive en handlingsplan"
+   ],
+   "svar": 0,
+   "forklaring": "Man skal vide, hvad man følger, før man kan måle noget. Den ønskede tilstand og planen kommer til sidst.",
+   "kilde": "6sigma.us: Lean Problem Solving"
+  },
+  {
+   "emne": "vsa",
+   "niveau": 2,
+   "q": "En value stream-analyse følger én typisk sag fra start til slut. Hvornår kan den derfor ikke bruges?",
+   "valg": [
+    "Når hver sag følger sin egen vej",
+    "Når den samme sag gentages tit",
+    "Når ventetiden er meget lang",
+    "Når flere afdelinger er med"
+   ],
+   "svar": 0,
+   "forklaring": "Kortet bygger på en strøm, der ligner sig selv. Lang ventetid og mange afdelinger er derimod gode grunde til at bruge det.",
+   "kilde": "FDA PL LEAN Booklet, s. 30"
+  },
+  {
+   "emne": "vsa",
+   "niveau": 3,
+   "q": "I fravalgte value stream-analyse, fordi I ikke ville ændre virksomhedens måde at fungere på. Hvad bruger man metoden til, så begrundelsen ikke passer?",
+   "valg": [
+    "At vælge et nyt it-system til virksomheden",
+    "At optimere en proces, der allerede findes",
+    "At beskrive virksomhedens kunder og behov",
+    "At ændre den måde, firmaet tjener penge på"
+   ],
+   "svar": 1,
+   "forklaring": "Rapporten siger, at man ville optimere den eksisterende proces. Det er præcis, hvad metoden kan. Den hører ikke til forretningsmodellerne.",
+   "kilde": "Rapport 3.3.3"
+  },
+  {
+   "emne": "vsa",
+   "niveau": 3,
+   "q": "En value stream-analyse kræver målte tider for hvert trin. Hvorfor ville den have været svær at lave hos The Bank Live?",
+   "valg": [
+    "Processen havde for mange roller til at blive tegnet",
+    "Metoden kan kun bruges på en hel virksomhed",
+    "I havde kun skøn over tider og ingen målinger",
+    "Processen havde ingen ventetid at vise på kortet"
+   ],
+   "svar": 2,
+   "forklaring": "Uden målte tider bliver tidslinjen usikker. Argumentet står ikke i rapporten, så nævn det selv. Ventetid var derimod jeres hovedproblem, så det taler for metoden.",
+   "kilde": "Rapport 3.3.3 og 6.1"
+  },
+  {
+   "emne": "vsa",
+   "niveau": 3,
+   "q": "En value stream-analyse måler tid i en proces. Hvad kunne I vise ved at lave den før og efter jeres løsning hos The Bank Live?",
+   "valg": [
+    "At medarbejderne er blevet gladere",
+    "At kunderne betaler mere pr. show",
+    "At koden i systemet er blevet bedre",
+    "At gennemløbstiden er blevet kortere"
+   ],
+   "svar": 3,
+   "forklaring": "Metoden måler tid i strømmen. Det er et bedre mål for jeres løsning end antal aktiviteter, fordi problemet er ventetid.",
+   "kilde": "FDA PL LEAN Booklet, s. 30-31; Rapport 6.4"
+  },
+  {
+   "emne": "capability",
+   "niveau": 1,
+   "q": "Hvad beskriver en business capability?",
+   "valg": [
+    "Hvad virksomheden skal kunne",
+    "Hvem der har ansvaret for hvad",
+    "Hvordan virksomheden arbejder",
+    "Hvornår en opgave skal udføres"
+   ],
+   "svar": 0,
+   "forklaring": "Capability er hvad, og proces er hvordan. Ansvar vises fx i en RACI.",
+   "kilde": "FDA 8. BPMN to-be, slide 3-4"
+  },
+  {
+   "emne": "capability",
+   "niveau": 1,
+   "q": "Hvilket af disse navne er en business capability og ikke et trin i en proces?",
+   "valg": [
+    "Ret datoer i Excel",
+    "Udskriv tourplanen",
+    "Send mail til holdet",
+    "Holdafstemning"
+   ],
+   "svar": 3,
+   "forklaring": "En capability er et navneord for en evne. De tre andre er konkrete handlinger, som hører til i en proces.",
+   "kilde": "FDA 8. BPMN to-be, slide 3-4"
+  },
+  {
+   "emne": "capability",
+   "niveau": 2,
+   "q": "Hvorfor ændrer en virksomheds business capabilities sig sjældnere end dens processer?",
+   "valg": [
+    "De er beskrevet i lovgivningen for branchen",
+    "De siger ikke noget om metode eller system",
+    "De handler kun om medarbejdernes uddannelse",
+    "De bliver kun opdateret af topledelsen"
+   ],
+   "svar": 1,
+   "forklaring": "Behovet for at kunne afstemme hold består, selv om man skifter fra mail til en app. Uddannelse er kun en del af en capability.",
+   "kilde": "LeanIX (Naab); SAP LeanIX: What is Business Capability"
+  },
+  {
+   "emne": "capability",
+   "niveau": 2,
+   "q": "Hvilke tre dele består en business capability af ifølge undervisningens artikel fra IT Advisory?",
+   "valg": [
+    "Input, trin og output",
+    "Budget, tidsplan og kvalitet",
+    "Mennesker, teknologi og organisation",
+    "Kunder, kanaler og indtægter"
+   ],
+   "svar": 2,
+   "forklaring": "Den er organisationens samlede evne og ikke kun de ansattes kompetencer. Kunder, kanaler og indtægter er fra Business Model Canvas.",
+   "kilde": "IT Advisory: 5 grunde til at tænke kapabiliteter"
+  },
+  {
+   "emne": "capability",
+   "niveau": 2,
+   "q": "På et capability map kan man skrive, hvilke systemer der støtter hver evne. Hvilket problem med systemerne kan man så få øje på?",
+   "valg": [
+    "At to systemer støtter den samme evne",
+    "At et system svarer for langsomt",
+    "At et system har fejl i koden",
+    "At et system er svært at lære"
+   ],
+   "svar": 0,
+   "forklaring": "Kortet viser overlap og huller i systemerne. Fart, kodefejl og brugervenlighed skal undersøges på andre måder.",
+   "kilde": "FDA 8. BPMN to-be, slide 8"
+  },
+  {
+   "emne": "capability",
+   "niveau": 3,
+   "q": "Hvilken begrundelse giver jeres rapport for at fravælge capability mapping?",
+   "valg": [
+    "I kunne ikke få et interview med koordinatoren",
+    "I havde allerede lavet et kort over kapabiliteter",
+    "I skulle vælge et nyt system til hele virksomheden",
+    "I arbejdede med én proces og ikke hele virksomheden"
+   ],
+   "svar": 3,
+   "forklaring": "Metoden giver mest på tværs af en virksomhed. Skulle I vælge system til hele huset, ville det netop være et argument for den.",
+   "kilde": "Rapport 3.3.4"
+  },
+  {
+   "emne": "capability",
+   "niveau": 3,
+   "q": "Capability mapping viser, hvilke evner en virksomhed har, og hvor sårbare de er. Hvilket fund hos The Bank Live ville det have vist?",
+   "valg": [
+    "At agentens godkendelse kan tage op til fem dage",
+    "At artistholdet er en ekstern part i BPMN-modellen",
+    "At evnen til at lave tourplaner hænger på én person",
+    "At antallet af aktiviteter faldt fra 22 til 12"
+   ],
+   "svar": 2,
+   "forklaring": "En robust evne forsvinder ikke med en nøgleperson. Det svarer til jeres rodårsag om, at koordinatoren er uundværlig. Fem dages ventetid ses bedre i en tidslinje.",
+   "kilde": "IT Advisory: 5 grunde til at tænke kapabiliteter; Bilag 13"
+  },
+  {
+   "emne": "lean",
+   "niveau": 1,
+   "q": "Lean bygger på Womack og Jones' fem principper. Hvilket kommer først?",
+   "valg": [
+    "Skab flow uden køer",
+    "Lad kunden trække arbejdet",
+    "Stræb efter perfektion",
+    "Definér værdi set fra kunden"
+   ],
+   "svar": 3,
+   "forklaring": "Man kan ikke vide, hvad der er spild, før man ved, hvad der er værdi. Flow, pull og perfektion bygger ovenpå.",
+   "kilde": "FDA The Lean Toolbox, s. 12-13"
+  },
+  {
+   "emne": "lean",
+   "niveau": 1,
+   "q": "Hvad betyder det japanske ord muri i Lean?",
+   "valg": [
+    "Overbelastning",
+    "Spild",
+    "Ujævnhed",
+    "Forbedring"
+   ],
+   "svar": 0,
+   "forklaring": "Muri er overbelastning, mura er ujævnhed, og muda er spild. Forbedring hedder kaizen.",
+   "kilde": "FDA The Lean Toolbox, s. 5-7"
+  },
+  {
+   "emne": "lean",
+   "niveau": 2,
+   "q": "Hvad vil det sige, at en proces har høj floweffektivitet i Lean?",
+   "valg": [
+    "Medarbejderne har travlt hele dagen",
+    "Sagen får værdi en stor del af tiden",
+    "Der ligger altid en bunke sager klar",
+    "Maskinerne kører uden at stå stille"
+   ],
+   "svar": 1,
+   "forklaring": "Flow ses fra sagens eller kundens side. At alle har travlt, er ressourceeffektivitet, og det kan sagtens give lang ventetid.",
+   "kilde": "FDA Dette er lean, s. 98-109"
+  },
+  {
+   "emne": "lean",
+   "niveau": 2,
+   "q": "Alle i et team har travlt, men kunden venter længe. Hvor ligger teamet i Leans effektivitetsmatrix?",
+   "valg": [
+    "Effektivt ocean",
+    "Den perfekte tilstand",
+    "Effektive øer",
+    "Ørken"
+   ],
+   "svar": 2,
+   "forklaring": "Høj ressourceeffektivitet og lav floweffektivitet kaldes effektive øer. Det ligner koordinatoren, der har travlt, mens tourplanen ligger stille.",
+   "kilde": "FDA Dette er lean, s. 98-109"
+  },
+  {
+   "emne": "lean",
+   "niveau": 2,
+   "q": "Hvad betyder pull i Lean?",
+   "valg": [
+    "At næste led bestemmer, hvornår man går i gang",
+    "At medarbejderne arbejder hurtigere ved travlhed",
+    "At ledelsen skubber opgaver ud i organisationen",
+    "At man laver så meget som muligt på forhånd"
+   ],
+   "svar": 0,
+   "forklaring": "Med pull laver man kun det, der er brug for. At producere på forhånd er push og giver let overproduktion.",
+   "kilde": "FDA The Lean Toolbox, s. 12-13"
+  },
+  {
+   "emne": "lean",
+   "niveau": 2,
+   "q": "Hvad er kaizen i Lean?",
+   "valg": [
+    "Ét stort projekt, som ændrer det hele",
+    "En tavle, som viser dagens opgaver",
+    "En kontrol, som stopper ved fejl",
+    "Små forbedringer, som sker løbende"
+   ],
+   "svar": 3,
+   "forklaring": "Kaizen er løbende forbedring. At tænke processen helt forfra er Business Process Reengineering, og at stoppe ved fejl er jidoka.",
+   "kilde": "FDA PL LEAN Booklet, s. 34-37"
+  },
+  {
+   "emne": "lean",
+   "niveau": 3,
+   "q": "Hvorfor kan det ifølge Lean være klogt at have lidt ledig kapacitet?",
+   "valg": [
+    "Spild kan kun fjernes af folk, der ikke har opgaver",
+    "Medarbejdere arbejder altid langsommere under pres",
+    "Køer vokser voldsomt, når belastningen er meget høj",
+    "Kunden betaler mere, når der er folk, som ikke har travlt"
+   ],
+   "svar": 2,
+   "forklaring": "Når man nærmer sig 80-90 procents belastning, skal der kun lidt variation til, før alt hober sig op.",
+   "kilde": "FDA The Lean Toolbox, s. 5-7"
+  },
+  {
+   "emne": "digital-transformation",
+   "niveau": 1,
+   "q": "Hvad er et system of record?",
+   "valg": [
+    "Den officielle kilde til bestemte data",
+    "En app, som kunderne bruger på mobilen",
+    "En sikkerhedskopi af alle virksomhedens data",
+    "En log over alle ændringer i et system"
+   ],
+   "svar": 0,
+   "forklaring": "Det er kernen, som andre systemer stoler på. For The Bank Live er det SystemOne.",
+   "kilde": "Kræmmergaard (2019), s. 100"
+  },
+  {
+   "emne": "digital-transformation",
+   "niveau": 1,
+   "q": "En virksomhed vil have dataanalyse, der foreslår, hvad den bør gøre. Hvilken type analyse er det?",
+   "valg": [
+    "Deskriptiv",
+    "Præskriptiv",
+    "Diagnosticerende",
+    "Prædiktiv"
+   ],
+   "svar": 1,
+   "forklaring": "Præskriptiv anbefaler en handling. Prædiktiv ligger tæt på, men siger kun, hvad der sandsynligvis sker.",
+   "kilde": "Kræmmergaard (2019), figur 11"
+  },
+  {
+   "emne": "digital-transformation",
+   "niveau": 2,
+   "q": "Hvilken slags data ligger i en data lake, og hvilken slags ligger i et data warehouse?",
+   "valg": [
+    "En lake har små data, og et warehouse har store data",
+    "En lake har kundedata, og et warehouse har data om ansatte",
+    "En lake har nye data, og et warehouse har kun gamle data",
+    "En lake har rå data, og et warehouse har klargjorte data"
+   ],
+   "svar": 3,
+   "forklaring": "Forskellen er struktur og formål. Uden styring kan en data lake blive til en sump, hvor ingen kan finde noget.",
+   "kilde": "Kræmmergaard (2019), s. 109-119"
+  },
+  {
+   "emne": "digital-transformation",
+   "niveau": 2,
+   "q": "Kræmmergaard skriver, at en arkitektur skal være 'bundsolid indadtil og fleksibel udadtil'. Hvad betyder det?",
+   "valg": [
+    "Ét stort system, som både kunder og medarbejdere deler",
+    "Stærk sikkerhed udadtil og frie rammer for medarbejderne",
+    "Stabil kerne med løsninger udenpå, der let kan ændres",
+    "Faste priser internt og fleksible priser over for kunderne"
+   ],
+   "svar": 2,
+   "forklaring": "Kernen skal være standardiseret og pålidelig. Udenpå kan man eksperimentere uden at ødelægge driften.",
+   "kilde": "Kræmmergaard (2019), s. 93-107"
+  },
+  {
+   "emne": "digital-transformation",
+   "niveau": 2,
+   "q": "Kræmmergaard beskriver fire faser i en virksomheds it-arkitektur. Hvilken fase er man i, når man har mange lokale systemer, der ikke taler sammen?",
+   "valg": [
+    "Rationel data",
+    "Modulær",
+    "Standardiseret teknologi",
+    "Silo"
+   ],
+   "svar": 3,
+   "forklaring": "Silofasen er den første. I den næste fase får man fælles teknologi, og først i den tredje bliver data og kerneprocesser fælles.",
+   "kilde": "Kræmmergaard (2019), figur 8"
+  },
+  {
+   "emne": "digital-transformation",
+   "niveau": 3,
+   "q": "Kræmmergaard anbefaler en stabil it-kerne med fleksible løsninger udenpå. Hvad er kernen, og hvad ligger udenpå, i jeres løsning?",
+   "valg": [
+    "SystemOne er kernen, og The Back Office ligger udenpå",
+    "The Back Office er kernen, og SystemOne ligger udenpå",
+    "Excel er kernen, og SystemOne ligger udenpå",
+    "Outlook er kernen, og The Back Office ligger udenpå"
+   ],
+   "svar": 0,
+   "forklaring": "SystemOne er stadig kilden til shows, og The Back Office er et lag, der er lettere at ændre.",
+   "kilde": "Kræmmergaard (2019), s. 100-102; Rapport 7.1"
+  },
+  {
+   "emne": "digital-transformation",
+   "niveau": 3,
+   "q": "Hvad handler IT-governance om, og hvad handler IT-management om, hos Kræmmergaard?",
+   "valg": [
+    "Governance vælger systemerne, og management fordeler retten til at beslutte",
+    "Governance styrer leverandørerne, og management styrer de ansatte i it",
+    "Governance fordeler retten til at beslutte, og management vælger systemerne",
+    "Governance handler om sikkerhed, og management handler om økonomi"
+   ],
+   "svar": 2,
+   "forklaring": "Governance fastlægger, hvem der må beslutte hvad, og hvem der står til ansvar. Management træffer de konkrete beslutninger inden for de rammer, fx hvilke systemer man investerer i.",
+   "kilde": "Kræmmergaard (2019), s. 93-107"
+  },
+  {
+   "emne": "digital-transformation",
+   "niveau": 3,
+   "q": "Medarbejderne hos The Bank Live skriver de samme oplysninger om shows forskelligt i SystemOne. Hvilket dataområde handler problemet om?",
+   "valg": [
+    "Datasikkerhed",
+    "Datakvalitet",
+    "Datatransparens",
+    "Datadeling"
+   ],
+   "svar": 1,
+   "forklaring": "Når de samme ting skrives forskelligt, er kvaliteten lav, og analyser bliver ikke bedre end de data, de bygger på.",
+   "kilde": "Kræmmergaard (2019), tabel 6; Bilag 17"
+  }
+ ],
+ "eksamen": [
+  {
+   "emne": "vsa",
+   "type": "fravalg",
+   "q": "Hvorfor fravalgte I value stream-analysen, når I selv siger, at ventetid er problemet?",
+   "modelsvar": "Det er et godt spørgsmål, og jeg synes faktisk, at vores begrundelse i rapporten er for tynd. Vi skriver, at formålet var at optimere den eksisterende proces, men det er netop det, metoden er lavet til. Den bedre forklaring er, at vi ikke havde målte tider. Vi havde skøn fra interviewet, for eksempel at en godkendelse kan tage fra fem minutter til fem dage. Med så stort et spænd bliver en tidslinje usikker. Vores problem handlede også om, hvem der har ansvaret, og hvor processen går i ring, og det viser BPMN bedre. Men metoden kunne have givet noget, vi mangler: ét billede, hvor man ser få timers arbejde over for uger med ventetid. Det ville også have givet et tal, som vi kunne måle den nye proces op imod. I dag ville vi lave en enkel udgave med de skøn, vi havde.",
+   "noegle": [
+    "Begrundelsen i rapporten er svag",
+    "Kun skøn og ingen målinger",
+    "BPMN viser ansvar og løkker",
+    "Kunne have vist ventetid i tal",
+    "I dag: en enkel udgave"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på lead time og cycle time?",
+     "a": "Lead time er hele forløbet med ventetid. Cycle time er den tid, der arbejdes i et trin."
+    },
+    {
+     "q": "Hvordan ville I skaffe tiderne?",
+     "a": "Ved at notere datoer for hver tourplan: hvornår den blev lavet, godkendt, afstemt og sendt."
+    }
+   ],
+   "faelde": "At gentage rapportens begrundelse uden at se, at den er svag."
+  },
+  {
+   "emne": "vsa",
+   "type": "forklar",
+   "q": "Hvordan laver man en value stream map?",
+   "modelsvar": "Man vælger først én type sag, for os kunne det være én tourplan. Så følger man den fra start til slut og tegner trinnene som bokse. Mellem boksene viser man, hvor sagen ligger og venter. Øverst tegner man informationen, for eksempel mails og beskeder. Nederst laver man en tidslinje med ventetid og arbejdstid hver for sig. Til sidst lægger man tallene sammen. I undervisningens eksempel er der 14 dages ventetid og under ti minutters arbejde, og det siger det hele. Når man har kortet over nutiden, markerer man spildet, tegner den ønskede tilstand og laver en handlingsplan. Det vigtige er, at man måler og ikke gætter. Metoden kommer fra produktion, men kan godt bruges på kontorarbejde, hvor lageret bare er en indbakke eller en bunke papirer.",
+   "noegle": [
+    "Vælg én sag",
+    "Trin og ventetid",
+    "Information og tidslinje",
+    "Nuværende og ønsket tilstand",
+    "Mål i stedet for at gætte"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er 'lager' på et kontor?",
+     "a": "Sager, der ligger og venter, for eksempel tourplaner på agentens bord."
+    }
+   ]
+  },
+  {
+   "emne": "vsa",
+   "type": "kobling",
+   "q": "Hvordan ville BPMN og value stream mapping supplere hinanden hos jer?",
+   "modelsvar": "De svarer på hver sit spørgsmål. BPMN viser, hvem der gør hvad, og hvad der afgør vejen. En value stream map viser, hvor lang tid det tager, og hvor sagen ligger stille. I vores BPMN kan man se, at tourplanen skal godkendes hos agenten og afstemmes med produktionen. Men man kan ikke se, om det er godkendelsen eller afstemningen, der koster mest. Med en tidslinje ville man se, at afstemningen kan tage langt længere tid, fra en uge til flere måneder. Så ville det være endnu tydeligere, hvorfor vi flyttede netop det ansvar. Omvendt kan value stream-kortet ikke vise løkkerne og rollerne særlig godt. Et bud på en god rækkefølge er derfor BPMN først, så alle er enige om forløbet, og derefter tid på de vigtigste trin. Til sidst kan man måle det samme igen, når den nye proces er i brug.",
+   "noegle": [
+    "BPMN: hvem og hvilken vej",
+    "VSM: hvor længe",
+    "Afstemningen koster mest tid",
+    "BPMN først, tid bagefter",
+    "Måling før og efter"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Kunne I bare skrive tider på jeres BPMN?",
+     "a": "Ja, det ville være en god mellemvej. Det er ikke en del af standardens symboler, men man kan sætte noter på."
+    }
+   ]
+  },
+  {
+   "emne": "capability",
+   "type": "fravalg",
+   "q": "Hvorfor brugte I ikke capability mapping?",
+   "modelsvar": "Capability mapping viser, hvad en virksomhed skal kunne, uafhængigt af hvem der gør det, og hvilket system der bruges. Metoden er stærk, når man ser på hele virksomheden, for eksempel hvis man skal lægge en plan for IT eller vælge et stort system. Vi arbejdede med én proces, og kunden ville gerne vide, hvor digitalt modne de var. Derfor passede digital modenhed og gap-analyse bedre. Jeg synes, at det valg holder. Men tankegangen ville have hjulpet på ét punkt. Hvis vi havde beskrevet holdafstemning som en evne, var det blevet tydeligt, at evnen ligger hos produktionen, mens ansvaret ligger hos koordinatoren. Vi ville også have set, at evnen til at lave tourplaner ikke er robust, når den afhænger af én person. Det nåede vi frem til alligevel, men gennem BPMN og 5 Whys.",
+   "noegle": [
+    "Hvad i stedet for hvordan",
+    "Bedst til hele virksomheden",
+    "Modenhed og gap passede til én proces",
+    "Kunne vise evne mod ansvar",
+    "Robusthed"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvornår ville du vælge den?",
+     "a": "Hvis The Bank Live skulle vælge system for hele huset eller lægges sammen med en anden virksomhed."
+    },
+    {
+     "q": "Hvad er forskellen på en capability og en kompetence?",
+     "a": "En kompetence hører til en person. En capability er hele organisationens evne med mennesker, processer og teknologi."
+    }
+   ],
+   "faelde": "At forveksle capability med medarbejdernes kompetencer."
+  },
+  {
+   "emne": "capability",
+   "type": "forklar",
+   "q": "Hvad er forskellen på en capability og en proces?",
+   "modelsvar": "En capability er det, virksomheden skal kunne. En proces er måden, det bliver gjort på. Et eksempel fra vores projekt kunne være holdafstemning. Det er en evne, The Bank Live altid har brug for, uanset om de bruger mail, papir eller en app. Processen er derimod de konkrete trin: spørg produktionen, vent på svar, ret listen og send planen. Den ændrer vi, når vi går fra den gamle til den nye model, men evnen er den samme. Derfor er kapabiliteter gode til at planlægge efter, fordi de er stabile. Processer er gode til at udføre og måle. Man kan faktisk ikke måle en capability direkte, kun hvor godt processerne bag den klarer sig. For en IT-arkitekt er kapabiliteter nyttige, fordi de forbinder strategien med systemerne uden at låse sig fast på en bestemt teknologi.",
+   "noegle": [
+    "Hvad mod hvordan",
+    "Eksempel med holdafstemning",
+    "Stabil mod foranderlig",
+    "Planlægning mod udførelse",
+    "Måles gennem processerne"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan finder man kapabiliteter?",
+     "a": "Man kan starte med SIPOC og BPMN og oversætte roller og opgaver til evner."
+    }
+   ]
+  },
+  {
+   "emne": "lean",
+   "type": "forklar",
+   "q": "Hvad er Lean, og hvordan har I brugt det?",
+   "modelsvar": "Lean er en måde at tænke på, hvor man starter med, hvad kunden får værdi af, og fjerner det, der står i vejen. De fem principper er værdi, værdistrøm, flow, pull og perfektion. Vi har ikke indført Lean hos The Bank Live, men vi har brugt to af værktøjerne: spildanalysen og 5 Whys. De hjalp os med at se, at problemet ikke er, at folk arbejder for langsomt. Koordinatoren har travlt, men tourplanen ligger stille og venter på andre. I bogen Dette er lean kalder man det effektive øer: høj udnyttelse af folk, men dårligt flow for sagen. Derfor hjælper det ikke at bede koordinatoren om at skynde sig. Man skal fjerne ventetiden mellem personerne. Det er også derfor, vi flyttede ansvaret for holdet i stedet for kun at lave en hurtigere eksport.",
+   "noegle": [
+    "Værdi og flow",
+    "De fem principper",
+    "Brugt: waste og 5 Whys",
+    "Effektive øer",
+    "Flow før travlhed"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på flow- og ressourceeffektivitet?",
+     "a": "Flow handler om, hvor hurtigt sagen kommer igennem. Ressource handler om, hvor travlt folk har."
+    },
+    {
+     "q": "Er Lean det samme som at spare?",
+     "a": "Nej. Målet er værdi og flow. Bruges det kun til at fyre folk, mister man deres opbakning."
+    }
+   ],
+   "faelde": "At sige, at I har indført Lean."
+  },
+  {
+   "emne": "lean",
+   "type": "kritisk",
+   "q": "Lean kommer fra bilfabrikker. Giver det mening i musikbranchen?",
+   "modelsvar": "Ja, men man skal oversætte det. På en fabrik kan man se bunkerne. Hos The Bank Live er varen information, så lageret er planer, der venter på et svar, og fejl er datoer, der er forkerte. De tanker virker fint. Det er sværere med standarder, fordi hver artist er forskellig, og fordi den personlige kontakt er en vigtig del af deres værdi. Hvis man gjorde alt ens, ville man fjerne noget, som kunderne sætter pris på. Derfor har vi kun standardiseret det bagved: hvornår runden kører, og hvordan data bliver registreret. Den personlige mail er bevaret. Vi beholdt også reglen om, at tavshed betyder ja, fordi kunden ønskede det. Så mit svar er, at Lean er nyttigt til at finde ventetid og omarbejde, men at man skal lade kundens værdi afgøre, hvad der må gøres ens.",
+   "noegle": [
+    "Ja, med oversættelse",
+    "Information i stedet for varer",
+    "Hver artist er forskellig",
+    "Standardisér bagved, ikke relationen",
+    "Kundens værdi afgør"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er mura hos The Bank Live?",
+     "a": "Et bud er, at mange planer skal laves på samme tid, mens der er roligt i andre perioder."
+    }
+   ]
+  },
+  {
+   "emne": "digital-transformation",
+   "type": "forklar",
+   "q": "Hvad er forskellen på digitalisering og digital transformation, og hvor er jeres løsning?",
+   "modelsvar": "Digitalisering er, når man gør det samme som før, bare med strøm til. Man erstatter for eksempel papir med en skærm. Digital transformation er, når man ændrer, hvordan organisationen skaber værdi, altså strategi, kultur og samarbejde. Kræmmergaard sætter grænsen mellem generation 2 og 3. Vores løsning er på den første side. Vi forbedrer en proces, gør den digital og flytter et ansvar. Det er en vigtig ændring i hverdagen, men The Bank Live tjener stadig penge på samme måde og har de samme kunder. Jeg synes, at det er det rigtige niveau, for de er i dag mellem generation 1 og 2. Hvis de senere brugte deres data til at hjælpe artister med at planlægge en tour bedre, ville det begynde at ligne transformation. Så ville data være en del af ydelsen og ikke kun et arkiv.",
+   "noegle": [
+    "Digitalisering: samme ting, digitalt",
+    "Transformation: ny måde at skabe værdi",
+    "Grænsen går mellem 2 og 3",
+    "Løsningen er digitalisering",
+    "Et bud på næste skridt"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er det sværeste ved transformation?",
+     "a": "Kulturen og måden at arbejde på. Teknologien er sjældent det sværeste."
+    }
+   ],
+   "faelde": "At kalde projektet digital transformation."
+  },
+  {
+   "emne": "digital-transformation",
+   "type": "kobling",
+   "q": "Hvordan passer jeres arkitektur med Kræmmergaards råd om at være solid indadtil og fleksibel udadtil?",
+   "modelsvar": "Den passer godt. Rådet er, at man skal have en stabil kerne og bygge de løsninger, der ændrer sig hurtigt, uden på den. Hos The Bank Live er SystemOne kernen. Der ligger shows, og det er den officielle kilde, altså et system of record. Vi har ikke forsøgt at erstatte det. The Back Office ligger ovenpå og klarer det, som SystemOne ikke kan: godkendelse, bemanding og visning til den enkelte freelancer. Vi kan derfor ændre vores del uden at røre ved deres booking. Svagheden er forbindelsen imellem. I dag er den en CSV-fil, som en person henter og lægger ind. Kernen er altså solid, men broen er manuel, og rettelser skal stadig laves i SystemOne. Hvis der kommer et API, kan broen blive automatisk. Indtil da er det en bevidst og enkel løsning.",
+   "noegle": [
+    "SystemOne som stabil kerne",
+    "The Back Office som lag udenpå",
+    "Kan ændres uafhængigt",
+    "CSV er en manuel bro",
+    "API som næste skridt"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er et system of record?",
+     "a": "Det system, som er den officielle kilde. Er to systemer uenige, er det dette, der gælder."
+    },
+    {
+     "q": "Hvad er risikoen ved et lag ovenpå?",
+     "a": "At data ikke er opdateret, eller at man glemmer at rette i kernen."
+    }
+   ]
+  }
+ ]
+}

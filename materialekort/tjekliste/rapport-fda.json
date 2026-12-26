@@ -1,0 +1,245 @@
+[
+ {
+  "fil": "Eksamens Opgave/Tværfagligt eksamensprojekt, 3. semester ITAR E26.pdf",
+  "sider": 71,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Den afleverede rapport. Al tekst læst; figur 1-5, gap (s. 64) og screenshots (s. 68-69) set som billede",
+  "mangler": "Bilagssider gengiver for det meste kun titler eller nedskalerede billeder",
+  "loest": "Bilagene er læst i de separate bilagsfiler",
+  "emner": [
+   "bmc",
+   "swot",
+   "tows",
+   "moscow",
+   "sipoc",
+   "bpm",
+   "bpmn",
+   "waste",
+   "five-whys",
+   "gap",
+   "digital-modenhed",
+   "problemformulering",
+   "dataindsamling",
+   "videnskabsteori"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/ITAR 3. semester eksamensopgave F26.pdf - Start på Eksamensprojektet - ITA-GBG-DA-E25A - 3. semester_ - itslearning.pdf",
+  "sider": 6,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Opgavebeskrivelsen med krav pr. fag og formalia",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "problemformulering",
+   "bmc",
+   "bpmn",
+   "forretningsanalyse"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 01 - interviewguide til kundeinterview d. 26-11-2026.pdf",
+  "sider": 4,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Interviewguide til det semistrukturerede kundeinterview",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "dataindsamling"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 02 - Transkription af kundeinterview d. 26-11-2026.pdf",
+  "sider": 24,
+  "status": "læst + suppleret",
+  "metode": "tekst",
+  "indhold": "Transskription af kundeinterview; brugt til at kontrollere rapportens tidshenvisninger",
+  "mangler": "Automatisk transskription med hørefejl",
+  "loest": "Fejl tolket ud fra sammenhængen og rapporten",
+  "emner": [
+   "dataindsamling",
+   "digital-modenhed",
+   "swot",
+   "waste"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 03 - Transkription af midtvejsmøde d. 09-12-2026.pdf",
+  "sider": 34,
+  "status": "læst + suppleret",
+  "metode": "tekst",
+  "indhold": "Transskription af midtvejsmøde; validering af BPMN og feedback på løsningen",
+  "mangler": "Automatisk transskription med hørefejl",
+  "loest": "Fejl tolket ud fra sammenhængen og rapporten",
+  "emner": [
+   "dataindsamling",
+   "bpmn",
+   "waste"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 04 - MoSCoW på Forretningsdesign & Analytics metoder.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Prioritering af FDA-metoder: 7 must, 7 won't",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "moscow"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 05 - Businees Model Canvas AS-IS.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "BMC AS-IS for The Bank Live, alle ni felter",
+  "mangler": "Kilde til 15-20 % provision ikke fundet i interviewet",
+  "loest": "Markeret i kortet som afklaringspunkt for gruppen",
+  "emner": [
+   "bmc"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 06 - SWOT.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "SWOT med S1-S5, W1-W8, O1/O3/O6, T1-T6/T8 og prioriteringssymboler",
+  "mangler": "O2, O4, O5 og T7 findes ikke i bilaget",
+  "loest": "Påpeget som nummereringshul",
+  "emner": [
+   "swot",
+   "prioriteringsmatrix"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 06.1 - Prioriteringsmatrix.pdf",
+  "sider": 1,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede",
+  "indhold": "Tre matricer med symbolforklaring",
+  "mangler": "Punkterne er ikke placeret i matricerne",
+  "loest": "Placering aflæst via symbolerne i Bilag 06",
+  "emner": [
+   "prioriteringsmatrix"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 07 - TOWS.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "TOWS med 11 strategier",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "tows"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 08 - SIPOC.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "SIPOC med 7 farvekodede trin og 7 waste-sedler",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "sipoc",
+   "waste"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 09.1 - Billede 1.jpeg",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "OCR + set som billede",
+  "indhold": "Koordinatorens whiteboardtegning af hele tourplanforløbet",
+  "mangler": "OCR kunne ikke læse håndskriften",
+  "loest": "Læst direkte på billedet",
+  "emner": [
+   "bpmn",
+   "dataindsamling"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 09.2 - Billede 2.jpeg",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "OCR + set som billede",
+  "indhold": "Samme tegning med to måder at afstemme hold med produktionen",
+  "mangler": "OCR kunne ikke læse håndskriften",
+  "loest": "Læst direkte på billedet",
+  "emner": [
+   "bpmn",
+   "dataindsamling"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 10 - BPMN AS-IS.pdf",
+  "sider": 1,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede",
+  "indhold": "BPMN AS-IS, 22 aktiviteter, 3 lanes",
+  "mangler": "4/9/9-klassifikationen er ikke markeret; subprocessen fra rapportens Figur 4 mangler",
+  "loest": "Mulig fordeling rekonstrueret og mærket som rekonstruktion",
+  "emner": [
+   "bpmn",
+   "waste"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 11 - BPMN TO-BE.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "BPMN TO-BE, 12 aktiviteter, 4 lanes",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "bpmn"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 13 - Root cause-analyse(5why's).pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "5 Whys med tre problemkæder og rodårsager",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "five-whys"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 17 - Gap-analyse.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Gap-analyse på processer, data, teknologi og mennesker",
+  "mangler": "Efterladt AI-ledsagetekst og forkert påstand om API i juni 2027",
+  "loest": "Kontrolleret mod Bilag 25 og rapport 7.1",
+  "emner": [
+   "gap",
+   "digital-modenhed"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 19 - Digital modenheds analyse.pdf",
+  "sider": 3,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Digital modenhed på ni dimensioner, placeret mellem generation 1 og 2",
+  "mangler": "Side 3 er blank",
+  "loest": "Intet indhold at læse",
+  "emner": [
+   "digital-modenhed"
+  ]
+ }
+]

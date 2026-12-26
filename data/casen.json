@@ -1,0 +1,268 @@
+{
+ "emner": [
+  {
+   "id": "casen",
+   "fag": "METODE",
+   "titel": "The Bank Live: kunden og processen",
+   "status": "valgt",
+   "kort": "The Bank Live taber tid, fordi koordinatoren har ansvaret for tourplanen, mens agenten og produktionen har de svar, der mangler.",
+   "hvad": "The Bank Live er live-afdelingen i et uafhængigt dansk musikselskab. Den booker koncerter for ca. 40 artister, ca. 800 om året, og skal holde ca. 500 freelancere orienteret. Koordinatoren samler shows i en tourplan, får den godkendt af agenten og skal vide fra produktionen, hvem der er på holdet, før planen kan sendes. Arbejdet er manuelt, men det er ventetiden mellem personerne, der gør mest ondt.",
+   "bruges_til": "Når du kan casen udenad, kan du give et konkret eksempel til enhver model, censor spørger om.",
+   "saadan": [
+    "Et show bliver aftalt og tastet i SystemOne, usynligt for holdet",
+    "Koordinatoren trækker en CSV-fil, når der er shows nok til en plan",
+    "Data lægges i en Excel-skabelon og renses i hånden",
+    "Planen printes, og agenten godkender eller skriver rettelser på papiret",
+    "Fejl rettes først i SystemOne og derefter i planen",
+    "Planen gemmes som PDF med og uden honorar",
+    "Koordinatoren spørger produktionen, hvem der er på holdet",
+    "Planen sendes på mail, og showene gøres synlige. Intet svar betyder ja"
+   ],
+   "begreber": [
+    {
+     "term": "Tourplan",
+     "def": "Oversigt over en artists koncerter med datoer, steder og tider. For musikere og crew er den deres arbejdsplan."
+    },
+    {
+     "term": "Availability",
+     "def": "Afklaring af, om en freelancer er ledig og kan være med på en bestemt dato."
+    },
+    {
+     "term": "Koordinator (admin)",
+     "def": "Knudepunktet mellem booking, produktion og marketing. Laver, retter og sender tourplanerne."
+    },
+    {
+     "term": "Agent (booker)",
+     "def": "Aftaler shows med arrangørerne og godkender tourplanen, før den sendes ud."
+    },
+    {
+     "term": "Produktion",
+     "def": "Kender artistens hold og finder afløsere. I TO-BE er det dem, der afstemmer holdet og sender datoerne."
+    },
+    {
+     "term": "Artisten",
+     "def": "The Bank Lives kunde i agentmodellen og arbejdsgiver for sit eget hold. Vælger selv musikere og crew."
+    },
+    {
+     "term": "Freelancere",
+     "def": "Musikere, crew og teknikere, ca. 500 personer. De er afhængige af rigtige datoer, fordi planen er deres arbejde."
+    },
+    {
+     "term": "SystemOne",
+     "def": "Tysk SaaS-system til booking. Kundens autoritative kilde: Er to steder uenige, er det SystemOne, der gælder."
+    },
+    {
+     "term": "Deal memo",
+     "def": "Den korte aftale om et show, som bookeren sender til administrationen, så showet kan tastes i SystemOne."
+    },
+    {
+     "term": "Dødsspiralen",
+     "def": "Mens planen venter på svar, kommer der nye shows. Så skal den laves og godkendes forfra, og den når måske aldrig ud."
+    },
+    {
+     "term": "Tavshed = ja",
+     "def": "Fast skik: Svarer en freelancer ikke, regnes datoen som bekræftet. Kunden bekræftede på midtvejsmødet, at det stadig gælder."
+    },
+    {
+     "term": "Segmentering",
+     "def": "At kunne vise bestemte shows for nogle og ikke for andre. Det kan SystemOne ikke i dag: enten ser alle dem, eller ingen."
+    },
+    {
+     "term": "Datarensning",
+     "def": "At rette skrivemåder, store og små bogstaver og forkortelser i Excel, så planen er pæn og ens."
+    }
+   ],
+   "fordele": [
+    "Tæt personlig kontakt, som de store selskaber har skåret ned på",
+    "Ét fælles system, som alle er enige om er sandheden",
+    "Kunden er åben for ændringer og begyndte selv på nye aftaler"
+   ],
+   "ulemper": [
+    "Ansvaret for planen ligger ikke der, hvor viden om holdet er",
+    "Mange overdragelser, hvor planen kan ligge stille",
+    "Samme rettelse skal laves flere steder",
+    "Meget viden om processen ligger hos én person"
+   ],
+   "foelger_op": [
+    {
+     "id": "bpmn",
+     "tekst": "Tegner processen præcist og viser de to steder, den går i stå."
+    },
+    {
+     "id": "five-whys",
+     "tekst": "Spørger, hvorfor holdet ikke er afklaret, og finder frem til ansvaret."
+    },
+    {
+     "id": "brugerrejse",
+     "tekst": "Viser, hvordan koordinatoren oplever de samme trin."
+    },
+    {
+     "id": "ibrugtagning",
+     "tekst": "Handler om, hvad der skal til, før kunden faktisk arbejder på den nye måde."
+    }
+   ],
+   "eksempel": "En tourplan er klar mandag. Agenten har travlt og godkender først fredag. I mellemtiden er der kommet to nye shows, så koordinatoren må trække data igen, lave planen om og bede om en ny godkendelse. (eget eksempel på det mønster, kunden beskriver)",
+   "vores": {
+    "hvor": "Rapport kap. 1, 4, 5 og 6; Bilag 02, 03, 08, 10, 12 og 25",
+    "gjorde": "Vi fandt to smertepunkter: agentens godkendelse og afstemningen af hold med produktionen. Årsagen er især, at ansvar og viden ligger hver sit sted. Løsningen er en fast ugentlig runde i The Back Office, hvor produktionen selv afstemmer holdet og sender datoerne, og hvor uafklarede hold venter til næste runde. På midtvejsmødet den 9. december bekræftede kunden processen og bad blandt andet om bedre overblik, filtre og søgning på freelancere på tværs. En del af det blev bygget bagefter.",
+    "korrekt": [
+     "Smertepunkterne er kundens egne og går igen i interview, BPMN og brugerrejse",
+     "Tavshed som ja blev bevaret, fordi kunden ønskede det",
+     "Kundens ønske om menneskelig kontakt er gjort til en regel: intet sendes fuldautomatisk til artister og hold"
+    ],
+    "kritik": [
+     {
+      "punkt": "Rapportens afsnit 6.1 siger, at holdafklaring tager 1 uge til 10 dage. Kunden siger, at det kan tage en uge, og at det kan tage tre måneder.",
+      "forsvar": "De ti dage er kundens konkrete eksempel. Tre måneder er yderpunktet. Rapporten burde have haft begge tal med. Det gør kun vores pointe om ventetid stærkere."
+     },
+     {
+      "punkt": "Ugentlige runder er oftere end i dag, og vi har ikke regnet på, om det giver mere arbejde.",
+      "forsvar": "Hver runde bliver mindre, fordi kun nye og ændrede shows vises. Men det er ikke målt, og kunden nævnte selv hver anden uge. Rytmen bør prøves af i en pilot."
+     },
+     {
+      "punkt": "Kunden vil helst have én platform, og vi giver dem en ekstra.",
+      "forsvar": "Det er en reel ulempe, og kunden sagde det på midtvejsmødet. Vi bygger oven på SystemOne og erstatter det ikke, men medarbejderne får et system mere, indtil leverandøren eventuelt kan det samme."
+     },
+     {
+      "punkt": "SystemOne har selv en funktion på vej, hvor man kan se ledige og lade dem bekræfte eller afvise (Bilag 25). Det står ikke i rapporten.",
+      "forsvar": "Det burde vi have skrevet. Der er ingen dato på, og den løser ikke, hvem der har ansvaret. Men den kan på sigt overflødiggøre en del af vores system."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag10-bpmn-as-is.jpg",
+    "bilag12-brugerrejse.jpg",
+    "bilag09-1-procestegning.jpg"
+   ],
+   "kilder": [
+    "Bilag 02: 00:58:34, 00:59:31, 01:02:31-01:02:48, 01:09:26-01:12:32",
+    "Bilag 03: 0:35, 12:07-12:33, 41:53-43:27, 51:07, 1:05:55",
+    "Bilag 25 (mail fra SystemOne)",
+    "Rapport kap. 1, 4, 5, 6 og 7"
+   ],
+   "kunMundtlig": true
+  }
+ ],
+ "quiz": [],
+ "eksamen": [
+  {
+   "emne": "casen",
+   "type": "forklar",
+   "q": "Fortæl kort om The Bank Live, og hvad deres problem er.",
+   "modelsvar": "The Bank Live er live-afdelingen i et uafhængigt dansk musikselskab. De booker omkring 800 koncerter om året for cirka 40 artister og skal holde omkring 500 freelancere orienteret. Deres strategi er tæt menneskelig kontakt, hvor de store selskaber har skåret ned. Problemet ligger i tourplanen, som er musikernes arbejdsplan. Koordinatoren trækker data fra SystemOne, retter dem i Excel, printer, får dem godkendt hos agenten og skal så spørge produktionen, hvem der er på holdet. To steder går det i stå: hos agenten, hvor fem minutters arbejde kan blive til fem dage, og hos produktionen, hvor holdet ikke altid er afklaret. Mens planen venter, kommer der nye shows, og så skal den laves om. Så selv om arbejdet er manuelt, er det vigtigste problem ventetiden. Koordinatoren har ansvaret, men andre har svarene. Det går ud over freelancerne, der får deres datoer for sent.",
+   "noegle": [
+    "Hvem de er, og deres strategi",
+    "Tal: ca. 800 shows, 40 artister, 500 freelancere",
+    "Processen i grove træk",
+    "To smertepunkter",
+    "Kernen: ventetid og ansvar uden viden"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvor kommer de 800 shows fra?",
+     "a": "Fra interviewet, hvor de anslår cirka 800 shows om året. Det er deres eget skøn."
+    },
+    {
+     "q": "Hvem er deres største konkurrenter?",
+     "a": "De store internationale selskaber: Sony, Warner og Universal."
+    }
+   ],
+   "faelde": "At gå i detaljer med Excel og glemme at sige, at ventetiden er hovedproblemet."
+  },
+  {
+   "emne": "casen",
+   "type": "forklar",
+   "q": "Gå processen igennem, som den er i dag, fra aftalt show til udsendt plan.",
+   "modelsvar": "Det begynder med, at bookeren aftaler et show og sender en deal memo. Koordinatoren taster det i SystemOne, men gør det ikke synligt endnu. Når der er shows nok, eller nogen har brug for en ny plan, trækker koordinatoren en CSV-fil, lægger den i en Excel-skabelon og renser den, for eksempel for forkortelser og store bogstaver. Planen bliver printet og lagt til agenten, som godkender eller skriver rettelser i hånden. Rettelser skal først ind i SystemOne og så i planen, ellers kommer fejlen igen næste gang. Derefter gemmes planen som PDF i to udgaver, med og uden honorar. Nu skal koordinatoren vide fra produktionen, hvem der er på holdet. Er det ikke afklaret, stopper det her. Ellers sendes mailen, og showene bliver synlige. Hører de ikke fra musikerne, regnes det som et ja. De to steder, det typisk går galt, er hos agenten og ved afstemningen af hold.",
+   "noegle": [
+    "Deal memo til SystemOne",
+    "CSV, Excel og rensning",
+    "Print og agentens godkendelse",
+    "Ret i SystemOne først",
+    "Afstem hold, send, tavshed er ja",
+    "Peg på de to flaskehalse"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvor mange aktiviteter er der?",
+     "a": "22 i vores BPMN AS-IS, og koordinatoren udfører 17 af dem."
+    },
+    {
+     "q": "Hvorfor to PDF'er?",
+     "a": "Fordi honoraret er til artisten og ikke til musikere og crew."
+    }
+   ]
+  },
+  {
+   "emne": "casen",
+   "type": "kobling",
+   "q": "Hvad ændrede midtvejsmødet i jeres projekt?",
+   "modelsvar": "Mødet den 9. december gjorde tre ting. For det første bekræftede det vores BPMN AS-IS. Kunden rettede os også lidt og fortalte, at et hold godt kan være delvist afklaret, og at de ofte leder i gamle mails. For det andet afklarede det tavshed. Vi troede først, at vi skulle ændre den skik, men kunden ville beholde den, så hvis en freelancer ikke svarer inden fristen, regnes det stadig som ja. For det tredje fik vi ønsker til produktet. Efter mødet byggede vi blandt andet en oversigt, der kan foldes ud, filtre på år og sæson, tydelige mærker på nye og ændrede datoer og søgning på en freelancer på tværs af artister. SMS valgte vi fra, og kalendersynk blev heller ikke bygget. Mødet var dog en demo og ikke en brugertest. Kunden havde også bekymringer, for eksempel om en ugentlig runde er for tit, og dem har vi ikke løst.",
+   "noegle": [
+    "AS-IS bekræftet med rettelser",
+    "Tavshed som ja bevaret",
+    "Konkrete ønsker blev bygget",
+    "Noget blev valgt fra",
+    "Demo, ikke brugertest"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilken bekymring tager du mest alvorligt?",
+     "a": "At kun få shows når igennem hver uge. Så har vi bare flyttet køen. Det skal en pilot vise."
+    },
+    {
+     "q": "Hvorfor var kunden allerede i gang med at ændre processen?",
+     "a": "Snakken i interviewet satte dem i gang. Det støtter, at en stor del af løsningen er nye aftaler."
+    }
+   ],
+   "faelde": "At kalde mødet en brugertest."
+  },
+  {
+   "emne": "casen",
+   "type": "kritisk",
+   "q": "I rapporten står der, at det tager op til 10 dage at afklare et hold, mens kunden i bilaget siger op til tre måneder. Hvad er rigtigt?",
+   "modelsvar": "Begge tal kommer fra samme interview, men de betyder ikke det samme. Koordinatoren siger først, at det kan tage en uge, og at det kan tage tre måneder, før holdet er på plads. Lidt senere kommer et konkret eksempel, hvor produktionen er ti dage om det. I rapportens afsnit 6.1 har vi skrevet en uge til ti dage, mens Bilag 8, 12 og 17 siger op til tre måneder. Det er en uoverensstemmelse, som vi skulle have fanget. Det rigtige er at sige, at ti dage er et eksempel, og at tre måneder er det yderste, kunden nævner. Det ændrer ikke vores konklusion. Tværtimod gør det den tydeligere, fordi ventetiden kan være meget længere, end afsnittet viser. Man skal også huske, at alle tallene er skøn. Vi har ikke målt en runde, og derfor kan jeg ikke sige, hvad der er typisk.",
+   "noegle": [
+    "Begge tal er fra interviewet",
+    "10 dage er et eksempel, tre måneder yderpunktet",
+    "Fejl i rapportens 6.1",
+    "Konklusionen styrkes",
+    "Alt er skøn, ikke målinger"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvor lang tid tager agentens godkendelse?",
+     "a": "Selve arbejdet fem minutter, men den kan ligge i op til fem dage."
+    },
+    {
+     "q": "Er 30 timer så også et skøn?",
+     "a": "Ja. Det er cirka ti timer om ugen i tre uger. Kunden nævnte også højere tal undervejs."
+    }
+   ]
+  },
+  {
+   "emne": "casen",
+   "type": "kritisk",
+   "q": "Kunden vil helst have ét system. Hvorfor giver I dem så et ekstra?",
+   "modelsvar": "Det er en reel ulempe, og kunden sagde det selv på midtvejsmødet. Grunden er, at SystemOne ikke kan det, der mangler. Man kan ikke vise shows for kun nogle på holdet, og der er ikke et API til de data, vi skulle bruge. Vi kunne have ventet på leverandøren, men der er ingen fast dato. Derfor byggede vi oven på SystemOne i stedet for at erstatte det. Det er stadig SystemOne, der har ret om shows. Prisen er, at nogle rettelser skal laves to steder, og det skriver vi også i diskussionen. Noget, vi burde have haft med, er, at leverandøren i Bilag 25 skriver, at de har en funktion på vej, hvor man kan se ledige folk og lade dem bekræfte. Kommer den, kan den overtage en del af vores løsning. Men aftalen om, at produktionen har ansvaret for holdet, er lige meget værd, uanset hvilket system de bruger.",
+   "noegle": [
+    "Giv kunden ret i ulempen",
+    "SystemOne mangler segmentering og API",
+    "Bygget ovenpå, ikke i stedet for",
+    "Dobbeltrettelser består",
+    "Bilag 25: leverandørens egen funktion",
+    "Ansvarsflytningen holder uanset system"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad ville du anbefale kunden i dag?",
+     "a": "Flyt ansvaret nu, prøv systemet i en lille pilot, og spørg leverandøren om tidsplan og funktioner, før I bruger flere penge."
+    },
+    {
+     "q": "Hvad ejer The Back Office selv?",
+     "a": "Holdvalg og freelancernes svar. Showdata er en kopi af det, der ligger i SystemOne."
+    }
+   ]
+  }
+ ]
+}

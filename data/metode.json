@@ -1,0 +1,748 @@
+{
+ "emner": [
+  {
+   "id": "problemformulering",
+   "fag": "METODE",
+   "titel": "Problemformulering",
+   "status": "valgt",
+   "kort": "Problemformuleringen er det ene spørgsmål, som hele rapporten skal svare på.",
+   "hvad": "Problemformuleringen er projektets styrende spørgsmål. Under den ligger nogle mindre underspørgsmål, som tilsammen giver svaret. Alt i rapporten skal kunne føres tilbage til den: hvert underspørgsmål får et svar i et kapitel, og konklusionen samler svarene. En afgrænsning fortæller, hvad man bevidst ikke undersøger.",
+   "bruges_til": "Den holder projektet på sporet og gør det muligt at vurdere bagefter, om man faktisk har svaret på det, man lovede.",
+   "saadan": [
+    "Find ud af, hvad problemet er, og hvem det er et problem for",
+    "Skriv et åbent hovedspørgsmål, typisk med hvordan eller hvorfor",
+    "Del det op i underspørgsmål, der kan besvares hver for sig",
+    "Afgræns: skriv, hvad I ikke undersøger, og hvorfor",
+    "Vælg metode og data, der passer til hvert underspørgsmål",
+    "Tjek til sidst, at hvert spørgsmål har fået et svar i konklusionen"
+   ],
+   "begreber": [
+    {
+     "term": "Problemformulering",
+     "def": "Det hovedspørgsmål, som en hel rapport er bygget op om at besvare. (ud over pensum)"
+    },
+    {
+     "term": "Underspørgsmål",
+     "def": "Et mindre spørgsmål, der besvarer en del af hovedspørgsmålet. Svarene skal tilsammen dække hele problemformuleringen. (ud over pensum)"
+    },
+    {
+     "term": "Afgrænsning",
+     "def": "En begrundet beslutning om, hvad projektet ikke undersøger, så det kan nås i dybden. (ud over pensum)"
+    },
+    {
+     "term": "Rød tråd",
+     "def": "At man kan følge en linje fra spørgsmål over metode og analyse til konklusion, uden at noget hænger løst. (ud over pensum)"
+    },
+    {
+     "term": "Løsningslåst formulering",
+     "def": "En problemformulering, der på forhånd bestemmer, hvilken slags løsning svaret skal være, fx et IT-system. (ud over pensum)"
+    },
+    {
+     "term": "Baseline",
+     "def": "En måling af situationen, før man ændrer noget. Uden den kan man ikke bevise en forbedring bagefter. (ud over pensum)"
+    },
+    {
+     "term": "Availability",
+     "def": "I casen: afklaring af, om en freelancer er ledig og kan spille eller arbejde på en bestemt dato."
+    }
+   ],
+   "fordele": [
+    "Giver retning, så man kan vælge metoder og sige nej til resten",
+    "Gør det let for læser og censor at kontrollere, om I har svaret",
+    "Underspørgsmål gør et stort problem overskueligt"
+   ],
+   "ulemper": [
+    "En for bred formulering bliver besvaret overfladisk",
+    "En løsningslåst formulering kan skjule, at problemet ikke er teknisk",
+    "Løfter som 'to målgrupper' bliver til mangler, hvis de ikke indfries"
+   ],
+   "foelger_op": [
+    {
+     "id": "dataindsamling",
+     "tekst": "Når spørgsmålet er klart, ved man, hvilke data og hvilke personer man skal have fat i."
+    },
+    {
+     "id": "sipoc",
+     "tekst": "Afgrænser processen med start, slut, leverandører og kunder, så spørgsmålet bliver konkret."
+    },
+    {
+     "id": "kravspecifikation",
+     "tekst": "Oversætter svarene på underspørgsmålene til krav, som løsningen kan måles mod."
+    }
+   ],
+   "eksempel": "For bredt: 'Hvordan kan The Bank blive mere digital?' Bedre: 'Hvordan kan ventetiden i tourplanprocessen mindskes, uden at den personlige kontakt går tabt?' Det andet peger på en bestemt proces og et mål, men lader løsningen stå åben. (eget eksempel)",
+   "vores": {
+    "hvor": "Rapport kap. 2, 2.1 og 2.2; besvaret i kap. 11",
+    "gjorde": "Vi spurgte, hvordan processen for availability og tourplan kan optimeres gennem en selvstændig IT-løsning, der får data fra SystemOne, så manuelt arbejde og fejl reduceres, uden at den menneskelige kontakt går tabt. Fem underspørgsmål går fra processen i dag og waste, over fremtidig proces, brugerrejse og applikation, til hvordan løsningen adresserer pains og waste. Vi afgrænsede os til The Bank Live inklusive Production. Konklusionen er, at problemet primært er organisatorisk: IT gør det muligt at flytte ansvaret for holdafstemning til produktionen, men virker ikke alene.",
+    "korrekt": [
+     "Åbent hvordan-spørgsmål med en tydelig start og slut på processen",
+     "Et krav om, hvad der ikke må gå tabt: den menneskelige kontakt",
+     "Underspørgsmålene følger rækkefølgen i rapporten",
+     "Tydelig afgrænsning til én proces og én del af virksomheden",
+     "Konklusionen tør sige, at IT ikke er nok"
+    ],
+    "kritik": [
+     {
+      "punkt": "Formuleringen er løsningslåst: den kræver en IT-løsning, men konklusionen siger, at problemet primært er organisatorisk.",
+      "forsvar": "Ja. Opgaven krævede et IT-produkt, så rammen var sat. Analysen viste, at IT kun virker sammen med en ny ansvarsfordeling, og det skriver vi åbent. I dag ville vi formulere spørgsmålet uden at nævne løsningen."
+     },
+     {
+      "punkt": "Underspørgsmål 3 lover to målgrupper i brugerrejsen, men der er kun en rejse for koordinatoren.",
+      "forsvar": "Det er rigtigt, og det er en mangel. Vi havde kun adgang til koordinatorens side. En freelancerrejse uden data ville være gæt. Vi burde have rettet spørgsmålet til eller interviewet en freelancer."
+     },
+     {
+      "punkt": "Vi kan ikke dokumentere, at fejl bliver reduceret, fordi vi mangler et tal for i dag.",
+      "forsvar": "Korrekt. Det står i 7.3. Vi sandsynliggør færre fejlkilder, men vi har ikke målt. Næste skridt er at tælle rettelser i nogle runder før og efter."
+     },
+     {
+      "punkt": "Underspørgsmål 5 besvares spredt i 7.5, 10 og 11 uden et samlet overblik.",
+      "forsvar": "Et bud på en forbedring er en lille tabel, der sætter hver pain over for det sted i løsningen, der svarer på den, og hvad der stadig er tilbage."
+     }
+    ]
+   },
+   "billeder": [],
+   "kilder": [
+    "Rapport kap. 2, 7.3 og 11",
+    "SU Lec2, fase 0 (hvad er problemet, og for hvem)",
+    "Definitioner er almindelig metodelære (ud over pensum)"
+   ],
+   "kunMundtlig": true
+  },
+  {
+   "id": "dataindsamling",
+   "fag": "METODE",
+   "titel": "Dataindsamling: interview, dokumenter og midtvejsmøde",
+   "status": "valgt",
+   "kort": "Dataindsamling er måden, man skaffer sig viden på, og kilden afgør, hvor sikkert man kan konkludere.",
+   "hvad": "Man kan spørge folk (interview, spørgeskema), se på dem (observation) eller læse, hvad de har lavet (dokumenter). Et interview kan være struktureret med faste spørgsmål, ustruktureret som en fri samtale eller semistruktureret midt imellem. Flere forskellige kilder til det samme fund gør det stærkere.",
+   "bruges_til": "At få belæg for analysen, så modellerne bygger på virkeligheden og ikke på gæt.",
+   "saadan": [
+    "Afklar, hvad I skal vide, og hvem der ved det",
+    "Vælg metode: spørge, observere eller læse",
+    "Lav en guide med åbne spørgsmål, og aftal optagelse og samtykke",
+    "Gennemfør, og spørg ind med 'hvorfor' og 'hvad sker der så'",
+    "Sammenhold med andre kilder, fx tegninger og dokumenter",
+    "Tag resultatet tilbage til kunden, og ret misforståelser"
+   ],
+   "begreber": [
+    {
+     "term": "Semistruktureret interview",
+     "def": "Interview med en forberedt guide, hvor man frit kan ændre rækkefølge og stille opfølgende spørgsmål. (ud over pensum)"
+    },
+    {
+     "term": "Åbent spørgsmål",
+     "def": "Et spørgsmål, der ikke kan besvares med ja eller nej, fx 'hvad sker der så?'. Det giver brugerens egen forklaring."
+    },
+    {
+     "term": "Ledende spørgsmål",
+     "def": "Et spørgsmål, der lægger svaret i munden på den, man spørger, og derfor gør svaret mindre troværdigt."
+    },
+    {
+     "term": "Observation",
+     "def": "At se folk udføre arbejdet i stedet for at spørge til det. Pensum kalder det den bedste kilde til viden om adfærd."
+    },
+    {
+     "term": "Dokumentanalyse",
+     "def": "At bruge eksisterende materiale som data, fx skabeloner, mails og regneark. Viser, hvad der bruges, men mangler brugerens stemme."
+    },
+    {
+     "term": "Transskription",
+     "def": "En optagelse skrevet ud som tekst. Er den lavet af en maskine, skal citater kontrolleres mod lyden."
+    }
+   ],
+   "fordele": [
+    "Et langt interview giver dybde og forklaringer, som tal ikke giver",
+    "Den semistrukturerede form gav plads til det uventede",
+    "Optagelsen gør det muligt at gå tilbage og henvise til tidskoder"
+   ],
+   "ulemper": [
+    "Folk fortæller ofte en pænere version, end de gør i praksis",
+    "Én informant giver én vinkel",
+    "Maskintransskription laver fejl og markerer ikke altid, hvem der taler"
+   ],
+   "foelger_op": [
+    {
+     "id": "bpmn",
+     "tekst": "Gør interviewet og tegningen til en præcis model af processen, som kunden kan rette i."
+    },
+    {
+     "id": "brugerrejse",
+     "tekst": "Bruger de samme data til at vise, hvordan processen opleves indefra."
+    },
+    {
+     "id": "videnskabsteori",
+     "tekst": "Hjælper med at vurdere, hvor sikkert man kan konkludere ud fra de data, man fik."
+    }
+   ],
+   "eksempel": "Spørger man en medarbejder, hvor lang tid en godkendelse tager, svarer de måske fem minutter. Sidder man ved siden af i en uge, ser man, at papiret ligger på bordet i fem dage. Interviewet giver forklaringen, observationen giver adfærden. (eget eksempel ud fra casen)",
+   "vores": {
+    "hvor": "Rapport 3.2 og 3.7; Bilag 01, 02, 03 og 09",
+    "gjorde": "Vi holdt et semistruktureret kundeinterview på 1 time og 43 minutter den 26. november, som blev optaget og transskriberet. Undervejs tegnede koordinatoren processen. Vi fik også skabeloner og eksempler fra virksomheden og brugte viden fra et gruppemedlem, der tidligere har arbejdet der. Den 9. december viste vi vores kortlægning på et midtvejsmøde, hvor BPMN AS-IS blev bekræftet, og hvor kunden kom med rettelser og ønsker.",
+    "korrekt": [
+     "Guide med åbne spørgsmål om hvert trin i processen",
+     "Koordinatorens egen tegning supplerer ordene",
+     "Resultaterne kom tilbage til kunden, før vi byggede færdigt",
+     "Rapporten skriver selv, at datagrundlaget er smalt"
+    ],
+    "kritik": [
+     {
+      "punkt": "Vi har kun koordinatorens side. Produktion, agenter og freelancere er ikke interviewet, selv om løsningen flytter ansvar til produktionen.",
+      "forsvar": "Det er vores største svaghed, og vi skriver det i 3.7. Kunden foreslog selv flytningen, men produktionen skal sige ja. I dag ville vi interviewe en produktionsansvarlig, før vi designede TO-BE."
+     },
+     {
+      "punkt": "Vi observerede ikke en rigtig runde og målte derfor ikke tid og fejl.",
+      "forsvar": "Rigtigt. Vores tal er koordinatorens skøn. Observation af bare én runde ville have givet os den baseline, vi mangler."
+     },
+     {
+      "punkt": "Et spørgsmål i guiden om, hvad der er vigtigst (hurtig, sikker, altid tilgængelig eller nem at ændre), blev ikke stillet.",
+      "forsvar": "Vi nåede det ikke. Svaret kunne have begrundet vores kvalitetsattributter direkte. I stedet udledte vi dem af det, kunden sagde om kontrol og korrekthed."
+     },
+     {
+      "punkt": "Vi spurgte først til AI-transskription til sidst i optagelsen.",
+      "forsvar": "Vi fik mundtlig accept, men det skulle have været på plads fra starten og helst skriftligt."
+     },
+     {
+      "punkt": "Rapporten siger, at Claude transskriberede. Bilag 02 nævner Whisper.",
+      "forsvar": "Bilaget er mest præcist om, hvordan lyd blev til tekst. Det er en unøjagtighed i rapporten."
+     },
+     {
+      "punkt": "Et gruppemedlem har arbejdet hos kunden og lavede selv tourplan-skabelonen.",
+      "forsvar": "Det gav hurtig forståelse og en risiko for at se det, vi ventede. Modvægten var kundens egen tegning og midtvejsmødet."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag09-1-procestegning.jpg",
+    "bilag09-2-procestegning.jpg"
+   ],
+   "kilder": [
+    "Rapport 3.2 og 3.7",
+    "Bilag 01, 02, 03, 09",
+    "SU Lec2 (research og interview)",
+    "Thomsen, Øjenåbnende brugerrejser"
+   ]
+  },
+  {
+   "id": "videnskabsteori",
+   "fag": "METODE",
+   "titel": "Videnskabsteoretisk ståsted og validitet",
+   "status": "valgt",
+   "kort": "Afsnit 3.7 i rapporten: hvilken slags viden I har skabt, og hvor meget man kan stole på den.",
+   "hvad": "Man kan måle verden med tal (kvantitativt) eller forstå den gennem ord og oplevelser (kvalitativt). Rapporten bygger på det sidste, og så er man selv med til at fortolke. Validitet handler om, hvorvidt man undersøger det, man siger, man undersøger. Emnet er ikke undervist som teori i de fire fag. Det er kun med, fordi rapporten har et afsnit om det, og derfor er det ikke med i testen.",
+   "bruges_til": "At forklare, hvorfor metoden passer til spørgsmålet, og hvor langt konklusionen rækker.",
+   "saadan": [
+    "Afklar, om spørgsmålet kræver tal, forståelse eller begge dele",
+    "Skriv, hvad I vidste på forhånd, fx fra et gruppemedlem",
+    "Vurder validitet: belyser data det, I spørger om?",
+    "Sig, hvad fundene gælder for, og hvad de ikke gælder for"
+   ],
+   "begreber": [
+    {
+     "term": "Kvalitativ metode",
+     "def": "Undersøger oplevelser, meninger og sammenhænge i dybden, typisk med ord fra få personer."
+    },
+    {
+     "term": "Kvantitativ metode",
+     "def": "Undersøger noget, der kan tælles eller måles, typisk med tal fra mange."
+    },
+    {
+     "term": "Validitet",
+     "def": "Gyldighed: om undersøgelsen faktisk belyser det, man påstår, at den belyser."
+    },
+    {
+     "term": "Generaliserbarhed",
+     "def": "Om resultatet også gælder andre end dem, man har undersøgt."
+    },
+    {
+     "term": "Bias",
+     "def": "En skævhed, der trækker resultatet i en bestemt retning, fx fordi man kun hører én part."
+    },
+    {
+     "term": "Fortolkning",
+     "def": "At man selv lægger mening i det, folk siger. Rapporten skriver, at resultaterne bygger på jeres fortolkning af data."
+    }
+   ],
+   "fordele": [
+    "Kvalitativ tilgang forklarer, hvorfor processen går i stå, ikke kun at den gør det",
+    "Åbenhed om svagheder gør konklusionen mere troværdig",
+    "Begreberne gør det let at svare præcist på kritik"
+   ],
+   "ulemper": [
+    "Få informanter gør fundene sårbare",
+    "Fortolkning afhænger af, hvem der fortolker",
+    "Kvalitative data kan ikke bevise en besparelse i timer"
+   ],
+   "foelger_op": [
+    {
+     "id": "test-qa",
+     "tekst": "En brugertest giver nye data og viser, om vores antagelser holder uden for interviewet."
+    },
+    {
+     "id": "forretningsanalyse",
+     "tekst": "Kunne have suppleret med tal, fx svartider og antal rettelser, og dermed styrket den kvantitative side."
+    },
+    {
+     "id": "dataindsamling",
+     "tekst": "Flere kilder og flere informanter er den direkte vej til højere validitet."
+    }
+   ],
+   "eksempel": "Vil man vide, hvor lang tid en tourplan tager, og spørger man kun, hvor irriterende den er at lave, er validiteten lav. Man har undersøgt noget andet end det, man spurgte om.",
+   "vores": {
+    "hvor": "Rapport 3.7",
+    "gjorde": "Vi skriver, at undersøgelsen primært er kvalitativ: Vi ville forstå, hvordan arbejdsgangen opleves og udføres, frem for at måle den. Vi sammenholdt interviewet med procestegningen og dokumenterne og gennemgik fundene med kunden. Vi nævner selv, at transskriptionen kan have fejl, at gruppemedlemmets erfaring farver, og at produktion, agenter og freelancere ikke er interviewet.",
+    "korrekt": [
+     "Tilgangen passer til spørgsmålet om, hvorfor processen går i stå",
+     "Flere typer kilder er sammenholdt",
+     "Begrænsningerne er skrevet ærligt",
+     "Vi anbefaler at kontrollere løsningen med produktionen før drift"
+    ],
+    "kritik": [
+     {
+      "punkt": "Afsnittet nævner ingen navngiven position og ingen metodelitteratur.",
+      "forsvar": "Det er en svaghed. Vi skriver, at vi ville forstå og ikke måle, men vi burde have sat navn på tilgangen og henvist til en kilde."
+     },
+     {
+      "punkt": "Vores kontrol af kilderne mod hinanden er svag, fordi næsten alle kilder kommer fra samme sted.",
+      "forsvar": "Rigtigt. Vi har flere slags kilder, men næsten samme stemme bag. Kunden bekræftede i praksis sin egen beskrivelse. En agent eller produktionen ville have været en rigtig kontrol."
+     },
+     {
+      "punkt": "Vi bruger præcise tal som 45 % og 10 timer i en undersøgelse, der ikke måler.",
+      "forsvar": "De 45 % er en optælling af aktiviteter i vores egne modeller, og timerne er kundens skøn. Ingen af delene er en målt besparelse, og sådan skal de læses."
+     }
+    ]
+   },
+   "billeder": [],
+   "kilder": [
+    "Rapport 3.7 og 7.3"
+   ],
+   "kunMundtlig": true
+  }
+ ],
+ "quiz": [
+  {
+   "emne": "dataindsamling",
+   "niveau": 1,
+   "q": "Hvad kendetegner et semistruktureret interview?",
+   "valg": [
+    "Der er en guide, men man må afvige og spørge videre",
+    "Alle spørgsmål stilles ens og i en fast rækkefølge",
+    "Der er ingen forberedelse, og samtalen løber frit",
+    "Halvdelen af spørgsmålene besvares på skrift bagefter"
+   ],
+   "svar": 0,
+   "forklaring": "Semistruktureret ligger midt imellem: forberedte temaer og frihed til opfølgning. Faste spørgsmål i fast rækkefølge er det strukturerede interview.",
+   "kilde": "Rapport 3.2, Bilag 01 (definitionen er ud over pensum)"
+  },
+  {
+   "emne": "dataindsamling",
+   "niveau": 1,
+   "q": "Hvilken metode er ifølge undervisningen i brugerrejser den bedste til at få viden om, hvad folk faktisk gør?",
+   "valg": [
+    "Interview med en leder, der kender dem",
+    "Spørgeskema sendt til mange på én gang",
+    "Workshop, hvor de tegner deres hverdag",
+    "Observation af folk, mens de arbejder"
+   ],
+   "svar": 3,
+   "forklaring": "Folk giver ofte en idealiseret version, når man spørger dem. Ser man dem arbejde, ser man, hvad de faktisk gør. Et spørgeskema giver bredde, men stadig kun det, folk siger.",
+   "kilde": "SU Lec2"
+  },
+  {
+   "emne": "dataindsamling",
+   "niveau": 2,
+   "q": "Hvad skulle kunden gøre med jeres AS-IS-kortlægning på midtvejsmødet?",
+   "valg": [
+    "Teste den sammen med freelancere",
+    "Bekræfte den og rette fejl",
+    "Skrive under på at købe systemet",
+    "Måle tid og fejl ud fra den"
+   ],
+   "svar": 1,
+   "forklaring": "Rapporten bruger mødet til at validere AS-IS og de foreløbige resultater. Det var en demo og en snak, ikke en brugertest; der sad ingen freelancere og løste opgaver.",
+   "kilde": "Rapport 3.2, Bilag 03"
+  },
+  {
+   "emne": "dataindsamling",
+   "niveau": 2,
+   "q": "Du laver en interviewguide. Hvilket af disse spørgsmål er et åbent spørgsmål?",
+   "valg": [
+    "Er det svært, når en musiker melder afbud?",
+    "Hvad sker der, når en musiker melder afbud?",
+    "Synes du også, at afbud er et stort problem?",
+    "Hvor mange musikere meldte afbud sidste år?"
+   ],
+   "svar": 1,
+   "forklaring": "'Hvad sker der' inviterer til en fortælling. 'Synes du også' er ledende, 'er det svært' kan besvares med ja, og 'hvor mange' giver kun et tal.",
+   "kilde": "SU Lec2; Bilag 01"
+  },
+  {
+   "emne": "dataindsamling",
+   "niveau": 2,
+   "q": "Koordinatoren tegnede processen under jeres interview. Hvad kunne I bruge tegningen til, da I gennemgik interviewet?",
+   "valg": [
+    "At måle, hvor lang tid hvert trin tager",
+    "At få en uafhængig persons syn på processen",
+    "At erstatte BPMN-modellen uden ændringer",
+    "At holde rækkefølgen op mod det, der blev sagt"
+   ],
+   "svar": 3,
+   "forklaring": "Tegningen gør rækkefølgen synlig, så I kan sammenligne den med ordene. Men den kommer fra samme person, så den er ikke en uafhængig kontrol.",
+   "kilde": "Rapport 3.2, Bilag 09"
+  },
+  {
+   "emne": "dataindsamling",
+   "niveau": 2,
+   "q": "Hvad kunne I gøre i jeres semistrukturerede interview, som man ikke kan med helt faste spørgsmål?",
+   "valg": [
+    "Følge op på ting, I ikke havde forudset",
+    "Sammenligne svar fra mange forskellige",
+    "Undgå at påvirke koordinatorens svar",
+    "Regne et præcist gennemsnit af tiderne ud"
+   ],
+   "svar": 0,
+   "forklaring": "Rapporten fremhæver muligheden for uddybende spørgsmål. Sammenligning og gennemsnit kræver flere personer og faste spørgsmål, og man påvirker altid samtalen lidt.",
+   "kilde": "Rapport 3.2"
+  },
+  {
+   "emne": "dataindsamling",
+   "niveau": 3,
+   "q": "I jeres TO-BE overtager produktionen ansvaret for at afstemme holdet. Hvem manglede I at interviewe for at vide, om de vil og kan det?",
+   "valg": [
+    "Koordinatoren en gang til",
+    "En festival eller et spillested",
+    "En produktionsansvarlig",
+    "En konkurrent i branchen"
+   ],
+   "svar": 2,
+   "forklaring": "Løsningen flytter holdafstemningen til produktionen. Om de vil og kan, ved kun de. Et nyt interview med koordinatoren giver flere detaljer, men samme vinkel.",
+   "kilde": "Rapport 3.7 og kap. 11"
+  },
+  {
+   "emne": "dataindsamling",
+   "niveau": 3,
+   "q": "I interviewet fik I kun skøn over tid. Hvad kunne I selv have målt ved at observere én tourplansrunde?",
+   "valg": [
+    "Artisternes tilfredshed med koncerterne",
+    "Omsætningen pr. artist på et helt år",
+    "Tiden og antallet af rettelser i runden",
+    "Antallet af freelancere i hele branchen"
+   ],
+   "svar": 2,
+   "forklaring": "Observation kunne have givet en baseline: tal for processen i dag, som løsningen kan måles op imod. Interviewet gav kun koordinatorens skøn.",
+   "kilde": "Rapport 7.3; SU Lec2"
+  },
+  {
+   "emne": "dataindsamling",
+   "niveau": 3,
+   "q": "Et medlem af jeres gruppe har selv arbejdet hos The Bank Live. Hvad skriver I i rapporten om den persons viden?",
+   "valg": [
+    "At den har hjulpet jer, men er præget af personens vinkel",
+    "At den ikke er brugt, fordi den kunne farve resultatet",
+    "At den har erstattet en del af interviewet med kunden",
+    "At den er neutral, fordi personen kender processen godt"
+   ],
+   "svar": 0,
+   "forklaring": "I skriver, at erfaringen har styrket jeres forståelse, men også er præget af personens eget perspektiv. Så kan læseren selv tage højde for det.",
+   "kilde": "Rapport 3.2 og 3.7"
+  },
+  {
+   "emne": "dataindsamling",
+   "niveau": 1,
+   "q": "Hvad betyder det, at en undersøgelse har høj validitet?",
+   "valg": [
+    "At man får det samme svar, hver gang man måler",
+    "At mange personer har deltaget i undersøgelsen",
+    "At kilderne er skrevet af anerkendte forskere",
+    "At man undersøger det, man siger, man undersøger"
+   ],
+   "svar": 3,
+   "forklaring": "Validitet er gyldighed: at man har undersøgt det, man siger, man undersøger. Mange deltagere hjælper ikke, hvis man spørger om det forkerte.",
+   "kilde": "Ud over pensum; rapport 3.7"
+  },
+  {
+   "emne": "dataindsamling",
+   "niveau": 1,
+   "q": "Hvad er kendetegnende for en kvalitativ undersøgelse?",
+   "valg": [
+    "Den tæller, hvor ofte noget sker hos mange",
+    "Den går i dybden med oplevelser og forklaringer",
+    "Den har højere kvalitet end andre undersøgelser",
+    "Den bruger kun skriftlige kilder og dokumenter"
+   ],
+   "svar": 1,
+   "forklaring": "Kvalitativ handler om egenskaber og forståelse, ikke om god kvalitet. At tælle hos mange er den kvantitative vej.",
+   "kilde": "Ud over pensum; rapport 3.7"
+  },
+  {
+   "emne": "dataindsamling",
+   "niveau": 2,
+   "q": "I rapportens metodekapitel skriver I, at jeres undersøgelse bygger på fortolkning og ikke på måling. Hvilken begrundelse giver I?",
+   "valg": [
+    "I ville forstå, hvordan arbejdet opleves og udføres",
+    "I ville bevise, at processen tager for lang tid",
+    "I ville undgå, at jeres egne holdninger spillede ind",
+    "I ville finde en regel, som gælder for hele branchen"
+   ],
+   "svar": 0,
+   "forklaring": "Hvordan noget opleves, kan man ikke aflæse som et tal, så man må fortolke det, folk fortæller. Fortolkning gør jeres egen rolle større, ikke mindre.",
+   "kilde": "Rapport 3.7"
+  },
+  {
+   "emne": "dataindsamling",
+   "niveau": 3,
+   "q": "På midtvejsmødet sagde kunden ja til jeres AS-IS-model. Hvis syn på processen har I dermed fået bekræftet?",
+   "valg": [
+    "Produktionens syn",
+    "Freelancernes syn",
+    "En neutral observatørs syn",
+    "Kundens eget syn"
+   ],
+   "svar": 3,
+   "forklaring": "Bekræftelsen kommer fra den part, der selv gav beskrivelsen. Hvad produktionen og freelancerne oplever, kræver interview med dem, og hvad der faktisk sker, kræver observation.",
+   "kilde": "Bilag 03, 12:07; rapport 3.7"
+  }
+ ],
+ "eksamen": [
+  {
+   "emne": "problemformulering",
+   "type": "forklar",
+   "q": "Fortæl mig, hvad jeres problemformulering er, og hvordan rapporten svarer på den.",
+   "modelsvar": "Vi spørger, hvordan The Bank Lives proces for availability og tourplan kan optimeres med en selvstændig IT-løsning, der får data fra SystemOne, så manuelt arbejde og fejl bliver reduceret, uden at den menneskelige kontakt går tabt. Den er delt i fem underspørgsmål. Først ser vi på processen i dag og finder spild. Så tegner vi den nye proces. Det tredje handler om brugerrejsen, det fjerde om applikationen, og det femte samler op på, om løsningen rammer de problemer, vi fandt. Vores svar er, at ventetiden er problemet, ikke arbejdsmængden. Koordinatoren har ansvaret for at sende planen, men produktionen ved, hvem der er på holdet. Derfor flytter vi holdafstemningen til produktionen, og systemet gør det muligt. Vi konkluderer også, at IT ikke er nok alene. The Bank Live skal selv beslutte at flytte ansvaret. Og jeg vil gerne sige med det samme, at vi har sandsynliggjort effekten, men ikke målt den.",
+   "noegle": [
+    "Hovedspørgsmålet med egne ord",
+    "De fem underspørgsmåls rækkefølge",
+    "Hovedfund: ventetid og forkert placeret ansvar",
+    "IT er nødvendig, men ikke tilstrækkelig",
+    "Effekten er ikke målt"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilket underspørgsmål er svagest besvaret?",
+     "a": "Nummer tre. Vi lovede to målgrupper, men lavede kun brugerrejsen for koordinatoren."
+    },
+    {
+     "q": "Hvad er jeres vigtigste afgrænsning?",
+     "a": "At vi kun ser på The Bank Live inklusive Production og kun på availability og tourplan, ikke billetsalg."
+    }
+   ],
+   "faelde": "At læse problemformuleringen op ordret i stedet for at forklare den."
+  },
+  {
+   "emne": "problemformulering",
+   "type": "kritisk",
+   "q": "I konkluderer, at problemet er organisatorisk, men I spørger efter en IT-løsning. Hænger det sammen?",
+   "modelsvar": "Det er en rimelig kritik. Formuleringen er låst til en IT-løsning, og det var den, fordi opgaven krævede, at vi byggede et produkt. Men vi lod ikke rammen styre analysen. Da vi kiggede på processen, kunne vi se, at den største forsinkelse opstår, når koordinatoren venter på andre. Det løser et system ikke i sig selv. Vi overvejede også alternativet at flytte ansvaret uden nyt system. Det ville være billigere og hurtigere, men så flytter CSV, Excel og print bare med over til produktionen. Derfor siger vi, at IT er nødvendig, men ikke tilstrækkelig. Systemet gør det muligt for produktionen at overtage, og aftalen mellem kollegerne gør, at det faktisk sker. Skulle jeg skrive formuleringen i dag, ville jeg spørge, hvordan ventetiden kan mindskes, og så lade analysen afgøre, hvor meget af svaret der er IT.",
+   "noegle": [
+    "Indrøm, at formuleringen er løsningslåst",
+    "Opgaven krævede et IT-produkt",
+    "Alternativet uden system er overvejet i kap. 10",
+    "IT nødvendig, men ikke tilstrækkelig",
+    "Hvordan den kunne formuleres i dag"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad sker der, hvis produktionen siger nej?",
+     "a": "Så falder den vigtigste gevinst væk. Systemet kan stadig give overblik, men koordinatoren venter fortsat på holdet."
+    }
+   ],
+   "faelde": "At forsvare formuleringen som perfekt. Modsætningen er tydelig, så begynd med at give censor ret."
+  },
+  {
+   "emne": "problemformulering",
+   "type": "korrekt?",
+   "q": "Har I faktisk besvaret alle jeres underspørgsmål?",
+   "modelsvar": "Ikke lige godt alle sammen. Nummer et og to står stærkt: Vi har kortlagt processen, fundet spild og tegnet en ny proces, som bygger på analysen. Nummer tre er kun delvist besvaret. Vi lovede touchpoints og pains for to målgrupper, men brugerrejsen viser kun koordinatoren. Freelancerens behov er med i vores user stories, men set gennem koordinatorens øjne. Nummer fire er besvaret med en applikation, der kører og er testet, men der mangler blandt andet hosting, rigtig mail og Microsoft-login før drift, og nogle Must-krav er ikke bygget. Nummer fem er argumenteret, men ikke målt. Vi kan vise, at antallet af aktiviteter falder fra 22 til 12, og at ansvaret flyttes, men vi har ikke en måling af tid eller fejl før og efter. I dag ville jeg have rettet spørgsmål tre til, da vi kunne se, at vi ikke fik adgang til en freelancer.",
+   "noegle": [
+    "1 og 2 er godt dækket",
+    "3 er delvist: kun koordinatoren",
+    "4 har forbehold om drift og Must-krav",
+    "5 er argumenteret, ikke målt"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor rettede I ikke underspørgsmål 3?",
+     "a": "Det burde vi have gjort. Man må gerne justere problemformuleringen, når man bliver klogere, så længe man er åben om det."
+    },
+    {
+     "q": "Hvordan ville I måle nummer fem?",
+     "a": "Tage tid på én runde i dag og én i systemet og tælle rettelser begge gange."
+    }
+   ]
+  },
+  {
+   "emne": "problemformulering",
+   "type": "kobling",
+   "q": "Vis mig den røde tråd fra problemformuleringen til jeres produkt.",
+   "modelsvar": "Jeg kan tage holdafstemningen som eksempel, for den går igennem det hele. Problemformuleringen spørger, hvordan processen fra bekræftet koncert til godkendt tourplan kan optimeres. I interviewet sagde koordinatoren, at afstemning af hold er der, hvor processen knækker. I BPMN AS-IS er det et af de to smertepunkter, og i brugerrejsen er det et rødt touchpoint og et moment of truth. I 5 Whys fandt vi, at produktionen kender holdet, men at koordinatoren har ansvaret. Derfor flytter TO-BE-processen afstemningen til produktionen. Det blev til user stories og krav, og i The Back Office kan produktionen bemande og sende datoerne til holdet, som svarer via et link. Så tråden er: samme problem, set med flere modeller, og én konkret ændring i systemet. Det, der mangler i enden af tråden, er en test med produktionen selv.",
+   "noegle": [
+    "Vælg ét gennemgående eksempel",
+    "Interview, BPMN og brugerrejse peger samme sted",
+    "5 Whys giver årsagen",
+    "TO-BE, krav og kode følger",
+    "Mangler: afprøvning med produktionen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Er de to modeller uafhængige beviser?",
+     "a": "Nej, ikke helt. Både BPMN og brugerrejsen bygger på samme interview, så de er to vinkler på samme kilde."
+    }
+   ]
+  },
+  {
+   "emne": "dataindsamling",
+   "type": "forklar",
+   "q": "Hvordan har I indsamlet jeres data, og hvorfor valgte I den metode?",
+   "modelsvar": "Vores vigtigste kilde er et semistruktureret interview på en time og 43 minutter med The Bank Live den 26. november. Semistruktureret betyder, at vi havde en guide, men kunne spørge videre, når der dukkede noget op. Det passede godt, fordi vi ikke kendte processen i detaljer og gerne ville forstå, hvorfor den går i stå. Undervejs tegnede koordinatoren selv processen, og vi fik eksempler på en tourplan og en skabelon. Et gruppemedlem har også arbejdet der før, og det gav os baggrundsviden. Den 9. december holdt vi et midtvejsmøde, hvor vi viste vores BPMN-model. Kunden bekræftede den og tilføjede for eksempel, at et hold godt kan være delvist afklaret. Styrken er dybden og de mange detaljer. Svagheden er, at det hele er set fra én afdeling. Vi har ikke talt med produktionen, agenterne eller freelancerne.",
+   "noegle": [
+    "Semistruktureret interview og hvorfor",
+    "Procestegning og dokumenter",
+    "Midtvejsmøde som kontrol",
+    "Insiderviden nævnes åbent",
+    "Svaghed: én vinkel"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på struktureret og semistruktureret?",
+     "a": "Struktureret har faste spørgsmål i fast rækkefølge og er let at sammenligne. Semistruktureret giver plads til at spørge ind."
+    },
+    {
+     "q": "Hvad fik I ud af tegningen?",
+     "a": "Den gav rækkefølgen og viste, hvor koordinatoren selv satte smertepunkterne."
+    }
+   ]
+  },
+  {
+   "emne": "dataindsamling",
+   "type": "kritisk",
+   "q": "I flytter ansvaret over til produktionen, men I har ikke talt med dem. Hvordan kan I forsvare det?",
+   "modelsvar": "Det er den største svaghed i vores projekt, og den nævner vi selv i afsnit 3.7. Vi har hørt om produktionens rolle, men kun fra koordinatorens side. Når vi alligevel turde foreslå det, er der to grunde. For det første kom ideen fra kunden selv. Koordinatoren sagde i interviewet, at når crewet ikke er på plads, må det være produktionens ansvar at orientere dem, når de er klar. For det andet fortalte de på midtvejsmødet, at de allerede var begyndt at lave nye aftaler i den retning. Men det beviser ikke, at produktionen har tid eller lyst. De får en opgave mere, og de kan have gode grunde til, at holdet ofte er uafklaret. Derfor er det en antagelse, der skal afprøves. I dag ville jeg interviewe en produktionsansvarlig, før vi tegnede TO-BE, og lave en lille pilot med få artister, før noget blev sat i drift.",
+   "noegle": [
+    "Indrøm svagheden først",
+    "Kunden foreslog selv flytningen",
+    "Nye aftaler var i gang på midtvejsmødet",
+    "Det er en antagelse, ikke et bevis",
+    "Interview og pilot som næste skridt"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad ville du spørge produktionen om?",
+     "a": "Hvornår de ved, at et hold er på plads, hvad der forsinker det, og om de kan svare inden for en ugentlig runde."
+    }
+   ],
+   "faelde": "At sige, at kunden godkendte det, og stoppe dér. Den, der godkendte, er ikke den, der får opgaven."
+  },
+  {
+   "emne": "dataindsamling",
+   "type": "fordele-ulemper",
+   "q": "Hvad er fordele og ulemper ved at bygge på ét langt interview?",
+   "modelsvar": "Fordelen er dybden. På halvanden time kunne vi følge processen trin for trin, spørge hvorfor og høre både frustrationer og ønsker. Det havde et spørgeskema aldrig givet os. Vi optog det, så vi kunne gå tilbage og henvise til præcise tidskoder. Ulempen er, at vi ser virkeligheden med ét sæt øjne. Når koordinatoren siger, at produktionen er langsom, ved vi ikke, hvordan produktionen ser på det. Folk fortæller også tit en lidt pænere eller skarpere version, end det, der sker til daglig. Og tallene, for eksempel ti timer om ugen, er skøn. Vi prøvede at opveje det med tegningen, dokumenterne og midtvejsmødet. Det hjalp på misforståelser, men kilden var stort set den samme. Hvis jeg skulle prioritere én ting mere, var det ikke et længere interview, men et kort interview med en anden rolle.",
+   "noegle": [
+    "Dybde og opfølgning",
+    "Optagelse giver sporbarhed",
+    "Én vinkel og skøn i stedet for målinger",
+    "Tegning og midtvejsmøde hjælper kun delvist",
+    "Bedre med en ny rolle end mere fra samme"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad ville et spørgeskema have givet?",
+     "a": "Bredde blandt de cirka 500 freelancere, for eksempel om mail er den bedste kanal, men få forklaringer."
+    }
+   ]
+  },
+  {
+   "emne": "dataindsamling",
+   "type": "opfølgning",
+   "q": "Hvis I havde haft to uger mere, hvilke data ville I så have hentet?",
+   "modelsvar": "Jeg ville gøre to ting. Først ville jeg interviewe en produktionsansvarlig og en agent. Vores løsning kræver noget nyt af begge, og vi kender kun deres hverdag gennem koordinatoren. Dernæst ville jeg følge én rigtig runde og skrive ned, hvor lang tid hvert trin tager, hvor længe planen ligger stille, og hvor mange rettelser der bliver lavet. Pensum siger, at observation er den bedste kilde til viden om adfærd, og det ville give os den baseline, vi mangler. Så kunne vi bagefter sige, om processen faktisk blev hurtigere, i stedet for kun at tælle aktiviteter i en model. Hvis der var tid tilovers, ville jeg teste freelancerens side med to eller tre musikere: Forstår de mailen og linket, og svarer de? Jeg ville altså vælge flere roller og en måling frem for mere af det samme.",
+   "noegle": [
+    "Interview med produktion og agent",
+    "Observation af en rigtig runde",
+    "Baseline for tid og rettelser",
+    "Lille brugertest med freelancere"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor er observation bedre end at spørge?",
+     "a": "Fordi folk ofte beskriver, hvordan det burde foregå. Når man ser på, opdager man også det, de har vænnet sig til."
+    }
+   ]
+  },
+  {
+   "emne": "videnskabsteori",
+   "type": "forklar",
+   "q": "Hvordan beskriver I jeres videnskabsteoretiske ståsted i rapporten?",
+   "modelsvar": "Vi skriver i afsnit 3.7, at undersøgelsen primært bygger på kvalitative data, og at resultaterne bygger på vores fortolkning. Det betyder, at vi ville forstå, hvordan arbejdet opleves og udføres, og ikke måle det. Det passer til vores spørgsmål, for vi ville vide, hvorfor processen går i stå. Derfor har vi et langt interview, en tegning fra koordinatoren og et midtvejsmøde i stedet for tal fra mange. Et gruppemedlem har arbejdet hos The Bank Live. Det hjalp os hurtigt i gang, men det kan også have fået os til at lede efter det, vi ventede at finde. Svagheden er, at afsnittet ikke sætter navn på tilgangen og ikke henviser til metodelitteratur. Det ville jeg skrive ind i dag.",
+   "noegle": [
+    "Kvalitative data og fortolkning",
+    "Forstå frem for at måle",
+    "Passer til spørgsmålet om hvorfor",
+    "Gruppemedlemmets erfaring farver",
+    "Mangler navn og kilde i rapporten"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er alternativet?",
+     "a": "En mere målende tilgang, hvor man for eksempel tager tid på mange runder og sammenligner før og efter."
+    }
+   ],
+   "faelde": "At bruge store ord, som ikke står i rapporten, uden at kunne vise, hvad de betød i praksis."
+  },
+  {
+   "emne": "videnskabsteori",
+   "type": "kritisk",
+   "q": "Hvor høj er validiteten i jeres undersøgelse?",
+   "modelsvar": "Validitet betyder, om vi faktisk har undersøgt det, vi siger. Jeg vil sige, at den er rimelig for koordinatorens del af processen og lavere for resten. Vi har spurgt den person, der sidder med tourplanerne, vi har fået processen tegnet, og kunden har bekræftet vores model. Men løsningen handler også om produktionen, agenterne og freelancerne, og dem har vi ikke talt med. Dér bygger vi på andenhåndsviden. Tallene er kundens skøn, og transskriptionen er lavet af en maskine og kan have fejl. Til gengæld kan man følge os i kortene, for interviewguiden og transskriptionerne ligger som bilag, og vi henviser til tidskoder. Den bedste forbedring ville være at tale med en produktionsansvarlig og tage tid på én runde.",
+   "noegle": [
+    "Validitet: undersøger vi det rigtige?",
+    "God for koordinatoren, svag for andre roller",
+    "Tal er skøn, og transskriptionen kan have fejl",
+    "Guide, bilag og tidskoder kan kontrolleres",
+    "Konkret forbedring"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Er I sikre på jeres tidskoder?",
+     "a": "De henviser til rigtige steder i transskriptionen, men nogle passer ikke præcist på påstanden. Der er for eksempel forskel på ti dage i rapporten og tre måneder i kilden."
+    }
+   ]
+  },
+  {
+   "emne": "videnskabsteori",
+   "type": "korrekt?",
+   "q": "Kan I generalisere jeres resultater til andre musikselskaber?",
+   "modelsvar": "Nej, ikke direkte, og det har heller ikke været formålet. Vi har lavet et casestudie af én virksomhed og én proces. Det giver en grundig forståelse af The Bank Live, men siger ikke, hvor udbredt problemet er i branchen. Nogle ting er også særlige for dem, for eksempel at de bruger SystemOne, og at tavshed bliver regnet som et ja. Det, man måske kan tage med videre, er selve mønsteret: Når ansvaret ligger ét sted og viden et andet, opstår der ventetid, og et nyt system hjælper kun, hvis ansvaret også flyttes. Det kan andre bruge som noget at undersøge hos sig selv, men ikke som et bevist resultat. Hvis vi ville sige noget om hele branchen, skulle vi have talt med flere selskaber og helst suppleret med tal, for eksempel et spørgeskema om, hvor lang tid planlægningen tager.",
+   "noegle": [
+    "Nej, det er et casestudie",
+    "Særlige forhold: SystemOne og tavshed som ja",
+    "Mønsteret kan inspirere andre",
+    "Bredde kræver flere virksomheder"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Er det så et problem for projektet?",
+     "a": "Nej. Opgaven var at hjælpe én virksomhed, og til det er dybde vigtigere end bredde."
+    }
+   ]
+  },
+  {
+   "emne": "videnskabsteori",
+   "type": "kobling",
+   "q": "Hvordan påvirker jeres metodevalg det, I kan konkludere om løsningen?",
+   "modelsvar": "Metoden sætter loftet for, hvor hårdt vi kan konkludere. Fordi vi har kvalitative data, kan vi forklare, hvorfor processen går i stå, og hvor det gør ondt. Det er stærkt, når vi skal vælge, hvad løsningen skal gøre. Men vi kan ikke sige, hvor mange timer den sparer. Vores 45 procent er en optælling af aktiviteter i to modeller, vi selv har tegnet, og ikke en måling. Og fordi vi kun har koordinatorens side, er flytningen af ansvar en velbegrundet antagelse. Det er også derfor, rapporten skriver, at løsningen bør kontrolleres med produktionen før drift. Nogle steder er vi lidt for skarpe, for eksempel når konklusionen kalder det realistisk at gennemføre overgangen til generation 2 fuldt ud på seks måneder. Det kan vores data ikke bære. Jeg ville i dag skrive, at det er et mål, som en pilot skal afprøve.",
+   "noegle": [
+    "Kvalitative data forklarer hvorfor",
+    "45 % er en optælling, ikke en måling",
+    "Ansvarsflytning er en antagelse",
+    "Eksempel på for skarp konklusion",
+    "Pilot som næste skridt"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilken konklusion står I stærkest på?",
+     "a": "At ventetiden ved overdragelser er det største problem hos koordinatoren. Det siger både interviewet, tegningen og modellerne."
+    }
+   ]
+  }
+ ]
+}

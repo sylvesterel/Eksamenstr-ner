@@ -1,0 +1,2738 @@
+{
+ "emner": [
+  {
+   "id": "sipoc",
+   "fag": "FDA",
+   "titel": "SIPOC",
+   "status": "valgt",
+   "kort": "SIPOC er et proceskort på én side, der viser leverandører, input, 5-7 procestrin, output og kunder.",
+   "hvad": "SIPOC står for Suppliers, Inputs, Process, Outputs og Customers. Det er et overordnet kort over en proces fra start til slut. Det viser ikke beslutninger, roller i detaljer eller tid. I Six Sigma hører det til Define-fasen i DMAIC, altså før man måler og analyserer. I undervisningens udgave farver man også trinene efter værdi og noterer spild ved Outputs.",
+   "bruges_til": "Til at blive enige om, hvor processen starter og slutter, og hvem der er med, før man tegner den i detaljer. Det er også en hurtig måde at forklare processen på til folk udefra.",
+   "saadan": [
+    "Afgræns processen: hvor starter den, og hvor slutter den?",
+    "Find outputs: hvad kommer der ud?",
+    "Find kunderne: hvem modtager det, internt og eksternt?",
+    "Skriv processen i 5-7 overordnede trin.",
+    "Find inputs: hvilke materialer, ressourcer og oplysninger kræver trinene?",
+    "Find leverandørerne: hvem eller hvad leverer inputtene?",
+    "Validér med dem, der kender processen, og ret til.",
+    "Undervisningens tilføjelse: farv trinene grøn (værdi), rød (spild) og gul (nødvendig), og notér spildet ved Outputs."
+   ],
+   "begreber": [
+    {
+     "term": "Supplier",
+     "def": "Den person, afdeling, virksomhed eller det system, der leverer input til en proces. Kan være intern eller ekstern."
+    },
+    {
+     "term": "Input",
+     "def": "Det processen skal bruge for at køre: materialer, ressourcer eller information."
+    },
+    {
+     "term": "Output",
+     "def": "Det processen leverer. Skal beskrives neutralt og helst målbart."
+    },
+    {
+     "term": "Customer (i SIPOC)",
+     "def": "Den, der modtager outputtet. Kan være en kollega internt eller en kunde udefra."
+    },
+    {
+     "term": "DMAIC",
+     "def": "Six Sigmas fem faser: Define, Measure, Analyze, Improve, Control. SIPOC bruges i Define."
+    },
+    {
+     "term": "Voice of the Customer (VOC)",
+     "def": "Kundens behov og forventninger indsamlet gennem fx interview, spørgeskema eller fokusgruppe."
+    },
+    {
+     "term": "Procesafgrænsning",
+     "def": "Aftalen om, hvilken hændelse der starter processen, og hvilket resultat der afslutter den."
+    },
+    {
+     "term": "Skjult output",
+     "def": "Et resultat, ingen beder direkte om, men som processen også giver, fx rettede data i et system."
+    }
+   ],
+   "fordele": [
+    "Hurtig at lave, og alle kan læse den.",
+    "Tvinger gruppen til at afgrænse processen.",
+    "Får både leverandører og kunder med, også de interne.",
+    "Godt grundlag for en mere detaljeret model."
+   ],
+   "ulemper": [
+    "Viser ikke beslutninger, løkker eller hvem der gør hvad.",
+    "Viser ikke tid eller ventetid.",
+    "Man kan ikke tegne en ny proces ud fra den alene.",
+    "Bliver rodet, hvis man tager for mange trin med."
+   ],
+   "foelger_op": [
+    {
+     "id": "bpmn",
+     "tekst": "Viser rækkefølge, roller, beslutninger og løkker, som SIPOC udelader."
+    },
+    {
+     "id": "waste",
+     "tekst": "Går i dybden med de trin, der er farvet røde og gule."
+    },
+    {
+     "id": "vsa",
+     "tekst": "Sætter tid på strømmen og viser, hvor sagen ligger stille."
+    },
+    {
+     "id": "five-whys",
+     "tekst": "Finder årsagen til de problemer, overblikket afslører."
+    }
+   ],
+   "eksempel": "Undervisningens øvelse om et ridecenter: Først laves en SIPOC for elevadministrationen. Spild markeres med rødt og nødvendigt spild med gult. Derefter vælges én proces, som tegnes i BPMN.",
+   "vores": {
+    "hvor": "Rapport afsnit 3.3.4 og 5.2.2, Bilag 8",
+    "gjorde": "Vi kortlagde vejen fra behovet for en tourplan til den færdige plan er sendt. Plakaten har fire leverandører, syv trin og tre kunder. To trin er farvet som værdi, to som spild og tre som nødvendige. Vi samlede også syv sedler om spild ved Outputs.",
+    "korrekt": [
+     "Syv trin ligger inden for de anbefalede 5-7.",
+     "Farverne og spild ved Outputs følger undervisningens skabelon.",
+     "Vi fandt et skjult output: korrekte data i SystemOne.",
+     "Den blev brugt som bro til BPMN og waste-analysen."
+    ],
+    "kritik": [
+     {
+      "punkt": "Rapporten skriver tre leverandører, men Bilag 8 viser fire.",
+      "forsvar": "Bilaget er det rigtige. Der er to personer i huset, agenten og den produktionsansvarlige, og to systemer, SystemOne og Outlook. Der skulle have stået 'to af fire'."
+     },
+     {
+      "punkt": "Første trin er grønt, selv om koordinatoren også retter data dér.",
+      "forsvar": "Rettelser er omarbejde og giver strengt taget ikke værdi. Vi så på, at korrekte datoer er det, kunden vil have. I dag ville vi dele trinnet i to: gennemgå og rette."
+     },
+     {
+      "punkt": "Vi nævner ikke, at SIPOC'en blev valideret.",
+      "forsvar": "Det var BPMN-modellen, kunden gennemgik på midtvejsmødet. Validering er sidste trin i SIPOC, så den burde vi have vist frem på samme måde."
+     },
+     {
+      "punkt": "Outlook står som leverandør, men er en kanal.",
+      "forsvar": "Ja. Den egentlige leverandør er den, der skriver mailen, typisk agenten eller produktionen."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag08-sipoc.jpg"
+   ],
+   "kilder": [
+    "FDA 7. BPMN case, slide 9-11 og 25",
+    "FDA SIPOC.pdf (skabelon)",
+    "6sigma.us: What is SIPOC in Six Sigma (2024)",
+    "Rapport 5.2.2, Bilag 8"
+   ]
+  },
+  {
+   "id": "bpm",
+   "fag": "FDA",
+   "titel": "BPM – Business Process Management",
+   "status": "valgt",
+   "kort": "BPM er en ledelsesdisciplin, hvor man løbende designer, udfører, måler og forbedrer virksomhedens processer.",
+   "hvad": "BPM er en måde at lede på, hvor processer på tværs af afdelinger er i centrum. Man definerer, implementerer, udfører, overvåger og forbedrer processerne i en cyklus, der ikke stopper. I et forløb arbejder man i fire faser: scoping, as-is, analyse og to-be samt implementering. BPM er ikke det samme som BPMN: BPM er disciplinen, og BPMN er et tegnesprog, man kan bruge undervejs.",
+   "bruges_til": "Til at styre et procesforløb fra problem til ændret hverdag, så man ikke springer direkte til en løsning. Det giver også rammen for ejerskab og løbende forbedring bagefter.",
+   "saadan": [
+    "Fase 1, scoping og planlægning: formål, mandat, valg af proces, forventninger og interessenter.",
+    "Fase 2, proceskortlægning (as-is): tegn processen, som den er i dag, og saml problemer op.",
+    "Fase 3, analyse og redesign (to-be): find spild og årsager, og design den nye proces.",
+    "Fase 4, implementering: roller og procesejer, oplæring, forandringsledelse og måling.",
+    "Gentag: overvåg processen, og forbedr den løbende."
+   ],
+   "begreber": [
+    {
+     "term": "BPM",
+     "def": "Business Process Management: ledelsesdisciplin med løbende styring og forbedring af processer."
+    },
+    {
+     "term": "As-is",
+     "def": "Processen, som den faktisk foregår i dag."
+    },
+    {
+     "term": "To-be",
+     "def": "Processen, som man ønsker den skal være."
+    },
+    {
+     "term": "Procesejer",
+     "def": "Den person, der har ansvaret for hele processen på tværs af afdelinger: designer, coach og advokat for processen."
+    },
+    {
+     "term": "RACI",
+     "def": "Ansvarsmatrix: Responsible udfører, Accountable har det endelige ansvar, Consulted rådføres, Informed orienteres."
+    },
+    {
+     "term": "Kerneproces",
+     "def": "En proces, der direkte skaber værdi for kunden."
+    },
+    {
+     "term": "Støtteproces",
+     "def": "En proces, der hjælper kerneprocesserne, fx HR, finans, indkøb og it."
+    },
+    {
+     "term": "CMMI",
+     "def": "Model med fem niveauer for, hvor modne en organisations processer er: Initial, Managed, Defined, Quantitatively Managed og Optimizing."
+    },
+    {
+     "term": "Procesgovernance",
+     "def": "Roller, ansvar og regler, der sikrer, at en proces bliver fulgt og forbedret."
+    },
+    {
+     "term": "Business Process Reengineering (BPR)",
+     "def": "At tænke en proces helt forfra ud fra nye mål i stedet for at justere den gamle."
+    }
+   ],
+   "fordele": [
+    "Giver en rød tråd fra problem til drift.",
+    "Tvinger os til at forstå as-is, før vi tegner to-be.",
+    "Får forretning og it til at arbejde ud fra det samme billede.",
+    "Tænker ejerskab og opfølgning ind."
+   ],
+   "ulemper": [
+    "Tager tid og kræver, at mange deltager.",
+    "Kan ende i fine diagrammer uden reel ændring.",
+    "Virker dårligt uden en procesejer og ledelsesopbakning.",
+    "Fokus på nuværende processer kan skygge for helt nye løsninger."
+   ],
+   "foelger_op": [
+    {
+     "id": "sipoc",
+     "tekst": "Giver overblik i første fase, før processen tegnes i detaljer."
+    },
+    {
+     "id": "bpmn",
+     "tekst": "Er tegnesproget til as-is og to-be."
+    },
+    {
+     "id": "ibrugtagning",
+     "tekst": "Fase 4 kræver oplæring, support og en plan for at tage løsningen i brug."
+    },
+    {
+     "id": null,
+     "tekst": "RACI: fordeler ansvar pr. aktivitet, så alle ved, hvem der beslutter."
+    }
+   ],
+   "eksempel": "Undervisningen placerer en workshop med procesejer og medarbejdere i fase 2. Man tegner først det normale forløb, tager varianterne bagefter og gemmer løsningsidéerne til fase 3.",
+   "vores": {
+    "hvor": "Rapport afsnit 3.1 og 3.3.4 samt kapitel 5-7",
+    "gjorde": "Vi brugte de fire faser som rød tråd. Vi valgte tourplaner og availability, kortlagde processen med SIPOC og BPMN, analyserede spild og årsager og tegnede en to-be-proces. Derefter udviklede vi The Back Office som grundlag for fase 4.",
+    "korrekt": [
+     "Vi forstod as-is, før vi designede løsningen.",
+     "Valget af proces er begrundet, og billetsalg er fravalgt.",
+     "Analyserne bygger på hinanden: SIPOC, BPMN, waste, 5 Whys, gap og to-be.",
+     "Kunden gennemgik as-is-modellen undervejs."
+    ],
+    "kritik": [
+     {
+      "punkt": "Fase 4 er ikke gennemført.",
+      "forsvar": "Det er rigtigt. Vi har udviklet et system, men implementering handler også om ansvar, oplæring og opfølgning. Det er The Bank Lives beslutning, og løsningen er ikke sat i drift."
+     },
+     {
+      "punkt": "Vi udpeger ingen procesejer.",
+      "forsvar": "Det mangler. Problemet er netop, at ansvar og viden ligger forskellige steder. I dag ville vi foreslå en ejer for hele runden og lade produktionen eje holdafstemningen."
+     },
+     {
+      "punkt": "Vi holdt ingen workshop med alle roller.",
+      "forsvar": "Vi havde interview og procestegning med koordinatoren. Undervisningen accepterer interview, men en workshop med agent og produktion havde givet et mere sikkert billede."
+     },
+     {
+      "punkt": "Vi lavede ingen RACI.",
+      "forsvar": "Den ville på én side have vist, at koordinatoren står med ansvaret, mens produktionen har viden. Det ville være et oplagt næste skridt."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag09-1-procestegning.jpg",
+    "bilag09-2-procestegning.jpg"
+   ],
+   "kilder": [
+    "FDA 5. BPMN intro 1, slide 4-14, 32 og 35",
+    "FDA 8. BPMN to-be, slide 5-7 og 12",
+    "FDA Page 1 How to – BPM",
+    "Rapport 3.1 og kapitel 5-7"
+   ]
+  },
+  {
+   "id": "bpmn",
+   "fag": "FDA",
+   "titel": "BPMN – Business Process Model and Notation",
+   "status": "valgt",
+   "kort": "BPMN er et standardiseret tegnesprog, der viser, hvem der gør hvad i en proces, i hvilken rækkefølge og med hvilke beslutninger.",
+   "hvad": "BPMN 2.0 er en international standard fra Object Management Group (OMG). Den er lavet, så både forretning og it kan læse den samme model. Modellen viser alle mulige veje fra en starthændelse til et eller flere navngivne slutstadier. Et AS-IS-diagram viser processen i dag, og et TO-BE-diagram viser den ønskede proces. BPMN viser ikke, hvor lang tid noget tager, eller hvorfor det går galt.",
+   "bruges_til": "Til at gøre ansvar, overdragelser, beslutninger og løkker synlige, så man kan finde flaskehalse og designe en bedre proces. Modellen kan også bruges som grundlag for krav til et system.",
+   "saadan": [
+    "Find starten: hvilken hændelse sætter processen i gang?",
+    "Find slutningerne: hvilke forskellige slutstadier findes der?",
+    "Tegn en pool til processen, en lane til hver rolle og en tom pool til hver ekstern part.",
+    "Tegn først det normale forløb fra venstre mod højre, og navngiv aktiviteter med verbum og navneord.",
+    "Tilføj beslutninger som gateways med et spørgsmål og et svar på hver udgang. Sørg for en aktivitet før, der skaber svaret.",
+    "Forbind med sequence flow inde i poolen og message flow mellem pools.",
+    "Tilføj data og noter, hvor de hjælper læseren.",
+    "Validér med dem, der kender processen, og markér problemer med lyn."
+   ],
+   "begreber": [
+    {
+     "term": "Pool",
+     "def": "Rammen om en hel proces eller en ekstern deltager."
+    },
+    {
+     "term": "Lane",
+     "def": "En bane inde i en pool, der viser, hvilken rolle eller afdeling der udfører aktiviteten."
+    },
+    {
+     "term": "Black-box pool",
+     "def": "En tom pool for en ekstern part, hvor man ikke kender eller viser den interne proces."
+    },
+    {
+     "term": "Sequence flow",
+     "def": "Fuldt optrukket pil, der viser rækkefølgen inden for én pool. Må krydse lanes, men ikke pools."
+    },
+    {
+     "term": "Message flow",
+     "def": "Stiplet pil, der viser kommunikation mellem to pools. Bruges aldrig inde i samme proces."
+    },
+    {
+     "term": "User task",
+     "def": "Aktivitet, som et menneske udfører, også når der kun skal klikkes på en knap. Har et person-ikon."
+    },
+    {
+     "term": "Service task",
+     "def": "Aktivitet, som et system udfører helt uden et menneske. Har et tandhjuls-ikon."
+    },
+    {
+     "term": "Exclusive gateway (XOR)",
+     "def": "Rude, tom eller med X, hvor præcis én vej vælges ud fra en betingelse."
+    },
+    {
+     "term": "Parallel gateway (AND)",
+     "def": "Rude med plus, hvor alle veje går i gang. Når veje samles, venter den på dem alle."
+    },
+    {
+     "term": "Eventbaseret gateway",
+     "def": "Rude, hvor den hændelse, der sker først, bestemmer vejen, fx svar modtaget eller frist udløbet."
+    },
+    {
+     "term": "Subprocess",
+     "def": "Aktivitet med et lille plus, som dækker over flere trin på et niveau længere nede."
+    },
+    {
+     "term": "Start, intermediate og end event",
+     "def": "Cirkler med tynd, dobbelt og tyk kant: starten, noget der sker undervejs, og et slutstadie."
+    },
+    {
+     "term": "Data store",
+     "def": "Cylinder for data, der gemmes varigt og kan bruges uden for processen."
+    },
+    {
+     "term": "Data object",
+     "def": "Ark for midlertidige data, der kun findes i den enkelte gennemkørsel af processen."
+    }
+   ],
+   "fordele": [
+    "International standard, som både forretning og it kan læse.",
+    "Viser roller, overdragelser, beslutninger og løkker.",
+    "Samme sprog til as-is og to-be, så de kan sammenlignes.",
+    "Kan bruges direkte som grundlag for krav og automatisering."
+   ],
+   "ulemper": [
+    "Viser ikke tid, værdi, oplevelser eller årsager.",
+    "Store modeller bliver svære at overskue.",
+    "Læseren skal kende de vigtigste symboler.",
+    "Modellen er kun så god som de personer, man har spurgt."
+   ],
+   "foelger_op": [
+    {
+     "id": "waste",
+     "tekst": "Vurderer, hvilke aktiviteter i modellen der giver værdi."
+    },
+    {
+     "id": "five-whys",
+     "tekst": "Finder årsagen bag de punkter, der er markeret med lyn."
+    },
+    {
+     "id": "vsa",
+     "tekst": "Sætter arbejdstid og ventetid på forløbet."
+    },
+    {
+     "id": "brugerrejse",
+     "tekst": "Viser, hvordan forløbet opleves. BPMN viser kun logikken."
+    },
+    {
+     "id": "kravspecifikation",
+     "tekst": "TO-BE-modellens aktiviteter kan oversættes til krav."
+    }
+   ],
+   "eksempel": "Undervisningens pizzeria-eksempel: Pizzeriaet er en pool med sine roller som lanes, mens kunden og banken er tomme pools. Bestillingen er et message flow, og arbejdet i køkkenet er sequence flow.",
+   "vores": {
+    "hvor": "Rapport afsnit 5.2.2, 7.2 og 7.5, Bilag 10 (AS-IS) og Bilag 11 (TO-BE)",
+    "gjorde": "AS-IS viser 22 aktiviteter fordelt på tre lanes, og koordinatoren udfører 17 af dem. Vi fandt to smertepunkter: agentens godkendelse og afstemning af hold. TO-BE har 12 aktiviteter, kører hver mandag for alle artister, og produktionen sender selv datoerne ud. Det er en reduktion på 45 %, mens vores eget krav var 50 %.",
+    "korrekt": [
+     "Artistholdet er en tom, ekstern pool, og message flow bruges kun mellem pools.",
+     "Interne roller er lanes i én pool.",
+     "Gateways er spørgsmål med svar på udgangene, og slutstadierne har navne.",
+     "Den eventbaserede gateway viser præcist, at tavshed betyder ja, når fristen udløber.",
+     "Smertepunkter er markeret med lyn, som vi lærte i undervisningen."
+    ],
+    "kritik": [
+     {
+      "punkt": "Kravet var 50 % færre trin, men vi nåede 45 %.",
+      "forsvar": "Det er rigtigt, og vi burde have skrevet det. Hurtigste vej går dog fra 14 til 7 aktiviteter, og koordinatorens del fra 17 til 5. Tallene 14 og 17 står i rapporten, mens 7 og 5 er vores egen optælling i Bilag 11. Det bedste mål er gennemløbstid i dage, og den har vi ikke målt."
+     },
+     {
+      "punkt": "Der er ingen aktivitet før 'Er holdet afklaret?' og 'Er hold afstemt?'.",
+      "forsvar": "En gateway tester kun et resultat. Aktiviteten 'Afstem hold' mangler, og den er endda kernen i vores ændring. I dag ville vi tilføje den i produktionens lane."
+     },
+     {
+      "punkt": "'Generér CSV-fil' er tegnet som service task.",
+      "forsvar": "Når et menneske klikker, er det en user task efter Silver. Ikonet er forkert, men rækkefølgen er rigtig."
+     },
+     {
+      "punkt": "Et uafklaret hold kan falde ud af TO-BE-modellen.",
+      "forsvar": "Ja. Holdet venter til næste runde, men hvis der ingen ændringer er, slutter processen med det samme. Der mangler en vej tilbage til afstemningen, fx en påmindelse."
+     },
+     {
+      "punkt": "Figur 4 i rapporten passer ikke med Bilag 10.",
+      "forsvar": "Figuren viser subprocessen 'Afstem hold', som ikke er i bilaget. Den er fra en anden version. Vores tal er talt i Bilag 10."
+     },
+     {
+      "punkt": "Poolen hedder 'The Bank Live' i stedet for processens navn.",
+      "forsvar": "Det er meget almindeligt, men Silver anbefaler processens navn, fx 'Udsend tourplan'. Flowet ændrer sig ikke af det."
+     },
+     {
+      "punkt": "Modellen bygger kun på koordinatorens beskrivelse.",
+      "forsvar": "Ja. Agentens og produktionens egne arbejdsgange er forenklet eller vist som subprocesser. De burde interviewes, før løsningen tages i brug."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag10-bpmn-as-is.jpg",
+    "bilag11-bpmn-to-be.jpg",
+    "bilag09-1-procestegning.jpg",
+    "bilag09-2-procestegning.jpg"
+   ],
+   "kilder": [
+    "FDA 5. BPMN intro 1, slide 17-35",
+    "FDA BPMN method and style (Silver), s. 4-5, 10-14, 33-51 og 88-89",
+    "FDA 7. BPMN case, slide 25",
+    "FDA 8. BPMN to-be, slide 12-19",
+    "Rapport 5.2.2, 7.2 og 7.5, Bilag 10 og 11"
+   ]
+  },
+  {
+   "id": "waste",
+   "fag": "FDA",
+   "titel": "Waste – spildanalyse",
+   "status": "valgt",
+   "kort": "Waste er alt, der bruger tid eller ressourcer uden at skabe værdi for kunden.",
+   "hvad": "Spild hedder muda i Lean. Man vurderer hver aktivitet i en proces og lægger den i en af tre grupper: værdiskabende, nødvendig uden værdi eller rent spild. Det er kunden, der afgør, hvad der er værdi, og ikke den, der udfører arbejdet. Ohno beskrev syv klassiske spildtyper, og senere er der kommet flere til, som passer bedre til service og kontorarbejde.",
+   "bruges_til": "Til at finde ud af, hvilke dele af en proces der kan fjernes, og hvilke der kun kan gøres mindre. Den giver også et fælles sprog og nogle tal at argumentere med.",
+   "saadan": [
+    "Beskriv processen med SIPOC eller BPMN.",
+    "Afgør, hvem kunden er, og hvad de har brug for.",
+    "Vurdér hver aktivitet: værdi, nødvendig uden værdi eller spild.",
+    "Sæt en spildtype på de aktiviteter, der ikke giver værdi.",
+    "Fjern rent spild, og gør nødvendigt spild mindre.",
+    "Find årsagen til det største spild, fx med 5 Whys."
+   ],
+   "begreber": [
+    {
+     "term": "Muda",
+     "def": "Japansk for spild: aktiviteter, der bruger ressourcer uden at give kunden værdi."
+    },
+    {
+     "term": "Value Added (VA)",
+     "def": "Aktivitet, der ændrer produktet eller ydelsen på en måde, kunden vil betale for."
+    },
+    {
+     "term": "Necessary Non Value Added (NNVA)",
+     "def": "Aktivitet uden værdi for kunden, som er nødvendig lige nu. Kaldes også type 1 muda og skal gøres mindre."
+    },
+    {
+     "term": "Non Value Added (NVA)",
+     "def": "Rent spild, som kan fjernes. Kaldes også type 2 muda."
+    },
+    {
+     "term": "TIM WOOD",
+     "def": "Huskeregel for Ohnos syv spildtyper: Transport, Inventory, Motion, Waiting, Overproduction, Overprocessing, Defects."
+    },
+    {
+     "term": "Overproduktion",
+     "def": "At lave noget for tidligt, for meget eller for en sikkerheds skyld. Ohno så det som den værste type."
+    },
+    {
+     "term": "Overprocessing",
+     "def": "At gøre mere ved noget end nødvendigt eller bruge et uegnet værktøj."
+    },
+    {
+     "term": "Motion",
+     "def": "Unødige bevægelser hos mennesker, fx på grund af dårlig indretning. Flytning af ting eller data er transport."
+    },
+    {
+     "term": "Defects",
+     "def": "Fejl og det omarbejde, de skaber."
+    },
+    {
+     "term": "Inventory",
+     "def": "Ophobning af noget, der ligger og venter, fx en kø af halvfærdige sager."
+    },
+    {
+     "term": "Uegnede systemer (inappropriate systems)",
+     "def": "En af de nyere spildtyper i The Lean Toolbox. Ikke en del af Ohnos syv."
+    },
+    {
+     "term": "TIMWOODS",
+     "def": "TIM WOOD plus Skills: medarbejdernes viden og evner, der ikke bliver brugt."
+    }
+   ],
+   "fordele": [
+    "Gør usynligt arbejde synligt.",
+    "Giver et enkelt fælles sprog.",
+    "Giver tal, man kan argumentere med.",
+    "Hjælper med at rydde op, før man automatiserer."
+   ],
+   "ulemper": [
+    "Klassificeringen er et skøn.",
+    "Spildtyperne overlapper.",
+    "Metoden kommer fra fabrikker og skal oversættes til kontorarbejde.",
+    "Den siger ikke, hvorfor spildet opstår."
+   ],
+   "foelger_op": [
+    {
+     "id": "five-whys",
+     "tekst": "Forklarer, hvorfor spildet opstår."
+    },
+    {
+     "id": "vsa",
+     "tekst": "Måler, hvor stor en del af gennemløbstiden der er ventetid."
+    },
+    {
+     "id": "bpmn",
+     "tekst": "TO-BE-modellen viser processen, når spildet er taget ud."
+    },
+    {
+     "id": "lean",
+     "tekst": "Rammen omkring spild: flow, pull og løbende forbedring."
+    }
+   ],
+   "eksempel": "På et kontor kan en sag ligge i en kø (inventory), vente på en underskrift (waiting), blive tastet ind i to systemer (overprocessing) og komme retur med en fejl (defects).",
+   "vores": {
+    "hvor": "Rapport afsnit 3.3.4 og 6.1, Bilag 8 og 10",
+    "gjorde": "Vi vurderede de 22 aktiviteter i BPMN AS-IS: 4 giver værdi, 9 er nødvendige uden værdi, og 9 er spild. Ventetid er det største spild. Det aktive arbejde er kun en lille del af de ca. tre uger, så problemet er afhængighed af andre og ikke arbejdsmængden.",
+    "korrekt": [
+     "Vi brugte de tre kategorier fra undervisningen.",
+     "Agentens godkendelse er rigtigt vurderet som nødvendig, men uden direkte værdi.",
+     "Vi fandt ventetid som det vigtigste spild og byggede løsningen på det.",
+     "Vi gentænkte processen, før vi byggede systemet."
+    ],
+    "kritik": [
+     {
+      "punkt": "Rapporten siger alle syv af Ohnos spildtyper, men Bilag 8 viser kun fire af dem.",
+      "forsvar": "Bilaget viser fire af Ohnos og tre nyere typer fra The Lean Toolbox. Vi gennemgik alle syv på midtvejsmødet (Bilag 3), men rapporten henviser til det forkerte sted. Formuleringen er upræcis."
+     },
+     {
+      "punkt": "Fordelingen 4, 9 og 9 kan ikke ses i Bilag 10.",
+      "forsvar": "Det er en mangel, for så kan andre ikke efterprøve den. Den burde være vist med farver i modellen eller i en tabel."
+     },
+     {
+      "punkt": "Vi har selv vurderet, hvad der er værdi.",
+      "forsvar": "Efter Lean er det kunden, der afgør det. Vi har kun talt med koordinatoren og ikke med artister eller freelancere. Vurderingen er derfor vores bedste skøn."
+     },
+     {
+      "punkt": "Oprydning i data kaldes unødvendig bevægelse.",
+      "forsvar": "Motion handler om menneskers bevægelser. Oprydning i data passer bedre som overprocessing eller defects. Udskrivning og det at gå med papiret passer som motion eller transport."
+     },
+     {
+      "punkt": "En ugentlig runde er en batch, og det giver ventetid.",
+      "forsvar": "Det er rigtigt. Vi valgte en fast rytme, fordi hver runde kræver en CSV-eksport. Med et API bør man gå mod løbende flow."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag08-sipoc.jpg",
+    "bilag10-bpmn-as-is.jpg"
+   ],
+   "kilder": [
+    "FDA The Lean Toolbox (Bicheno & Holweg), s. 18-27",
+    "FDA PL LEAN Booklet, s. 12-13 og 18-19",
+    "FDA 6 Lean Simulation Game, slide 3-6",
+    "FDA 7. Williams præsentation",
+    "Rapport 6.1, Bilag 3 (00:04:13-00:05:22), 8 og 10"
+   ]
+  },
+  {
+   "id": "five-whys",
+   "fag": "FDA",
+   "titel": "5 Whys – rodårsagsanalyse",
+   "status": "valgt",
+   "kort": "5 Whys finder rodårsagen ved at spørge hvorfor til hvert svar, indtil man når en årsag, man kan gøre noget ved.",
+   "hvad": "5 Whys er et enkelt værktøj fra Lean til at finde årsagen bag et problem i stedet for at behandle symptomet. Man starter med et konkret problem og spørger hvorfor. Svaret bliver til det næste spørgsmål. Tallet fem er vejledende: man stopper, når rodårsagen er fundet. En god rodårsag ligger i processen eller organisationen og ikke hos en bestemt person.",
+   "bruges_til": "Til at undgå lappeløsninger. Når man kender årsagen, kan man vælge et tiltag, der forhindrer problemet i at komme igen.",
+   "saadan": [
+    "Beskriv problemet konkret: hvad sker der, hvad burde ske, hvor stort er det, og hvordan rammer det kunden?",
+    "Spørg hvorfor problemet opstår, og skriv svaret ned.",
+    "Spørg hvorfor til svaret, og fortsæt, til rodårsagen er fundet.",
+    "Kontrollér kæden ved at læse den baglæns med ordet 'derfor' (ud over pensum).",
+    "Stop skaden nu med en midlertidig handling (containment).",
+    "Fjern årsagen med en varig handling, en ansvarlig og en frist."
+   ],
+   "begreber": [
+    {
+     "term": "Rodårsag",
+     "def": "Den bagvedliggende årsag. Fjerner man den, kommer problemet ikke igen."
+    },
+    {
+     "term": "Symptom",
+     "def": "Det synlige tegn på et problem, fx at en plan kommer for sent."
+    },
+    {
+     "term": "Containment activity",
+     "def": "Midlertidig handling, der begrænser skaden her og nu."
+    },
+    {
+     "term": "Corrective action",
+     "def": "Varig handling, der fjerner rodårsagen, med ansvarlig og frist."
+    },
+    {
+     "term": "Fishbone (Ishikawa)",
+     "def": "Diagram, der samler mange mulige årsager i grupper, fx menneske, metode, maskine og materiale."
+    },
+    {
+     "term": "A3",
+     "def": "Hele problemløsningen samlet på ét A3-ark: problem, tilstand, mål, årsag, modtræk, plan og opfølgning."
+    },
+    {
+     "term": "PDCA",
+     "def": "Plan, Do, Check, Act: afprøv en forbedring i det små, mål den, og gør den til standard."
+    },
+    {
+     "term": "Pareto",
+     "def": "Søjlediagram, der viser de få årsager, som giver det meste af problemet."
+    },
+    {
+     "term": "Problem Definition",
+     "def": "Skabelonens øverste del: hvad sker der, hvad burde ske, omfanget, og hvordan det rammer kunden."
+    }
+   ],
+   "fordele": [
+    "Hurtig og kræver hverken statistik eller særligt udstyr.",
+    "Let at lave sammen med medarbejderne.",
+    "Flytter samtalen fra symptom og skyld til årsag.",
+    "Giver en klar begrundelse for løsningen."
+   ],
+   "ulemper": [
+    "Følger én årsag ad gangen, selv om der kan være flere.",
+    "Resultatet afhænger af, hvem der spørger og svarer.",
+    "Man kan stoppe for tidligt eller gætte.",
+    "Beviser ikke, at årsagen er rigtig."
+   ],
+   "foelger_op": [
+    {
+     "id": "gap",
+     "tekst": "Viser, hvad der skal til for at fjerne årsagerne."
+    },
+    {
+     "id": "bpmn",
+     "tekst": "TO-BE-modellen viser, hvordan processen ser ud, når årsagen er løst."
+    },
+    {
+     "id": null,
+     "tekst": "Fishbone: hvis der er mange mulige årsager på samme tid."
+    },
+    {
+     "id": null,
+     "tekst": "PDCA: afprøv tiltaget i det små, og mål, om problemet forsvinder."
+    }
+   ],
+   "eksempel": "Pensums eksempel: Et produkt fejler, fordi printpladerne er defekte. De er loddet forkert, fordi temperaturen svinger. Det gør den, fordi udstyret er dårligt vedligeholdt. Rodårsagen er, at der ikke er en plan eller et budget for vedligehold.",
+   "vores": {
+    "hvor": "Rapport afsnit 3.3.4 og 6.2, Bilag 13",
+    "gjorde": "Vi lavede tre kæder. Den første fandt, at holdet afstemmes efter planen er lavet, og af dem, der ikke selv laver planen. Den anden fandt, at tourplanen er et udtræk og ikke en levende visning. Den tredje fandt, at én person er blevet uundværlig med meget tavs viden.",
+    "korrekt": [
+     "Vi brugte undervisningens skabelon med en grundig problemdefinition.",
+     "Rodårsagerne handler om processen og ikke om en persons fejl.",
+     "Vi delte problemet op i tre og blandede dem ikke sammen.",
+     "Hver rodårsag kan genfindes i TO-BE-løsningen."
+    ],
+    "kritik": [
+     {
+      "punkt": "Flere led er konsekvenser og ikke årsager, især i kæde to og tre.",
+      "forsvar": "Ja. 'Det koster penge uden et produkt' er en følge. Vi burde have læst kæden baglæns. Rodårsagerne støttes af BPMN og brugerrejsen, men vejen dertil er ikke skarp nok."
+     },
+     {
+      "punkt": "Kæde tre starter med noget, der ikke er sket: at koordinatoren bliver langtidssygemeldt.",
+      "forsvar": "Det er en risiko og ikke et problem. I dag ville vi starte med noget, der sker nu, fx at processen står stille, når koordinatoren ikke er der."
+     },
+     {
+      "punkt": "Containment og corrective actions er ikke udfyldt i bilaget.",
+      "forsvar": "Det mangler. Handlingerne findes i TO-BE og gap-analysen, men der er ingen ansvarlig og frist, som skabelonen lægger op til."
+     },
+     {
+      "punkt": "Kæderne bygger på én informant.",
+      "forsvar": "Ja. Produktionen kan se årsagen til holdproblemet anderledes. De burde have været med til at svare."
+     },
+     {
+      "punkt": "Rapporten henviser til The Lean Toolbox, som kun nævner metoden kort i vores uddrag.",
+      "forsvar": "Peterkas artikel står i litteraturlisten og forklarer metoden bedre. Den burde vi have henvist til i teksten."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag13-5whys.jpg"
+   ],
+   "kilder": [
+    "FDA 5Whys Problem Solving (skabelon)",
+    "FDA 7. BPMN case, slide 12",
+    "FDA 7. Williams præsentation, slide 14-16",
+    "6sigma.us: Lean Problem Solving (Peterka)",
+    "Rapport 6.2, Bilag 13"
+   ]
+  },
+  {
+   "id": "gap",
+   "fag": "FDA",
+   "titel": "Gap-analyse",
+   "status": "valgt",
+   "kort": "En gap-analyse viser forskellen på, hvor man er nu, og hvor man vil være, og hvad der skal til for at lukke den.",
+   "hvad": "Man beskriver den nuværende tilstand og den ønskede tilstand for de samme områder. Forskellen er gabet. Derefter beslutter man, hvad der skal til for at lukke det. I undervisningen kobles gap-analysen til digital modenhed: hvad skal der til for at nå den realistiske modenhed inden for en bestemt periode?",
+   "bruges_til": "Til at bygge bro mellem analyse og handling. Den gør det tydeligt, hvad der kan løses med IT, og hvad der kræver aftaler mellem mennesker.",
+   "saadan": [
+    "Definér den nuværende tilstand og den ønskede tilstand.",
+    "Find gabet mellem dem.",
+    "Saml data, der viser, hvor stort gabet er.",
+    "Find rodårsagen til gabet.",
+    "Lav en handlingsplan med ansvarlig, ressourcer og tidsfrist."
+   ],
+   "begreber": [
+    {
+     "term": "Current state",
+     "def": "Den nuværende tilstand, beskrevet så konkret som muligt."
+    },
+    {
+     "term": "Desired state",
+     "def": "Den ønskede tilstand, helst målbar og med en dato."
+    },
+    {
+     "term": "Gap",
+     "def": "Forskellen mellem den nuværende og den ønskede tilstand."
+    },
+    {
+     "term": "Performance gap",
+     "def": "Man klarer sig dårligere end det mål, man har sat."
+    },
+    {
+     "term": "Opportunity gap",
+     "def": "En ny mulighed, som man endnu ikke er klar til at udnytte."
+    },
+    {
+     "term": "Diagnose før handling",
+     "def": "Princippet om at forstå problemet og årsagen, før man vælger en løsning."
+    },
+    {
+     "term": "Benchmark",
+     "def": "Et sammenligningstal, fx fra branchen eller egne tidligere resultater."
+    },
+    {
+     "term": "Handlingsplan",
+     "def": "Hvad der skal gøres, af hvem, med hvilke ressourcer og hvornår."
+    }
+   ],
+   "fordele": [
+    "Enkel at lave og let at forklare.",
+    "Tvinger til at sætte et konkret mål.",
+    "Forbinder analyse med handling.",
+    "Viser også de gab, som IT ikke kan lukke."
+   ],
+   "ulemper": [
+    "Kun så god som beskrivelsen af nu og mål.",
+    "Prioriterer ikke selv, hvad der skal gøres først.",
+    "Kan ende som en ønskeliste uden ansvarlige.",
+    "Siger ikke, hvorfor gabet findes, hvis man springer årsagen over."
+   ],
+   "foelger_op": [
+    {
+     "id": "prioriteringsmatrix",
+     "tekst": "Afgør, hvilke gab der skal lukkes først ud fra effekt og indsats."
+    },
+    {
+     "id": "kravspecifikation",
+     "tekst": "Omsætter de tekniske gab til krav."
+    },
+    {
+     "id": "ibrugtagning",
+     "tekst": "De organisatoriske gab kræver aftaler, oplæring og opfølgning."
+    },
+    {
+     "id": null,
+     "tekst": "Handlingsplan med ansvarlig og frist for hvert gab."
+    }
+   ],
+   "eksempel": "Artiklen fra Harvard Business School bruger Lululemon: Butikkerne så for forskellige ud. Årsagen var ikke butikscheferne, men at ledelsen selv havde bedt dem om at tænke som iværksættere.",
+   "vores": {
+    "hvor": "Rapport afsnit 3.3.4 og 6.3, Bilag 17",
+    "gjorde": "Vi sammenlignede nu med et mål i juni 2027 på fire områder: processer, data, teknologi og mennesker. Konklusionen var, at en integration kan mindske det manuelle arbejde, men ikke flytte ansvaret for holdafstemningen.",
+    "korrekt": [
+     "Nu, mål, gab og handling er beskrevet for hvert område.",
+     "Målet har en dato.",
+     "Vi kendte rodårsagerne, før vi foreslog handlinger.",
+     "Rækken 'Mennesker' viser ærligt, hvad IT ikke kan løse."
+    ],
+    "kritik": [
+     {
+      "punkt": "Der er efterladt tekst over og under tabellen i Bilag 17, der ligner et svar fra en AI.",
+      "forsvar": "Det er rigtigt, og det skulle være fjernet. Sig ærligt, hvordan AI blev brugt, og hvad I selv har kontrolleret. Vis ejerskab ved at forklare indholdet. Gruppen skal være enig om svaret på forhånd."
+     },
+     {
+      "punkt": "Bilaget siger, at SystemOne forventer et API klar i juni 2027.",
+      "forsvar": "Det er for præcist. Leverandøren har kun sagt i løbet af 2027. Tabellen siger selv længere nede, at tidspunktet er ukendt, og løsningen virker også uden."
+     },
+     {
+      "punkt": "Der mangler ansvarlige og en prioritering.",
+      "forsvar": "Ja. En handlingsplan bør have navngivne roller og frister. I dag ville vi lægge gabene ind i en prioriteringsmatrix og begynde med aftalen om ansvar."
+     },
+     {
+      "punkt": "Målet for processen slutter med 'processen er reduceret' uden et tal.",
+      "forsvar": "Det er for løst. Et bedre mål kunne være antal dage fra behov til udsendelse."
+     },
+     {
+      "punkt": "Formålet er beskrevet på to måder: at løfte modenheden og at løse rodårsagerne.",
+      "forsvar": "De hænger sammen, men teksten burde have sagt det. Modenheden er målet, og rodårsagerne er det, der står i vejen."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag17-gap.jpg"
+   ],
+   "kilder": [
+    "FDA 8. BPMN to-be, slide 14 og 17",
+    "HBS Online: How Gap Analysis Can Drive Strategic Change (Einstein, 2024)",
+    "Rapport 6.3, Bilag 17"
+   ]
+  },
+  {
+   "id": "digital-modenhed",
+   "fag": "FDA",
+   "titel": "Digital modenhed – de fem generationer",
+   "status": "valgt",
+   "kort": "Modellen placerer en organisation i fem generationer af digital modenhed ved at se på ni dimensioner.",
+   "hvad": "Modellen er Pernille Kræmmergaards. De ni dimensioner dækker ikke kun teknologi, men også strategi, kultur, forandringer, synet på IT og brugen af data. Generation 1 og 2 er digitalisering, hvor man gør det samme som før med strøm til. Generation 3 til 5 er digital transformation, hvor man ændrer noget grundlæggende. En organisation kan ligge i flere generationer på samme tid.",
+   "bruges_til": "Til at finde ud af, hvor kunden er i dag, og hvad der er et realistisk næste skridt, så man ikke foreslår en løsning, organisationen ikke er klar til.",
+   "saadan": [
+    "Saml viden om organisationen, fx gennem interview.",
+    "Gå de ni dimensioner igennem én ad gangen.",
+    "Skriv beviset ned, og placér hver dimension i en generation.",
+    "Find det samlede billede, og se efter dimensioner, der halter bagefter.",
+    "Svar på tre spørgsmål: hvor er de nu, hvad er ideelt, og hvad er realistisk inden for en periode?"
+   ],
+   "begreber": [
+    {
+     "term": "Generation 1",
+     "def": "Selvbetjening og automatisering. IT erstatter papir i lokale løsninger."
+    },
+    {
+     "term": "Generation 2",
+     "def": "Procesforbedring og integration. Fælles standardsystemer og nye arbejdsgange."
+    },
+    {
+     "term": "Generation 3",
+     "def": "Services på nye måder og samskabelse. Kulturen bliver modig og eksperimenterende."
+    },
+    {
+     "term": "Generation 4",
+     "def": "Sammenhængende services i økosystemer med andres data og systemer."
+    },
+    {
+     "term": "Generation 5",
+     "def": "Personlige og proaktive services med fokus på etik og transparens."
+    },
+    {
+     "term": "Digitalisering",
+     "def": "At sætte strøm til det, man allerede gør. Svarer til generation 1 og 2."
+    },
+    {
+     "term": "Digital transformation",
+     "def": "At ændre strategi, organisation og relationer grundlæggende. Svarer til generation 3 til 5."
+    },
+    {
+     "term": "Realistisk modenhed",
+     "def": "Det niveau, kunden faktisk kan nå inden for en bestemt periode."
+    },
+    {
+     "term": "Ideel modenhed",
+     "def": "Det niveau, der passer bedst til kundens strategi på længere sigt. Det behøver ikke være generation 5."
+    }
+   ],
+   "fordele": [
+    "Ser på mere end teknologi, også kultur og strategi.",
+    "Giver kunden et fælles sprog om, hvor de er.",
+    "Gør det lettere at vælge en løsning på det rigtige niveau.",
+    "Er et godt grundlag for en gap-analyse."
+   ],
+   "ulemper": [
+    "Placeringen er et skøn uden faste målepunkter.",
+    "Kan misforstås, som om alle skal nå generation 5.",
+    "Lavet til hele organisationer og ikke til én proces.",
+    "Resultatet afhænger af, hvem man har spurgt."
+   ],
+   "foelger_op": [
+    {
+     "id": "gap",
+     "tekst": "Viser, hvad der skal til for at nå den realistiske modenhed."
+    },
+    {
+     "id": "digital-transformation",
+     "tekst": "Handler om, hvad der skal ændres, hvis man vil videre til generation 3."
+    },
+    {
+     "id": "prioriteringsmatrix",
+     "tekst": "Hjælper med at vælge de første tiltag."
+    }
+   ],
+   "eksempel": "Bogen beskriver springet fra generation 2 til 3 som det største. Her er det ikke nok at gøre det samme bedre. Man skal ændre kultur og måder at skabe værdi på.",
+   "vores": {
+    "hvor": "Rapport afsnit 3.3.4, 5.4 og 7.1, Bilag 19",
+    "gjorde": "Vi vurderede The Bank Live på alle ni dimensioner ud fra interviewet. De ligger mellem generation 1 og 2. SystemOne er et fælles system, men arbejdsgangene er stort set de samme som før. Målet er generation 2 for denne proces inden for seks måneder.",
+    "korrekt": [
+     "Alle ni dimensioner er vurderet, og de fleste med et konkret bevis fra interviewet.",
+     "Vi viser, at dimensionerne ikke ligger på samme niveau.",
+     "Målet er realistisk og afgrænset til én proces.",
+     "Vurderingen bruges videre i gap-analysen og valget af løsning."
+    ],
+    "kritik": [
+     {
+      "punkt": "Rapporten siger, at kulturen peger mod generation 2, men Bilag 19 placerer den i generation 1.",
+      "forsvar": "Det er en modstrid. Bilaget er bedst begrundet: papir og manuelle vaner består. Ønsket om at blive mere datadrevet peger fremad, men det er ikke det samme som kulturen i dag."
+     },
+     {
+      "punkt": "Vi stiller spørgsmålet om, hvad konkurrenterne gør bedre, men svarer ikke på det.",
+      "forsvar": "Ja. Vi har ikke undersøgt konkurrenternes digitale niveau, så spørgsmålet burde have været taget ud eller nævnt som en afgrænsning."
+     },
+     {
+      "punkt": "Modellen er lavet til en hel organisation, men vi bruger den på én proces.",
+      "forsvar": "Nuværende niveau er vurderet for virksomheden, mens målet kun gælder processen. Det gør målet realistisk, men vi kan ikke sige, at virksomheden bliver generation 2."
+     },
+     {
+      "punkt": "Vurderingen bygger på én informant.",
+      "forsvar": "Ja. En agent eller en leder kunne have placeret især kultur og strategi anderledes."
+     },
+     {
+      "punkt": "Den ideelle modenhed er ikke beskrevet særskilt.",
+      "forsvar": "Undervisningen spørger både til det ideelle og det realistiske. Et bud er, at det ideelle på sigt er generation 3 på udvalgte områder, fx services til artister."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag19-modenhed-1.jpg",
+    "bilag19-modenhed-2.jpg",
+    "bilag19-modenhed-3.jpg"
+   ],
+   "kilder": [
+    "FDA Digital transformation, modenhed (Kræmmergaard 2019), s. 24-30",
+    "FDA 8. BPMN to-be, slide 13",
+    "Rapport 5.4 og 7.1, Bilag 19"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "emne": "sipoc",
+   "niveau": 1,
+   "q": "Hvad bruger man en SIPOC til?",
+   "valg": [
+    "At finde rodårsagen til de fejl, som processen giver",
+    "At måle, hvor lang tid hvert enkelt trin i processen tager",
+    "At vise hver beslutning og hvem der træffer den undervejs",
+    "At give et fælles overblik over processens grænser og parter"
+   ],
+   "svar": 3,
+   "forklaring": "SIPOC er det overordnede kort, man laver først. Beslutninger og roller vises i BPMN, tid i en value stream-analyse og årsager i 5 Whys.",
+   "kilde": "FDA 7. BPMN case, slide 10-11"
+  },
+  {
+   "emne": "sipoc",
+   "niveau": 1,
+   "q": "Hvor mange procestrin bør en SIPOC normalt have?",
+   "valg": [
+    "5-7 overordnede trin",
+    "2-3 overordnede trin",
+    "Alle trin, man kan finde",
+    "10-15 detaljerede trin"
+   ],
+   "svar": 0,
+   "forklaring": "5-7 trin holder modellen på overblik. Tager man alle trin med, laver man i stedet et detaljeret proceskort, og det er BPMN bedre til.",
+   "kilde": "FDA 7. BPMN case, slide 11"
+  },
+  {
+   "emne": "sipoc",
+   "niveau": 1,
+   "q": "SIPOC kommer fra Six Sigma og bruges til at afgrænse processen. I hvilken fase af forbedringsmodellen DMAIC gør man det?",
+   "valg": [
+    "Measure",
+    "Define",
+    "Analyze",
+    "Control"
+   ],
+   "svar": 1,
+   "forklaring": "SIPOC afgrænser processen og hører derfor til Define. I Analyze leder man efter årsager med andre værktøjer.",
+   "kilde": "6sigma.us: What is SIPOC in Six Sigma"
+  },
+  {
+   "emne": "sipoc",
+   "niveau": 2,
+   "q": "Du laver en SIPOC og har afgrænset processen. Hvad finder du som det næste ifølge undervisningen?",
+   "valg": [
+    "Leverandører og derefter inputs",
+    "Procestrin og derefter roller",
+    "Outputs og derefter kunderne",
+    "Spild og derefter rodårsager"
+   ],
+   "svar": 2,
+   "forklaring": "Man arbejder baglæns fra det, processen skal levere. Det er fristende at starte med leverandørerne, fordi S står først, men bogstavernes rækkefølge er læseretningen og ikke arbejdsgangen.",
+   "kilde": "FDA 7. BPMN case, slide 11"
+  },
+  {
+   "emne": "sipoc",
+   "niveau": 2,
+   "q": "Agenten retter i en udskrift af tourplanen, og koordinatoren bruger rettelserne til at gøre planen færdig. Under hvilket bogstav i SIPOC hører rettelserne til?",
+   "valg": [
+    "C, for agenten er kunde i processen",
+    "I, for processen skal bruge dem",
+    "P, for de er et trin i processen",
+    "O, for de er resultatet af processen"
+   ],
+   "svar": 1,
+   "forklaring": "Rettelserne skal bruges for at gøre planen færdig, så de er input, og agenten er supplier. Output er det, processen leverer til sidst, fx den færdige tourplan.",
+   "kilde": "Bilag 8"
+  },
+  {
+   "emne": "sipoc",
+   "niveau": 2,
+   "q": "Hvad skal man bruge en BPMN-model til at vise, fordi en SIPOC ikke kan?",
+   "valg": [
+    "Hvilke oplysninger processen skal bruge",
+    "Hvem der modtager resultatet af processen",
+    "Hvor processen løber tilbage i en løkke",
+    "Hvilke hovedtrin processen består af"
+   ],
+   "svar": 2,
+   "forklaring": "Løkker og beslutninger kræver en model med gateways, fx BPMN. De tre andre svar er netop felterne Customers, Inputs og Process.",
+   "kilde": "FDA 7. BPMN case, slide 10; FDA 5. BPMN intro 1"
+  },
+  {
+   "emne": "sipoc",
+   "niveau": 2,
+   "q": "I undervisningens SIPOC-skabelon deles procestrin op efter, om de giver kunden værdi. Hvad kaldes et trin, som er nødvendigt, men som kunden ikke ville betale for?",
+   "valg": [
+    "Necessary Non Value Added",
+    "Non Value Added",
+    "Value Added",
+    "Overprocessing"
+   ],
+   "svar": 0,
+   "forklaring": "Skabelonen har tre typer: værdi (grøn), nødvendigt uden værdi (gul) og rent spild (rød). Et nødvendigt trin skal gøres mindre eller enklere, for det kan ikke bare fjernes. Overprocessing er en spildtype.",
+   "kilde": "FDA 7. BPMN case, slide 9"
+  },
+  {
+   "emne": "sipoc",
+   "niveau": 3,
+   "q": "Hvorfor var jeres SIPOC ikke nok til at designe TO-BE-processen?",
+   "valg": [
+    "Den viser kun de trin, som giver værdi for slutkunden",
+    "Den viser hverken beslutninger, løkker eller overdragelser",
+    "Den må kun bruges på processer i en produktionsvirksomhed",
+    "Den kræver målte tider, som kunden ikke kunne give jer"
+   ],
+   "svar": 1,
+   "forklaring": "Jeres problem ligger i godkendelser og afstemning, altså i beslutninger og overdragelser. SIPOC kræver ingen tider; det gør en value stream-analyse.",
+   "kilde": "Rapport 5.2.2"
+  },
+  {
+   "emne": "bpm",
+   "niveau": 1,
+   "q": "Hvad er BPM, og hvad er BPMN?",
+   "valg": [
+    "BPM er et tegnesprog, og BPMN er en ledelsesdisciplin",
+    "BPM er en ledelsesdisciplin, og BPMN er et tegnesprog",
+    "BPM er den gamle standard, og BPMN er den nye version",
+    "BPM er til as-is-modeller, og BPMN er til to-be-modeller"
+   ],
+   "svar": 1,
+   "forklaring": "BPM handler om at styre og forbedre processer løbende. BPMN er notationen, man kan tegne dem med, både as-is og to-be.",
+   "kilde": "FDA 5. BPMN intro 1, slide 4 og 18"
+  },
+  {
+   "emne": "bpm",
+   "niveau": 1,
+   "q": "Hvilken rækkefølge har de fire faser i BPM ifølge undervisningen?",
+   "valg": [
+    "Scoping, as-is, to-be, implementering",
+    "Scoping, to-be, as-is, implementering",
+    "As-is, scoping, implementering, to-be",
+    "As-is, to-be, scoping, implementering"
+   ],
+   "svar": 0,
+   "forklaring": "Først vælger og afgrænser man processen. Så forstår man den, før man ændrer den, og til sidst indfører man ændringen.",
+   "kilde": "FDA 5. BPMN intro 1, slide 9"
+  },
+  {
+   "emne": "bpm",
+   "niveau": 1,
+   "q": "I BPM kan man fordele ansvar med en RACI-matrix. Hvad står A for?",
+   "valg": [
+    "Available: den, der har tid til at løse opgaven",
+    "Assistant: den, der hjælper med at udføre opgaven",
+    "Accountable: den ene, der har det endelige ansvar",
+    "Approved: den opgave, som ledelsen har godkendt"
+   ],
+   "svar": 2,
+   "forklaring": "Accountable har det endelige ansvar, og der må kun være én pr. opgave. Den, der udfører, er R for Responsible.",
+   "kilde": "FDA 5. BPMN intro 1, slide 32"
+  },
+  {
+   "emne": "bpm",
+   "niveau": 2,
+   "q": "Under en AS-IS-workshop foreslår en medarbejder en ny app. Hvad skal facilitatoren gøre med idéen ifølge undervisningen?",
+   "valg": [
+    "Stopper workshoppen og går i gang med kravene",
+    "Tegner appen ind i as-is-modellen med det samme",
+    "Afviser idéen, fordi medarbejdere ikke skal designe",
+    "Skriver idéen ned og gemmer den til to-be-arbejdet"
+   ],
+   "svar": 3,
+   "forklaring": "Problemer hører til as-is og løsninger til to-be. Blander man dem, ved man ikke længere, hvad der er virkelighed, og hvad der er ønske.",
+   "kilde": "FDA 5. BPMN intro 1, slide 35"
+  },
+  {
+   "emne": "bpm",
+   "niveau": 2,
+   "q": "Hvilken opgave hører til BPM's fjerde fase, implementering?",
+   "valg": [
+    "At bruge 5 Whys til at finde årsagen til ventetid",
+    "At interviewe koordinatoren om den nuværende arbejdsgang",
+    "At udpege en procesejer og oplære medarbejderne",
+    "At vælge, hvilken proces der har størst potentiale"
+   ],
+   "svar": 2,
+   "forklaring": "Fase 4 handler om roller, læring og forandring. Interview hører til as-is, 5 Whys til analysen og valg af proces til scoping.",
+   "kilde": "FDA 5. BPMN intro 1, slide 14"
+  },
+  {
+   "emne": "bpm",
+   "niveau": 2,
+   "q": "CMMI måler procesmodenhed i fem niveauer. En virksomhed har fælles standarder for sine processer, men styrer dem ikke ud fra målinger. Hvilket niveau er den på?",
+   "valg": [
+    "Niveau 3, Defined",
+    "Niveau 2, Managed",
+    "Niveau 5, Optimizing",
+    "Niveau 1, Initial"
+   ],
+   "svar": 0,
+   "forklaring": "Fælles standarder i hele organisationen er Defined. Managed er styring på projektniveau, og målstyring kommer først på niveau 4.",
+   "kilde": "FDA 8. BPMN to-be, slide 6"
+  },
+  {
+   "emne": "bpm",
+   "niveau": 2,
+   "q": "Hvad er en kerneproces i en virksomheds værdikæde?",
+   "valg": [
+    "En proces, der understøtter alle de andre processer",
+    "En proces, som ledelsen bruger til at styre med",
+    "En proces, der direkte skaber værdi for kunden",
+    "En proces, som virksomheden bruger mest tid på"
+   ],
+   "svar": 2,
+   "forklaring": "Kerneprocesser skaber værdi for kunden. Støtteprocesser som HR og it hjælper dem, og tidsforbruget afgør ikke typen.",
+   "kilde": "FDA 5. BPMN intro 1, slide 8"
+  },
+  {
+   "emne": "bpm",
+   "niveau": 3,
+   "q": "Hvilken slags modenhed måler CMMI, og hvilken slags måler Kræmmergaards fem generationer?",
+   "valg": [
+    "CMMI måler digital modenhed, generationerne processers modenhed",
+    "CMMI måler processers modenhed, generationerne digital modenhed",
+    "Begge måler digital modenhed, men i hver sin slags virksomhed",
+    "Begge måler processers modenhed, men med hver sin skala"
+   ],
+   "svar": 1,
+   "forklaring": "De ligner hinanden, fordi begge har fem trin. Men CMMI spørger, hvor styrede processerne er, mens Kræmmergaard ser på brugen af it, kultur, strategi og data.",
+   "kilde": "FDA 8. BPMN to-be, slide 6; Kræmmergaard s. 24"
+  },
+  {
+   "emne": "bpm",
+   "niveau": 3,
+   "q": "I har bygget en app. Hvorfor er det ikke det samme som at have gennemført BPM's fjerde fase, implementering?",
+   "valg": [
+    "Fase 4 må først begynde, når SystemOne har et API",
+    "Fase 4 handler kun om at teste og dokumentere koden",
+    "Fase 4 kræver, at alle 22 aktiviteter er automatiserede",
+    "Fase 4 kræver også nyt ansvar, oplæring og opfølgning"
+   ],
+   "svar": 3,
+   "forklaring": "Implementering er organisatorisk i pensum. En app hjælper kun, hvis folk arbejder efter den nye proces. Et API er ikke en betingelse for jeres løsning.",
+   "kilde": "FDA 5. BPMN intro 1, slide 14; Rapport kapitel 11"
+  },
+  {
+   "emne": "bpm",
+   "niveau": 3,
+   "q": "Hos The Bank Live skal koordinatoren i dag have holdet på plads, men det er produktionen, der ved, hvem der er på holdet. Hvordan ville de to stå i en RACI-matrix?",
+   "valg": [
+    "Koordinatoren har ansvaret, og produktionen skal spørges",
+    "Produktionen har ansvaret, og koordinatoren skal spørges",
+    "Koordinatoren har ansvaret, og produktionen skal kun informeres",
+    "Begge har det endelige ansvar, og ingen af dem skal spørges"
+   ],
+   "svar": 0,
+   "forklaring": "Koordinatoren har ansvaret (Accountable), og produktionen skal spørges (Consulted). Matrixen viser altså, at ansvar og viden ligger to forskellige steder. Der må kun være én med det endelige ansvar pr. opgave.",
+   "kilde": "FDA 5. BPMN intro 1, slide 32; Rapport 5.3"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 1,
+   "q": "Hvad viser en lane normalt i en BPMN-model?",
+   "valg": [
+    "Hvor lang tid aktiviteten må tage",
+    "Hvilken ekstern part der modtager data",
+    "Hvem eller hvad der udfører aktiviteten",
+    "Hvilken database data bliver gemt i"
+   ],
+   "svar": 2,
+   "forklaring": "Lanes deler en pool op efter, hvem der udfører arbejdet. Det er oftest en rolle eller en afdeling, men det kan også være et system, som i jeres TO-BE. En ekstern part får sin egen pool.",
+   "kilde": "FDA BPMN method and style, s. 48-49"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 1,
+   "q": "Hvilken pil bruger man i BPMN mellem to forskellige pools?",
+   "valg": [
+    "Fuldt optrukket sequence flow",
+    "Stiplet message flow",
+    "Stiplet sequence flow",
+    "Prikket association"
+   ],
+   "svar": 1,
+   "forklaring": "Kommunikation mellem to deltagere er message flow. Sequence flow viser rækkefølge og må ikke forlade poolen.",
+   "kilde": "FDA BPMN method and style, s. 45-47"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 1,
+   "q": "I en BPMN-model deler en gateway med et plus forløbet i flere veje. Hvad sker der med vejene?",
+   "valg": [
+    "Alle veje går altid i gang",
+    "Kun én af vejene vælges",
+    "Den første hændelse afgør vejen",
+    "Betingelser afgør, hvilke veje der vælges"
+   ],
+   "svar": 0,
+   "forklaring": "Plus er en parallel gateway (AND), og alle veje går i gang uden betingelser. Et kryds eller en tom rude vælger kun én vej. Et plus kan også samle vejene igen, og så venter det på dem alle.",
+   "kilde": "FDA 5. BPMN intro 1, slide 30"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 1,
+   "q": "Hvordan genkender man et end event i BPMN?",
+   "valg": [
+    "Cirkel med dobbelt kant",
+    "Cirkel med tynd kant",
+    "Cirkel med stiplet kant",
+    "Cirkel med tyk kant"
+   ],
+   "svar": 3,
+   "forklaring": "Tynd er start, dobbelt er undervejs, og tyk er slut. Hvert slutstadie bør have sit eget event med et navn.",
+   "kilde": "FDA 5. BPMN intro 1, slide 26-28"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 1,
+   "q": "Du vil finde ud af, hvor i processen tiden går. Hvorfor er en almindelig BPMN-model ikke nok?",
+   "valg": [
+    "Den viser aktiviteterne, men ikke hvem der udfører dem",
+    "Den viser rollerne, men ikke hvad der starter processen",
+    "Den viser rækkefølgen, men ikke hvor længe trinene varer",
+    "Den viser varigheden, men kun for automatiske aktiviteter"
+   ],
+   "svar": 2,
+   "forklaring": "BPMN viser rækkefølge og logik, men ikke varighed. Derfor kommer jeres tider fra interviewet og ikke fra modellen.",
+   "kilde": "FDA BPMN method and style, s. 14"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 2,
+   "q": "En medarbejder klikker på 'Eksportér', og systemet danner en fil. Hvilken type task er det i BPMN ifølge Silver?",
+   "valg": [
+    "User task, fordi et menneske skal udføre den",
+    "Script task, fordi systemet kører et lille program",
+    "Service task, fordi systemet danner selve filen",
+    "Manual task, fordi det sker med en computermus"
+   ],
+   "svar": 0,
+   "forklaring": "Skal et menneske gøre noget, er det en user task. Service task er kun til arbejde helt uden menneske. Det er netop fejlen i jeres 'Generér CSV-fil'.",
+   "kilde": "FDA BPMN method and style, s. 34"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 2,
+   "q": "I en BPMN-model kommer gatewayen 'Er holdet afklaret?' lige efter start event. Hvad mangler der ifølge Silver mellem de to?",
+   "valg": [
+    "En pil, hvor selve spørgsmålet er skrevet på",
+    "En ny lane, som gatewayen kan stå først i",
+    "En ekstern pool, som gatewayen kan stå i",
+    "En aktivitet, der undersøger, om holdet er afklaret"
+   ],
+   "svar": 3,
+   "forklaring": "En gateway tester kun et resultat og træffer ikke selv beslutningen. Nogen skal først have undersøgt holdet, fx i 'Afstem hold'. Spørgsmålet ved ruden er helt korrekt.",
+   "kilde": "FDA BPMN method and style, s. 40-41"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 2,
+   "q": "Hvad sker der i BPMN, hvis to almindelige pile går direkte ud af en aktivitet uden en gateway?",
+   "valg": [
+    "Den øverste vej vælges først",
+    "Processen venter på en besked",
+    "Begge veje går i gang parallelt",
+    "Modellen vælger en tilfældig vej"
+   ],
+   "svar": 2,
+   "forklaring": "Flere pile ud betyder parallelle veje. Vil man vælge én af dem, skal der en XOR-gateway til.",
+   "kilde": "FDA BPMN method and style, s. 39-41"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 2,
+   "q": "En agent og en koordinator arbejder i samme firma og i samme proces. Hvordan tegner man de to i BPMN?",
+   "valg": [
+    "Som to subprocesser i samme lane",
+    "Som to lanes i samme pool",
+    "Som to pools med message flow",
+    "Som to data stores i samme pool"
+   ],
+   "svar": 1,
+   "forklaring": "Interne roller er lanes. Laver man dem til pools, skærer man én proces over i to. Pools bruges til eksterne parter.",
+   "kilde": "FDA BPMN method and style, s. 47-49"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 2,
+   "q": "Hvilket af disse navne på en aktivitet i BPMN følger Silvers stilregler?",
+   "valg": [
+    "Tourplanen er godkendt",
+    "Er tourplanen godkendt?",
+    "Tourplan-godkendelse",
+    "Godkend tourplan"
+   ],
+   "svar": 3,
+   "forklaring": "Aktiviteter hedder verbum plus navneord. 'Tourplanen er godkendt' er en tilstand og passer til et end event, og spørgsmålet hører til en gateway.",
+   "kilde": "FDA BPMN method and style, s. 34"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 2,
+   "q": "En freelancer kan svare på en mail, eller svarfristen kan løbe ud. Det, der sker først, afgør vejen. Hvilken BPMN-gateway viser det?",
+   "valg": [
+    "Eventbaseret gateway",
+    "Parallel gateway",
+    "Gateway med to plusser",
+    "Exclusive gateway"
+   ],
+   "svar": 0,
+   "forklaring": "Vejen afgøres af, hvad der sker først. En exclusive gateway er fristende, men den tester data, man allerede har, og venter ikke på en hændelse.",
+   "kilde": "Bilag 10 og 11; BPMN 2.0-standarden (ud over pensum)"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 2,
+   "q": "Hvad sker der i BPMN med data i et data object og i en data store, når processen slutter?",
+   "valg": [
+    "Data object bliver gemt, og data store forsvinder",
+    "Data object forsvinder, og data store bliver gemt",
+    "Begge bliver gemt, men hvert sit sted",
+    "Begge forsvinder, når processen er slut"
+   ],
+   "svar": 1,
+   "forklaring": "Et data object lever kun, mens sagen kører, fx jeres CSV-fil. En data store findes stadig bagefter og kan både læses og opdateres.",
+   "kilde": "FDA BPMN method and style, s. 49-50"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 2,
+   "q": "Hvad mener Silver med, at en BPMN-model skal være komplet?",
+   "valg": [
+    "Start, slutstadier og kontakt med eksterne er vist",
+    "Alle detaljer i hver enkelt opgave er beskrevet",
+    "Alle symboler i standarden er brugt mindst én gang",
+    "Alle ansatte og deres afdelinger er vist"
+   ],
+   "svar": 0,
+   "forklaring": "Ud over selve forløbet skal man kunne se, hvordan processen starter, hvordan den kan ende, og hvem den taler med. Detaljerne i den enkelte opgave hører ikke til i procesmodellen.",
+   "kilde": "FDA BPMN method and style, s. 4"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 3,
+   "q": "Jeres TO-BE har 45 % færre aktiviteter end jeres AS-IS (fra 22 til 12). Hvorfor viser tallet ikke, om processen er blevet hurtigere?",
+   "valg": [
+    "Tallet er forkert, fordi gateways altid skal tælles med",
+    "Antallet af aktiviteter må kun opgøres af kunden og ikke af jer",
+    "Et trin kan tage et minut eller uger, og det ses ikke i antallet",
+    "BPMN tillader ikke, at man sammenligner as-is og to-be"
+   ],
+   "svar": 2,
+   "forklaring": "Jeres hovedproblem er ventetid, og den måles ikke i antal trin. Gennemløbstid ville vise effekten bedre. At tælle gateways med er et valg og ikke en regel.",
+   "kilde": "Rapport 6.4, 7.2.1 og 7.5"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 3,
+   "q": "I jeres TO-BE-model er et hold ikke afklaret i ugens runde, og ugen efter er der ingen ændringer i shows. Hvad sker der med holdet i modellen?",
+   "valg": [
+    "Systemet sender automatisk en påmindelse til produktionen",
+    "Koordinatoren overtager opgaven og afstemmer holdet",
+    "Agenten får sagen igen og skal godkende den på ny",
+    "Processen slutter, og holdet når ikke tilbage til produktionen"
+   ],
+   "svar": 3,
+   "forklaring": "Modellen spørger først, om der er ændringer. Er svaret nej, slutter den i 'Shows up to date'. En påmindelse er en god forbedring, men den er ikke tegnet.",
+   "kilde": "Bilag 11"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 3,
+   "q": "I jeres TO-BE-model deler en parallel gateway (AND-split) forløbet i to veje, som aldrig samles igen. Er det en fejl i BPMN?",
+   "valg": [
+    "Nej, og veje fra en AND-split må aldrig samles igen",
+    "Nej, men modellen er lettere at læse, hvis de samles igen",
+    "Ja, fordi alle veje skal samles i ét end event",
+    "Ja, fordi en parallel gateway kræver en ekstern pool"
+   ],
+   "svar": 1,
+   "forklaring": "Parallelle veje må gerne slutte hver for sig. På undervisningens slide om struktur bliver hver AND-split dog samlet i en AND-join, og det er lettere at læse.",
+   "kilde": "FDA BPMN method and style, s. 45; FDA 5. BPMN intro 1, slide 25"
+  },
+  {
+   "emne": "bpmn",
+   "niveau": 3,
+   "q": "En rodårsag hos The Bank Live er, at koordinatoren har ansvaret for noget, som produktionen ved. Hvilken ændring i jeres TO-BE flytter ansvaret derhen, hvor viden er?",
+   "valg": [
+    "Den produktionsansvarlige sender selv showdatoerne ud",
+    "Koordinatoren uploader en CSV-fil hver mandag",
+    "Systemet analyserer automatisk de uploadede shows",
+    "Agenten retter direkte i systemet i stedet for på papir"
+   ],
+   "svar": 0,
+   "forklaring": "Rodårsagen er, at ansvaret lå et andet sted end viden om holdene. De andre ændringer fjerner manuelt arbejde, men flytter ikke det ansvar.",
+   "kilde": "Rapport 6.2 og 7.2, Bilag 11"
+  },
+  {
+   "emne": "waste",
+   "niveau": 1,
+   "q": "Hvem afgør ifølge Lean, om en aktivitet giver værdi?",
+   "valg": [
+    "Medarbejderen, der udfører den",
+    "Kunden, der modtager ydelsen",
+    "Lederen, der ejer budgettet",
+    "Konsulenten, der laver analysen"
+   ],
+   "svar": 1,
+   "forklaring": "Værdi ses altid fra kundens side. Medarbejderen kan godt opleve et trin som vigtigt, uden at kunden ville betale for det.",
+   "kilde": "FDA The Lean Toolbox, s. 18"
+  },
+  {
+   "emne": "waste",
+   "niveau": 1,
+   "q": "I hvilken liste er alle punkter blandt Ohnos syv spildtyper?",
+   "valg": [
+    "Transport, ventetid, lager og fejl",
+    "Transport, tabt viden og bevægelse",
+    "Ventetid, uegnede systemer og fejl",
+    "Lager, spildt energi og overproduktion"
+   ],
+   "svar": 0,
+   "forklaring": "Ohnos syv er TIM WOOD. Uegnede systemer, tabt viden og spildt energi kommer fra The Lean Toolbox' liste over nyere spildtyper.",
+   "kilde": "FDA The Lean Toolbox, s. 21-26"
+  },
+  {
+   "emne": "waste",
+   "niveau": 1,
+   "q": "I en waste-analyse er en aktivitet 'Necessary Non Value Added'. Hvad bør man gøre med den?",
+   "valg": [
+    "Lade den være helt uændret",
+    "Udvide den, så den giver værdi",
+    "Gøre den mindre eller enklere",
+    "Fjerne den med det samme"
+   ],
+   "svar": 2,
+   "forklaring": "Den er nødvendig lige nu, fx på grund af kontrol eller systemer, så den kan ikke bare fjernes. Det kan rent spild derimod.",
+   "kilde": "FDA The Lean Toolbox, s. 20-21"
+  },
+  {
+   "emne": "waste",
+   "niveau": 2,
+   "q": "Koordinatoren laver en tourplan, før holdet er afklaret, og må senere lave den om. Hvilken af Leans spildtyper er det at lave planen for tidligt?",
+   "valg": [
+    "Motion",
+    "Skills",
+    "Transport",
+    "Overproduktion"
+   ],
+   "svar": 3,
+   "forklaring": "Planen er lavet for tidligt, og det er overproduktion. Omarbejdet bagefter er defects. Det viser, hvorfor Ohno så overproduktion som den værste: den skaber andre typer.",
+   "kilde": "FDA The Lean Toolbox, s. 21-24"
+  },
+  {
+   "emne": "waste",
+   "niveau": 2,
+   "q": "Data flyttes fra SystemOne til Excel og tilbage igen. Hvilken af Leans spildtyper er det, at selve dataene bliver flyttet?",
+   "valg": [
+    "Waiting",
+    "Motion",
+    "Transport",
+    "Inventory"
+   ],
+   "svar": 2,
+   "forklaring": "Når ting eller data flyttes, er det transport, og det står også i jeres egen waste-analyse. Motion er menneskers egne bevægelser.",
+   "kilde": "FDA The Lean Toolbox, s. 22-23; Bilag 8"
+  },
+  {
+   "emne": "waste",
+   "niveau": 2,
+   "q": "I jeres waste-analyse står agentens godkendelse af tourplanen som nødvendig, men ikke værdiskabende. Hvorfor er den ikke sat som rent spild?",
+   "valg": [
+    "Den udføres af en person med høj anciennitet",
+    "Den sikrer kvaliteten og kan ikke undværes endnu",
+    "Den er det trin, som artisten betaler mest for",
+    "Den tager altid kun få minutter at gennemføre"
+   ],
+   "svar": 1,
+   "forklaring": "Godkendelsen er en nødvendig kontrol, som ikke i sig selv giver kunden værdi (Necessary Non Value Added). Den tager ikke altid få minutter; kunden siger fra fem minutter til fem dage.",
+   "kilde": "Rapport 5.3 og 6.1"
+  },
+  {
+   "emne": "waste",
+   "niveau": 2,
+   "q": "Hvad bør man ifølge Lean gøre først: automatisere processen eller fjerne spild?",
+   "valg": [
+    "Automatisere, så man kan måle spildet bagefter",
+    "Automatisere, så spildet forsvinder af sig selv",
+    "Fjerne medarbejdere, så spildet bliver mindre",
+    "Fjerne spild, så man ikke automatiserer det"
+   ],
+   "svar": 3,
+   "forklaring": "Automatiserer man en dårlig proces, får man bare hurtigere spild. The Lean Toolbox citerer Hammer: 'don't automate, obliterate'.",
+   "kilde": "FDA The Lean Toolbox, s. 25"
+  },
+  {
+   "emne": "waste",
+   "niveau": 2,
+   "q": "Færdige tourplaner ligger i en bunke og venter på, at holdene bliver afklaret. Hvilken af Leans spildtyper er selve bunken?",
+   "valg": [
+    "Transport",
+    "Motion",
+    "Overprocessing",
+    "Inventory"
+   ],
+   "svar": 3,
+   "forklaring": "Ophobede sager er lager, også når de er digitale. Tiden, de ligger, er waiting, så de to typer følges ofte ad.",
+   "kilde": "FDA The Lean Toolbox, s. 23-24"
+  },
+  {
+   "emne": "waste",
+   "niveau": 3,
+   "q": "I skriver i rapporten, at alle syv af Ohnos spildtyper var til stede, men jeres waste-analyse i bilaget viser kun fire af dem. Hvilke tre mangler?",
+   "valg": [
+    "Overproduktion, lager og fejl",
+    "Ventetid, transport og motion",
+    "Overprocessing, ventetid og lager",
+    "Transport, fejl og motion"
+   ],
+   "svar": 0,
+   "forklaring": "Ventetid, transport, motion og overprocessing er med i bilaget. Det viser også tre nyere typer: information og kommunikation, uegnede systemer og spildt tid. De tre manglende findes i processen, fx når en plan laves for tidligt og må laves om.",
+   "kilde": "Rapport 6.1, Bilag 8"
+  },
+  {
+   "emne": "waste",
+   "niveau": 3,
+   "q": "Jeres waste-analyse siger, at kun 4 af 22 aktiviteter giver værdi. Hvorfor kan læseren ikke kontrollere det tal?",
+   "valg": [
+    "Aktiviteterne er ikke tegnet i jeres BPMN AS-IS",
+    "Rapporten og bilagene viser ikke, hvilke fire det er",
+    "Tallet er regnet ud fra tider, der ikke er vist",
+    "Kunden har ikke villet have tallet med i rapporten"
+   ],
+   "svar": 1,
+   "forklaring": "Når fordelingen ikke er vist, kan andre ikke efterprøve den. Nødvendige trin tælles netop ikke som værdi i Lean.",
+   "kilde": "Rapport 6.1, Bilag 10"
+  },
+  {
+   "emne": "waste",
+   "niveau": 3,
+   "q": "Jeres løsning sender tourplaner ud i en fast ugentlig runde. Hvilket problem giver det ifølge Lean for et show, der bookes dagen efter runden?",
+   "valg": [
+    "Det får flere manuelle overdragelser end de andre",
+    "Det bliver lavet for tidligt og giver overproduktion",
+    "Det må vente, fordi sagerne samles i en batch",
+    "Det bliver behandlet efter en anden standard end de andre"
+   ],
+   "svar": 2,
+   "forklaring": "Et show, der bookes tirsdag, venter til mandag. Lean foretrækker løbende flow. Den faste rytme er et bevidst valg, så længe data kommer som CSV.",
+   "kilde": "FDA The Lean Toolbox, s. 22; Rapport 7.2.2"
+  },
+  {
+   "emne": "waste",
+   "niveau": 3,
+   "q": "Et procestrin opleves positivt i jeres brugerrejse, men er spild i jeres waste-analyse. Hvordan kan begge dele være rigtigt?",
+   "valg": [
+    "Modellerne måler to ting: oplevelse og værdi for kunden",
+    "Modellerne beskriver to helt forskellige processer",
+    "Modellerne er lavet af to forskellige grupper",
+    "Modellerne viser processen før og efter løsningen"
+   ],
+   "svar": 0,
+   "forklaring": "Koordinatoren kan føle lettelse, når planen endelig er klar til afsendelse, selv om arbejdet er gentaget. De to modeller stiller forskellige spørgsmål.",
+   "kilde": "Bilag 8 og 12"
+  },
+  {
+   "emne": "five-whys",
+   "niveau": 1,
+   "q": "Hvad er formålet med metoden 5 Whys?",
+   "valg": [
+    "At finde fem løsninger på et problem",
+    "At finde fem problemer i en proces",
+    "At finde årsagen bag et problem",
+    "At finde den ansvarlige for et problem"
+   ],
+   "svar": 2,
+   "forklaring": "Metoden går fra symptom til rodårsag. Den skal netop ikke pege på en skyldig, og løsningen kommer først bagefter.",
+   "kilde": "FDA 5Whys Problem Solving; FDA 7. Williams præsentation, slide 14"
+  },
+  {
+   "emne": "five-whys",
+   "niveau": 1,
+   "q": "Hvor mange gange skal man spørge 'hvorfor', når man bruger 5 Whys?",
+   "valg": [
+    "Til rodårsagen er fundet",
+    "Præcis fem gange hver gang",
+    "Én gang pr. aktivitet",
+    "Mindst fem gange pr. person"
+   ],
+   "svar": 0,
+   "forklaring": "Fem er en tommelfingerregel. Nogle problemer kræver tre spørgsmål og andre syv. Det vigtige er at nå en årsag, man kan handle på.",
+   "kilde": "FDA 7. Williams præsentation, slide 14; 6sigma.us: Lean Problem Solving"
+  },
+  {
+   "emne": "five-whys",
+   "niveau": 1,
+   "q": "Skabelonen til 5 Whys har et felt til 'containment activity'. Hvad er det?",
+   "valg": [
+    "En liste over de personer, der er ansvarlige",
+    "En midlertidig handling, der stopper skaden nu",
+    "En kontrol af, om årsagskæden er logisk",
+    "En varig handling, der fjerner selve rodårsagen"
+   ],
+   "svar": 1,
+   "forklaring": "Først begrænser man skaden, og derefter fjerner man årsagen med en corrective action. De to bliver tit blandet sammen.",
+   "kilde": "FDA 5Whys Problem Solving"
+  },
+  {
+   "emne": "five-whys",
+   "niveau": 2,
+   "q": "I en 5 Whys-kæde er problemet, at et nyt show mangler i tourplanen. Hvilket af disse svar er en konsekvens og ikke en årsag?",
+   "valg": [
+    "Udtrækket blev lavet før bookingen",
+    "Systemet kan ikke vise ændringer",
+    "Planen er et statisk udtræk",
+    "Hele processen skal gentages"
+   ],
+   "svar": 3,
+   "forklaring": "At noget skal laves om, er noget, der sker bagefter. De andre forklarer, hvorfor showet mangler. Netop den fejl findes i jeres egen 5 Whys om det manglende show.",
+   "kilde": "Bilag 13"
+  },
+  {
+   "emne": "five-whys",
+   "niveau": 2,
+   "q": "I en 5 Whys undersøger du, hvorfor holdene afstemmes for sent. Hvilket svar peger på en rodårsag i selve processen og ikke på en person eller et symptom?",
+   "valg": [
+    "Ingen har aftalt, hvem der afstemmer holdet hvornår",
+    "Tourplanen bliver sendt for sent ud til artistholdet",
+    "Produktionen gider ikke svare på koordinatorens mails",
+    "Koordinatoren glemmer at spørge produktionen i tide"
+   ],
+   "svar": 0,
+   "forklaring": "En god rodårsag ligger i processen og kan ændres med en aftale. En glemsom eller uvillig kollega er en personforklaring, og en sen tourplan er et symptom.",
+   "kilde": "Rapport 6.2; FDA 7. Williams præsentation"
+  },
+  {
+   "emne": "five-whys",
+   "niveau": 2,
+   "q": "I hvilken situation bruger man et fishbone-diagram (Ishikawa) i stedet for 5 Whys?",
+   "valg": [
+    "Når man skal prioritere mellem løsninger",
+    "Når man allerede kender den rigtige årsag",
+    "Når man vil vise rækkefølgen i en proces",
+    "Når der er mange mulige årsager på samme tid"
+   ],
+   "svar": 3,
+   "forklaring": "Fishbone giver bredde, fordi man samler årsager i grupper. 5 Whys giver dybde i én kæde. De to kan godt kombineres.",
+   "kilde": "FDA 6 Lean Simulation Game, slide 15; FDA PL LEAN Booklet, s. 24-25"
+  },
+  {
+   "emne": "five-whys",
+   "niveau": 2,
+   "q": "I jeres 5 Whys er ét af problemerne, at produktionen ikke kan give et klart svar på holdet. Hvilken rodårsag endte I med?",
+   "valg": [
+    "Agenten er for langsom til at godkende planen",
+    "Freelancerne svarer ikke inden for tidsfristen",
+    "Holdet afstemmes først, når planen er lavet",
+    "SystemOne mangler et API, som man kan skrive til"
+   ],
+   "svar": 2,
+   "forklaring": "Jeres 5 Whys siger også, at de, der afstemmer holdet, ikke selv laver planen. Årsagen er altså organisatorisk: ansvar og viden ligger ikke samme sted. Det manglende API giver også besvær, men det er ikke rodårsagen i denne kæde.",
+   "kilde": "Rapport 6.2, Bilag 13"
+  },
+  {
+   "emne": "five-whys",
+   "niveau": 2,
+   "q": "Hvilken del af undervisningens 5 Whys-skabelon har I ikke udfyldt?",
+   "valg": [
+    "Beskrivelsen af det, der burde ske",
+    "Hvordan problemet rammer kunden",
+    "Handlinger med ansvarlig og frist",
+    "En rodårsag nederst i hver kæde"
+   ],
+   "svar": 2,
+   "forklaring": "Containment og corrective actions er ikke udfyldt. Problemdefinitionen, kundepåvirkningen og rodårsagerne er med.",
+   "kilde": "FDA 5Whys Problem Solving; Bilag 13"
+  },
+  {
+   "emne": "five-whys",
+   "niveau": 3,
+   "q": "En 5 Whys skal starte med et problem, der faktisk findes. En af jeres kæder starter med 'Koordinatoren bliver langtidssygemeldt'. Hvordan bryder den med det?",
+   "valg": [
+    "Det er en rodårsag, så kæden bliver for kort",
+    "Det er en mulig hændelse, der ikke er indtruffet",
+    "Det er et teknisk problem og hører ikke til i Lean",
+    "Det er en løsning, som er skrevet som et problem"
+   ],
+   "svar": 1,
+   "forklaring": "5 Whys bør starte med noget, der faktisk sker. En mulig hændelse er en risiko. Pointen om én uundværlig person er stadig god.",
+   "kilde": "Bilag 13; Rapport 6.2"
+  },
+  {
+   "emne": "five-whys",
+   "niveau": 3,
+   "q": "Hvordan kan man kontrollere, om hvert led i en 5 Whys-kæde følger logisk af det næste?",
+   "valg": [
+    "Læs den baglæns, og sæt 'derfor' mellem leddene",
+    "Bed den, der lavede kæden, om at læse den igen",
+    "Tæl leddene, og se, om der er præcis fem af dem",
+    "Se, om rodårsagen passer til den valgte løsning"
+   ],
+   "svar": 0,
+   "forklaring": "Giver 'derfor' ikke mening, er leddet forkert. At holde årsagen op mod en valgt løsning er farligt, for så finder man det, man gerne vil finde.",
+   "kilde": "Almindelig tommelfingerregel (ud over pensum)"
+  },
+  {
+   "emne": "five-whys",
+   "niveau": 3,
+   "q": "I lavede 5 Whys ud fra ét interview med én person. Hvilken begrænsning giver det for jeres rodårsager?",
+   "valg": [
+    "De kan ikke føre til mere end tre rodårsager",
+    "De kan kun handle om fejl, personen selv laver",
+    "De skal regnes ud med statistik for at gælde",
+    "De viser én persons forklaring og er ikke bevist"
+   ],
+   "svar": 3,
+   "forklaring": "Kæden er kun så god som svarene. En anden rolle kunne pege på en anden årsag. Derfor bør man støtte den med andre kilder.",
+   "kilde": "Rapport 6.2; 6sigma.us: Lean Problem Solving"
+  },
+  {
+   "emne": "gap",
+   "niveau": 1,
+   "q": "Hvad er et gap i en gap-analyse?",
+   "valg": [
+    "Forskellen mellem to afdelingers arbejdsgange",
+    "Forskellen mellem en virksomhed og dens leverandør",
+    "Forskellen mellem budget og faktiske udgifter",
+    "Forskellen mellem nuværende og ønsket tilstand"
+   ],
+   "svar": 3,
+   "forklaring": "Man beskriver nu og mål for det samme område, og afstanden er gabet. Budget kan være et område, men er ikke definitionen.",
+   "kilde": "FDA 8. BPMN to-be, slide 14; Einstein (2024)"
+  },
+  {
+   "emne": "gap",
+   "niveau": 1,
+   "q": "Hvad er et 'performance gap' i en gap-analyse?",
+   "valg": [
+    "Man mangler data om sine resultater",
+    "Man klarer sig dårligere end sit mål",
+    "Man ser en ny mulighed i markedet",
+    "Man har for mange mål på samme tid"
+   ],
+   "svar": 1,
+   "forklaring": "Performance gap handler om et mål, man ikke når. Den nye mulighed er et opportunity gap.",
+   "kilde": "Einstein (2024)"
+  },
+  {
+   "emne": "gap",
+   "niveau": 1,
+   "q": "Hvilke oplysninger skal en handlingsplan efter en gap-analyse indeholde?",
+   "valg": [
+    "Leverandører, input og output",
+    "Pools, lanes og gateways",
+    "Handlinger, ansvarlige og tidsfrister",
+    "Styrker, svagheder og trusler"
+   ],
+   "svar": 2,
+   "forklaring": "Uden ansvarlige og frister bliver analysen en ønskeliste. De andre er dele af SWOT, BPMN og SIPOC.",
+   "kilde": "Einstein (2024); FDA 8. BPMN to-be, slide 17"
+  },
+  {
+   "emne": "gap",
+   "niveau": 2,
+   "q": "SystemOne får måske et API, som ville give The Bank Live helt nye muligheder. Hvad kalder man den type gap i en gap-analyse?",
+   "valg": [
+    "Opportunity gap",
+    "Desired state",
+    "Performance gap",
+    "Current state"
+   ],
+   "svar": 0,
+   "forklaring": "Det er en mulighed, man endnu ikke er klar til at gribe. Den langsomme proces i dag er derimod et performance gap.",
+   "kilde": "Einstein (2024)"
+  },
+  {
+   "emne": "gap",
+   "niveau": 2,
+   "q": "Hvilket gap hos The Bank Live kræver ifølge jeres rapport en organisatorisk beslutning, selv hvis alle systemer bliver integreret?",
+   "valg": [
+    "Ansvaret ligger ikke, hvor viden om holdene er",
+    "Synligheden kan ikke opdeles på modtagere",
+    "CSV-filen skal renses manuelt inden brug",
+    "Data bliver rettet to steder i stedet for ét sted"
+   ],
+   "svar": 0,
+   "forklaring": "Rapporten siger, at en teknisk integration kan mindske det manuelle arbejde, men ikke flytter ansvaret for holdafstemningen. De tre andre kan i høj grad løses teknisk.",
+   "kilde": "Rapport 6.3, Bilag 17"
+  },
+  {
+   "emne": "gap",
+   "niveau": 2,
+   "q": "Hvilket spørgsmål om digital modenhed skal gap-analysen besvare ifølge undervisningen?",
+   "valg": [
+    "Hvor modne er vores konkurrenter lige nu?",
+    "Hvad skal der til for at nå den realistiske modenhed?",
+    "Hvilket præcist tal har vores modenhed i dag?",
+    "Hvornår når vi op i den højeste generation?"
+   ],
+   "svar": 1,
+   "forklaring": "Gap-analysen viser vejen fra den nuværende modenhed til den, man realistisk kan nå inden for en periode. Modellen giver ikke et præcist tal.",
+   "kilde": "FDA 8. BPMN to-be, slide 13-14"
+  },
+  {
+   "emne": "gap",
+   "niveau": 2,
+   "q": "Undervisningens artikel om gap-analyse beskriver fem trin. Hvor i forløbet ligger rodårsagsanalysen?",
+   "valg": [
+    "Før man beskriver den nuværende tilstand",
+    "Efter handlingsplanen er blevet gennemført",
+    "Efter data er samlet og før handlingsplanen",
+    "Samtidig med at man definerer målet"
+   ],
+   "svar": 2,
+   "forklaring": "Rækkefølgen er tilstand og mål, gab, data, rodårsag og plan. I lavede 5 Whys før gap-analysen, hvilket også kan forsvares.",
+   "kilde": "Einstein (2024)"
+  },
+  {
+   "emne": "gap",
+   "niveau": 3,
+   "q": "I jeres gap-analyse er et af målene, at 'processen er reduceret'. Hvad mangler den formulering for at være et brugbart mål?",
+   "valg": [
+    "Et system, som skal bruges til at nå målet",
+    "En leverandør, som har ansvaret for målet",
+    "En rodårsag, som forklarer hvorfor målet findes",
+    "Et tal, så man kan se, om målet er nået"
+   ],
+   "svar": 3,
+   "forklaring": "Et mål skal kunne efterprøves, fx antal dage fra behov til udsendelse. At det handler om en proces, er helt i orden.",
+   "kilde": "Bilag 17"
+  },
+  {
+   "emne": "digital-modenhed",
+   "niveau": 1,
+   "q": "Hvad er generationerne, og hvad er dimensionerne, i Kræmmergaards model for digital modenhed?",
+   "valg": [
+    "Generationer er områder, og dimensioner er de trin, man når",
+    "Generationer er medarbejdernes alder, og dimensioner er afdelinger",
+    "Generationer er trin, og dimensioner er de områder, man vurderer",
+    "Generationer er systemets versioner, og dimensioner er dets moduler"
+   ],
+   "svar": 2,
+   "forklaring": "Der er fem generationer og ni dimensioner. En virksomhed kan ligge på forskellige trin i forskellige dimensioner.",
+   "kilde": "Kræmmergaard (2019), s. 24-25"
+  },
+  {
+   "emne": "digital-modenhed",
+   "niveau": 1,
+   "q": "Hvad er digitalisering i modsætning til digital transformation ifølge Kræmmergaard?",
+   "valg": [
+    "At bruge kunstig intelligens i alle processer",
+    "At sætte strøm til det, man allerede gør",
+    "At skifte alle systemer ud på samme tid",
+    "At ændre hele strategien og organisationen"
+   ],
+   "svar": 1,
+   "forklaring": "Digitalisering er generation 1 og 2. Transformation begynder ved generation 3, hvor man ændrer noget grundlæggende.",
+   "kilde": "Kræmmergaard (2019), s. 24-26"
+  },
+  {
+   "emne": "digital-modenhed",
+   "niveau": 1,
+   "q": "Mellem hvilke generationer er springet størst i Kræmmergaards model for digital modenhed?",
+   "valg": [
+    "Fra generation 2 til 3",
+    "Fra generation 1 til 2",
+    "Fra generation 3 til 4",
+    "Fra generation 4 til 5"
+   ],
+   "svar": 0,
+   "forklaring": "Her går man fra at gøre det samme bedre til at gøre noget nyt. Det kræver ny kultur og nye kompetencer.",
+   "kilde": "Kræmmergaard (2019), s. 24-26"
+  },
+  {
+   "emne": "digital-modenhed",
+   "niveau": 2,
+   "q": "Hvor placerede I samlet The Bank Live i Kræmmergaards model for digital modenhed?",
+   "valg": [
+    "Helt i generation 2",
+    "Mellem generation 2 og 3",
+    "Helt i generation 1",
+    "Mellem generation 1 og 2"
+   ],
+   "svar": 3,
+   "forklaring": "De har et fælles system, som peger mod 2, men arbejdsgangene er stort set uændrede og hører til i 1.",
+   "kilde": "Rapport 5.4, Bilag 19"
+  },
+  {
+   "emne": "digital-modenhed",
+   "niveau": 2,
+   "q": "En virksomhed har fået et fælles system, men folk arbejder, som de altid har gjort. Hvad mangler, før den er i generation 2 i Kræmmergaards model?",
+   "valg": [
+    "At systemet bliver skiftet ud med et nyt",
+    "At data bliver delt med andre firmaer",
+    "At arbejdsprocesserne også ændrer sig",
+    "At kunderne får adgang til systemet"
+   ],
+   "svar": 2,
+   "forklaring": "Generation 2 handler om procesforbedring og integration. Deling af data med andre hører først til i generation 4.",
+   "kilde": "Kræmmergaard (2019), s. 24-25; Rapport 5.4"
+  },
+  {
+   "emne": "digital-modenhed",
+   "niveau": 2,
+   "q": "I placerede The Bank Live lavest på dimensionen 'Kultur og mindset' i digital modenhed. Hvilken observation bygger det på?",
+   "valg": [
+    "Kunderne vil ikke bruge digitale løsninger",
+    "Virksomheden har slet ingen digitale systemer",
+    "Medarbejderne har aldrig fået et kursus i Excel",
+    "Papir og manuelle vaner består trods et fælles system"
+   ],
+   "svar": 3,
+   "forklaring": "Kultur og mindset er placeret i generation 1, fordi papir og manuelle vaner består, selv om SystemOne er der. Teknologi alene løfter ikke modenheden.",
+   "kilde": "Bilag 19"
+  },
+  {
+   "emne": "digital-modenhed",
+   "niveau": 2,
+   "q": "Hvilke tre spørgsmål skal man ifølge undervisningen stille om kundens digitale modenhed?",
+   "valg": [
+    "Hvor er de nu, hvad er ideelt, og hvad er realistisk",
+    "Hvem er kunden, hvad er behovet, og hvad er løsningen",
+    "Hvad koster det, hvem betaler, og hvornår er det klar",
+    "Hvad er styrken, hvad er svagheden, og hvad er målet"
+   ],
+   "svar": 0,
+   "forklaring": "Pointen er at skelne mellem det ideelle og det, der kan nås i en bestemt periode. De andre hører til andre typer analyser.",
+   "kilde": "FDA 8. BPMN to-be, slide 13"
+  },
+  {
+   "emne": "digital-modenhed",
+   "niveau": 3,
+   "q": "Hvorfor er generation 3 af digital modenhed ikke et realistisk mål for The Bank Live på seks måneder?",
+   "valg": [
+    "Det kræver et API, som SystemOne har sagt nej til at lave",
+    "Det kræver ny kultur, og hverdagen er stadig præget af generation 1",
+    "Det kræver, at alle medarbejdere bliver udskiftet først",
+    "Det kræver, at virksomheden først har været i generation 4"
+   ],
+   "svar": 1,
+   "forklaring": "Springet til 3 er det største og handler især om kultur og kompetencer. SystemOne har ikke afvist et API.",
+   "kilde": "Kræmmergaard (2019), s. 24-26; Rapport 5.4 og 7.1"
+  },
+  {
+   "emne": "digital-modenhed",
+   "niveau": 3,
+   "q": "Jeres mål er 'generation 2' af digital modenhed for tourplanprocessen. Hvorfor passer Kræmmergaards model ikke helt til sådan et mål?",
+   "valg": [
+    "Generationerne kan kun nås ved at købe nye systemer",
+    "Modellen er lavet til organisationer og ikke til én proces",
+    "Generation 2 er et lavere niveau end det nuværende",
+    "Modellen forbyder, at man sætter et mål med en dato"
+   ],
+   "svar": 1,
+   "forklaring": "Nutiden er vurderet for virksomheden, mens målet gælder én proces. Det er praktisk, men skal siges højt. En periode er netop det, undervisningen beder om.",
+   "kilde": "Rapport 7.1; Kræmmergaard (2019), s. 24"
+  }
+ ],
+ "eksamen": [
+  {
+   "emne": "sipoc",
+   "type": "forklar",
+   "q": "Fortæl kort, hvad en SIPOC er, og hvorfor I startede med den.",
+   "modelsvar": "En SIPOC er et proceskort på én side. Bogstaverne står for leverandører, input, proces, output og kunder. Man holder processen på fem til syv trin, så alle kan overskue den. Vi startede med den, fordi vi først skulle være enige om, hvad vi egentlig undersøgte. Hos os starter processen, når nogen har brug for en ny tourplan, og den slutter, når planen er sendt ud. Undervejs fandt vi fire leverandører til processen: agenten, den produktionsansvarlige, SystemOne og Outlook. Vi brugte undervisningens skabelon, hvor trinene får farve. To trin blev grønne, to røde og tre gule. Det viste tidligt, at en stor del af arbejdet ikke giver kunden noget direkte. Men SIPOC siger ikke, hvem der beslutter hvad, eller hvor det går i ring. Derfor gik vi videre til BPMN, som viser roller, beslutninger og løkker.",
+   "noegle": [
+    "Fem felter forklaret",
+    "Overblik og afgrænsning som formål",
+    "Start og slut på vores proces",
+    "Farverne viser værdi og spild",
+    "Grænsen: ingen beslutninger eller tid, derfor BPMN"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvem er kunderne i jeres SIPOC?",
+     "a": "Artisten, musikere og crew samt artistens samarbejdspartnere. Det er dem, der modtager planen."
+    },
+    {
+     "q": "Hvor begynder man, når man udfylder den?",
+     "a": "Med at afgrænse processen. Derefter finder man output og kunder og arbejder baglæns."
+    }
+   ],
+   "faelde": "At forklare bogstaverne uden at sige, hvad modellen gav jer."
+  },
+  {
+   "emne": "sipoc",
+   "type": "korrekt?",
+   "q": "Er jeres SIPOC lavet korrekt?",
+   "modelsvar": "Ja, i hovedtræk. Vi har syv trin, og det ligger inden for de anbefalede fem til syv. Vi har både interne og eksterne parter med, og farverne følger undervisningens skabelon. Men der er tre ting, jeg selv vil pege på. For det første skriver rapporten, at to af de tre leverandører er interne. Bilaget viser fire, så tallet i teksten er forkert. For det andet er Outlook snarere en kanal end en leverandør. Leverandøren er den, der skriver mailen. For det tredje er første trin grønt, selv om koordinatoren også retter data dér. Rettelser er omarbejde, så trinnet burde være delt i to. Endelig er sidste skridt i metoden at validere med dem, der kender processen. Kunden gennemgik BPMN-modellen, men vi har ikke beskrevet, at SIPOC'en blev valideret. Det ændrer ikke vores overblik, men det gør modellen mindre præcis.",
+   "noegle": [
+    "Syv trin er inden for normen",
+    "Farver efter skabelonen",
+    "Tre mod fire leverandører",
+    "Rettelser er ikke værdiskabende",
+    "Validering mangler"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor står waste ved Outputs?",
+     "a": "Fordi undervisningens skabelon har feltet Identify Waste Output dér. Det er ikke en del af den klassiske SIPOC."
+    }
+   ],
+   "faelde": "At forsvare tallet tre, når bilaget tydeligt viser fire."
+  },
+  {
+   "emne": "sipoc",
+   "type": "fordele-ulemper",
+   "q": "Hvad er fordelene og ulemperne ved SIPOC?",
+   "modelsvar": "Den største fordel er enkelheden. Man kan lave den på kort tid, og en person uden kendskab til modeller kan læse den. Den tvinger også gruppen til at tage stilling til, hvor processen starter og slutter. Og så husker man kunderne, også de interne. Hos os gjorde den det klart, at vi er afhængige af input fra agenten og produktionen. Ulempen er, at den er meget grov. Den viser ikke beslutninger, løkker eller ventetid. Man kan se, at agenten godkender, men ikke at sagen kan ligge i fem dage. Man kan heller ikke se, hvor tit planen må laves om. Hvis man kun havde SIPOC, ville man altså tro, at processen var en lige linje. Derfor er den god som start, men dårlig som eneste grundlag for en ny proces.",
+   "noegle": [
+    "Hurtig og let at læse",
+    "Afgrænser processen",
+    "Kunder og leverandører med",
+    "Ingen beslutninger, løkker eller tid",
+    "Skal følges af en mere detaljeret model"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Kan en SIPOC finde spild?",
+     "a": "Den kan pege på trin, der ser forkerte ud. Selve vurderingen af spild kræver, at man kender aktiviteterne i detaljer."
+    }
+   ]
+  },
+  {
+   "emne": "sipoc",
+   "type": "opfølgning",
+   "q": "Hvad er det naturlige næste skridt efter en SIPOC?",
+   "modelsvar": "Det afhænger af, hvad man mangler at vide. Vi manglede at se, hvem der gør hvad, og hvor processen går i stå. Derfor valgte vi BPMN. Den tager de syv trin og folder dem ud til 22 aktiviteter med roller, gateways og løkker. Så blev det synligt, at koordinatoren står for 17 af dem, og at der er to smertepunkter: agentens godkendelse og afstemningen af hold. Bagefter brugte vi waste til at vurdere aktiviteterne og 5 Whys til at finde årsagerne. Havde spørgsmålet i stedet været, hvor tiden bliver af, ville en value stream-analyse være det bedste næste skridt. Den sætter arbejdstid og ventetid på hvert trin. I Six Sigma ville man gå fra Define til Measure og begynde at måle. Vi målte ikke selv, men brugte kundens skøn.",
+   "noegle": [
+    "BPMN viser roller, beslutninger og løkker",
+    "Fra 7 trin til 22 aktiviteter",
+    "Waste og 5 Whys derefter",
+    "Value stream-analyse, hvis tid er spørgsmålet"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor ikke springe SIPOC over og starte med BPMN?",
+     "a": "Så risikerer man at tegne detaljer i en proces, man ikke er enige om grænserne for."
+    }
+   ]
+  },
+  {
+   "emne": "sipoc",
+   "type": "kritisk",
+   "q": "En SIPOC viser processen som en lige linje. Gav den jer ikke et forkert billede?",
+   "modelsvar": "Alene ville den have gjort det. Hos os løber processen tit tilbage: planen rettes, laves om eller sættes på pause, fordi holdet ikke er afklaret. Det kan en SIPOC ikke vise, fordi den kun har hovedtrin i rækkefølge. Den siger fx, at koordinatoren afstemmer modtagere med produktionen, men ikke at det kan tage fra en uge til tre måneder. Derfor brugte vi den kun til afgrænsning og til at få øje på mulige problemer. Vi traf ikke beslutninger om løsningen ud fra den. Det gjorde vi først efter BPMN, waste og 5 Whys. Hvis jeg skulle gøre den bedre i dag, ville jeg skrive kundens krav ind ved outputs, for eksempel at datoerne skal være korrekte og komme i god tid. Så kunne vi have holdt resten af analysen op mod noget målbart.",
+   "noegle": [
+    "Enig i begrænsningen",
+    "Løkker og ventetid mangler",
+    "Brugt til afgrænsning, ikke til løsning",
+    "Forbedring: kundekrav og mål ved outputs"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er Voice of the Customer?",
+     "a": "Kundens egne behov, indsamlet fx med interview. Vi har kun hørt koordinatoren og ikke artister eller freelancere."
+    }
+   ],
+   "faelde": "At påstå, at SIPOC afslørede ventetiden præcist."
+  },
+  {
+   "emne": "bpm",
+   "type": "forklar",
+   "q": "Hvad er BPM, og hvordan brugte I det?",
+   "modelsvar": "BPM betyder Business Process Management. Det er en måde at lede på, hvor man hele tiden arbejder med at designe, udføre, måle og forbedre sine processer. Det er ikke det samme som BPMN, som er det tegnesprog, vi brugte undervejs. Vi brugte de fire faser fra undervisningen som rød tråd. Først scoping, hvor vi valgte tourplaner og availability blandt flere processer. Så as-is, hvor vi kortlagde processen med SIPOC og BPMN ud fra interview og koordinatorens tegning. I tredje fase fandt vi spild og rodårsager, vurderede den digitale modenhed og tegnede en to-be-proces. Fjerde fase er implementering. Der har vi udviklet The Back Office, men løsningen er ikke sat i drift. Fordelen ved at følge faserne var, at vi forstod problemet, før vi byggede. Vi opdagede derfor, at problemet mest er organisatorisk og ikke kun teknisk.",
+   "noegle": [
+    "Ledelsesdisciplin og cyklus",
+    "Forskel på BPM og BPMN",
+    "De fire faser",
+    "Hvad vi gjorde i hver",
+    "Fase 4 er ikke gennemført"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvornår er man færdig med BPM?",
+     "a": "Det er man i princippet ikke. Processen skal overvåges og forbedres løbende."
+    },
+    {
+     "q": "Hvilke processer valgte I fra?",
+     "a": "Billetsalg, fordi den er relativt kort og kunne optimeres på anden vis uden for vores scope."
+    }
+   ],
+   "faelde": "At forklare BPMN-symboler, når spørgsmålet er BPM."
+  },
+  {
+   "emne": "bpm",
+   "type": "korrekt?",
+   "q": "Har I gennemført alle fire faser i BPM korrekt?",
+   "modelsvar": "Nej, ikke alle fire. De tre første er gennemført, og rækkefølgen er rigtig: vi forstod processen, før vi ændrede den. I as-is-fasen anbefaler undervisningen en workshop med dem, der er med i processen. Vi havde interview og en procestegning med koordinatoren, og det accepterer undervisningen også. Men vi mangler agentens og produktionens egne ord. Fase fire er den svageste. Vi har bygget et system, men implementering er mere end det. Der skal være en aftale om, at produktionen overtager holdafstemningen, der skal være en procesejer, medarbejderne skal oplæres, og man skal følge op på, om det virker. Det er kun beskrevet som noget, der skal ske. Så jeg vil sige, at vi har lavet grundlaget for fase fire, men ikke gennemført den.",
+   "noegle": [
+    "Fase 1-3 gennemført i rigtig rækkefølge",
+    "Interview i stedet for workshop",
+    "Kun koordinatorens perspektiv",
+    "Fase 4 kræver ansvar, oplæring og opfølgning"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvem burde være procesejer?",
+     "a": "Et bud er én ejer for den ugentlige runde og produktionen som ansvarlig for holdafstemningen. Det har vi ikke afklaret med kunden."
+    }
+   ],
+   "faelde": "At sige, at appen er det samme som implementeringen."
+  },
+  {
+   "emne": "bpm",
+   "type": "fordele-ulemper",
+   "q": "Hvad er styrker og svagheder ved at bruge BPM som ramme?",
+   "modelsvar": "Styrken er, at man får en rød tråd. Hver fase giver noget videre til den næste, og man bliver tvunget til at se på nutiden, før man tegner fremtiden. For os betød det, at vi ikke bare byggede en bedre Excel-skabelon, men fandt ud af, at ansvaret lå det forkerte sted. En anden styrke er, at forretning og it kan mødes om det samme billede. Svagheden er, at det tager tid og kræver, at flere deltager, end vi havde adgang til. Man kan også ende med flotte modeller, som ingen bruger bagefter. Det sker især, hvis der ikke er en procesejer. Endelig starter BPM i den eksisterende proces, og det kan gøre det sværere at få helt nye idéer. Vi forsøgte at undgå det ved at tænke processen om, fra ét forløb pr. artist til én ugentlig runde for alle.",
+   "noegle": [
+    "Rød tråd og rækkefølge",
+    "Fælles billede for forretning og it",
+    "Tidskrævende og kræver deltagelse",
+    "Risiko for modeller uden handling",
+    "Eget eksempel"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på BPR og løbende forbedring?",
+     "a": "BPR tænker processen forfra ud fra nye mål. Løbende forbedring, kaizen, ændrer den i små skridt."
+    }
+   ]
+  },
+  {
+   "emne": "bpm",
+   "type": "opfølgning",
+   "q": "Hvad skal der ske nu, hvis The Bank Live vil have gavn af jeres arbejde?",
+   "modelsvar": "Først skal der træffes en beslutning om ansvar. Vores løsning virker kun, hvis produktionen overtager afstemningen af hold. Så skal der være en ejer af processen, som holder øje med, at runden bliver kørt. En RACI ville være et godt værktøj til det, fordi den viser, hvem der udfører, hvem der har ansvaret, og hvem der bare skal vide besked. Derefter ville vi afprøve løsningen med få artister og de rigtige brugere, altså agenter og produktion, før den tages i brug bredt. Medarbejderne skal oplæres, og de tekniske mangler som hosting, login og mail skal på plads. Til sidst skal man måle. Vi har et mål om færre trin, men det vigtigste er gennemløbstiden i dage. Den ville jeg måle før og efter. Det er netop BPM-tankegangen: når processen kører, begynder næste forbedring.",
+   "noegle": [
+    "Beslutning om ansvar",
+    "Procesejer og RACI",
+    "Pilot med rigtige brugere",
+    "Oplæring og drift",
+    "Mål gennemløbstid før og efter"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilket mål ville du følge først?",
+     "a": "Antal dage fra behovet opstår, til freelancerne har fået deres datoer."
+    }
+   ]
+  },
+  {
+   "emne": "bpmn",
+   "type": "forklar",
+   "q": "Forklar jeres AS-IS-model for mig, som om jeg aldrig har set BPMN før.",
+   "modelsvar": "Modellen læses fra venstre mod højre. Den store ramme er The Bank Live, og de tre baner er agenten, koordinatoren og den produktionsansvarlige. Øverst ligger artistholdet i sin egen ramme, fordi de er uden for virksomheden. Kasserne er arbejde, og ruderne er spørgsmål, hvor vejen deler sig. Processen starter, når nogen har brug for en ny tourplan. Koordinatoren trækker data ud, retter dem i Excel, printer planen og giver den til agenten. Godkender agenten ikke, går den tilbage. Bagefter spørger koordinatoren produktionen, hvem der er på holdet. Er det uklart, sættes planen på pause. Ellers sendes den, og svarer en musiker ikke inden fristen, tæller det som et ja. De to lyn viser, hvor det gør ondt: ved godkendelsen og ved holdet. Man kan også se, at næsten alt ligger i koordinatorens bane, nemlig 17 af 22 aktiviteter.",
+   "noegle": [
+    "Læseretning, pool og lanes",
+    "Aktiviteter og gateways",
+    "Start til slut i korte træk",
+    "De to smertepunkter",
+    "17 af 22 hos koordinatoren"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor er artistholdet en tom pool?",
+     "a": "Fordi vi ikke kender deres interne proces. Vi viser kun, hvad vi sender og får tilbage."
+    },
+    {
+     "q": "Hvad er den fulde og den stiplede pil?",
+     "a": "Den fulde viser rækkefølgen inde i processen. Den stiplede er en besked mellem to parter."
+    }
+   ],
+   "faelde": "At nævne alle 22 aktiviteter i stedet for at vise pointen."
+  },
+  {
+   "emne": "bpmn",
+   "type": "korrekt?",
+   "q": "Er notationen i jeres BPMN-modeller korrekt?",
+   "modelsvar": "Det meste er. Vi bruger én pool med interne roller som lanes, en tom pool til artistholdet og kun beskeder mellem de to. Gateways er formuleret som spørgsmål, og slutningerne har navne. Men der er fejl, som jeg gerne vil nævne. 'Generér CSV-fil' er tegnet som en service task, men et menneske sætter den i gang, så den burde være en user task. Den vigtigste fejl er, at gatewayen om holdet ikke har en aktivitet foran sig. En gateway træffer ikke selv en beslutning, den tester bare et svar. Der mangler altså en aktivitet, der hedder 'Afstem hold'. I TO-BE-modellen peger en database også ind i den gateway, og data skal gå til en aktivitet eller en hændelse. Endelig ville Silver kalde poolen noget med processen og ikke virksomhedens navn. Fejlene ændrer ikke hovedpointen, men de gør modellen mindre præcis.",
+   "noegle": [
+    "Pools, lanes og flows er rigtige",
+    "Service task burde være user task",
+    "Aktivitet mangler før gateway",
+    "Datapil ind i gateway",
+    "Poolens navn"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på XOR og AND?",
+     "a": "XOR vælger præcis én vej. AND sætter alle veje i gang."
+    },
+    {
+     "q": "Hvad skal en AND-join gøre?",
+     "a": "Vente, til alle de parallelle veje er færdige, før processen går videre."
+    }
+   ],
+   "faelde": "At sige, at alt er korrekt, fordi kunden godkendte modellen. Kunden så på indholdet og ikke på notationen."
+  },
+  {
+   "emne": "bpmn",
+   "type": "fordele-ulemper",
+   "q": "Hvad er fordelen og ulempen ved BPMN i forhold til en almindelig tegning?",
+   "modelsvar": "Koordinatoren tegnede faktisk selv processen på en tavle, og den var god at starte med. Forskellen er, at BPMN har faste regler. Alle symboler betyder det samme, uanset hvem der læser dem. Man bliver tvunget til at tage stilling til, hvem der gør hvad, hvad der sætter processen i gang, og hvordan den kan slutte. Derfor fandt vi huller og løkker, som man let overser på en tavle. Vi kunne også sammenligne før og efter, fordi begge modeller er lavet på samme måde. Ulempen er, at læseren skal kende symbolerne, og at modellen hurtigt bliver stor. Vores AS-IS er bred og svær at læse på en almindelig side. BPMN viser heller ikke, hvor lang tid noget tager, eller hvordan det opleves. Derfor supplerede vi med tider fra interviewet og med en brugerrejse for koordinatoren.",
+   "noegle": [
+    "Fast standard mod fri tegning",
+    "Tvinger til præcision om roller og slutninger",
+    "Før og efter kan sammenlignes",
+    "Kræver læring og bliver stor",
+    "Mangler tid og oplevelse"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan kunne modellen blive lettere at læse?",
+     "a": "Et bud er at samle trin i subprocesser, så øverste niveau kun har omkring ti aktiviteter."
+    }
+   ]
+  },
+  {
+   "emne": "bpmn",
+   "type": "opfølgning",
+   "q": "Hvad gjorde I, da jeres BPMN AS-IS-model var færdig, og hvad kunne I ellers have gjort?",
+   "modelsvar": "Vi gennemgik den med kunden på midtvejsmødet, så vi vidste, at den lignede deres hverdag. Derefter vurderede vi alle 22 aktiviteter med waste-analysen og fandt årsagerne med 5 Whys. Vi lavede også en brugerrejse, som viste, hvordan koordinatoren oplever de samme trin. Det var interessant, at smertepunkterne lå de samme steder. Til sidst tegnede vi TO-BE-modellen og brugte den som grundlag for krav og for selve systemet. Det, vi kunne have gjort mere af, er at sætte tal på. Undervisningen anbefaler for eksempel procenter på gateways. Hvor tit siger agenten nej, og hvor tit er holdet uklart? Det ved vi ikke. En value stream-analyse kunne også have vist forholdet mellem arbejdstid og ventetid. Med de tal kunne vi bedre have sagt, hvor meget den nye proces vil spare.",
+   "noegle": [
+    "Gennemgang med kunden",
+    "Waste, 5 Whys og brugerrejse",
+    "TO-BE og krav",
+    "Procenter på gateways mangler",
+    "Value stream-analyse kunne give tid"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor er procenter på gateways nyttige?",
+     "a": "De viser, hvilke veje der bruges mest, så man retter det, der sker tit."
+    }
+   ]
+  },
+  {
+   "emne": "bpmn",
+   "type": "kritisk",
+   "q": "I satte et krav om, at TO-BE-processen skulle have 50 % færre trin. Nåede I det?",
+   "modelsvar": "Nej. Vi gik fra 22 til 12 aktiviteter, og det er 45 %. Vi skulle ned på 11 for at nå halvdelen, og rapporten burde have sagt det direkte. Jeg har selv talt videre i TO-BE-modellen, og de tal står ikke i rapporten: Den hurtigste vej går fra 14 til 7 aktiviteter, og koordinatoren går fra 17 til 5. Så for den person, der er mest presset, er ændringen større, end tallet viser. Men den vigtigste kritik er en anden: Antal trin er ikke et særlig godt mål. Vores egen analyse siger, at problemet er ventetid. Et trin kan tage et minut, og et andet kan tage flere uger. Derfor burde kravet have handlet om gennemløbstid, for eksempel antal dage fra behov til udsendelse. Den kan vi først måle, når løsningen er i brug. I dag ville jeg sætte begge mål op fra starten.",
+   "noegle": [
+    "Nej, 45 % mod 50 %",
+    "Hurtigste vej 14 til 7 (egen optælling)",
+    "Koordinator 17 til 5 (egen optælling)",
+    "Antal trin måler ikke ventetid",
+    "Bedre mål: gennemløbstid"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Tæller I ens i de to modeller?",
+     "a": "Ikke helt. Udsendelsen af link er tegnet som en hændelse i TO-BE, mens mailen i AS-IS er en aktivitet. Tæller man den med, er reduktionen ca. 41 % efter min egen optælling."
+    }
+   ],
+   "faelde": "At bortforklare tallet eller at runde op til 50."
+  },
+  {
+   "emne": "bpmn",
+   "type": "kritisk",
+   "q": "Følg et hold, der ikke er afklaret, gennem jeres BPMN TO-BE-model. Hvad sker der med det?",
+   "modelsvar": "Når agenten har godkendt, kommer spørgsmålet 'Er hold afstemt?'. Er svaret nej, slutter forløbet i 'Hold ikke afstemt, afvent næste runde'. Tanken er god, for så blokerer ét uklart hold ikke for alle de andre. Men der er et hul. Næste mandag spørger modellen først, om der er ændringer i shows siden sidst. Er der ikke det, slutter processen med det samme, og så kommer holdet aldrig tilbage til produktionen. Det er en fejl i modellen. I selve systemet er det løst, fordi et show bliver liggende hos den produktionsansvarlige, uanset runden. I dag ville vi rette modellen, så et uafklaret hold har sin egen vej tilbage. Det kunne være en timer, der sender en påmindelse efter en uge, og en besked til koordinatoren, hvis det sker flere gange.",
+   "noegle": [
+    "Slutter i 'afvent næste runde'",
+    "Fordel: blokerer ikke andre",
+    "Hul, når der ingen ændringer er",
+    "Systemet beholder showet i bemandingen",
+    "Forslag: timer og påmindelse"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor er det bedre end i dag?",
+     "a": "I dag stopper hele planen, når ét hold er uklart. I den nye proces kan resten sendes."
+    }
+   ],
+   "faelde": "At påstå, at modellen håndterer det, uden at følge pilene."
+  },
+  {
+   "emne": "bpmn",
+   "type": "kobling",
+   "q": "Hvordan hænger jeres BPMN TO-BE-model sammen med rodårsagerne fra 5 Whys?",
+   "modelsvar": "Hver af de tre rodårsager har et svar i modellen. Den første er, at holdet afstemmes for sent, og at koordinatoren har ansvaret, mens produktionen har viden. I TO-BE er det den produktionsansvarlige, der sender datoerne ud, og derfor ligger ansvar og viden samme sted. Den anden er, at tourplanen er et udtræk og ikke en levende visning. Nu ligger showene i systemet, og freelanceren får et link, hvor ændringer kan ses. Den tredje er, at én person er uundværlig. Systemet overtager nogle af trinene, og koordinatoren går fra 17 til 5 aktiviteter, når jeg selv tæller i modellen. Vi bevarede samtidig tavshed som ja, fordi kunden ønskede det. Men en model løser ikke problemet i sig selv. Hvis produktionen ikke siger ja til det nye ansvar, står vi med det samme problem i et nyt system. Koordinatoren fortalte på midtvejsmødet, at de er i gang med nye aftaler, men vi har ikke selv talt med produktionen.",
+   "noegle": [
+    "Ansvar flyttes til produktionen",
+    "Link og system i stedet for PDF",
+    "Koordinatoren fra 17 til 5 (egen optælling)",
+    "Tavshed som ja bevaret",
+    "Kræver, at produktionen accepterer"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Fjerner I dobbeltrettelserne?",
+     "a": "Ikke helt. Koordinatoren skal stadig rette i SystemOne, indtil der findes en integration, der kan skrive til systemet."
+    }
+   ]
+  },
+  {
+   "emne": "waste",
+   "type": "forklar",
+   "q": "Hvad er waste i Lean, og hvilke typer findes der?",
+   "modelsvar": "Waste er spild, altså alt det, vi bruger tid på, uden at kunden får noget ud af det. Man deler aktiviteter i tre grupper. Den første giver værdi. Den anden er nødvendig, men giver ikke værdi, for eksempel en kontrol. Den tredje er rent spild, som man bør fjerne. Ohno fra Toyota beskrev syv typer, og jeg husker dem med TIM WOOD: transport, lager, bevægelse, ventetid, overproduktion, overforarbejdning og fejl. Hos The Bank Live er ventetid den største. En godkendelse kan ligge fra fem minutter til fem dage. Transport er data, der flyttes mellem SystemOne og Excel. Overproduktion er, når planen laves, før holdet er klar. Og fejl er, når den samme rettelse skal laves to steder. The Lean Toolbox har også nyere typer, for eksempel uegnede systemer og for megen information. Dem brugte vi også nogle af.",
+   "noegle": [
+    "Definition ud fra kunden",
+    "Tre grupper",
+    "TIM WOOD",
+    "Eksempler fra processen",
+    "Nyere typer findes også"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilken type mente Ohno var værst?",
+     "a": "Overproduktion, fordi den skaber mange af de andre typer."
+    },
+    {
+     "q": "Hvad er forskellen på transport og motion?",
+     "a": "Transport er ting eller data, der flyttes. Motion er menneskers unødige bevægelser."
+    }
+   ],
+   "faelde": "At blande de nyere typer ind i Ohnos syv."
+  },
+  {
+   "emne": "waste",
+   "type": "korrekt?",
+   "q": "I skriver, at alle syv af Ohnos spildtyper var til stede. Passer det?",
+   "modelsvar": "Man kan finde alle syv i processen, men vores dokumentation er ikke god nok. Rapporten henviser til Bilag 8, og dér står fire af Ohnos: ventetid, transport, bevægelse og overforarbejdning. De tre andre sedler er nyere typer fra The Lean Toolbox, nemlig for megen information, uegnede systemer og spildt tid. Overproduktion, lager og fejl mangler på plakaten. På midtvejsmødet gennemgik vi faktisk alle syv for kunden, og det står i Bilag 3. Overproduktion er, når planen laves, før holdet er afstemt. Lager er planer, der ligger i kø. Fejl er, når den samme fejl rettes i både SystemOne og Excel. Så indholdet kan forsvares, men henvisningen er forkert, og formuleringen er for skarp. I dag ville vi skrive, hvilke typer vi fandt, og vise dem i én tabel.",
+   "noegle": [
+    "Fire af Ohnos i Bilag 8",
+    "Tre nyere typer",
+    "Tre mangler på plakaten",
+    "Bilag 3 viser gennemgangen",
+    "Eksempel på de manglende"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Er oprydning i data 'motion'?",
+     "a": "Ikke rigtigt. Det passer bedre som overprocessing eller defects. Motion er menneskers bevægelser, for eksempel at gå til printeren."
+    }
+   ],
+   "faelde": "At fastholde, at Bilag 8 viser alle syv."
+  },
+  {
+   "emne": "waste",
+   "type": "fordele-ulemper",
+   "q": "Hvad er styrker og svagheder ved en waste-analyse?",
+   "modelsvar": "Styrken er, at den gør arbejde synligt, som man ellers tager for givet. Koordinatoren har travlt, men vores analyse viser, at kun fire af de 22 aktiviteter direkte giver værdi. Det er et stærkt argument for at ændre processen. Den giver også et fælles sprog, så man kan tale om ventetid og omarbejde i stedet for, at nogen er langsomme. Svagheden er, at vurderingen er et skøn. To personer kan placere det samme trin forskelligt, og typerne overlapper. Metoden er lavet til fabrikker, så man må oversætte den, når varen er information. Den siger heller ikke, hvorfor spildet opstår. Og man skal passe på med at kalde folks arbejde for spild, for det kan virke demotiverende. Vi burde have ladet kunden være med til at vurdere trinene, fordi værdi i Lean altid skal ses fra kundens side.",
+   "noegle": [
+    "Gør skjult arbejde synligt",
+    "Fælles sprog og tal",
+    "Skøn og overlap",
+    "Oversættelse fra fabrik til kontor",
+    "Forklarer ikke årsagen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvem er kunden i jeres analyse?",
+     "a": "Modtagerne af tourplanen: artisten, musikere og crew. Dem har vi ikke selv talt med."
+    }
+   ]
+  },
+  {
+   "emne": "waste",
+   "type": "opfølgning",
+   "q": "Hvad bør man gøre, når en waste-analyse har fundet spildet i en proces?",
+   "modelsvar": "Først skal man prioritere. Rent spild kan fjernes, mens nødvendigt spild skal gøres mindre. Så skal man finde årsagen, for ellers kommer spildet tilbage i en ny form. Derfor brugte vi 5 Whys på de største problemer og tegnede bagefter en ny proces. Det er også vigtigt at gøre det i den rækkefølge og ikke bare købe et system. Lean siger, at man skal fjerne spild, før man automatiserer. Hvis vi bare havde automatiseret Excel-arket, havde vi stadig haft ventetiden. Det næste, vi mangler, er at måle. En value stream-analyse ville vise arbejdstid og ventetid for hvert trin og give et tal, man kan følge op på. Og når den nye proces kører, skal man se på den igen, for der opstår nyt spild. Vores ugentlige runde kan for eksempel selv give lidt ventetid.",
+   "noegle": [
+    "Fjern NVA og reducér NNVA",
+    "Find årsagen",
+    "Fjern spild før automatisering",
+    "Mål tid bagefter",
+    "Gentag løbende"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er 'no follow through'?",
+     "a": "At man fjerner spild, men ikke bruger den frigjorte tid til noget. Så får man ingen reel gevinst."
+    }
+   ]
+  },
+  {
+   "emne": "waste",
+   "type": "kritisk",
+   "q": "Jeres waste-analyse siger, at kun 4 af 22 aktiviteter giver værdi. Hvilke fire er det?",
+   "modelsvar": "Det burde fremgå af rapporten, og det gør det ikke. Bilag 10 har ingen markering af, hvad der er værdi, så læseren kan ikke efterprøve tallet. Det er en reel mangel. Jeg har selv regnet baglæns ud fra tallene, og så passer det med disse fire: gennemgå shows i SystemOne, send mail med tourplanen, gør shows synlige og find afløser. De tre første ligger hos koordinatoren og den sidste hos produktionen. De giver værdi, fordi modtageren får korrekte datoer, får dem til tiden og får et hold, der er fuldt besat. Man kan diskutere den første, for en kontrol er strengt taget ikke værdi i Lean. Derfor bør tallet læses som et skøn og ikke som en præcis måling. I dag ville vi farve aktiviteterne direkte i modellen og få kunden til at være med til vurderingen.",
+   "noegle": [
+    "Manglen indrømmes",
+    "Fire konkrete aktiviteter",
+    "Begrundelse fra kundens side",
+    "Kontrol kan diskuteres",
+    "Forslag: farver i modellen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er agentens godkendelse så?",
+     "a": "Nødvendig uden direkte værdi. Den sikrer kvaliteten, men den skaber også ventetid."
+    }
+   ],
+   "faelde": "Listen er en rekonstruktion ud fra tallene. Afstem den med gruppen, før du siger den til eksamen."
+  },
+  {
+   "emne": "waste",
+   "type": "kritisk",
+   "q": "I sender tourplaner ud i en fast ugentlig runde. Er det ikke det modsatte af Lean?",
+   "modelsvar": "Jo, på ét punkt. Lean vil helst have, at hver sag flyder igennem med det samme. Når vi samler alle shows til mandag, laver vi en batch, og et show, der bookes tirsdag, må vente. Vi valgte det alligevel af tre grunde. Data kommer som en CSV-fil, som nogen skal trække ud, så én gang om ugen er mindre arbejde end hele tiden. En fast rytme gør også, at alle ved, hvornår de skal bidrage. Og vigtigst: i dag kan ét uklart hold stoppe hele planen, så ventetiden er meget længere end en uge. Runden er altså bedre end i dag, men ikke den ideelle løsning. Hvis SystemOne får et API, vi kan bruge, bør ændringer kunne komme løbende. Og haster et show, burde det allerede nu kunne sendes uden om runden.",
+   "noegle": [
+    "Ja, det er en batch",
+    "CSV gør løbende opdatering dyr",
+    "Fast rytme og klar slutning",
+    "Bedre end nutidens stop",
+    "API og hastespor som næste skridt"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad betyder flow i Lean?",
+     "a": "At sagen bevæger sig gennem trinene uden at ligge stille i køer."
+    }
+   ]
+  },
+  {
+   "emne": "five-whys",
+   "type": "forklar",
+   "q": "Forklar 5 Whys, og vis mig én af jeres kæder.",
+   "modelsvar": "5 Whys er en måde at finde årsagen bag et problem på. Man spørger hvorfor, og svaret bliver til det næste spørgsmål, indtil man når noget, man kan ændre. Vores vigtigste kæde starter med, at produktionen ikke kan give et klart svar på, hvem der er på holdet. Det skyldes, at artisten selv vælger sit hold, og at det ofte ændrer sig. Samtidig laver koordinatoren tourplanen først og spørger bagefter. Og det er produktionen, der kender holdene, ikke koordinatoren. Rodårsagen er derfor, at holdet bliver afstemt efter planen er lavet, og af dem, der ikke selv laver planen. Det er en organisatorisk årsag og ikke en teknisk. Det fund ændrede vores løsning: i den nye proces er det produktionen, der sender datoerne ud, når holdet er på plads. Uden analysen havde vi måske bare lavet en hurtigere eksport.",
+   "noegle": [
+    "Metoden kort",
+    "Ét problem fulgt til roden",
+    "Organisatorisk årsag",
+    "Koblet til løsningen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor lige fem gange?",
+     "a": "Det er en tommelfingerregel. Man stopper, når man har en årsag, man kan gøre noget ved."
+    },
+    {
+     "q": "Hvad er forskellen på symptom og årsag?",
+     "a": "Symptomet er, at planen kommer for sent. Årsagen er, at ansvar og viden ligger to steder."
+    }
+   ],
+   "faelde": "At læse alle tre kæder højt."
+  },
+  {
+   "emne": "five-whys",
+   "type": "korrekt?",
+   "q": "Er jeres 5 Whys lavet korrekt?",
+   "modelsvar": "Rammen er korrekt. Vi brugte undervisningens skabelon, beskrev hvad der sker, hvad der burde ske, og hvordan det rammer kunden, og vi fandt en rodårsag i hver af de tre kæder. Men flere af leddene er ikke rigtige. I den anden kæde svarer vi for eksempel, at det koster penge uden et produkt. Det er en konsekvens og ikke en årsag. Den tredje kæde starter med, at koordinatoren bliver langtidssygemeldt, og det er ikke sket. Det er en risiko. Skabelonens felter til handlinger er heller ikke udfyldt. Hvis jeg læser kæden baglæns med ordet derfor, kan jeg høre, hvor den knækker. Rodårsagerne mener jeg stadig holder, fordi de også ses i BPMN og brugerrejsen. I dag ville vi skrive de to sidste kæder om og lade produktionen være med til at svare.",
+   "noegle": [
+    "Skabelon og problemdefinition er fulgt",
+    "Konsekvenser i stedet for årsager",
+    "Hypotetisk start i kæde tre",
+    "Handlinger mangler",
+    "Rodårsagerne støttes af andre modeller"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan ville du skrive kæde to om?",
+     "a": "Showet mangler, fordi planen er en PDF. Det er den, fordi data trækkes ud manuelt. Det gør vi, fordi freelanceren ikke kan se sine egne shows i SystemOne."
+    },
+    {
+     "q": "Og kæde tre?",
+     "a": "Processen stopper uden koordinatoren, fordi kun koordinatoren kender alle trinene. Trinene er ikke skrevet ned, og ingen ejer processen på tværs."
+    }
+   ],
+   "faelde": "At forsvare hvert led i kæderne."
+  },
+  {
+   "emne": "five-whys",
+   "type": "fordele-ulemper",
+   "q": "Hvad er fordele og ulemper ved 5 Whys, og kunne I have brugt noget andet?",
+   "modelsvar": "Fordelen er, at metoden er hurtig, og at alle kan være med. Man behøver ingen tal, og man kommer væk fra at diskutere symptomer eller skyld. Den passede til os, fordi vi havde et godt interview, men ingen målinger. Ulempen er, at man følger én linje ad gangen. Virkeligheden har tit flere årsager på samme tid. Resultatet afhænger også af, hvem der svarer, og man kan nemt stoppe, når man når det svar, man selv håbede på. Et alternativ er fishbone. Der samler man mange mulige årsager i grupper, for eksempel mennesker, metode og system. Det kunne have givet et bredere billede, før vi gik i dybden. Et bud er derfor at starte med fishbone og bruge 5 Whys på de vigtigste årsager. Havde vi haft tal, kunne et Pareto-diagram vise, hvilke årsager der fylder mest.",
+   "noegle": [
+    "Hurtig og uden krav om data",
+    "Følger kun én linje",
+    "Afhænger af, hvem der svarer",
+    "Fishbone giver bredde",
+    "Pareto kræver tal"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er en A3?",
+     "a": "Hele problemløsningen på ét ark, fra problem til opfølgning. Den bruges til større sager."
+    }
+   ]
+  },
+  {
+   "emne": "five-whys",
+   "type": "opfølgning",
+   "q": "Hvad gør man, når man har fundet rodårsagen med 5 Whys?",
+   "modelsvar": "Man skal handle på to niveauer. Først en midlertidig handling, der stopper skaden nu. Undervisningens skabelon kalder det containment. Hos The Bank Live kunne det være, at koordinatoren spørger produktionen om holdet, før planen laves. Derefter en varig handling, der fjerner årsagen. Det er vores nye proces, hvor produktionen får ansvaret for at frigive datoerne, og hvor systemet viser de aktuelle shows. Begge handlinger bør have en ansvarlig og en frist, og det har vi ikke skrevet i bilaget. Så skal man måle, om problemet faktisk forsvinder. Det kan man gøre med PDCA: afprøv det i det små, mål det, og gør det til standard, hvis det virker. Vi brugte rodårsagerne videre i gap-analysen og TO-BE-modellen, men vi har ikke målt effekten, fordi løsningen ikke er i brug endnu.",
+   "noegle": [
+    "Containment nu",
+    "Corrective action varigt",
+    "Ansvarlig og frist",
+    "Mål effekten med PDCA",
+    "Brugt i gap og TO-BE"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan ved man, at årsagen var den rigtige?",
+     "a": "Når man fjerner den, og problemet ikke kommer igen."
+    }
+   ]
+  },
+  {
+   "emne": "five-whys",
+   "type": "kritisk",
+   "q": "I siger, at hovedårsagen til kundens problem er organisatorisk. Hvorfor byggede I så et it-system?",
+   "modelsvar": "Fordi begge dele skal til, men de løser ikke det samme. Den første rodårsag er ansvaret for holdet, og den kan et system ikke løse alene. Der skal produktionen og koordinatoren blive enige om en ny fordeling. Men systemet gør aftalen mulig i praksis. I dag kan produktionen ikke bare frigive datoer til deres hold, fordi SystemOne viser et show for alle eller ingen. De to andre årsager er mere tekniske. Tourplanen er et udtræk, og viden sidder i hovedet på én person, som renser data manuelt. Der hjælper et system direkte. Vores egen konklusion er, at IT er nødvendig, men ikke tilstrækkelig. Hvis The Bank Live kun tager systemet i brug uden at flytte ansvaret, tror jeg, at ventetiden bliver der. Derfor bør aftalen komme først og systemet bagefter.",
+   "noegle": [
+    "IT er nødvendig, men ikke tilstrækkelig",
+    "Ansvar kræver en aftale",
+    "Systemet gør den nye fordeling mulig",
+    "To årsager er mere tekniske",
+    "Rækkefølge: aftale, så system"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Kunne man løse noget helt uden IT?",
+     "a": "Ja. Man kunne allerede nu afstemme holdet, før planen laves. Det koster kun en aftale."
+    }
+   ],
+   "faelde": "At forsvare systemet, som om det løser alt."
+  },
+  {
+   "emne": "gap",
+   "type": "forklar",
+   "q": "Hvad er en gap-analyse, og hvad viste jeres?",
+   "modelsvar": "En gap-analyse sammenligner, hvor man er nu, med hvor man gerne vil være. Forskellen er gabet, og bagefter beskriver man, hvad der skal til for at lukke det. Vi så på fire områder. I processerne går planen frem og tilbage, og ét manglende svar kan stoppe det hele. I data bliver de samme ting rettet to steder. I teknologien taler systemerne ikke sammen, og SystemOne kan ikke vise forskelligt indhold til forskellige modtagere. Og under mennesker har koordinatoren ansvaret, mens produktionen har viden. Målet er sat til juni 2027. Den vigtigste pointe er, at gabene ikke kan lukkes på samme måde. Data og teknologi kan i høj grad løses med IT. Ansvaret kræver en beslutning i organisationen. Det brugte vi til at afgrænse, hvad vores løsning kan, og hvad kunden selv skal gøre.",
+   "noegle": [
+    "Nu, mål, gab og handling",
+    "De fire områder",
+    "Mål med dato",
+    "IT mod organisation"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilket gab er vigtigst?",
+     "a": "Mennesker, fordi ansvaret for holdet styrer resten af ventetiden."
+    },
+    {
+     "q": "Er det et performance gap?",
+     "a": "Ja, processen klarer sig dårligere, end den bør. Et kommende API er mere et opportunity gap."
+    }
+   ]
+  },
+  {
+   "emne": "gap",
+   "type": "korrekt?",
+   "q": "Er jeres gap-analyse lavet korrekt?",
+   "modelsvar": "Opbygningen er korrekt. Vi har nu, mål, gab og handling for fire områder, og målet har en dato. Vi kendte også rodårsagerne, før vi foreslog noget. I artiklen fra Harvard Business School ligger rodårsagen inde i gap-analysen, men jeg mener, at vores rækkefølge også giver mening. Der er dog mangler. Målet for processen ender med, at den er reduceret, uden at vi skriver hvor meget. Der er ingen ansvarlige på handlingerne, og vi har ikke prioriteret dem. Bilaget siger også, at SystemOne forventer et API i juni 2027, og det er for præcist, for leverandøren har kun sagt i løbet af 2027. I dag ville vi sætte et tal på målet, for eksempel dage fra behov til udsendelse, og give hver handling en ejer. Så ville tabellen være en rigtig handlingsplan.",
+   "noegle": [
+    "Opbygningen er rigtig",
+    "Rodårsag før gap kan forsvares",
+    "Mål uden tal",
+    "Ingen ansvarlige eller prioritering",
+    "API-datoen er for præcis"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor seks måneder?",
+     "a": "Undervisningen beder om en realistisk modenhed inden for en periode. Seks måneder rækker til én proces, men ikke til hele virksomheden."
+    }
+   ],
+   "faelde": "At overse, at API-datoen i bilaget er forkert."
+  },
+  {
+   "emne": "gap",
+   "type": "fordele-ulemper",
+   "q": "Hvad er styrken og svagheden ved en gap-analyse?",
+   "modelsvar": "Styrken er, at den er let at forstå. Man kan vise tabellen til en kunde, og de ser med det samme, hvad der mangler. Den tvinger også til at sætte et mål, og det gør en BPMN-model ikke. For os var det en styrke, at vi kunne vise både tekniske og menneskelige gab ved siden af hinanden. Svagheden er, at metoden ikke selv siger, hvad der er vigtigst, eller hvem der skal gøre det. Den kan derfor let blive en ønskeliste. Den er også kun så god som det, man skriver i kolonnen for nu. Vores bygger på ét interview, så hvis det billede er skævt, bliver gabet også skævt. Derfor bør den følges op af en prioritering og en plan. Den bør også gentages efter noget tid, så man kan se, om gabet faktisk er blevet mindre.",
+   "noegle": [
+    "Let at forstå for kunden",
+    "Tvinger til et mål",
+    "Prioriterer ikke selv",
+    "Kun så god som input",
+    "Skal følges op"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan ville du prioritere gabene?",
+     "a": "Efter effekt og indsats. Aftalen om ansvar har stor effekt og koster ikke meget, så den kommer først."
+    }
+   ]
+  },
+  {
+   "emne": "gap",
+   "type": "opfølgning",
+   "q": "Hvad er næste skridt efter gap-analysen?",
+   "modelsvar": "Næste skridt er at gå fra tabel til plan. Først ville vi prioritere gabene efter effekt og indsats. Aftalen mellem koordinatoren og produktionen kommer øverst, fordi den har stor effekt og ikke kræver ny teknologi. Den er også en forudsætning for resten. Derefter kommer faste regler for, hvordan shows registreres i SystemOne, så data er ens. Så følger det tekniske: hosting, login og mail, så The Back Office kan køre i drift. Til sidst oplæring, især af agenterne, som i dag godkender på papir. Hver handling skal have en ansvarlig og en frist. Vi brugte selv gabene som grundlag for TO-BE-modellen og kravene. Men planen for, hvem der gør hvad hos kunden, har vi ikke lavet færdig. Efter nogle måneder bør man måle igen og se, om gabet er lukket.",
+   "noegle": [
+    "Prioritér",
+    "Aftale om ansvar først",
+    "Data, teknik og oplæring",
+    "Ansvarlig og frist",
+    "Mål igen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad hvis produktionen siger nej?",
+     "a": "Så falder den vigtigste del af løsningen. Koordinatoren fortalte på midtvejsmødet, at nye aftaler er på vej, men også at det er en ny måde at arbejde på for produktionen (Bilag 3)."
+    }
+   ]
+  },
+  {
+   "emne": "gap",
+   "type": "kritisk",
+   "q": "Over og under tabellen i jeres gap-analyse står der tekst, som ikke hører til analysen. Hvad er det, og kan I stå inde for indholdet?",
+   "modelsvar": "Det er en rest, som ikke skulle have været der. Der står, at tabellen er tilpasset The Bank Live, og nederst, at en række kan bruges direkte i delkonklusionen. Den slags tekst ligner et svar fra et AI-værktøj, og jeg vil ikke bortforklare det. Bilaget burde være læst igennem og ryddet op, og brugen burde have stået tydeligt i vores log. Indholdet kan jeg til gengæld stå inde for og forklare. Tag rækken om mennesker: Koordinatoren har ansvaret for at sende planen, men det er produktionen, der kender holdet. Det ved vi fra interviewet, og det er den samme rodårsag, som vi fandt i 5 Whys. Derfor kan et system ikke lukke det gab alene. Jeg har lært, at man skal kontrollere både indholdet og det, der står rundt om det, før man afleverer.",
+   "noegle": [
+    "Indrøm det med det samme",
+    "Hvad der burde være gjort",
+    "Vis, at du kan forklare indholdet",
+    "Kobl til interview og 5 Whys",
+    "Hvad du har lært"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan kontrollerede I indholdet?",
+     "a": "Svar kun det, der faktisk skete i gruppen. Et godt udgangspunkt er at vise, hvor i interviewet oplysningerne findes."
+    }
+   ],
+   "faelde": "Modelsvaret er et forslag. Gruppen skal selv aftale, hvad der er sandt om brugen af AI, og sige det samme."
+  },
+  {
+   "emne": "digital-modenhed",
+   "type": "forklar",
+   "q": "Forklar modellen for digital modenhed, og hvor The Bank Live ligger.",
+   "modelsvar": "Modellen er Pernille Kræmmergaards og har fem generationer. I de to første digitaliserer man det, man allerede gør. Fra den tredje begynder man at ændre noget grundlæggende, og det kalder hun digital transformation. For at finde ud af, hvor en organisation er, ser man på ni dimensioner, for eksempel brugen af IT, kultur, strategi og data. Det gode er altså, at det ikke kun handler om systemer. Vi placerede The Bank Live mellem generation 1 og 2. De har SystemOne som fælles system på tværs af afdelinger, og det trækker op mod 2. Men planer bliver stadig printet og rettet i hånden, og data flyttes via Excel. Det er typisk for 1. Vores mål er generation 2 for tourplan-processen på seks måneder. Det betyder, at systemet og arbejdsgangen skal passe sammen, og ikke at hele virksomheden er forandret.",
+   "noegle": [
+    "Fem generationer og ni dimensioner",
+    "Digitalisering mod transformation",
+    "Placering mellem 1 og 2",
+    "Bevis fra hverdagen",
+    "Mål for én proces"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Nævn tre dimensioner.",
+     "a": "Kultur og mindset, anvendelse af data og synet på IT."
+    },
+    {
+     "q": "Kan man være i flere generationer på samme tid?",
+     "a": "Ja, det er helt normalt. Derfor vurderer man én dimension ad gangen."
+    }
+   ],
+   "faelde": "At sige, at alle bør nå generation fem."
+  },
+  {
+   "emne": "digital-modenhed",
+   "type": "korrekt?",
+   "q": "Er jeres analyse af digital modenhed lavet korrekt?",
+   "modelsvar": "Ja, metoden er fulgt. Vi har vurderet alle ni dimensioner og skrevet for hver, hvad vi bygger det på. Vi har også sat et mål, der er realistisk, og det er det, undervisningen lægger vægt på. Men der er tre svage punkter. For det første siger rapporten, at kulturen peger mod generation 2, mens bilaget placerer den i 1. Jeg vil holde mig til bilaget, for papir og vaner fylder stadig meget. For det andet skriver vi, at vi vil svare på, hvad konkurrenterne gør bedre, men det gør vi ikke. For det tredje bygger det hele på én person. En leder ville måske se anderledes på strategien, og en agent på kulturen. Vi har heller ikke beskrevet den ideelle modenhed for sig. Det påvirker ikke målet på kort sigt, men det ville have givet et bedre billede af retningen.",
+   "noegle": [
+    "Ni dimensioner med begrundelse",
+    "Modstrid om kultur",
+    "Ubesvaret spørgsmål om konkurrenter",
+    "Én informant",
+    "Ideel modenhed mangler"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan kunne vurderingen blive mere sikker?",
+     "a": "Ved at lade flere roller vurdere de samme ni dimensioner hver for sig og tale om forskellene."
+    }
+   ],
+   "faelde": "At blande modstriden om kultur sammen med ønsket om at blive datadrevet."
+  },
+  {
+   "emne": "digital-modenhed",
+   "type": "fordele-ulemper",
+   "q": "Hvad er fordele og ulemper ved Kræmmergaards model for digital modenhed?",
+   "modelsvar": "Fordelen er, at den ser bredt. Mange tror, at digital modenhed handler om, hvor nyt ens system er. Her kan man se, at The Bank Live har et moderne fælles system, men at kulturen og arbejdsgangene ikke er fulgt med. Det forklarer, hvorfor et nyt system alene ikke er nok. Den giver også et sprog, som en kunde kan forstå, og et mål, som man kan lave en gap-analyse ud fra. Ulempen er, at placeringen er et skøn. Der er ingen faste målepunkter, så to grupper kan nå forskellige resultater. Trappen kan også få det til at lyde, som om det altid er bedst at være højest oppe. Det passer ikke, for målet afhænger af strategien. Endelig er modellen lavet til hele organisationer, og vi brugte den til at sætte mål for én proces. Det er praktisk, men en tilpasning.",
+   "noegle": [
+    "Ser på mere end teknologi",
+    "Fælles sprog og mål",
+    "Skøn uden målepunkter",
+    "Højest er ikke altid bedst",
+    "Tilpasset til én proces"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på den og CMMI?",
+     "a": "CMMI måler, hvor styrede processer er. Kræmmergaards model ser på digital modenhed i hele organisationen."
+    }
+   ]
+  },
+  {
+   "emne": "digital-modenhed",
+   "type": "opfølgning",
+   "q": "Hvad brugte I analysen af digital modenhed til bagefter?",
+   "modelsvar": "Vi brugte den til to ting. Først til at vælge niveauet for løsningen. Når hverdagen er præget af papir og Excel, giver det ikke mening at foreslå en avanceret platform med kunstig intelligens. Vi valgte en løsning oven på SystemOne, som kan bruges med det system og de vaner, de har. Derefter brugte vi den som mål i gap-analysen: hvad skal der til for at nå generation 2 for denne proces? Svaret var en fast ugentlig runde, ensartede data, et system, der viser det rigtige til den rigtige, og en ny aftale om ansvar. Næste skridt vil være at vurdere igen, når løsningen har været i brug. Hvis folk stadig printer planerne, er vi ikke nået til 2, uanset hvor godt systemet er. Det er det, dimensionen om forandringer handler om.",
+   "noegle": [
+    "Valg af niveau for løsningen",
+    "Mål i gap-analysen",
+    "Fire typer tiltag",
+    "Vurdér igen efter brug"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad ville bringe dem til generation 3?",
+     "a": "Nye services til artister og freelancere og en kultur, hvor man tør prøve sig frem. Det er et stort spring."
+    }
+   ]
+  },
+  {
+   "emne": "digital-modenhed",
+   "type": "kritisk",
+   "q": "Tror du selv på, at The Bank Live kan nå generation 2 af digital modenhed på seks måneder?",
+   "modelsvar": "For denne ene proces, ja, det kan være realistisk, men kun hvis nogle ting falder på plads. Systemet skal i drift, produktionen skal tage ansvaret for holdet, og agenterne skal vænne sig til at godkende digitalt. Det sidste er nok det sværeste, for kulturen er den dimension, vi placerede lavest. For hele virksomheden tror jeg ikke på det. Generation 2 handler om integration på tværs, og Outlook, Trello, Excel og SystemOne hænger stadig ikke sammen. Rapporten nævner selv forudsætninger i afsnit 7.1, men konklusionen siger 'fuldt ud' og nævner kun, at løsningen skal i drift. Det er lidt for sikkert. Og jeg ville følge op med noget målbart, for eksempel hvor stor en del af godkendelserne der sker digitalt efter tre og seks måneder.",
+   "noegle": [
+    "Ja for processen, med forudsætninger",
+    "Nej for hele virksomheden",
+    "Kulturen er det sværeste",
+    "Konklusionen er lidt for sikker",
+    "Målbar opfølgning"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er den vigtigste forudsætning?",
+     "a": "At produktionen accepterer ansvaret. Uden det er det bare et nyt system med den gamle proces."
+    }
+   ],
+   "faelde": "At love, at det lykkes."
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+[
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/5. BPMN intro 1.pdf",
+  "sider": 37,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede + net",
+  "indhold": "BPM-faser, BPMN 2.0-notation, RACI, facilitering, links",
+  "mangler": "Links på slide 32 og 37 uden forklaring; '<20 % af vokabularet' uden fuld kilde",
+  "loest": "RACI: leansixsigmagroep.nl; IIBA, APQC og bptrends.com slået op; PEMM via https://store.hbr.org/product/process-audit/R0704H; 20 %-tallet stammer formentlig fra zur Muehlen & Recker 2008 (DOI 10.1007/978-3-540-69534-9_35), procenten ikke bekræftet",
+  "emner": [
+   "bpm",
+   "bpmn",
+   "it-roller"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/5Whys Problem Solving.xlsx",
+  "sider": 1,
+  "status": "læst + suppleret",
+  "metode": "tekst + net",
+  "indhold": "Skabelon til 5 Whys med containment og corrective actions",
+  "mangler": "Ingen forklaring eller kritik af metoden",
+  "loest": "https://en.wikipedia.org/wiki/Five_whys",
+  "emner": [
+   "five-whys"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/6 Lean Simulation Game.pdf - itslearning.pdf",
+  "sider": 18,
+  "status": "læst + suppleret",
+  "metode": "OCR + set som billede + net",
+  "indhold": "Lean-grundbegreber, kommunikationsstruktur og VSM-simulation",
+  "mangler": "To videoer kun som titel; slide 16 har modstridende tal (7,5 min/900 sek., 3 kørsler men 2 beskrevet)",
+  "loest": "Kata via https://en.wikipedia.org/wiki/Toyota_Kata (lean.org gav 401); kaizen via https://mag.toyota.co.uk/kaizen-toyota-production-system/; 'Toyota Kaizen Clip' ikke entydigt fundet; tallene nævnt i materialekortet",
+  "emner": [
+   "lean",
+   "waste",
+   "vsa",
+   "five-whys"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/7. BPMN case, SIPOC og Root cause analysis.pdf - itslearning.pdf",
+  "sider": 25,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "SIPOC-skabelon og 7 trin, 5 Whys-skabelon, ridecenter-case",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "sipoc",
+   "waste",
+   "five-whys",
+   "bpmn"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/7. Williams præsentation - itslearning.pdf",
+  "sider": 18,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Lean-tavler, TIMWOODS, 5 Whys-loop og eskalering i praksis",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lean",
+   "waste",
+   "five-whys"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/8. BPMN to-be capabilities og gap-analyse.pdf - itslearning.pdf",
+  "sider": 21,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Capabilities, CMMI, digital modenhed, gap og TO-BE-workshop",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "capability",
+   "bpm",
+   "gap",
+   "digital-modenhed",
+   "bpmn",
+   "prioriteringsmatrix"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/BPMN method and style.pdf",
+  "sider": 28,
+  "status": "læst + suppleret",
+  "metode": "OCR + set som billede + net",
+  "indhold": "Bruce Silver: BPMN-metode, Level 1-palette og hændelser (uddrag)",
+  "mangler": "Kun uddrag; stilreglerne er ikke samlet",
+  "loest": "https://www.trisotech.com/bpmn-style-rules/",
+  "emner": [
+   "bpmn"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/BPMN method and style.pdf - itslearning.pdf",
+  "sider": 28,
+  "status": "dublet",
+  "metode": "set som billede",
+  "indhold": "Dublet af 'BPMN method and style.pdf': samme 28 sider, sammenlignet side for side",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "bpmn"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Dette_er_lean.pdf - itslearning.pdf",
+  "sider": 15,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Modig & Åhlström: TPS, effektivitetsmatrix, lean som virksomhedsstrategi (uddrag)",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lean",
+   "waste"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Digital_tranformation_modenhed.pdf - itslearning.pdf",
+  "sider": 9,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Kræmmergaard s. 24-30: 5 generationer på 9 dimensioner",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "digital-modenhed",
+   "digital-transformation"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Digital_transformation_ data.pdf - itslearning.pdf",
+  "sider": 13,
+  "status": "læst + suppleret",
+  "metode": "OCR + set som billede + net",
+  "indhold": "Kræmmergaard s. 109-119: datadreven, data lake, 6 datadomæner",
+  "mangler": "Uddraget slutter midt i et afsnit på s. 119",
+  "loest": "Resten findes ikke online; emnet dækket af tabel 6 og Khatri & Brown 2010 (DOI 10.1145/1629175.1629210)",
+  "emner": [
+   "digital-transformation",
+   "dataetik"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Digital_transformation_arkitektur.pdf - itslearning.pdf",
+  "sider": 17,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Kræmmergaard s. 93-107: lagdelt arkitektur, arkitekturfaser, platforme, governance",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "digital-transformation",
+   "digital-modenhed",
+   "it-roller"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Escalation L1 to L2  KPI Meeting.doc",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Regler for eskalering L1 til L2; billeder af 5 Whys- og A3-skabelon",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lean",
+   "five-whys"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/KPI Lean Board Level 1.xlsx",
+  "sider": 4,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "L1-tavle: KPI, safety, lean wastes, fremmøde (4 ark)",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lean",
+   "waste"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Lean game hold 3 semester.pdf - itslearning.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Holdliste og tidspunkter til lean-spillet; intet fagligt indhold",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lean"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Level 1 Meeting Agenda.docx",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Dagsorden for dagligt L1-møde",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lean",
+   "five-whys"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Level 1 Tool Box Meeting.doc",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Vejledning til L1-tavlemøde med foto af tavle",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lean"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Level 2 Meeting Agenda.docx",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Dagsorden for L2-møde",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lean"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Level 2 Record.xlsx",
+  "sider": 1,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Aktionsliste til L2-møde",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lean"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Page 1 How to - BPM.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "8 principper for proceskortlægning",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "bpm"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Page 1 How to - itslearning.pdf",
+  "sider": 1,
+  "status": "dublet",
+  "metode": "OCR + set som billede",
+  "indhold": "Dublet af 'Page 1 How to - BPM.pdf': samme tekst, dog med PL Lean-logo",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "bpm"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/PL LEAN Booklet A5 V3.pdf - itslearning.pdf",
+  "sider": 44,
+  "status": "læst + suppleret",
+  "metode": "OCR + set som billede + net",
+  "indhold": "Lean-hæfte: VA/NVA, 8 spild, 5S, PDCA, DMAIC, VSM, kata",
+  "mangler": "VSM kun to sider; eksemplet har 300 mod 240 sek. for proces C",
+  "loest": "https://en.wikipedia.org/wiki/Value-stream_mapping; uoverensstemmelsen er nævnt i materialekortet",
+  "emner": [
+   "lean",
+   "waste",
+   "vsa",
+   "five-whys",
+   "bpm"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/SIPOC.pdf - itslearning.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Tom SIPOC-skabelon med VA/NVA/NNVA-farver",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "sipoc",
+   "waste"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/The_Lean_Toolbox.pdf - itslearning.pdf",
+  "sider": 33,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Bicheno & Holweg, 4. udg., s. 4-35: lean, muda/mura/muri, 7 spild og nye spild",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lean",
+   "waste"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Youtube - What is GAP Analysis  From A Business Professor.docx",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede + net",
+  "indhold": "Link til video om gap-analyse",
+  "mangler": "Selve videoens tale er ikke læst",
+  "loest": "Titel, kanal, længde og beskrivelse læst på https://www.youtube.com/watch?v=ZydbhxL2pd4; indholdet dækket af HBS-artiklen i pensum",
+  "emner": [
+   "gap"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/5 grunde til at tænke kapabiliter.html",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "IT Advisory (Karstensen & Sørensen): kapabilitet mod kompetence og fem fordele",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "capability"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Business Capabilities vs Business Processes_ What’s the Difference_.html",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede + net",
+  "indhold": "LeanIX (Naab): capability = hvad, proces = hvordan; planlægning mod udførelse",
+  "mangler": "Figurer ligger ikke i filen",
+  "loest": "Kapabilitetskortet er set fra https://www.leanix.net/en/blog/business-capabilities-vs-business-processes-whats-the-difference; sammenligningstabellen er den samme som FDA 8, slide 4",
+  "emner": [
+   "capability"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/How Gap Analysis Can Drive Strategic Change in Your Company.html",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "HBS (Einstein, 2024): performance og opportunity gap, fem trin, Lululemon",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "gap",
+   "five-whys"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Lean Problem Solving. The Definitive Guide to Operational Excellence - SixSigma.us.html",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "6sigma.us (Peterka): 5 Whys, A3, PDCA, fishbone og VSM",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lean",
+   "five-whys",
+   "vsa"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/What is Business Capability_ Definition & Mapping _ SAP LeanIX.html",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede + net",
+  "indhold": "SAP LeanIX: definition, tre kendetegn, seks trin og use cases",
+  "mangler": "Figurer og en video ligger ikke i filen; videoens tale og figuren 'The 4 steps' er ikke set",
+  "loest": "To figurer set fra leanix.net; videoen er 'Business Capabilities: Explanation, Modelling, Challenges & Examples' (https://www.youtube.com/watch?v=CpwKahgqh0A); trinene er dækket af artiklens tekst",
+  "emner": [
+   "capability"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/What is SIPOC in Six Sigma_ Everything You Need to Know - SixSigma.us.html",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "6sigma.us: SIPOC-felter, syv trin, råd, fejl og kobling til DMAIC",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "sipoc"
+  ]
+ }
+]

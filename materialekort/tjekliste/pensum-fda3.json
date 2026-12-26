@@ -1,0 +1,338 @@
+[
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/2026-10 Datavisualisering 1 - Digitaltransformation.pdf",
+  "sider": 16,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Kompetent dataorganisering (6 elementer), værdiskabelse med data, fire analysetyper, dashboard-eksempler",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "forretningsanalyse",
+   "digital-transformation",
+   "dataetik"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/2026-10 Datavisualisering 2 - FactFulness.pdf",
+  "sider": 8,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede + net",
+  "indhold": "Factfulness, Rosling, Gapminder, hypoteser deduktivt/induktivt",
+  "mangler": "De ti instinkter står ikke på slides; Deadline-klippet kan ikke afspilles; SharePoint-mappe til elevopgaver kræver login",
+  "loest": "Instinkter: https://en.wikipedia.org/wiki/Factfulness ; TED: https://www.ted.com/talks/hans_rosling_the_best_stats_you_ve_ever_seen ; Deadline-interviewet bekræftet via videnskab.dk",
+  "emner": [
+   "forretningsanalyse",
+   "datavisualisering"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/2026-10 Datavisualisering 3 - Cykeldata.pdf",
+  "sider": 13,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Fra undren til dataindsamling, ChatGPT-analyse med underviserens kritik, fordele og ulemper ved AI",
+  "mangler": "Små skærmbilleder",
+  "loest": "Zoomet ind på slide 7",
+  "emner": [
+   "forretningsanalyse",
+   "datavisualisering"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/2026-10 Datavisualisering 4 - Cykeldata i Tableau.pdf",
+  "sider": 11,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Import, datatyper, dual axis og kritik af egne grafer",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "forretningsanalyse",
+   "datavisualisering"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/2026-10 Datavisualisering 5 - Tableau-præsentation1 - Sheets - Superstore.pdf",
+  "sider": 47,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede + net",
+  "indhold": "Datavask, dimensioner/measures, marks, farver, filtre, datoer, kort, beregnede felter",
+  "mangler": "Farvereglen blå/grøn er forenklet; video kan ikke gengives",
+  "loest": "https://help.tableau.com/current/pro/desktop/en-us/datafields_typesandroles.htm ; YouTube-titel, længde og beskrivelse hentet; selve talen er ikke gennemgået, emnet er dækket af slides og Tableaus hjælp",
+  "emner": [
+   "forretningsanalyse",
+   "datavisualisering"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/2026-10 Datavisualisering 6 - Tableau-præsentation2 - Dashboards - Superstore.pdf",
+  "sider": 15,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede + net",
+  "indhold": "Aggregering, dashboard-layout, containere, filtre på tværs af sheets",
+  "mangler": "Videoer kan ikke gengives",
+  "loest": "YouTube-titel, længde og beskrivelse hentet; selve talen er ikke gennemgået, emnet er dækket af slides og Tableaus hjælp",
+  "emner": [
+   "forretningsanalyse",
+   "datavisualisering"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/2026-10 Datavisualisering 7 - Choosing an effective visual.pdf",
+  "sider": 32,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede + net",
+  "indhold": "Valg af visualisering: tekst, tabel, heatmap, linje, slope, søjler; undgå cirkel og 3D",
+  "mangler": "Knaflic-video kan ikke gengives; SharePoint-mappe kræver login",
+  "loest": "https://youtu.be/2-48m867oTc (titel og beskrivelse læst)",
+  "emner": [
+   "datavisualisering"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/2026-10 Datavisualisering 8 - Selvvalgt opgave i Tableau.pdf",
+  "sider": 6,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Opgave: hypoteser, datavask, dashboard med 4 sheets, anbefaling, fire analysetyper",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "forretningsanalyse",
+   "datavisualisering"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/2026-10 Datavisualisering 9 - Manipulation og Gestaltlove .pdf",
+  "sider": 43,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede + net",
+  "indhold": "Manipulation med grafer, preattentive attributter, syv gestaltlove, eksempel med bilfejl",
+  "mangler": "SharePoint-mappe kræver login (kun elevopgaver)",
+  "loest": "Citron-eksemplet bekræftet som kendt illustration af falsk sammenhæng: https://tutor2u.net/business/blog/correlation-perfectly-spurious",
+  "emner": [
+   "datavisualisering",
+   "dataetik"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/2026-10 Datavisualisering 10 - Tableau-præsentation3 - Korrelationskoefficienten.pdf",
+  "sider": 3,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "R², p-værdi, trendlinje i Tableau, skala for r",
+  "mangler": "Sliden blander r og R²; lille regressionsboks",
+  "loest": "Zoomet ind og regnet efter; præcisering markeret som ud over pensum i kortet",
+  "emner": [
+   "forretningsanalyse",
+   "datavisualisering"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/2026-10 Datavisualisering 11 - Tableau-præsentation4 Relationship og AirBnB-opgave.pdf",
+  "sider": 12,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede + net",
+  "indhold": "Relationships, fire joins, Airbnb-case med dataordbog",
+  "mangler": "Sliden sidestiller left join og blend; video kan ikke gengives",
+  "loest": "https://help.tableau.com/current/pro/desktop/en-us/multiple_connections.htm ; https://help.tableau.com/current/pro/desktop/en-us/datasource_relationships_learnmorepage.htm ; https://youtu.be/zOR0-nygfDE (titel og beskrivelse)",
+  "emner": [
+   "forretningsanalyse"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/2026-10 Datavisualisering 12 - Tableau-præsentation5 - API'er.pdf",
+  "sider": 11,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "REST API som datakilde i Tableau, DMI, JSON-sti, query-parametre, åbne data",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "forretningsanalyse",
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Forretningsdesign og analytics/Tableau youtube links.docx",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst + net",
+  "indhold": "To videolinks: installation og første visualisering samt joins",
+  "mangler": "Dokumentet indeholder kun links",
+  "loest": "https://youtu.be/6xv1KvCMF1Q og https://youtu.be/A4SVUF-fTwc: YouTube-titel, længde og beskrivelse hentet; selve talen er ikke gennemgået, emnet er dækket af slides og Tableaus hjælp",
+  "emner": [
+   "forretningsanalyse"
+  ]
+ },
+ {
+  "fil": "https://www.youtube.com/watch?v=6xv1KvCMF1Q",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net",
+  "indhold": "Alex The Analyst: installation af Tableau og første visualisering (17 min.)",
+  "mangler": "YouTube-undertekster findes, men svaret var tomt ved hentning; talen er ikke hørt",
+  "loest": "Titel, beskrivelse og kapitelliste læst på YouTube. Emnet dækket af DV 4-6 og https://help.tableau.com/current/guides/get-started-tutorial/en-us/get-started-tutorial-home.htm",
+  "emner": [
+   "forretningsanalyse"
+  ]
+ },
+ {
+  "fil": "https://www.youtube.com/watch?v=A4SVUF-fTwc",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net",
+  "indhold": "Alex The Analyst: joins i Tableau (14 min.)",
+  "mangler": "YouTube-undertekster findes, men svaret var tomt ved hentning; talen er ikke hørt",
+  "loest": "Titel, beskrivelse og kapitelliste læst på YouTube. Emnet dækket af DV 11 og https://help.tableau.com/current/pro/desktop/en-us/joining_tables.htm",
+  "emner": [
+   "forretningsanalyse"
+  ]
+ },
+ {
+  "fil": "https://www.youtube.com/watch?v=zOR0-nygfDE",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net",
+  "indhold": "Alex The Analyst: begynderprojekt med Airbnb-data (44 min.)",
+  "mangler": "YouTube-undertekster findes, men svaret var tomt ved hentning; talen er ikke hørt",
+  "loest": "Titel, beskrivelse og kapitelliste læst på YouTube. Trinene dækket af to offentlige gengivelser af samme type projekt: https://sites.google.com/view/nicholas-ramsdell/project-1 og https://dennis-muchemi.github.io/DennisMuchemiDA.github.io/Seattle%20AirBnB%20Tableau%20Project/seattle_airbnb_insights_projects.html",
+  "emner": [
+   "forretningsanalyse",
+   "datavisualisering"
+  ]
+ },
+ {
+  "fil": "https://www.youtube.com/watch?v=j8FSP8XuFyk",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net",
+  "indhold": "Alex The Analyst: Tableau på under to timer (90 min.)",
+  "mangler": "YouTube-undertekster findes, men svaret var tomt ved hentning; talen er ikke hørt; ingen kapitelliste",
+  "loest": "Titel og beskrivelse læst på YouTube. Datasæt og emner er de samme som i de tre andre videoer; dækket af DV 4-6, 11 og Tableaus hjælp",
+  "emner": [
+   "forretningsanalyse"
+  ]
+ },
+ {
+  "fil": "https://www.youtube.com/watch?v=2-48m867oTc",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net",
+  "indhold": "Knaflic: Low Tech SUPER POWERS for Data Storytelling (47 min.)",
+  "mangler": "YouTube-undertekster findes, men svaret var tomt ved hentning; talen er ikke hørt",
+  "loest": "Titel, beskrivelse og kapitelliste læst på YouTube. Metoden dækket af Knaflics egne tekster: https://www.storytellingwithdata.com/blog/2015/8/24/how-i-storyboard og https://www.storytellingwithdata.com/blog/2018/11/18/stickies",
+  "emner": [
+   "datavisualisering"
+  ]
+ },
+ {
+  "fil": "https://www.ted.com/talks/hans_rosling_the_best_stats_you_ve_ever_seen",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net",
+  "indhold": "Rosling, TED2006: forudfattede meninger, boblediagram, gennemsnit skjuler forskelle, frie data",
+  "mangler": "TED-siden viser ikke selve transskriptet",
+  "loest": "Referat af offentligt transskript: https://singjupost.com/?p=929 (anden titel, svarende indhold)",
+  "emner": [
+   "datavisualisering"
+  ]
+ },
+ {
+  "fil": "https://fb.watch/j8Cg5bZCa5/",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net",
+  "indhold": "Rosling i DR2 Deadline 2015: medier og verdensbillede, æbler som visualisering",
+  "mangler": "Klippet ligger på Facebook og er ikke set; intet transskript fundet",
+  "loest": "Indhold fra omtale: https://videnskab.dk/kultur-samfund/5-ting-vi-kan-laere-af-hans-rosling/ og https://www.altinget.dk/artikel/doedsfald-professor-hans-rosling-68 (sidste kun via søgeresultat)",
+  "emner": [
+   "datavisualisering"
+  ]
+ },
+ {
+  "fil": "https://www.youtube.com/watch?v=ZydbhxL2pd4",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net",
+  "indhold": "Business School 101: gap-analyse, syv trin, typer, fordele, begrænsninger (7 min.)",
+  "mangler": "YouTube-undertekster findes, men svaret var tomt ved hentning; talen er ikke hørt; de syv trin er ikke fundet ordret",
+  "loest": "Titel, beskrivelse og kapitelliste læst på YouTube. Dækket af HBS-artiklen i pensum, https://www.techtarget.com/news/gap-analysis/847843/ og https://asana.com/resources/gap-analysis.md",
+  "emner": [
+   "gap"
+  ]
+ },
+ {
+  "fil": "https://www.youtube.com/watch?v=CpwKahgqh0A",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net",
+  "indhold": "SAP LeanIX: business capabilities, mapping, start og råd (10 min.; indlejret i pensums LeanIX-side)",
+  "mangler": "YouTube-undertekster findes, men svaret var tomt ved hentning; talen er ikke hørt",
+  "loest": "Titel, beskrivelse og kapitelliste læst på YouTube. Dækket af https://www.leanix.net/en/wiki/ea/business-capability",
+  "emner": [
+   "capability"
+  ]
+ },
+ {
+  "fil": "https://www.lean.org/the-lean-post/articles/kata-classics-the-improvement-kata-in-10-minutes/",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net",
+  "indhold": "The Improvement Kata in 10 Minutes (nævnt i Lean Simulation Game, slide 11)",
+  "mangler": "Sliden har kun titlen; siden er ikke åbnet, og videoen er ikke set",
+  "loest": "Identificeret via søgning; de fire trin står på slide 11 og hos https://en.wikipedia.org/wiki/Toyota_Kata",
+  "emner": [
+   "lean"
+  ]
+ },
+ {
+  "fil": "Toyota Kaizen Clip - YouTube (kun titel, Lean Simulation Game, slide 12)",
+  "sider": null,
+  "status": "kunne ikke afklares",
+  "metode": "net",
+  "indhold": "Klip om kaizen; ingen URL i materialet",
+  "mangler": "Det præcise klip kan ikke identificeres",
+  "loest": "Emnet dækket af https://mag.toyota.co.uk/kaizen-toyota-production-system",
+  "emner": [
+   "lean"
+  ]
+ },
+ {
+  "fil": "https://www.youtube.com/watch?v=M1e2XwSADDE",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net",
+  "indhold": "BigLeap Solutions: Domain Model Part A, entiteter, invarianter, forretningsregler (13 min.)",
+  "mangler": "YouTube-undertekster findes, men svaret var tomt ved hentning; talen er ikke hørt",
+  "loest": "Titel, beskrivelse og kapitelliste læst på YouTube. Dækket af https://dev.to/saras_growth_space/lld-domain-modeling-business-rules-invariants-the-rules-your-system-must-never-break-13o6 og Larmans metode (https://courses.cs.vt.edu/cs3704/spring22/lecture_notes/SE3-Requirement5.pdf, kun via søgeresultat)",
+  "emner": [
+   "domaenemodel"
+  ]
+ },
+ {
+  "fil": "https://www.youtube.com/watch?v=sN2_CoB_kbw",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net",
+  "indhold": "Geekific: klasse- og objektdiagrammer, association, aggregering, komposition (10 min.)",
+  "mangler": "YouTube-undertekster findes, men svaret var tomt ved hentning; talen er ikke hørt",
+  "loest": "Titel, beskrivelse og kapitelliste læst på YouTube. Dækket af https://www.tutorialspoint.com/uml/uml_association_vs_aggregation_vs_composition.htm",
+  "emner": [
+   "domaenemodel"
+  ]
+ },
+ {
+  "fil": "https://www.youtube.com/watch?v=jfYJywPBZM8",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net",
+  "indhold": "9x: byg en AI-agent i n8n, model, hukommelse, systemprompt, værktøjer (19 min.)",
+  "mangler": "YouTube-undertekster findes, men svaret var tomt ved hentning; talen er ikke hørt",
+  "loest": "Titel, beskrivelse og kapitelliste læst på YouTube. Dækket af https://www.freecodecamp.org/news/how-to-build-ai-workflows-with-n8n/ og pensums slides 11-22",
+  "emner": [
+   "ai-udvikling"
+  ]
+ }
+]

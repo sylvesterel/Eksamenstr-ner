@@ -1,0 +1,1658 @@
+[
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/03._bash_and_http/README.md",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 3: strømme, pipes, tekstværktøjer, curl, HTTP-metoder og -koder, bearer token",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "bash-http",
+   "sikkerhed",
+   "terminal-linux"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/03._bash_and_http/session-03/access.log",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Øvelseslog med 300 webkald (IP, tid, sti, statuskode)",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "bash-http"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/03._bash_and_http/session-03/data.csv",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Lille CSV (navn, land) til cut/sort/uniq",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "bash-http"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/04._networking/img/client-server-model.webp",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Figur: klienter, internet og server",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "netvaerk"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/04._networking/img/request-journey-dns.png",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Figur: request-rejsen fra navn over DNS til server og svar",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "netvaerk"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/04._networking/README.md",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst+net",
+  "indhold": "Session 4: klient-server, DNS, porte, localhost, SSH, partial failure",
+  "mangler": "De otte fejlslutninger nævnes kun som valgfri læsning",
+  "loest": "https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing",
+  "emner": [
+   "netvaerk",
+   "modular-monolith"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/05._docker_compose/README.md",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst+net",
+  "indhold": "Session 5: images, containere, Dockerfile, Compose, VM vs container, IaaS/PaaS/SaaS, obligatorisk opgave",
+  "mangler": "VM/container og cloudtyper uddybes kun via links",
+  "loest": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/ og https://aws.amazon.com/types-of-cloud-computing/",
+  "emner": [
+   "docker",
+   "cloud"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/05._docker_compose/session-05/report.sh",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Bash-script: tæller requests, fejl og top-5 IP med set -euo pipefail",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "bash-http",
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/05._docker_compose/session-05/sample.log",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "50 loglinjer som input til report.sh",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "bash-http"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/06._intro_to_software_architecture/README.md",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 6: tre definitioner, decisions/boundaries/conventions, ask-verify-refine",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "arkitektur-grundbegreber"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/07._quality_attributes/README.md",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst+net",
+  "indhold": "Session 7: seks kvalitetsattributter, trade-offs, scenarie-skabelonen",
+  "mangler": "Bass m.fl. og OWASP Top 10 er kun henvisninger",
+  "loest": "https://people.ece.ubc.ca/matei/EECE417/BASS/ch04lev1sec3.html og https://top10.owasp.org/2025/0x00_2025-Introduction",
+  "emner": [
+   "kvalitetsattributter",
+   "sikkerhed"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-kotlin/.dockerignore",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-kotlin: filer der holdes ude af Docker-build",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-kotlin/build.gradle.kts",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-kotlin: Kotlin-byggefil med afhængigheder",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-kotlin/docker-compose.yml",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-kotlin: services, porte og afhængigheder",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-kotlin/Dockerfile",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-kotlin: opskrift på imaget",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-kotlin/README.md",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Forklarer lagene i Kotlin/Ktor/Postgres-eksemplet",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-kotlin/settings.gradle.kts",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-kotlin: projektnavn for Gradle",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-kotlin/src/main/kotlin/com/example/notes/application/NoteService.kt",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-kotlin: application-lag: brugsscenarier for noter",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-kotlin/src/main/kotlin/com/example/notes/domain/Note.kt",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-kotlin: domain-lag: Note og valideringsregel for titel",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-kotlin/src/main/kotlin/com/example/notes/Main.kt",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-kotlin: composition root: samler lagene",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-kotlin/src/main/kotlin/com/example/notes/persistence/NoteRepository.kt",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-kotlin: persistence-lag: parametriseret SQL mod Postgres",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "dataarkitektur"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-kotlin/src/main/kotlin/com/example/notes/web/Routes.kt",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-kotlin: web-lag: HTTP-ruter",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-kotlin/src/main/resources/logback.xml",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-kotlin: logopsætning",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/backend/.dockerignore",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-node backend: filer der holdes ude af Docker-build",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/backend/Dockerfile",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-node backend: opskrift på imaget",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/backend/package.json",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-node backend: Node-afhængigheder og startkommando",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/backend/src/persistence/notesRepository.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-node backend: persistence: hardcodede noter",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/backend/src/presentation/server.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-node backend: HTTP-server",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/docker-compose.yml",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-node: services, porte og afhængigheder",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/frontend/.dockerignore",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-node frontend: filer der holdes ude af Docker-build",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/frontend/Dockerfile",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-node frontend: opskrift på imaget",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/frontend/package.json",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-node frontend: Node-afhængigheder og startkommando",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/frontend/public/app.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-node frontend: browserkode der kalder backend",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/frontend/public/index.html",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-node frontend: webside til eksemplet",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/frontend/server.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-node frontend: HTTP-server",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/README.md",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Forklarer Node-eksemplet med to lag og frontend",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-python/.dockerignore",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-python: filer der holdes ude af Docker-build",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-python/docker-compose.yml",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-python: services, porte og afhængigheder",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-python/Dockerfile",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-python: opskrift på imaget",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-python/notes/__init__.py",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-python: tom pakkemarkør (0 bytes)",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-python/notes/application/__init__.py",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-python: tom pakkemarkør (0 bytes)",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-python/notes/application/service.py",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-python: application-lag",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-python/notes/domain/__init__.py",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-python: tom pakkemarkør (0 bytes)",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-python/notes/domain/note.py",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-python: domain-lag: Note og regel",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-python/notes/main.py",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-python: composition root",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-python/notes/persistence/__init__.py",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-python: tom pakkemarkør (0 bytes)",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-python/notes/persistence/repository.py",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-python: persistence-lag mod Postgres",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "dataarkitektur"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-python/notes/web/__init__.py",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-python: tom pakkemarkør (0 bytes)",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-python/notes/web/routes.py",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-python: web-lag med egne pydantic-modeller",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-python/README.md",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Forklarer lagene i Python/FastAPI/Postgres-eksemplet",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-python/requirements.txt",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8, example-python: Python-afhængigheder",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/README.md",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 8: lag, afhængigheder nedad, strict/relaxed, tre fejlmåder, kig ind i mistral-vibe",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/backend/.dockerignore",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node backend: filer der holdes ude af Docker-build",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/backend/.gitignore",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node backend: filer Git skal ignorere",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "git"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/backend/Dockerfile",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node backend: opskrift på imaget",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/backend/package-lock.json",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node backend: låste versioner af Node-pakker (integrity-hashes sprunget over)",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/backend/package.json",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node backend: Node-afhængigheder og startkommando",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/backend/src/persistence/notesAPIRepository.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node backend: persistence mod JSONPlaceholder (ekstern API)",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/backend/src/persistence/notesDBRepository.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node backend: persistence mod MySQL med genforsøg på forbindelsen",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "dataarkitektur"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/backend/src/persistence/notesMongoDBRepository.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node backend: persistence mod MongoDB, sandhedskilden",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "dataarkitektur"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/backend/src/persistence/notesRepository.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node backend: persistence: hardcodede noter",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/backend/src/presentation/server.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node backend: HTTP-server",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/docker-compose.yml",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node: services, porte og afhængigheder",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/frontend/.dockerignore",
+  "sider": null,
+  "status": "dublet",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node frontend: filer der holdes ude af Docker-build",
+  "mangler": "",
+  "loest": "Byte-identisk med Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/frontend/.dockerignore",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/frontend/Dockerfile",
+  "sider": null,
+  "status": "dublet",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node frontend: opskrift på imaget",
+  "mangler": "",
+  "loest": "Byte-identisk med Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/frontend/Dockerfile",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/frontend/package.json",
+  "sider": null,
+  "status": "dublet",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node frontend: Node-afhængigheder og startkommando",
+  "mangler": "",
+  "loest": "Byte-identisk med Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/frontend/package.json",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/frontend/public/app.js",
+  "sider": null,
+  "status": "dublet",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node frontend: browserkode der kalder backend",
+  "mangler": "",
+  "loest": "Byte-identisk med Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/frontend/public/app.js",
+  "emner": [
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/frontend/public/index.html",
+  "sider": null,
+  "status": "dublet",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node frontend: webside til eksemplet",
+  "mangler": "",
+  "loest": "Byte-identisk med Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/frontend/public/index.html",
+  "emner": [
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/frontend/server.js",
+  "sider": null,
+  "status": "dublet",
+  "metode": "tekst",
+  "indhold": "Session 9, example-node frontend: HTTP-server",
+  "mangler": "",
+  "loest": "Byte-identisk med Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/08._layered_architecture/example-node/frontend/server.js",
+  "emner": [
+   "lagdelt",
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/README.md",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Vejledning til notes-service med udskiftelige repositories",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/README.md",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst+net",
+  "indhold": "Session 9: skift persistence ved at ændre én linje; application-lag; optakt til hexagonal",
+  "mangler": "Application-laget ligger på en git-gren, og hexagonal-sessionen findes ikke i forløbet",
+  "loest": "notesService.js læst på grenen s9-application-layer; hexagonal via https://alistair.cockburn.us/hexagonal-architecture og lærerens arkivgren archive-x-sessions",
+  "emner": [
+   "lagdelt",
+   "dataarkitektur",
+   "hexagonal"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/10._rest_api_architecture_1/images/cacheable.svg",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Figur: constraint cacheable",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/10._rest_api_architecture_1/images/client-server.svg",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Figur: constraint client-server",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/10._rest_api_architecture_1/images/layered-system.svg",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Figur: constraint layered system med mellemled",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/10._rest_api_architecture_1/images/stateless.svg",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Figur: constraint stateless",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/10._rest_api_architecture_1/images/uniform-interface.svg",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Figur: constraint uniform interface",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/10._rest_api_architecture_1/README.md",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst+net",
+  "indhold": "Session 10: fem REST-constraints, URL-regler, metoder, statuskoder, headers, HATEOAS, GitHubs API",
+  "mangler": "Idempotens, constraints' pris og GitHubs 304/404-regler uddybes ikke; Fielding-indlæg krediteret forkert til Tilkov",
+  "loest": "https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm , https://developer.mozilla.org/en-US/docs/Glossary/Idempotent , https://docs.github.com/en/rest/using-the-rest-api/troubleshooting-the-rest-api , https://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven",
+  "emner": [
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/11._rest_api_architecture_2/evalueringer.md",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Midtvejsevaluering: spørgsmål og fremgangsmåde",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "arkitektur-grundbegreber"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/11._rest_api_architecture_2/images/forstaaelsesbarometer.png",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Evaluering: forståelsesbarometer med fem udsagn på skala 1-5",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "arkitektur-grundbegreber"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/11._rest_api_architecture_2/images/par-og-roller.svg",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Figur: pararbejde og roller i øvelsen",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "api-kontrakt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/11._rest_api_architecture_2/images/postits_midtvejsevaluering.png",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Evaluering: post-its fra midtvejsevalueringen",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "arkitektur-grundbegreber"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/11._rest_api_architecture_2/images/start_stop_fortsaet.png",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Evaluering: start/stop/fortsæt",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "arkitektur-grundbegreber"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/11._rest_api_architecture_2/images/tavle-nemt-dyrt.svg",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Figur: tavle med nemme og dyre API-ændringer",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "api-kontrakt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/11._rest_api_architecture_2/README.md",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst+net",
+  "indhold": "Session 11: kontrakt, breaking changes, otte forandringskort, fejljagt",
+  "mangler": "Forandringskortene har ikke facit; Zalando er kun et link",
+  "loest": "Egen vurdering markeret i kortet; https://opensource.zalando.com/restful-api-guidelines/ (de første 100.000 tegn læst)",
+  "emner": [
+   "api-kontrakt",
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/12._openapi/evalueringer.md",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Opsamling på midtvejsevalueringen",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "arkitektur-grundbegreber"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/12._openapi/images/faget_med_egne_ord_resultat.png",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Resultat: faget med egne ord og hvad der er sværest",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "arkitektur-grundbegreber"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/12._openapi/images/forstaaelsesbarometer_resultat.png",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Resultat: gennemsnit 1,7-2,7 for 22 svar",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "arkitektur-grundbegreber"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/12._openapi/images/start_stop_fortsaet_resultat.png",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Resultat: mere hvorfor, færre sidespor, behold hands-on",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "arkitektur-grundbegreber"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/12._openapi/README.md",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 12: skriv swagger.json, Swagger UI, version i stien, byt og test",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "openapi",
+   "api-kontrakt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/14-17._project_distributed_system/README.md",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst+net",
+  "indhold": "Stub: lille distribueret system bygget som modular monolith",
+  "mangler": "Kun en stub: projektoplægget er ikke skrevet",
+  "loest": "Lærerens arkiverede session x19/x18 (grenen archive-x-sessions i kursets GitHub), https://martinfowler.com/bliki/MonolithFirst.html og https://martinfowler.com/articles/microservice-trade-offs.html",
+  "emner": [
+   "modular-monolith"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/backend/.dockerignore",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine backend: filer der holdes ude af Docker-build",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/backend/.gitignore",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine backend: filer Git skal ignorere",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "git"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/backend/Dockerfile",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine backend: opskrift på imaget",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/backend/package.json",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine backend: Node-afhængigheder og startkommando",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/backend/src/application/searchService.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine backend: application: styrer MySQL- og Qdrant-søgning side om side",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "vektor-soegning",
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/backend/src/persistence/embeddingModel.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine backend: persistence: tekst til tal med multilingual-e5-small",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "vektor-soegning"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/backend/src/persistence/pagesMySQLRepository.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine backend: persistence: LIKE-søgning i MySQL",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "vektor-soegning",
+   "dataarkitektur"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/backend/src/persistence/pagesVectorRepository.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine backend: persistence: collection og søgning i Qdrant",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "vektor-soegning"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/backend/src/persistence/seedPages.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine backend: eksempelsider til søgemaskinen",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "vektor-soegning"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/backend/src/presentation/server.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine backend: HTTP-server",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/docker-compose.yml",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine: services, porte og afhængigheder",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/frontend/.dockerignore",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine frontend: filer der holdes ude af Docker-build",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/frontend/Dockerfile",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine frontend: opskrift på imaget",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/frontend/package.json",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine frontend: Node-afhængigheder og startkommando",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/frontend/public/app.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine frontend: browserkode der kalder backend",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/frontend/public/index.html",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine frontend: webside til eksemplet",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/frontend/public/style.css",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine frontend: styling af søgesiden",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "vektor-soegning"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/frontend/server.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 18, example-search-engine frontend: HTTP-server",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/example-search-engine/README.md",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Søgemaskine med MySQL og Qdrant side om side",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "vektor-soegning",
+   "dataarkitektur"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/images/embedding-2d-soegning.svg",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Figur: søgepunktet cappuccino ved kaffe, espresso og te",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "vektor-soegning"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/images/embedding-2d.svg",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Figur: ord i koordinatsystem drikker/motion",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "vektor-soegning"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/images/embedding-3d.svg",
+  "sider": null,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "Figur: tredje akse, energi",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "vektor-soegning"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/ollama-docker-insomnia-tutorial.md",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Tutorial: Ollama i Docker, embeddings via Insomnia, modelvalg",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "vektor-soegning",
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/18._data_architecture/README.md",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst+net",
+  "indhold": "Session 18: embeddings, 2D/3D-koordinatsystem, LIKE mod vektorsøgning, Spotify",
+  "mangler": "Qdrant og Spotify Voyager er kun links",
+  "loest": "https://qdrant.tech/articles/what-is-a-vector-database/ og https://engineering.atspotify.com/introducing-voyager-spotifys-new-nearest-neighbor-search-library",
+  "emner": [
+   "vektor-soegning",
+   "dataarkitektur"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/example-node/backend/.dockerignore",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 19, example-node backend: filer der holdes ude af Docker-build",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/example-node/backend/.gitignore",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 19, example-node backend: filer Git skal ignorere",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "git"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/example-node/backend/Dockerfile",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 19, example-node backend: opskrift på imaget",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/example-node/backend/package.json",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 19, example-node backend: Node-afhængigheder og startkommando",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/example-node/backend/src/persistence/notesMongoDBRepository.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 19, example-node backend: persistence mod MongoDB, sandhedskilden",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "dataarkitektur"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/example-node/backend/src/persistence/notesRepository.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 19, example-node backend: persistence: hardcodede noter",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/example-node/backend/src/presentation/server.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 19, example-node backend: HTTP-server",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/example-node/docker-compose.yml",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 19, example-node: services, porte og afhængigheder",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/example-node/frontend/.dockerignore",
+  "sider": null,
+  "status": "dublet",
+  "metode": "tekst",
+  "indhold": "Session 19, example-node frontend: filer der holdes ude af Docker-build",
+  "mangler": "",
+  "loest": "Byte-identisk med Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/frontend/.dockerignore",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/example-node/frontend/Dockerfile",
+  "sider": null,
+  "status": "dublet",
+  "metode": "tekst",
+  "indhold": "Session 19, example-node frontend: opskrift på imaget",
+  "mangler": "",
+  "loest": "Byte-identisk med Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/frontend/Dockerfile",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/example-node/frontend/package.json",
+  "sider": null,
+  "status": "dublet",
+  "metode": "tekst",
+  "indhold": "Session 19, example-node frontend: Node-afhængigheder og startkommando",
+  "mangler": "",
+  "loest": "Byte-identisk med Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/frontend/package.json",
+  "emner": [
+   "docker"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/example-node/frontend/public/app.js",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 19, example-node frontend: browserkode der kalder backend",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/example-node/frontend/public/index.html",
+  "sider": null,
+  "status": "dublet",
+  "metode": "tekst",
+  "indhold": "Session 19, example-node frontend: webside til eksemplet",
+  "mangler": "",
+  "loest": "Byte-identisk med Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/frontend/public/index.html",
+  "emner": [
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/example-node/frontend/server.js",
+  "sider": null,
+  "status": "dublet",
+  "metode": "tekst",
+  "indhold": "Session 19, example-node frontend: HTTP-server",
+  "mangler": "",
+  "loest": "Byte-identisk med Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/09._Layered_architecture_hands_on/example-node/frontend/server.js",
+  "emner": [
+   "lagdelt",
+   "rest"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/example-node/README.md",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Udgangspunkt for session 19",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "openapi"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/example-node/spec/swagger.json",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "OpenAPI 3.0.3 for /v1/notes med skemaer og fejlsvar",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "openapi"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/19._data_architecture_2/README.md",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session 19: semantisk søgning i notes-service, source of truth, rækkefølge, ødelæg det",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "dataarkitektur",
+   "vektor-soegning",
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/22-29._exam_project/README.md",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst+net",
+  "indhold": "Stub: eksamensprojekt hos rigtig kunde",
+  "mangler": "Kun en stub: brief og rubric er ikke skrevet",
+  "loest": "Samme stub i kursets GitHub; kravene dækkes af den tværfaglige opgavebeskrivelse",
+  "emner": [
+   "arkitektur-grundbegreber"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/curriculum.md",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst+net",
+  "indhold": "Semesterplan og fagets metode",
+  "mangler": "Session 1, 2 og 20 mangler i den lokale mappe; session 13 og 21 har intet materiale",
+  "loest": "Hentet fra kursets GitHub: https://raw.githubusercontent.com/Ek-Ita-Swa-Iti/EK_ITA_SWA_2026_fall/master/01._intro_3rd_semester/README.md , https://raw.githubusercontent.com/Ek-Ita-Swa-Iti/EK_ITA_SWA_2026_fall/master/02._terminal_linux_git/README.md , https://raw.githubusercontent.com/Ek-Ita-Swa-Iti/EK_ITA_SWA_2026_fall/master/20._security_architecture/README.md",
+  "emner": [
+   "arkitektur-grundbegreber"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/LICENSE",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Licenstekst, intet fagligt indhold",
+  "mangler": "",
+  "loest": "",
+  "emner": []
+ },
+ {
+  "fil": "Semester Pensum/Software Arkitektur og IT-Infrastruktur/EK_ITA_SWA_2026_fall/README.md",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst+net",
+  "indhold": "Fagets formål, metode og oversigt",
+  "mangler": "Peger på mapper for session 1 og 2, som er tomme lokalt",
+  "loest": "Hentet fra kursets GitHub: https://raw.githubusercontent.com/Ek-Ita-Swa-Iti/EK_ITA_SWA_2026_fall/master/02._terminal_linux_git/README.md",
+  "emner": [
+   "arkitektur-grundbegreber",
+   "terminal-linux",
+   "git"
+  ]
+ }
+]

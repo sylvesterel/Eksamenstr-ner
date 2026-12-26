@@ -1,0 +1,170 @@
+[
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 01 - interviewguide til kundeinterview d. 26-11-2026.pdf",
+  "sider": 4,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Semistruktureret interviewguide: proces, undtagelser, systemer, pains, fremtid.",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "dataindsamling"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 02 - Transkription af kundeinterview d. 26-11-2026.pdf",
+  "sider": 24,
+  "status": "læst + suppleret",
+  "metode": "tekst",
+  "indhold": "Transskription af kundeinterviewet (1:43): aktører, tourplanproces, pains, tidsforbrug, ønsker.",
+  "mangler": "Maskintransskription med mange fejl; talere er ikke markeret.",
+  "loest": "Forvanskede steder forstået ud fra sammenhæng, rapport, Bilag 03, 10 og 12. Lyden er ikke tilgængelig, så enkelte ordlyde og hvem der taler er ikke bekræftet.",
+  "emner": [
+   "dataindsamling",
+   "brugerrejse",
+   "bpm"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 03 - Transkription af midtvejsmøde d. 09-12-2026.pdf",
+  "sider": 34,
+  "status": "læst + suppleret",
+  "metode": "tekst",
+  "indhold": "Midtvejsmøde: BPMN bekræftet, demo, nye ønsker og bekymringer.",
+  "mangler": "Maskintransskription med mange fejl; talere er ikke markeret.",
+  "loest": "Sammenholdt med spec 006 i produktrepoet (main), som bygger på mødet. Lyden er ikke tilgængelig.",
+  "emner": [
+   "dataindsamling",
+   "bpmn",
+   "kravspecifikation"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 12 - Brugerrejse.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Brugerrejse for koordinatoren: 9 touchpoints, følelser, persona, to moments of truth.",
+  "mangler": "Layout og farver går tabt i teksten.",
+  "loest": "Set som billede (billeder/bilag12-brugerrejse.jpg).",
+  "emner": [
+   "brugerrejse"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 14 - User Stories.pdf",
+  "sider": 4,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "12 oprindelige og 20 rettede/nye user stories med begrundelse.",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "user-stories"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 15 - Kravspecifikationer.pdf",
+  "sider": 7,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Krav A1-A9, T1-T16, F1-F26 og I1-I26 med kilde og MoSCoW.",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "kravspecifikation",
+   "moscow"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 16 - Team Canvas.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "tekst + set som billede",
+  "indhold": "Team Canvas: mål, roller, formål, værdier og regler, bl.a. for AI.",
+  "mangler": "Layout går tabt i teksten.",
+  "loest": "Set som billede (billeder/bilag16-team-canvas.jpg).",
+  "emner": [
+   "team-canvas",
+   "ai-udvikling"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 18 - Kvalitetsattributter.pdf",
+  "sider": 2,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Effektivitet, korrekthed og gennemsigtighed med nuværende situation og mål.",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "kvalitetsattributter"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 20 - Prompt 1 Constitution.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Prompten bag projektets constitution.",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "ai-udvikling",
+   "spec-driven"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 21 - Prompt 2 Opdatering af constitution.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Prompt: læs ClickUp og tilpas constitution til kunden.",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "ai-udvikling",
+   "spec-driven"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 22 - Prompt 3 Fundamentet.pdf",
+  "sider": 1,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Prompt til første feature: Docker, login og brugere.",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "ai-udvikling",
+   "spec-driven",
+   "docker"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 24 - Promptlog.pdf",
+  "sider": 3,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Otte udvalgte prompts fra 27/11 til 06/12.",
+  "mangler": "Et udvalg, ikke alle prompts; rapporten kalder det Bilag 23.",
+  "loest": "Sammenholdt med Bilag 20-22 og git-loggen i main.",
+  "emner": [
+   "ai-udvikling",
+   "spec-driven"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 25 - Dialog med SystemOne.pdf",
+  "sider": 3,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Mail med SystemOne: API/MCP på roadmap 2027 og planlagt availability-funktion.",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "dataindsamling",
+   "api-kontrakt"
+  ]
+ }
+]

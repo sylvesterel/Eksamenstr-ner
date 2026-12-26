@@ -1,0 +1,2196 @@
+{
+ "emner": [
+  {
+   "id": "brugerrejse",
+   "fag": "SU",
+   "titel": "Brugerrejse",
+   "status": "valgt",
+   "kort": "En brugerrejse er en kronologisk kortlægning af det forløb, en bruger går igennem for at nå et bestemt mål, med handlinger, tanker og følelser.",
+   "hvad": "Man følger én brugertype skridt for skridt og markerer, hvor brugeren er i kontakt med virksomheden. Ved hvert punkt noterer man, hvad der sker, og hvordan det føles. Så kan man se, hvor det gør ondt, og hvor det går godt. Rejsen starter tit, længe før virksomheden selv tror. Kunderejse, borgerrejse og servicerejse er det samme med en anden rejsende.",
+   "bruges_til": "At forstå et problem fra brugerens side, før man laver krav og design. Et smertepunkt på rejsen peger på et behov, som kan blive til en user story.",
+   "saadan": [
+    "Fase 0: Afklar, hvad problemet er, og hvem det er et problem for. Lav personahypoteser",
+    "Fase 1: Research. Formål, eksisterende viden, afgrænsning, valg af metode og informanter",
+    "Fase 2: Kortlægning. Placér handlinger og touchpoints på en tidslinje, og find pains, gains og moments of truth",
+    "Fase 3: Analyse. Sammenlign flere rejser, og find mønstre, fx med et affinity diagram",
+    "Fase 4: Forbedring. Kom med anbefalinger ud fra mønstrene",
+    "Fase 5: Præsentér grafisk med personaer, metode, vigtige fund og anbefalinger"
+   ],
+   "begreber": [
+    {
+     "term": "Touchpoint",
+     "def": "Et punkt på rejsen, hvor brugeren er i kontakt med virksomheden, fx en mail, en hjemmeside, et opkald eller en medarbejder."
+    },
+    {
+     "term": "Pain",
+     "def": "Et sted på rejsen, hvor brugerens negative følelser er stærkest."
+    },
+    {
+     "term": "Gain",
+     "def": "Et højdepunkt på rejsen, hvor brugeren oplever noget positivt."
+    },
+    {
+     "term": "Moment of truth",
+     "def": "Det touchpoint, der vejer tungest for det samlede indtryk, og hvor brugeren får eller mister tilliden."
+    },
+    {
+     "term": "Persona",
+     "def": "En fiktiv person, der bygger på research og repræsenterer en brugertype med mål, hverdag og behov."
+    },
+    {
+     "term": "Personahypotese",
+     "def": "Et foreløbigt bud på en persona, som skal testes med data undervejs."
+    },
+    {
+     "term": "Affinity diagram",
+     "def": "En metode, hvor man grupperer citater og observationer, der ligner hinanden, så temaer på tværs af brugere bliver synlige."
+    },
+    {
+     "term": "Etnoraid",
+     "def": "Korte samtaler med folk på stedet, når de er ved at forlade det. Giver mange informanter på kort tid."
+    },
+    {
+     "term": "Service safari",
+     "def": "Man tager selv på brugerens rejse og noterer sine oplevelser. Risikoen er, at ens forhåndsviden farver billedet."
+    },
+    {
+     "term": "Desk research",
+     "def": "At samle viden, der allerede findes, om problemet, før man taler med brugerne."
+    }
+   ],
+   "fordele": [
+    "Viser oplevelse og følelser, som et procesdiagram ikke viser",
+    "Let at forstå for både kunde og udviklere",
+    "Gør det tydeligt, hvor en forbedring betyder mest",
+    "God bro fra research til user stories"
+   ],
+   "ulemper": [
+    "Bygger på fortolkning og er kun så god som data",
+    "Én persona dækker ikke alle brugere",
+    "Viser ikke ansvar, forgreninger og systemlogik",
+    "Er et øjebliksbillede, der forældes"
+   ],
+   "foelger_op": [
+    {
+     "id": "user-stories",
+     "tekst": "Hver pain kan omskrives til et behov: som koordinator vil jeg …, så …"
+    },
+    {
+     "id": "bpmn",
+     "tekst": "Viser logikken og ansvaret i samme forløb. Sammen viser de, om flaskehals og frustration ligger samme sted"
+    },
+    {
+     "id": "dataindsamling",
+     "tekst": "Observation eller interview med flere brugere kan be- eller afkræfte rejsen"
+    },
+    {
+     "id": "test-qa",
+     "tekst": "De samme smertepunkter kan bruges som opgaver i en brugertest"
+    }
+   ],
+   "eksempel": "Camilla skal i teatret. Hun ser en reklame på Instagram (gain), køber billet, kan ikke finde parkering (pain), møder en uvenlig billetkontrollør (pain) og får ikke penge tilbage for en drink, hun ikke nåede. Hun klager ikke, men kommer aldrig igen. Teatret kunne have sendt parkeringsinfo med billetten.",
+   "vores": {
+    "hvor": "Rapport afsnit 3.4 og 5.3, Bilag 12",
+    "gjorde": "Vi lavede en rejse for koordinatoren, personaen ”Line”, med ni touchpoints fra ”ser behov for tourplan” til ”send til artist, band og crew”. Den har farver, følelseskurve og to stjerner for moment of truth: agentens godkendelse (6) og afstemning af modtagere (8). Datarensningen (3-4) irriterer, men koordinatoren styrer den selv. Punkt 6 og 8 er værst, fordi de afhænger af andre. Den vigtigste forbedring er at flytte holdafstemningen til produktionen.",
+    "korrekt": [
+     "Afgrænset problemstilling, persona, tidslinje, touchpoints, følelser og moments of truth",
+     "Bygger på interview og koordinatorens egen procestegning med citater og tidskoder",
+     "Koblet til BPMN: begge metoder peger på de samme to smertepunkter",
+     "Slutter med konkrete forbedringer i rapporten"
+    ],
+    "kritik": [
+     {
+      "punkt": "Underspørgsmål 3 lover to målgrupper, men kun koordinatoren har en rejse",
+      "forsvar": "Det er rigtigt, og spørgsmålet er kun halvt besvaret. Vi havde kun adgang til koordinatoren, og en freelancerrejse ville have været gætteri. I dag ville vi interviewe et par freelancere og lave rejsen fra ventetid til svar."
+     },
+     {
+      "punkt": "Rejsen bygger på én afdeling, mens pensum sammenligner flere rejser og finder mønstre",
+      "forsvar": "Ja, fase 3 er tynd hos os. Personaen er derfor tættere på en underbygget hypotese end et mønster. Vi brugte BPMN og dokumenter til at støtte den, men det erstatter ikke flere brugere."
+     },
+     {
+      "punkt": "Rapporten nævner ét moment of truth, mens bilaget viser to",
+      "forsvar": "Begge er vigtige. Punkt 8 vejer tungest, fordi hele arbejdet kan gå i stå dér. Teksten burde have nævnt punkt 6 også."
+     },
+     {
+      "punkt": "Flere touchpoints er arbejdsopgaver i Excel og ikke kontakt med nogen",
+      "forsvar": "Brugeren er en medarbejder, så kontakten er med systemer og kolleger. En renere version ville have færre touchpoints og lægge Excel-arbejdet under dem."
+     },
+     {
+      "punkt": "Forbedringerne står ikke på selve figuren, og der er ingen fremtidig rejse",
+      "forsvar": "De står i afsnit 5.3, og TO-BE er vist i BPMN. En TO-BE-rejse ville have vist, om følelseskurven også bliver bedre."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag12-brugerrejse.jpg"
+   ],
+   "kilder": [
+    "Lec2 – sys ud, slide 3-27",
+    "Øjenåbnende brugerrejser, kap. 2, 3 og 6",
+    "Rapport afsnit 5.3",
+    "Bilag 12"
+   ]
+  },
+  {
+   "id": "user-stories",
+   "fag": "SU",
+   "titel": "User stories",
+   "status": "valgt",
+   "kort": "En user story er et kort behov set fra brugerens side: Som [rolle] vil jeg [mål], så [værdi].",
+   "hvad": "En user story fortæller, hvem der har behovet, hvad de vil, og hvorfor det har værdi. Den siger hvad og ikke hvordan. Den er skrevet i et sprog, som både brugere og udviklere forstår. Kortet er kun en påmindelse: detaljerne kommer frem i samtalen, og acceptkriterierne afgør, hvornår den er færdig.",
+   "bruges_til": "At planlægge og prioritere arbejdet i små bidder med værdi for brugeren. Passer bedst, når krav ændrer sig undervejs.",
+   "saadan": [
+    "Find rollerne, og hvad de prøver at opnå",
+    "Skriv: Som [rolle] vil jeg [mål], så [værdi]",
+    "Tal historien igennem med bruger og team",
+    "Tilføj acceptkriterier, der kan testes, fx Given/When/Then",
+    "Tjek med INVEST, og del den op, hvis den er for stor",
+    "Estimér, prioritér og del i opgaver"
+   ],
+   "begreber": [
+    {
+     "term": "INVEST",
+     "def": "Tjekliste til gode user stories: Independent, Negotiable, Valuable, Estimable, Small og Testable."
+    },
+    {
+     "term": "Card",
+     "def": "Den korte tekst i en user story. Den bruges til planlægning og som påmindelse, ikke som fuldt krav."
+    },
+    {
+     "term": "Conversation",
+     "def": "Samtalen mellem bruger og udviklere, hvor detaljerne i en user story kommer frem."
+    },
+    {
+     "term": "Confirmation",
+     "def": "De test eller acceptkriterier, der afgør, hvornår en user story er færdig."
+    },
+    {
+     "term": "Acceptkriterium",
+     "def": "En betingelse, der kan testes, og som skal være opfyldt, før en user story er færdig."
+    },
+    {
+     "term": "Given/When/Then",
+     "def": "Fast form til acceptkriterier: en starttilstand, en handling og det forventede resultat."
+    },
+    {
+     "term": "Epic",
+     "def": "En user story, der er så stor, at den skal deles op, før den kan laves i én iteration."
+    },
+    {
+     "term": "Task",
+     "def": "En konkret udvikleropgave, som en user story deles op i, fx at oprette databasefelter."
+    },
+    {
+     "term": "Gold plating",
+     "def": "At bygge mere, end nogen har bedt om."
+    }
+   ],
+   "fordele": [
+    "Hurtige at skrive og ændre",
+    "Holder fokus på værdi for brugeren",
+    "Gode til prioritering og planlægning",
+    "Kan forstås af folk uden teknisk baggrund"
+   ],
+   "ulemper": [
+    "For lidt detalje, hvis samtalen mangler",
+    "Sammenhængen i hele forløbet forsvinder let",
+    "Dækker dårligt ikke-funktionelle krav",
+    "Kræver, at en bruger er til at få fat i"
+   ],
+   "foelger_op": [
+    {
+     "id": "kravspecifikation",
+     "tekst": "Samler stories til krav med ID, kilde og prioritet"
+    },
+    {
+     "id": "moscow",
+     "tekst": "Prioriterer, hvilke stories der skal med først"
+    },
+    {
+     "id": "spec-driven",
+     "tekst": "Specify-trinnet gør stories til spec med acceptscenarier"
+    },
+    {
+     "id": "test-qa",
+     "tekst": "Acceptkriterierne bliver til test"
+    }
+   ],
+   "eksempel": "”Som bruger kan jeg indtaste et password.” Acceptkriterier: mindst 10 tegn, specialtegn, ikke kun bogstaver. Opgaver: design af felt, databasekolonne, validering, test og hjælpetekst.",
+   "vores": {
+    "hvor": "Rapport afsnit 7.3, Bilag 14",
+    "gjorde": "Vi skrev først 12 stories og rettede dem derefter til en liste på 20, hvor hver har en begrundelse fra interviewet. Rollerne er koordinator, agent, produktion, artist og musiker/crew. Listen blev input til kravspecifikationen og til specs i Spec Kit.",
+    "korrekt": [
+     "Fast format med rolle, mål og værdi",
+     "Hver rettet story er begrundet i interviewet",
+     "Vi fandt egne fejl, fx påstande om login og 20 % betaling, som interviewet ikke dækkede",
+     "Usikre stories er mærket ”skal valideres”"
+    ],
+    "kritik": [
+     {
+      "punkt": "Bilag 14 har ingen acceptkriterier, selvom vores eget krav I3 kræver dem",
+      "forsvar": "De ligger i spec-filerne som Given/When/Then. Bilaget burde have vist dem eller henvist til dem. Som bilaget står, kan man ikke se, hvornår en story er færdig."
+     },
+     {
+      "punkt": "Story 1 om én samlet proces er alt for stor",
+      "forsvar": "Ja, det er en epic og bryder Small i INVEST. I specs blev den delt i mindre stories som import, gennemgang og afsendelse."
+     },
+     {
+      "punkt": "Flere stories overlapper eller kan ikke testes",
+      "forsvar": "Nummer 10 og 12 kan slås sammen, og nummer 5 om at reagere hurtigt er mere kultur end krav. Det skrev vi selv i begrundelsen, men vi burde have ryddet op."
+     },
+     {
+      "punkt": "Agent, produktion, artist og musikere er ikke interviewet",
+      "forsvar": "Deres stories er set gennem koordinatorens øjne. Det står i afsnit 3.7. De bør bekræftes med rollerne selv, før løsningen tages i brug."
+     },
+     {
+      "punkt": "Rapporten siger fire roller, bilaget har også artisten",
+      "forsvar": "Artisten er interessent, men ikke bruger af systemet. Vi burde have skrevet det, så tallene passede."
+     }
+    ]
+   },
+   "billeder": [],
+   "kilder": [
+    "Lek 3 kravstilling, slide 16-25",
+    "softengbook.org/chapter3",
+    "Rapport afsnit 7.3",
+    "Bilag 14"
+   ]
+  },
+  {
+   "id": "kravspecifikation",
+   "fag": "SU",
+   "titel": "Krav og kravspecifikation",
+   "status": "valgt",
+   "kort": "Krav er broen mellem problemet i virkeligheden og softwaren, og kravspecifikationen samler, hvad systemet skal kunne, og hvor godt.",
+   "hvad": "Arbejdet med krav består i at finde, analysere, beskrive og validere dem gennem hele systemets liv. Funktionelle krav siger, hvad systemet gør. Ikke-funktionelle krav siger, hvor godt det gør det, fx hurtigt eller sikkert. En kravspecifikation samler dem i almindeligt sprog med ID, kilde, prioritet og testkriterium.",
+   "bruges_til": "Som fælles aftale mellem kunde og udviklere og som grundlag for design, test og prioritering.",
+   "saadan": [
+    "Find krav gennem interview, observation, dokumenter og workshops",
+    "Del dem i funktionelle og ikke-funktionelle",
+    "Skriv dem, så de er korrekte, præcise, komplette, konsistente og kan verificeres",
+    "Giv hvert krav ID, kilde, interessent og testkriterium",
+    "Prioritér, fx med MoSCoW",
+    "Validér med brugerne, og opdatér, når noget ændrer sig"
+   ],
+   "begreber": [
+    {
+     "term": "Funktionelt krav",
+     "def": "Beskriver, hvad systemet skal gøre, fx at en bruger kan uploade en fil."
+    },
+    {
+     "term": "Ikke-funktionelt krav",
+     "def": "Beskriver, hvor godt eller under hvilke rammer systemet skal virke, fx svartid, sikkerhed eller tilgængelighed."
+    },
+    {
+     "term": "Requirements elicitation",
+     "def": "Den del af kravarbejdet, hvor man opdager og forstår kravene, fx gennem interview og observation."
+    },
+    {
+     "term": "Verificerbart krav",
+     "def": "Et krav, man kan kontrollere. ”Søgning under 2 sekunder” kan måles, det kan ”brugervenligt” ikke."
+    },
+    {
+     "term": "Sporbarhed",
+     "def": "At man kan følge et krav fra kilde og behov til spec, kode og test."
+    },
+    {
+     "term": "MVP",
+     "def": "Den mindste version af et produkt, der virker og løser brugerens kerneproblem, så man kan lære af rigtige brugere."
+    },
+    {
+     "term": "Prototype",
+     "def": "En hurtig og ofte midlertidig model, der bruges til at afprøve en idé, før man bygger den rigtigt."
+    },
+    {
+     "term": "Horisontal prototype",
+     "def": "Viser hele brugerfladen i bredden, men uden rigtig funktion bagved."
+    },
+    {
+     "term": "Vertikal prototype",
+     "def": "Bygger én smal funktion hele vejen fra brugerflade til data for at afprøve, om den kan lade sig gøre."
+    },
+    {
+     "term": "FURPS+",
+     "def": "Huskeliste til krav: Functionality, Usability, Reliability, Performance og Supportability. Plusset dækker bl.a. rammer for design og implementering."
+    }
+   ],
+   "fordele": [
+    "Samlet aftalegrundlag for kunde og udviklere",
+    "Giver sporbarhed fra behov til test",
+    "Tvinger gruppen til at prioritere",
+    "Gør uenighed synlig tidligt"
+   ],
+   "ulemper": [
+    "Bliver hurtigt forældet, hvis den ikke opdateres",
+    "Kan give falsk tryghed om, at alt er med",
+    "Siger ofte lidt om, hvorfor behovet findes",
+    "Tung at vedligeholde, når krav skifter tit"
+   ],
+   "foelger_op": [
+    {
+     "id": "moscow",
+     "tekst": "Prioriterer kravene"
+    },
+    {
+     "id": "kvalitetsattributter",
+     "tekst": "Gør de ikke-funktionelle krav målbare med scenarier"
+    },
+    {
+     "id": "domaenemodel",
+     "tekst": "Navneordene i kravene er kandidater til begreber i modellen"
+    },
+    {
+     "id": "spec-driven",
+     "tekst": "Kravene bliver til specs, som koden holdes op imod"
+    },
+    {
+     "id": "test-qa",
+     "tekst": "Hvert krav skal kunne testes"
+    }
+   ],
+   "eksempel": "Fra StudyBuddy: ”Brugere skal kunne oprette en profil” er funktionelt. ”Svartid på søgning må ikke overstige 2 sekunder” er ikke-funktionelt, og testkriteriet er: Tager en søgning under 2 sekunder?",
+   "vores": {
+    "hvor": "Rapport afsnit 7.3, Bilag 15",
+    "gjorde": "Vi samlede kravene i fire grupper: arkitektur (A1-A9), tekniske (T1-T16), funktionelle (F1-F26) og interne projektkrav (I1-I26). De fleste har kilde og alle har MoSCoW-prioritet. Kravene om lag, REST og udskifteligt importmodul styrede arkitekturen.",
+    "korrekt": [
+     "ID, kilde og prioritet på næsten alle krav",
+     "Både funktionelle og tekniske krav",
+     "GDPR er med som krav (T14)",
+     "Specs henviser tilbage til krav- og storynumre"
+    ],
+    "kritik": [
+     {
+      "punkt": "Must-kravene F16, F17 og F19 er ikke fuldt leveret, men konklusionen siger ”funktionelt færdigudviklet”",
+      "forsvar": "Det er formuleret for stærkt. Kerneflowet fra import til freelancerens svar virker. Tourplanen til hold blev til mail og link uden honorar, men de to færdige tourplaner, med og uden honorar, og den automatiske datarensning mangler. Vi burde have ændret prioriteten i Bilag 15, da scope ændrede sig."
+     },
+     {
+      "punkt": "19 af 26 funktionelle krav er Must, og der er ingen Won't",
+      "forsvar": "Så prioriterer listen næsten ikke. I dag ville vi spørge: Kan systemet bruges uden? Og vi ville skrive fravalg som SMS og cloud-hosting ned som Won't."
+     },
+     {
+      "punkt": "Der er ingen testkriterier i bilaget",
+      "forsvar": "De ligger som acceptscenarier i spec-filerne. En kolonne med testkriterium ville have gjort kravene lettere at kontrollere."
+     },
+     {
+      "punkt": "T15 siger ”uden mærkbar ventetid”, som ikke kan måles",
+      "forsvar": "Rigtigt. I spec 002 satte vi et mål på under 1 sekund, men vi har ikke dokumenteret en måling med 1.000 shows."
+     },
+     {
+      "punkt": "Listen blander kundens krav med krav fra eksamensopgaven",
+      "forsvar": "De interne krav hjalp os med at styre projektet, men de hører ikke til systemet. Vi ville dele dem i to dokumenter."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag04-moscow.jpg"
+   ],
+   "kilder": [
+    "Lek 3 kravstilling, slide 3-10 og 27-32",
+    "softengbook.org/chapter3",
+    "Bilag 15",
+    "Rapport afsnit 7.3"
+   ]
+  },
+  {
+   "id": "spec-driven",
+   "fag": "SU",
+   "titel": "Spec-driven development (Spec Kit)",
+   "status": "valgt",
+   "kort": "Man beskriver først, hvad der skal bygges, og lader spec'en styre plan, opgaver og kode, også når en AI-agent skriver koden.",
+   "hvad": "Spec-driven development starter med en klar beskrivelse af problem, krav og succeskriterier. Først derefter vælger man teknik og skriver kode. GitHub Spec Kit er et gratis værktøj, der deler arbejdet i faste trin, som gemmes i markdown-filer. Spec'en er facitlisten, og koden bliver løbende sammenlignet med den.",
+   "bruges_til": "At give en AI-agent fælles kontekst og rammer, så den gætter mindre, og at kunne følge en beslutning fra krav til kode.",
+   "saadan": [
+    "Constitution: faste principper for hele projektet",
+    "Specify: hvad funktionen skal kunne, for hvem, og hvornår den er en succes",
+    "Clarify: find og luk uklarheder i spec'en",
+    "Plan: hvordan det skal bygges, fx teknologi, arkitektur og datamodel",
+    "Checklist (valgfri): er kravene klare, komplette og konsistente?",
+    "Tasks: små opgaver ordnet efter user stories",
+    "Analyze (valgfri): stemmer spec, plan og tasks overens?",
+    "Implement: byg og test",
+    "Converge: passer koden til spec, plan og tasks? Mangler bliver til nye opgaver"
+   ],
+   "begreber": [
+    {
+     "term": "Constitution",
+     "def": "Projektets faste principper, som alle senere trin i Spec Kit bliver kontrolleret mod."
+    },
+    {
+     "term": "Specify",
+     "def": "Trinnet i Spec Kit, der beskriver hvad: brugere, krav og succeskriterier, uden tekniske valg."
+    },
+    {
+     "term": "Clarify",
+     "def": "Trinnet, der finder uklarheder ved at stille spørgsmål og skriver svarene ind i spec'en."
+    },
+    {
+     "term": "Plan (Spec Kit)",
+     "def": "Trinnet, der beskriver hvordan: teknologi, arkitektur og datamodel."
+    },
+    {
+     "term": "Tasks",
+     "def": "En tjekliste med små opgaver, ordnet efter user stories, som agenten bygger én ad gangen."
+    },
+    {
+     "term": "Analyze",
+     "def": "Kontrollerer, om spec, plan og tasks stemmer overens. Trinnet læser kun og ændrer ingen filer."
+    },
+    {
+     "term": "Converge",
+     "def": "Sammenligner den færdige kode med spec, plan og tasks. Tilføjer nye opgaver, men retter ikke koden."
+    },
+    {
+     "term": "Checklist",
+     "def": "Enhedstest af kravene: en liste, hvor et menneske vurderer, om kravene er klare og komplette."
+    },
+    {
+     "term": "Spec som facitliste",
+     "def": "Tanken om, at spec'en er sandheden, og at koden bedømmes ud fra den."
+    }
+   ],
+   "fordele": [
+    "Sporbarhed fra krav til kode",
+    "Fælles ramme for alle udviklere og agenter",
+    "Uklarheder bliver fundet, før de bliver til kode",
+    "Kvalitetstjek er en del af flowet"
+   ],
+   "ulemper": [
+    "Mange dokumenter, der skal holdes ajour",
+    "Tungt til små ændringer",
+    "En forkert spec giver pæn, men forkert kode",
+    "Kode og spec glider fra hinanden, hvis man springer trin over"
+   ],
+   "foelger_op": [
+    {
+     "id": "test-qa",
+     "tekst": "Acceptscenarierne i spec'en bliver til test"
+    },
+    {
+     "id": "ai-udvikling",
+     "tekst": "Forklarer agenten, der arbejder ud fra spec'en"
+    },
+    {
+     "id": "ibrugtagning",
+     "tekst": "Specs og planer er en del af overleveringen til den, der skal drive systemet"
+    }
+   ],
+   "eksempel": "Spec'en siger: ”Et kendt show med ny dato skal vises som ændret og ikke som nyt.” Planen siger: ”Match på flere felter i importmodulet.” Tasks deler det i kode og test. Converge tjekker til sidst, om koden faktisk gør det.",
+   "vores": {
+    "hvor": "Rapport afsnit 9.1, 9.2 og 9.6, Bilag 20-22, mappen specs/ i koden",
+    "gjorde": "Vi skrev selv reglerne til constitution og byggede seks features med hver sin mappe med spec, plan og tasks. De første versioner troede, at The Bank Live var en bank. Det blev rettet i version 2.0.0, da AI fik kundens materiale. Analyze fandt et kritisk hul på bemanding: en freelancer, der blev fjernet fra et show, fik ingen besked.",
+    "korrekt": [
+     "Egne principper, skrevet før der blev kodet",
+     "Acceptscenarier som Given/When/Then i alle features",
+     "Clarify-svar er skrevet ind i spec med dato",
+     "Ærlig vurdering i 9.6: gevinsten er ikke målt mod et forløb uden Spec Kit"
+    ],
+    "kritik": [
+     {
+      "punkt": "Dele af feature 002 og 003 blev bygget før spec'en var opdateret",
+      "forsvar": "Ja, det er et brud på metoden. Vi rettede efter en klikgennemgang og opdaterede spec'en den 11. december. Det står åbent i filen."
+     },
+     {
+      "punkt": "Rapporten siger, at Analyze gav fund, før der blev skrevet kode",
+      "forsvar": "Det passer for 001, 002 og 006. For 003 og 004 kom analysen efter den første kode, også det kritiske fund om bemanding. Sætningen er for bred."
+     },
+     {
+      "punkt": "Rapporten siger, at Converge løbende fandt flere overtrædelser",
+      "forsvar": "I repoet er der kun ét dokumenteret converge-resultat. Det er opgave T062 om en fil, der er for lang, og den er stadig åben. Det handler om vedligeholdelse og ikke om en fejl i funktionen."
+     },
+     {
+      "punkt": "Hver feature skulle have egen branch",
+      "forsvar": "Det gælder 001 til 003. De sidste tre blev lavet på main. Det gik hurtigere, men gav mindre kontrol før merge."
+     },
+     {
+      "punkt": "Er metoden bedre end gode prompts?",
+      "forsvar": "Det kan vi ikke bevise, for vi har ikke prøvet begge dele. Vi kan vise, at regler, krav og kode kan følges, og at en fejl i bemanding blev fundet."
+     }
+    ]
+   },
+   "billeder": [],
+   "kilder": [
+    "AI og case, slide 44-54",
+    "Spec driven II, slide 3-7",
+    "Lec 11, slide 36-38",
+    "github.com/github/spec-kit",
+    "Rapport afsnit 9.1-9.2 og 9.6"
+   ]
+  },
+  {
+   "id": "ai-udvikling",
+   "fag": "SU",
+   "titel": "AI i udviklingen",
+   "status": "valgt",
+   "kort": "AI-agenten hjælper med arbejdet, men gruppen ejer kravene og beslutningerne, så man kontrollerer, før man stoler på det.",
+   "hvad": "En sprogmodel (LLM) gætter det næste stykke tekst ud fra det, den er trænet på. En agent er en sprogmodel med værktøjer, hukommelse og et mål, så den kan læse filer, skrive kode og køre test. Den kan lyde sikker og tage fejl. Derfor skal mennesker give rammerne, kontrollere resultatet og kunne forklare det.",
+   "bruges_til": "At få udkast, kode, test og gennemgang hurtigere. Det kræver klare krav og et menneske, der kan bedømme resultatet.",
+   "saadan": [
+    "Giv kontekst og rammer, fx en constitution og en spec",
+    "Skriv prompten med rolle, opgave, krav og instruktioner",
+    "Tag én opgave ad gangen",
+    "Bed om evidens: Hvilket fund støtter det her?",
+    "Gennemgå ændringerne, og test påstandene",
+    "Beskyt persondata, og dokumentér, hvordan AI er brugt"
+   ],
+   "begreber": [
+    {
+     "term": "LLM",
+     "def": "En stor sprogmodel, der gætter det mest sandsynlige næste token ud fra træningsdata."
+    },
+    {
+     "term": "Token",
+     "def": "Et ord eller et stykke af et ord, som en sprogmodel regner med."
+    },
+    {
+     "term": "Context window",
+     "def": "Det maksimale antal tokens, en sprogmodel kan have med på én gang."
+    },
+    {
+     "term": "Hallucination",
+     "def": "Når en sprogmodel skriver noget, der lyder rigtigt, men er forkert eller opdigtet."
+    },
+    {
+     "term": "AI-agent",
+     "def": "En sprogmodel med værktøjer og hukommelse, der selv planlægger og udfører trin mod et mål."
+    },
+    {
+     "term": "Harness",
+     "def": "Softwaren omkring sprogmodellen, som giver den værktøjer, hukommelse og regler."
+    },
+    {
+     "term": "Prompt engineering",
+     "def": "At formulere og forbedre input til en sprogmodel, så svaret bliver brugbart. Dele: rolle, opgave, krav og instruktioner."
+    },
+    {
+     "term": "Skill",
+     "def": "En fast vejledning, som agenten slår op, når en opgave passer til den. Kun beskrivelsen er altid indlæst."
+    },
+    {
+     "term": "Vibe coding",
+     "def": "At lade AI skrive koden ud fra en løs beskrivelse uden at læse den. Fint til prototyper, farligt i drift."
+    },
+    {
+     "term": "Verify before you trust",
+     "def": "Vanen med at behandle alt fra AI som en påstand, der skal kontrolleres."
+    }
+   ],
+   "fordele": [
+    "Hurtige udkast til krav, kode og test",
+    "God til at finde huller og stille spørgsmål",
+    "Kan arbejde ens efter faste regler",
+    "Gør det muligt for få personer at bygge mere"
+   ],
+   "ulemper": [
+    "Kan opfinde fakta og skjule antagelser",
+    "Kan bygge mere, end man har bedt om",
+    "Kode, ingen forstår, er svær at vedligeholde",
+    "Persondata kan ende steder, de ikke burde"
+   ],
+   "foelger_op": [
+    {
+     "id": "test-qa",
+     "tekst": "Kode fra AI skal testes ud fra spec'en"
+    },
+    {
+     "id": "spec-driven",
+     "tekst": "Giver agenten rammer og facitliste"
+    },
+    {
+     "id": "sikkerhed",
+     "tekst": "Kode fra AI bør gennemgås for sikkerhedshuller"
+    }
+   ],
+   "eksempel": "En agent skal lave login til freelancere. Prompten siger TOTP, men gruppen mener en kode på mail. Agenten bygger det, der står. Derfor skal begreber være rigtige, og resultatet skal kontrolleres.",
+   "vores": {
+    "hvor": "Rapport afsnit 3.6 og 9.2, Bilag 20-22, promptloggen i Bilag 24 i mappen (Bilag 23 i rapporten)",
+    "gjorde": "Vi brugte Claude Code med Spec Kit til specs, planer, opgaver og kode, og AI som sparring i analysearbejdet. Vi skrev selv principperne, valgte features og brugte BPMN TO-BE som sandhed for flowet. En MCP-server gav AI adgang til vores materiale i ClickUp. Produktet bruger ikke AI, mens det kører.",
+    "korrekt": [
+     "Regler for AI-brug fra dag ét",
+     "De vigtigste prompts er dokumenteret",
+     "Vi rettede forkerte antagelser, fx bank-fejlen og TOTP",
+     "Mennesker valgte problem, proces og features"
+    ],
+    "kritik": [
+     {
+      "punkt": "Der står tekst fra en AI i Bilag 17 og 18, selvom reglen var ingen copy-paste",
+      "forsvar": "Det er en fejl fra vores side, at teksten ikke blev skrevet om eller fjernet. AI-hjælpen til de bilag burde også have stået i afsnit 3.6."
+     },
+     {
+      "punkt": "Rapporten siger, at AI ikke har besluttet løsningen",
+      "forsvar": "Vi besluttede problem, proces og features. AI foreslog tekniske detaljer, bl.a. sikkerhedstiltag, som vi godkendte. Den formulering er mere præcis."
+     },
+     {
+      "punkt": "AI fik adgang til mødereferat og transskription med persondata",
+      "forsvar": "Vi fik mundtlig accept til AI-behandling, men spurgte først sent i interviewet. I dag ville vi spørge først, få det skriftligt og anonymisere."
+     },
+     {
+      "punkt": "Promptloggen er et udvalg, men krav I13 kræver alle prompts",
+      "forsvar": "Det krav nåede vi ikke. Opgaven bad om et beskrivende udvalg, og det har vi. Kravet burde have været rettet."
+     },
+     {
+      "punkt": "Næsten alle commits kommer fra én konto",
+      "forsvar": "Linjerne med medforfattere er en fast regel i vores constitution og viser ikke, hvem der skrev hvad. Derfor skal hver af os kunne forklare, hvad vi selv har arbejdet med."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag16-team-canvas.jpg"
+   ],
+   "kilder": [
+    "AI og case, slide 4-54",
+    "Lek 3, slide 38-42",
+    "Lec 12, slide 40",
+    "Rapport afsnit 3.6 og 9.2"
+   ]
+  },
+  {
+   "id": "test-qa",
+   "fag": "SU",
+   "titel": "Test og kvalitetssikring",
+   "status": "valgt",
+   "kort": "Test giver evidens og ikke bevis: verificering spørger, om vi byggede det rigtigt, og validering spørger, om vi byggede det rigtige.",
+   "hvad": "Kvalitetssikring er de aktiviteter, der giver tillid til, at kvalitetskravene bliver opfyldt. Test er én af dem. Review, statisk analyse og kontrol af krav er andre. Man kan ikke teste alt, så man vælger test ud fra risiko, grænser og spec. Kode skrevet af AI er almindelig kode og skal testes som al anden kode.",
+   "bruges_til": "At finde fejl tidligt, turde ændre koden og have nok evidens til at beslutte, om systemet kan tages i brug.",
+   "saadan": [
+    "Skriv acceptkriterier ud fra behovet",
+    "Test små dele for sig (enhedstest)",
+    "Test, at delene virker sammen (integrationstest)",
+    "Test hele systemet, også sikkerhed og ydelse (systemtest)",
+    "Lad brugerne afprøve det (accepttest)",
+    "Kør testene igen ved hver ændring (regression)",
+    "Få mennesker til at gennemgå koden"
+   ],
+   "begreber": [
+    {
+     "term": "Verificering",
+     "def": "Kontrol af, om systemet er bygget rigtigt i forhold til specifikationen."
+    },
+    {
+     "term": "Validering",
+     "def": "Kontrol af, om det er det rigtige system i forhold til brugernes virkelige behov."
+    },
+    {
+     "term": "Enhedstest",
+     "def": "Test af den mindste del af koden for sig, fx én funktion."
+    },
+    {
+     "term": "Integrationstest",
+     "def": "Test af, om flere dele virker sammen, fx API og database."
+    },
+    {
+     "term": "Systemtest",
+     "def": "Test af hele systemet udefra, både funktioner og fx ydelse og sikkerhed."
+    },
+    {
+     "term": "Accepttest (UAT)",
+     "def": "Brugere eller kunde afprøver, om systemet kan bruges til deres arbejde, før det tages i brug."
+    },
+    {
+     "term": "Regressionstest",
+     "def": "At køre tidligere test igen for at se, om en ændring har ødelagt noget."
+    },
+    {
+     "term": "Grænseværdi",
+     "def": "Et input lige ved en grænse, fx 0, 100 og 101, hvor fejl ofte gemmer sig."
+    },
+    {
+     "term": "Ækvivalensklasse",
+     "def": "En gruppe input, der bør opføre sig ens, så det er nok at teste én fra gruppen."
+    },
+    {
+     "term": "Code coverage",
+     "def": "Hvor stor en del af koden der kører under test. Det siger ikke, om resultatet blev kontrolleret."
+    },
+    {
+     "term": "Statisk analyse",
+     "def": "Værktøjer, der finder fejl og dårlige mønstre i koden uden at køre den."
+    },
+    {
+     "term": "Teknisk gæld",
+     "def": "Genveje i koden, som gør senere ændringer dyrere. Refactoring betaler af på gælden."
+    },
+    {
+     "term": "Legacy code",
+     "def": "Værdifuld kode, man er bange for at ændre, ofte fordi den mangler test."
+    },
+    {
+     "term": "Eval",
+     "def": "Test af et AI-system: mange eksempler køres flere gange, og man måler, hvor stor en andel der består."
+    }
+   ],
+   "fordele": [
+    "Fejl findes, mens de er billige at rette",
+    "Automatiske test gør det trygt at ændre koden",
+    "Giver evidens til at beslutte, om man kan gå i drift"
+   ],
+   "ulemper": [
+    "Kan aldrig bevise, at der ingen fejl er",
+    "Test koster tid at skrive og vedligeholde",
+    "Mange grønne test kan give falsk tryghed",
+    "Siger intet om værdi, hvis brugerne ikke er med"
+   ],
+   "foelger_op": [
+    {
+     "id": "ibrugtagning",
+     "tekst": "Evidensen bruges til at beslutte go eller no-go"
+    },
+    {
+     "id": "devops",
+     "tekst": "CI kører testene automatisk ved hver ændring"
+    },
+    {
+     "id": "kravspecifikation",
+     "tekst": "Et krav, der ikke kan testes, skal skrives om"
+    }
+   ],
+   "eksempel": "Et felt tager tal fra 1 til 100. Test 50 som eksempel på gyldige tal, 1 og 100 som grænser og 0 og 101 lige udenfor. Fem test dækker mere end 50 tilfældige tal midt i.",
+   "vores": {
+    "hvor": "Rapport afsnit 9.5 og 9.6, backend/test i koden",
+    "gjorde": "Vi har ca. 400 automatiske test i 28 filer. De fleste er integrationstest, der kalder API'et mod en rigtig PostgreSQL. Frontenden er testet manuelt. GitHub kører lint og test ved pull requests og ved push til main. Vi gennemgik resultater med kunden på et midtvejsmøde.",
+    "korrekt": [
+     "Test mod en rigtig database fanger fejl, som en mock ville skjule",
+     "Rettigheder er testet systematisk for hver rolle",
+     "Test kører automatisk i CI",
+     "Rapporten skriver selv, at sikkerhed bør gennemgås af andre"
+    ],
+    "kritik": [
+     {
+      "punkt": "Der er ingen brugertest",
+      "forsvar": "Ja, det er vores største hul. Vi har stærk verificering, men svag validering. Næste skridt er en pilot, hvor koordinatoren kører en rigtig ugerunde."
+     },
+     {
+      "punkt": "Over halvdelen af de ca. 400 test er adgangstjek",
+      "forsvar": "Det er rigtigt. 232 af dem kommer fra én tabel, der prøver endpoints med forskellige roller. Det er god test af adgang, men ikke 400 forskellige funktioner."
+     },
+     {
+      "punkt": "AI skrev både kode og test",
+      "forsvar": "Så kan testen gentage en misforståelse. Modvægten er acceptscenarier ud fra vores egne krav. I dag ville vi selv skrive de vigtigste accepttest først."
+     },
+     {
+      "punkt": "Der er ingen automatiske test af frontend og ingen måling af belastning",
+      "forsvar": "Frontenden er kun prøvet i hånden i browseren, og det er kun kort noteret i rapporten og opgavelisterne. Vi har heller ingen dokumenteret måling af krav T15 om 1.000 shows. Begge dele skal på plads før drift."
+     },
+     {
+      "punkt": "Sikkerheden er ikke gennemgået",
+      "forsvar": "Krav I26 om en gennemgang, fx mod OWASP Top 10, nåede vi ikke. Derfor anbefaler vi en uafhængig gennemgang."
+     }
+    ]
+   },
+   "billeder": [],
+   "kilder": [
+    "Lec 11 QA classic and AI, slide 6-52",
+    "Rapport afsnit 9.5",
+    "specs/ og backend/test på main"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "emne": "brugerrejse",
+   "niveau": 1,
+   "q": "Hvad er et touchpoint i en brugerrejse?",
+   "valg": [
+    "Et punkt, hvor brugeren er i kontakt med virksomheden",
+    "Et punkt, hvor brugeren er mest utilfreds på rejsen",
+    "Et punkt, hvor virksomheden måler brugerens tilfredshed",
+    "Et punkt, hvor en opgave skifter fra én rolle til en anden"
+   ],
+   "svar": 0,
+   "forklaring": "Touchpoint er selve kontakten, fx en mail eller et opkald. Den kan være god eller dårlig. Det sted, brugeren er mest utilfreds, er en pain.",
+   "kilde": "Lec2, slide 3"
+  },
+  {
+   "emne": "brugerrejse",
+   "niveau": 1,
+   "q": "Hvad betyder 'moment of truth' i en brugerrejse ifølge undervisningen?",
+   "valg": [
+    "Det touchpoint, hvor brugeren kommer i kontakt første gang",
+    "Det tidspunkt, hvor personaen bliver bekræftet af nye data",
+    "Det tidspunkt, hvor kunden godkender den færdige brugerrejse",
+    "Det touchpoint, der vejer tungest for det samlede indtryk"
+   ],
+   "svar": 3,
+   "forklaring": "Et moment of truth afgør, om brugeren får eller mister tillid. Det kan ligge hvor som helst på rejsen og er ikke nødvendigvis det første møde.",
+   "kilde": "Lec2, slide 20"
+  },
+  {
+   "emne": "brugerrejse",
+   "niveau": 1,
+   "q": "Hvad er den rigtige rækkefølge af de fire faser i arbejdet med brugerrejser ifølge undervisningen?",
+   "valg": [
+    "Kortlægning, research, forbedring, analyse",
+    "Research, analyse, kortlægning, forbedring",
+    "Research, kortlægning, analyse, forbedring",
+    "Analyse, kortlægning, forbedring, research"
+   ],
+   "svar": 2,
+   "forklaring": "Man skal vide noget om problemet, før man kortlægger, og have kortlagt flere rejser, før man kan finde mønstre. Analyse før kortlægning mangler data at analysere.",
+   "kilde": "Øjenåbnende brugerrejser, kap. 3"
+  },
+  {
+   "emne": "brugerrejse",
+   "niveau": 2,
+   "q": "Du samler data til en brugerrejse og vil tale kort med mange gæster, lige når de går ud af en biograf. Hvilken metode er det?",
+   "valg": [
+    "Service safari",
+    "Etnoraid",
+    "Desk research",
+    "Observation"
+   ],
+   "svar": 1,
+   "forklaring": "Etnoraid fanger folk på stedet til korte samtaler. Ved observation ser man på adfærd uden at spørge ind til forløbet, og på service safari tager man selv turen.",
+   "kilde": "Øjenåbnende brugerrejser, kap. 6"
+  },
+  {
+   "emne": "brugerrejse",
+   "niveau": 2,
+   "q": "Hvorfor kan observation give et andet billede end et interview, når man samler data til en brugerrejse?",
+   "valg": [
+    "Folk må ikke vide, at de deltager i en observation",
+    "Folk fortæller ofte en pænere version end det, de gør",
+    "Folk husker følelser dårligere end faktiske handlinger",
+    "Folk svarer kun på lukkede spørgsmål i et interview"
+   ],
+   "svar": 1,
+   "forklaring": "I et interview får man tit en idealiseret version. Observation viser den faktiske adfærd. Folk skal i øvrigt stadig vide, hvad data bruges til.",
+   "kilde": "Lec2, slide 19"
+  },
+  {
+   "emne": "brugerrejse",
+   "niveau": 2,
+   "q": "Hvad bruger man et affinity diagram til, når man analyserer data til en brugerrejse?",
+   "valg": [
+    "At samle udsagn, der ligner hinanden, i temaer",
+    "At vise rækkefølgen af touchpoints på en tidslinje",
+    "At vægte udsagn efter antal informanter i procent",
+    "At vise, hvem der har ansvar for hvert touchpoint"
+   ],
+   "svar": 0,
+   "forklaring": "Diagrammet finder mønstre på tværs af informanter. Tidslinjen hører til kortlægningen, som kommer før.",
+   "kilde": "Lec2, slide 23"
+  },
+  {
+   "emne": "brugerrejse",
+   "niveau": 2,
+   "q": "Camilla ser en reklame, får lyst til at gå i teatret og køber senere en billet. Hvor bør hendes brugerrejse starte?",
+   "valg": [
+    "Ved billetkøbet, for der bliver hun kunde i teatret",
+    "Ved ankomsten, for der møder hun teatrets personale",
+    "Ved forestillingen, for det er selve målet med rejsen",
+    "Ved reklamen, for der begynder hendes forventning"
+   ],
+   "svar": 3,
+   "forklaring": "Rejsen starter i brugerens bevidsthed, ofte længe før virksomheden regner med det. Billetkøbet er fristende, men så mister man forventningen, som resten måles op imod.",
+   "kilde": "Øjenåbnende brugerrejser, kap. 2 og 6"
+  },
+  {
+   "emne": "brugerrejse",
+   "niveau": 3,
+   "q": "I lavede både en BPMN-model og en brugerrejse af tourplanprocessen. Hvad viser brugerrejsen, som BPMN ikke viser?",
+   "valg": [
+    "Hvilke beslutninger der sender processen nye veje",
+    "Hvem der har ansvaret for hver aktivitet i processen",
+    "Hvordan forløbet opleves af den, der går igennem det",
+    "Hvilke beskeder der går mellem deltagerne i forløbet"
+   ],
+   "svar": 2,
+   "forklaring": "BPMN viser logik, ansvar, beslutninger og beskeder. Brugerrejsen viser følelser og frustration hos én bruger. Derfor supplerer de hinanden.",
+   "kilde": "Rapport afsnit 5.3"
+  },
+  {
+   "emne": "brugerrejse",
+   "niveau": 3,
+   "q": "I jeres brugerrejse er det værre for koordinatoren at vente på godkendelse og holdafstemning end selv at rense data. Hvorfor?",
+   "valg": [
+    "De kræver flere timers arbejde af koordinatoren selv",
+    "De giver flest formateringsfejl i den færdige tourplan",
+    "De afhænger af andre, så koordinatoren mister kontrollen",
+    "De bruger et system, som koordinatoren ikke har adgang til"
+   ],
+   "svar": 2,
+   "forklaring": "Rensning er irriterende, men koordinatoren styrer den selv. Ved godkendelse og holdafstemning venter koordinatoren på andre. Det er ventetid og ikke arbejdstid, der gør ondt.",
+   "kilde": "Rapport afsnit 5.3, Bilag 12"
+  },
+  {
+   "emne": "brugerrejse",
+   "niveau": 3,
+   "q": "Hvilket skridt fra bogen om brugerrejser sprang I over, da I lavede brugerrejsen for koordinatoren?",
+   "valg": [
+    "At bygge rejsen på viden fra et interview",
+    "At sammenligne rejser fra flere brugere",
+    "At udpege rejsens negative touchpoints",
+    "At sætte rejsens touchpoints i rækkefølge"
+   ],
+   "svar": 1,
+   "forklaring": "I analysefasen sammenligner man flere brugeres rejser for at finde det, der går igen. I har kun én rejse for én persona. Interview, negative touchpoints og rækkefølge er med.",
+   "kilde": "Øjenåbnende brugerrejser, kap. 3"
+  },
+  {
+   "emne": "user-stories",
+   "niveau": 1,
+   "q": "Hvilke tre ting skal en user story i standardformatet fortælle?",
+   "valg": [
+    "Hvem, hvad og hvorfor",
+    "Hvem, hvordan og hvornår",
+    "Hvad, hvordan og hvor meget",
+    "Hvornår, hvor og hvorfor"
+   ],
+   "svar": 0,
+   "forklaring": "Som [rolle] vil jeg [mål], så [værdi]. ”Hvordan” hører til design og plan og skal netop ikke stå i historien.",
+   "kilde": "Lek 3, slide 19-20"
+  },
+  {
+   "emne": "user-stories",
+   "niveau": 1,
+   "q": "User stories beskrives med de tre C'er: Card, Conversation og Confirmation. Hvad dækker Confirmation?",
+   "valg": [
+    "Kundens underskrift på den samlede kravliste",
+    "Teamets aftale om estimat før sprintet starter",
+    "Samtalen, hvor detaljerne bliver afklaret",
+    "De test, der viser, at historien er færdig"
+   ],
+   "svar": 3,
+   "forklaring": "Confirmation er acceptkriterierne. Samtalen er også et af de tre C'er, men den hedder Conversation.",
+   "kilde": "Lek 3, slide 21"
+  },
+  {
+   "emne": "user-stories",
+   "niveau": 1,
+   "q": "INVEST er en huskeregel for gode user stories. Hvad betyder N, 'Negotiable'?",
+   "valg": [
+    "Historien kan altid flyttes til et senere sprint",
+    "Historien må ændres af udviklerne uden at spørge",
+    "Historien skal godkendes af alle interessenter først",
+    "Historien er åben for samtale og ikke en fast kontrakt"
+   ],
+   "svar": 3,
+   "forklaring": "Detaljerne skal kunne forhandles mellem bruger og team. Det betyder ikke, at udviklerne kan ændre den alene.",
+   "kilde": "Lek 3, slide 25"
+  },
+  {
+   "emne": "user-stories",
+   "niveau": 2,
+   "q": "INVEST er en huskeregel for gode user stories. Hvilken af disse bryder tydeligst med V, 'Valuable'?",
+   "valg": [
+    "Som musiker vil jeg se mine shows, så jeg kan planlægge",
+    "Som agent vil jeg godkende via mail, så jeg sparer tid",
+    "Som udvikler vil jeg bruge React, så koden er moderne",
+    "Som koordinator vil jeg se status, så jeg slipper for at spørge"
+   ],
+   "svar": 2,
+   "forklaring": "Den handler om et teknisk valg og giver ikke brugeren værdi. De tre andre har en rolle uden for teamet og et klart udbytte.",
+   "kilde": "Lek 3, slide 25; softengbook.org/chapter3"
+  },
+  {
+   "emne": "user-stories",
+   "niveau": 2,
+   "q": "Du skriver en user story om at importere en fil. Hvilket acceptkriterium beskriver et resultat, som brugeren selv kan teste med ja eller nej?",
+   "valg": [
+    "Når en fil uploades, skal importen føles hurtig og nem",
+    "Når samme fil uploades to gange, oprettes ingen nye shows",
+    "Når en fil uploades, skal koden bruge et separat modul",
+    "Når samme fil uploades, skal systemet håndtere det pænt"
+   ],
+   "svar": 1,
+   "forklaring": "Det kan testes med ja eller nej. ”Hurtig”, ”nem” og ”pænt” kan ikke måles, og et separat modul er et teknisk valg og ikke et resultat for brugeren.",
+   "kilde": "Lek 3, slide 17; Lec 11, slide 43"
+  },
+  {
+   "emne": "user-stories",
+   "niveau": 2,
+   "q": "En user story lyder: 'Som koordinator vil jeg have én samlet proces fra start til slut, så jeg kan lukke den uden at vente på andre.' Hvorfor er den svær at udvikle i ét sprint?",
+   "valg": [
+    "Den er en epic og skal deles i mindre historier",
+    "Den mangler en rolle, som har behovet i praksis",
+    "Den mangler en begrundelse for, hvad målet er",
+    "Den er et ikke-funktionelt krav uden et mål"
+   ],
+   "svar": 0,
+   "forklaring": "Historien dækker hele processen og er derfor for stor. Rolle og begrundelse er med, og den beskriver en funktion.",
+   "kilde": "Lek 3, slide 25; Bilag 14"
+  },
+  {
+   "emne": "user-stories",
+   "niveau": 2,
+   "q": "Hvorfor siger undervisningen, at en user story ikke er et helt krav på samme måde som en use case?",
+   "valg": [
+    "De er korte og kræver en samtale for at give detaljerne",
+    "De bliver skrevet af brugere, som ikke kender systemet",
+    "De handler om følelser i stedet for om funktioner",
+    "De bliver slettet, når sprintet er planlagt færdigt"
+   ],
+   "svar": 0,
+   "forklaring": "Kortet er en påmindelse. Detaljerne kommer i samtalen og acceptkriterierne. At brugere skriver dem, er en styrke og ikke grunden.",
+   "kilde": "Lek 3, slide 17 og 21"
+  },
+  {
+   "emne": "user-stories",
+   "niveau": 3,
+   "q": "Hvilket af jeres egne krav til user stories er ikke opfyldt i det bilag, hvor jeres user stories står?",
+   "valg": [
+    "At hver historie har en rolle",
+    "At hver historie følger det faste format",
+    "At hver historie beskriver et mål",
+    "At hver historie har acceptkriterier"
+   ],
+   "svar": 3,
+   "forklaring": "Jeres eget krav siger fast format, INVEST og acceptkriterier. Rolle, format og mål er med i bilaget. Acceptkriterierne står kun i spec-filerne.",
+   "kilde": "Bilag 14 og 15"
+  },
+  {
+   "emne": "user-stories",
+   "niveau": 3,
+   "q": "Undervisningen sammenligner use cases og user stories. I hvilken situation peger den på use cases?",
+   "valg": [
+    "Når krav ændrer sig fra uge til uge i projektet",
+    "Når teamet skal prioritere mange små ønsker hurtigt",
+    "Når et stabilt forløb har mange vigtige undtagelser",
+    "Når man vil afprøve, om nogen vil bruge produktet"
+   ],
+   "svar": 2,
+   "forklaring": "Use cases viser hele forløbet med udvidelser. Skiftende krav og prioritering taler for user stories, og usikkerhed om efterspørgsel taler for en MVP.",
+   "kilde": "softengbook.org/chapter3"
+  },
+  {
+   "emne": "kravspecifikation",
+   "niveau": 1,
+   "q": "Hvilket af disse krav er ikke-funktionelt?",
+   "valg": [
+    "Brugeren skal kunne slette sin egen profil",
+    "Søgning skal svare på under 2 sekunder",
+    "Systemet skal sende mail ved et nyt show",
+    "Agenten skal kunne foreslå en rettelse"
+   ],
+   "svar": 1,
+   "forklaring": "Det siger, hvor godt systemet skal virke. De andre siger, hvad systemet eller brugeren skal kunne.",
+   "kilde": "Lek 3, slide 10 og 27"
+  },
+  {
+   "emne": "kravspecifikation",
+   "niveau": 1,
+   "q": "Hvad betyder 'requirements elicitation' i kravarbejdet?",
+   "valg": [
+    "At skrive kravene ind i en skabelon med numre",
+    "At opdage og forstå kravene hos interessenterne",
+    "At teste, om det færdige system opfylder kravene",
+    "At vælge, hvilke krav der skal laves først"
+   ],
+   "svar": 1,
+   "forklaring": "Elicitation er den opsøgende del med fx interview og observation. At skrive ned, teste og prioritere er andre dele af arbejdet med krav.",
+   "kilde": "Lek 3, slide 4-5"
+  },
+  {
+   "emne": "kravspecifikation",
+   "niveau": 1,
+   "q": "Hvad kendetegner en MVP (Minimum Viable Product)?",
+   "valg": [
+    "Den virker, men dækker kun det mest nødvendige",
+    "Den ligner det færdige, men har intet bagved",
+    "Den har alle funktioner, men i lav kvalitet",
+    "Den er en papirskitse, som brugere kan pege på"
+   ],
+   "svar": 0,
+   "forklaring": "En MVP skal løse kerneproblemet og bruges rigtigt. En facade uden funktion bagved er en prototype.",
+   "kilde": "Lek 3, slide 30-31"
+  },
+  {
+   "emne": "kravspecifikation",
+   "niveau": 2,
+   "q": "Et krav skal kunne testes med et klart ja eller nej. Hvilket af disse krav kan det?",
+   "valg": [
+    "Listen vises uden mærkbar ventetid for brugeren",
+    "Listen skal være hurtig, også når der er travlt",
+    "Listen skal opleves som moderne og effektiv",
+    "Listen vises på under 1 sekund med 1.000 shows"
+   ],
+   "svar": 3,
+   "forklaring": "Den har et tal og en betingelse. ”Uden mærkbar ventetid” lyder konkret, men to personer kan være uenige om, hvornår det er opfyldt.",
+   "kilde": "Lek 3, slide 7"
+  },
+  {
+   "emne": "kravspecifikation",
+   "niveau": 2,
+   "q": "Hvad bør man bruge gruppen 'Won't have' til, når man prioriterer krav med MoSCoW?",
+   "valg": [
+    "At skrive ned, hvad kunden aldrig må få i systemet",
+    "At samle krav, som ingen har fundet en kilde til",
+    "At skrive ned, hvad man bevidst ikke laver denne gang",
+    "At samle krav, der laves, hvis der er tid tilovers"
+   ],
+   "svar": 2,
+   "forklaring": "Won't gælder den aktuelle leverance og kan komme senere. Krav, der laves ved tid tilovers, er Could.",
+   "kilde": "Lek 3, slide 29"
+  },
+  {
+   "emne": "kravspecifikation",
+   "niveau": 2,
+   "q": "Ét krav siger, at honoraret skal stå på alle tourplaner. Et andet krav siger, at bandet skal have tourplanen, men aldrig må se honoraret. Hvilken egenskab mangler kravspecifikationen?",
+   "valg": [
+    "Præcision",
+    "Verificerbarhed",
+    "Konsistens",
+    "Sporbarhed"
+   ],
+   "svar": 2,
+   "forklaring": "Kravene modsiger hinanden. Hvert krav kan godt være præcist og muligt at teste for sig, og alligevel kan de ikke begge opfyldes.",
+   "kilde": "Lek 3, slide 7"
+  },
+  {
+   "emne": "kravspecifikation",
+   "niveau": 2,
+   "q": "I er usikre på, om et eksternt API kan levere data hurtigt nok. Hvilken type prototype kan give jer svaret?",
+   "valg": [
+    "En horisontal, der viser alle skærme uden data",
+    "En vertikal, der henter rigtige data hele vejen",
+    "En papirskitse, som brugerne kan klikke sig igennem",
+    "En Wizard of Oz, hvor et menneske spiller systemet"
+   ],
+   "svar": 1,
+   "forklaring": "En vertikal prototype afprøver en teknisk risiko fra brugerflade til data. En horisontal er god til navigation og omfang, men siger intet om API'et.",
+   "kilde": "Lek 3, slide 31-32"
+  },
+  {
+   "emne": "kravspecifikation",
+   "niveau": 3,
+   "q": "I jeres kravspecifikation er 19 af 26 funktionelle krav Must have. Hvad kan I så ikke bruge MoSCoW til?",
+   "valg": [
+    "At vælge, hvad der skal med, når tiden er knap",
+    "At skrive krav, som udviklerne kan teste bagefter",
+    "At vise, hvilke krav der er aftalt med kunden",
+    "At skille funktionelle krav fra ikke-funktionelle"
+   ],
+   "svar": 0,
+   "forklaring": "MoSCoW er lavet til at vælge, når man ikke kan nå alt. Når næsten alt er Must have, giver listen ikke noget svar på, hvad der kan vente.",
+   "kilde": "Bilag 15; Lek 3, slide 29"
+  },
+  {
+   "emne": "kravspecifikation",
+   "niveau": 3,
+   "q": "I jeres kravspecifikation er automatisk datarensning Must have, men I besluttede ikke at bygge det. Hvad burde I have gjort ved kravlisten?",
+   "valg": [
+    "Slettet kravet, så listen passede til den færdige kode",
+    "Ladet kravet stå, fordi specs har højere rang end krav",
+    "Kaldt kravet opfyldt, da importen fjerner mellemrum",
+    "Ændret prioriteten i kravlisten og begrundet det"
+   ],
+   "svar": 3,
+   "forklaring": "Når scope ændrer sig, skal kravlisten følge med, så man kan se beslutningen. Sletter man kravet, forsvinder sporet, og trimning er ikke det samme som datarensning.",
+   "kilde": "Bilag 15; specs/002-shows"
+  },
+  {
+   "emne": "kravspecifikation",
+   "niveau": 3,
+   "q": "En lærebog kalder ikke-funktionelle krav 'ønskelige, men ikke obligatoriske'. Hvorfor holder det ikke altid i praksis?",
+   "valg": [
+    "Ikke-funktionelle krav bliver altid testet før de andre",
+    "Ikke-funktionelle krav er bare funktionelle krav med tal",
+    "Et system har altid flere ikke-funktionelle krav end andre",
+    "Et system kan være ubrugeligt, hvis fx sikkerheden svigter"
+   ],
+   "svar": 3,
+   "forklaring": "Et system, der lækker persondata eller er nede hele dagen, kan ikke bruges, selvom alle funktioner findes. Antal og testrækkefølge siger intet om, hvor vigtige de er.",
+   "kilde": "Lek 3, slide 27-28"
+  },
+  {
+   "emne": "spec-driven",
+   "niveau": 1,
+   "q": "Hvad er formålet med en constitution i GitHub Spec Kit?",
+   "valg": [
+    "At beskrive den første funktion, der skal bygges",
+    "At opdele projektet i opgaver til hver udvikler",
+    "At fastlægge principper, som gælder for hele projektet",
+    "At samle de spørgsmål, som kunden skal svare på"
+   ],
+   "svar": 2,
+   "forklaring": "Constitution er de faste regler, som senere trin kontrolleres mod. En enkelt funktion beskrives i Specify.",
+   "kilde": "AI og case, slide 48"
+  },
+  {
+   "emne": "spec-driven",
+   "niveau": 1,
+   "q": "Hvad står der i en spec, og hvad står der i en plan, i GitHub Spec Kit?",
+   "valg": [
+    "Spec siger hvordan, og plan siger hvornår",
+    "Spec siger hvad, og plan siger hvordan",
+    "Spec er til kunden, og plan er til kunden og ledelsen",
+    "Spec laves af AI, og plan laves af mennesker"
+   ],
+   "svar": 1,
+   "forklaring": "Spec'en beskriver behov og krav uden teknik. Planen vælger teknologi, arkitektur og datamodel. AI kan hjælpe med begge, og mennesker godkender begge.",
+   "kilde": "Spec driven II, slide 4"
+  },
+  {
+   "emne": "spec-driven",
+   "niveau": 1,
+   "q": "Hvad gør trinnet Converge i GitHub Spec Kit, når koden mangler noget fra spec'en?",
+   "valg": [
+    "Tilføjer nye opgaver til tasks",
+    "Retter koden, så den passer",
+    "Sletter kravet fra spec'en",
+    "Stopper og nulstiller planen"
+   ],
+   "svar": 0,
+   "forklaring": "Converge rører aldrig koden. Den skriver opgaver, som man derefter bygger. Man gentager Implement og Converge, til der ikke er flere mangler.",
+   "kilde": "Spec driven II, slide 7; Lec 11, slide 37"
+  },
+  {
+   "emne": "spec-driven",
+   "niveau": 2,
+   "q": "Hvad kontrollerer trinnet Analyze, og hvad kontrollerer trinnet Converge, i GitHub Spec Kit?",
+   "valg": [
+    "Analyze ser på dokumenterne, Converge ser på koden",
+    "Analyze ser på koden, Converge ser på dokumenterne",
+    "Analyze finder fejl, og Converge retter dem bagefter",
+    "Analyze køres af mennesker, og Converge køres af AI"
+   ],
+   "svar": 0,
+   "forklaring": "Analyze tjekker, om spec, plan og tasks passer sammen, og ændrer intet. Converge sammenligner kode og spec. Ingen af dem retter koden.",
+   "kilde": "Lec 11, slide 37"
+  },
+  {
+   "emne": "spec-driven",
+   "niveau": 2,
+   "q": "En spec siger: 'Systemet skal håndtere dubletter.' Hvilket trin i GitHub Spec Kit er lavet til at opdage, at det er uklart?",
+   "valg": [
+    "Tasks",
+    "Implement",
+    "Converge",
+    "Clarify"
+   ],
+   "svar": 3,
+   "forklaring": "Clarify stiller spørgsmål til uklarheder og skriver svarene i spec'en. Converge ville først opdage noget efter koden, og så har agenten allerede gættet.",
+   "kilde": "AI og case, slide 48"
+  },
+  {
+   "emne": "spec-driven",
+   "niveau": 2,
+   "q": "Undervisningen kalder trinnet Checklist i GitHub Spec Kit for 'enhedstest af kravene'. Hvad bliver kontrolleret?",
+   "valg": [
+    "Om koden består de automatiske test af kravene",
+    "Om hver opgave er lavet i den rigtige rækkefølge",
+    "Om kravene er klare, komplette og konsistente",
+    "Om kunden har godkendt hvert krav skriftligt"
+   ],
+   "svar": 2,
+   "forklaring": "Listen vurderer kvaliteten af selve kravene, og et menneske krydser af. Navnet lyder som kodetest, men koden er slet ikke med.",
+   "kilde": "Lec 11, slide 37"
+  },
+  {
+   "emne": "spec-driven",
+   "niveau": 2,
+   "q": "Hvorfor hjælper det at have en spec i spec-driven development, når en AI-agent skriver koden?",
+   "valg": [
+    "Den gør agentens svar ens, hver gang man spørger",
+    "Den giver agenten kontekst, så den gætter mindre",
+    "Den gør det unødvendigt at gennemgå koden bagefter",
+    "Den gør agenten i stand til at forstå forretningen"
+   ],
+   "svar": 1,
+   "forklaring": "En vag opgave bliver fyldt ud med antagelser. Spec'en mindsker det, men forhindrer ikke alle fejl, så mennesker skal stadig gennemgå resultatet.",
+   "kilde": "AI og case, slide 46"
+  },
+  {
+   "emne": "spec-driven",
+   "niveau": 3,
+   "q": "I brugte AI til at skrive jeres constitution, og den første version beskrev The Bank Live som en bank. Hvorfor skete det?",
+   "valg": [
+    "AI kan ikke skrive regler, men kun programkode",
+    "AI gættede ud fra navnet, fordi den manglede viden",
+    "AI fik en prompt, der var for lang til at forstå",
+    "AI havde læst det forkerte interview med kunden"
+   ],
+   "svar": 1,
+   "forklaring": "En sprogmodel udfylder det, den ikke har fået at vide, med det mest sandsynlige. Derfor skal den have kundens materiale, og et menneske skal kontrollere resultatet.",
+   "kilde": "Rapport afsnit 9.2.2"
+  },
+  {
+   "emne": "spec-driven",
+   "niveau": 3,
+   "q": "I arbejdede spec-drevet, men en del af koden blev bygget, før spec'en var opdateret. Hvad er risikoen ved det?",
+   "valg": [
+    "Kode og spec siger hver sit, og facitlisten holder ikke",
+    "Koden kan ikke længere testes automatisk i projektet",
+    "Git kan ikke længere vise, hvem der ændrede koden",
+    "Constitution mister sin gyldighed for de andre features"
+   ],
+   "svar": 0,
+   "forklaring": "Hvis spec'en ikke følger med, kan man ikke længere bedømme koden ud fra den. Test og Git virker fint uden spec, så det er ikke dér, skaden sker.",
+   "kilde": "Lec 12, slide 40; specs/002-shows"
+  },
+  {
+   "emne": "ai-udvikling",
+   "niveau": 1,
+   "q": "Hvad gør en sprogmodel (LLM) helt grundlæggende, når den svarer?",
+   "valg": [
+    "Slår det rigtige svar op i en stor database",
+    "Søger på nettet og sammenfatter det, den finder",
+    "Følger faste regler, som udviklere har skrevet",
+    "Gætter det mest sandsynlige næste stykke tekst"
+   ],
+   "svar": 3,
+   "forklaring": "En LLM regner på sandsynligheder. Derfor kan den lyde sikker og tage fejl. Den kan få et søgeværktøj, men det er ikke det, modellen selv gør.",
+   "kilde": "AI og case, slide 4-6"
+  },
+  {
+   "emne": "ai-udvikling",
+   "niveau": 1,
+   "q": "Hvad er en hallucination i forbindelse med AI?",
+   "valg": [
+    "Et svar, der gentager det samme flere gange",
+    "Et svar, der mangler, fordi modellen er i tvivl",
+    "Et svar, der lyder rigtigt, men er forkert",
+    "Et svar, der afslører data fra andre brugere"
+   ],
+   "svar": 2,
+   "forklaring": "Modellen skriver noget plausibelt uden dækning. Faren er netop, at den ikke viser tvivl.",
+   "kilde": "AI og case, slide 9"
+  },
+  {
+   "emne": "ai-udvikling",
+   "niveau": 1,
+   "q": "Hvad har en AI-agent, som en ren sprogmodel ikke har?",
+   "valg": [
+    "Bevidsthed, så den kan forstå opgaven",
+    "Garanti for, at svaret er korrekt",
+    "Værktøjer, så den kan handle mod et mål",
+    "Træningsdata fra hele internettet"
+   ],
+   "svar": 2,
+   "forklaring": "En agent er en model med værktøjer, hukommelse og styring omkring. Træningsdata har sprogmodellen selv, og ingen af dem giver garanti.",
+   "kilde": "AI og case, slide 11-15"
+  },
+  {
+   "emne": "ai-udvikling",
+   "niveau": 2,
+   "q": "I en prompt står der: 'Svaret skal være en nummereret liste med højst fem punkter.' Hvilken del af prompten er det?",
+   "valg": [
+    "Rolle",
+    "Krav",
+    "Opgave",
+    "Kontekst"
+   ],
+   "svar": 1,
+   "forklaring": "Krav styrer format og rammer. Opgaven er selve målet, fx ”lav en projektplan”, og rollen er, hvem modellen skal svare som.",
+   "kilde": "AI og case, slide 26-30"
+  },
+  {
+   "emne": "ai-udvikling",
+   "niveau": 2,
+   "q": "Hvilken af disse opgaver har mindst risiko, hvis man løser den med vibe coding?",
+   "valg": [
+    "En prototype, der bliver smidt ud igen",
+    "Et login, som medarbejderne skal bruge",
+    "En betaling, hvor fejl hurtigt opdages",
+    "Et system i drift, der har få brugere"
+   ],
+   "svar": 0,
+   "forklaring": "Ved vibe coding læser man ikke koden. Det går, når intet er på spil. Få brugere gør ikke fejl og sikkerhedshuller ufarlige.",
+   "kilde": "Lek 3, slide 41"
+  },
+  {
+   "emne": "ai-udvikling",
+   "niveau": 2,
+   "q": "Skills er små vejledninger, som en AI-agent kan hente frem. Hvorfor sparer de på tokens?",
+   "valg": [
+    "Kun den nyeste skill er altid aktiv",
+    "Skills bliver oversat til kortere kode",
+    "Skills bliver kørt uden en sprogmodel",
+    "Kun beskrivelsen er altid indlæst"
+   ],
+   "svar": 3,
+   "forklaring": "Agenten ser en liste med navn og beskrivelse og henter først hele vejledningen, når den passer til opgaven.",
+   "kilde": "AI og case, slide 41-42"
+  },
+  {
+   "emne": "ai-udvikling",
+   "niveau": 2,
+   "q": "En AI-agent får et meget langt dokument, og svaret overser noget fra starten. Hvad hedder grænsen for, hvor meget tekst agenten kan have med på én gang?",
+   "valg": [
+    "Agency level",
+    "Pass rate",
+    "Code coverage",
+    "Context window"
+   ],
+   "svar": 3,
+   "forklaring": "Context window er, hvor meget modellen kan have med på én gang. Pass rate handler om, hvor tit et AI-system består en test.",
+   "kilde": "AI og case, slide 8"
+  },
+  {
+   "emne": "ai-udvikling",
+   "niveau": 3,
+   "q": "Hvad vil det sige at have ejerskab over kode, som AI har skrevet?",
+   "valg": [
+    "Nogen har betalt for den AI-tjeneste, der skrev koden",
+    "Nogen har skrevet prompten, der startede opgaven",
+    "Nogen kan forklare koden og tage ansvar for rettelser",
+    "Nogen står som forfatter på commits i versionsstyringen"
+   ],
+   "svar": 2,
+   "forklaring": "Ejerskab er ansvar og forståelse, med eller uden AI. Navne på commits viser ikke i sig selv, hvem der forstår koden.",
+   "kilde": "Lec 12, slide 40"
+  },
+  {
+   "emne": "ai-udvikling",
+   "niveau": 3,
+   "q": "AI skrev koden til jeres system, men systemet bruger ikke AI, når det kører. Hvilken slags test kan I derfor bruge?",
+   "valg": [
+    "Kun evals, hvor man måler en pass rate",
+    "Almindelige test med faste, forventede svar",
+    "Kun test, som AI selv har skrevet til koden",
+    "Ingen test, fordi svarene varierer hver gang"
+   ],
+   "svar": 1,
+   "forklaring": "Resultatet er almindelig, deterministisk kode. Evals bruges, når produktet selv kalder en sprogmodel, mens det kører.",
+   "kilde": "Lec 11, slide 30-33"
+  },
+  {
+   "emne": "test-qa",
+   "niveau": 1,
+   "q": "Verificering og validering er to forskellige ting i kvalitetssikring. Hvad spørger verificering om?",
+   "valg": [
+    "Har vi bygget det rigtigt efter specifikationen?",
+    "Har vi bygget det, som brugerne har brug for?",
+    "Har vi bygget det hurtigere, end vi planlagde?",
+    "Har vi bygget det billigere end alternativerne?"
+   ],
+   "svar": 0,
+   "forklaring": "Verificering måler mod spec'en. Om det er det, brugerne har brug for, er validering. Et system kan bestå den ene og dumpe den anden.",
+   "kilde": "Lec 11, slide 10"
+  },
+  {
+   "emne": "test-qa",
+   "niveau": 1,
+   "q": "Hvad undersøger en integrationstest?",
+   "valg": [
+    "Om flere dele virker rigtigt sammen",
+    "Om én funktion virker for sig selv",
+    "Om brugerne vil godkende systemet",
+    "Om koden følger teamets stilregler"
+   ],
+   "svar": 0,
+   "forklaring": "Et eksempel er API og database sammen. Én funktion for sig er en enhedstest, og stilregler tjekkes med statisk analyse.",
+   "kilde": "Lec 11, slide 11-14"
+  },
+  {
+   "emne": "test-qa",
+   "niveau": 1,
+   "q": "Hvad er en regressionstest?",
+   "valg": [
+    "At teste, om systemet kan klare flere brugere",
+    "At teste en ny funktion, før den bliver bygget",
+    "At gå tilbage til en ældre version, der virkede",
+    "At køre tidligere test igen efter en ændring"
+   ],
+   "svar": 3,
+   "forklaring": "Den viser, om noget, der virkede før, er gået i stykker. At gå tilbage til en ældre version hedder rollback.",
+   "kilde": "Lec 11, slide 21"
+  },
+  {
+   "emne": "test-qa",
+   "niveau": 2,
+   "q": "Du tester et felt, der skal acceptere tal fra 1 til 100. Hvilke testværdier finder flest fejl ved grænserne?",
+   "valg": [
+    "1, 25, 50 og 75",
+    "10, 20, 30 og 40",
+    "0, 1, 100 og 101",
+    "49, 50, 51 og 52"
+   ],
+   "svar": 2,
+   "forklaring": "Fejl gemmer sig lige ved grænsen, fx hvis nogen skriver < i stedet for ≤. Tal midt i området tilhører samme ækvivalensklasse og viser det samme.",
+   "kilde": "Lec 11, slide 20"
+  },
+  {
+   "emne": "test-qa",
+   "niveau": 2,
+   "q": "Hvorfor er 100 % code coverage ikke et bevis på god kvalitet?",
+   "valg": [
+    "Koden er kontrolleret, men kun af udviklerne selv",
+    "Koden er kørt, men resultatet er måske ikke kontrolleret",
+    "Koden er testet, men kun de dele, der er skrevet først",
+    "Koden er godkendt, men ikke lagt i produktion endnu"
+   ],
+   "svar": 1,
+   "forklaring": "Coverage tæller, hvilke linjer der kører. En test uden en rigtig kontrol af svaret giver også dækning.",
+   "kilde": "Lec 11, slide 25 og 34"
+  },
+  {
+   "emne": "test-qa",
+   "niveau": 2,
+   "q": "Et system bruger AI til at sortere klager i kategorier. Hvordan bør man teste AI-delen?",
+   "valg": [
+    "Køre ét eksempel og sammenligne svaret med det forventede",
+    "Køre mange eksempler og måle, hvor stor en andel der er rigtig",
+    "Køre en statisk analyse af den prompt, som bliver sendt til AI",
+    "Køre en enhedstest og låse svaret til den nøjagtige tekst"
+   ],
+   "svar": 1,
+   "forklaring": "AI-svar varierer, så én kørsel siger lidt. En eval måler en pass rate over mange eksempler. En nøjagtig tekst vil fejle, selvom svaret er godt nok.",
+   "kilde": "Lec 11, slide 42-43"
+  },
+  {
+   "emne": "test-qa",
+   "niveau": 2,
+   "q": "Hvad kan statisk kodeanalyse, som almindelige test ikke kan?",
+   "valg": [
+    "Finde dårlige mønstre uden at køre koden",
+    "Vise, om brugerne forstår skærmbillederne",
+    "Vise, hvor hurtigt koden svarer i drift",
+    "Finde alle fejl, før koden bliver testet"
+   ],
+   "svar": 0,
+   "forklaring": "Den læser kildekoden, fx med lint. Den finder langt fra alle fejl, og svartid kræver, at systemet kører.",
+   "kilde": "Lec 11, slide 26"
+  },
+  {
+   "emne": "test-qa",
+   "niveau": 3,
+   "q": "Den samme AI-agent har misforstået et krav og skrevet både koden og testene. Hvad sker der, når testene køres?",
+   "valg": [
+    "De fejler, fordi AI altid finder sine egne fejl",
+    "De kan ikke køre, fordi koden er skrevet af AI",
+    "De fejler, fordi testene kun dækker databasen",
+    "De består, fordi de har den samme misforståelse"
+   ],
+   "svar": 3,
+   "forklaring": "Testene kontrollerer koden mod agentens egen forståelse og ikke mod kundens krav. Derfor kan alt være grønt, selv om det er forkert. Et menneske skal læse testene op mod kravet.",
+   "kilde": "Lec 11, slide 34"
+  },
+  {
+   "emne": "test-qa",
+   "niveau": 3,
+   "q": "Jeres backend har ca. 400 automatiske test, der består. Hvad siger de test ikke noget om?",
+   "valg": [
+    "Om API'et afviser brugere, som mangler rettigheder",
+    "Om importen genkender shows, der allerede findes",
+    "Om medarbejderne kan udføre deres arbejde i systemet",
+    "Om freelancernes svar på shows bliver registreret"
+   ],
+   "svar": 2,
+   "forklaring": "Testene viser, at koden gør det, I har beskrevet. Det er verificering. Om systemet passer til medarbejdernes arbejde, er validering og kræver rigtige brugere.",
+   "kilde": "Rapport afsnit 9.5; Lec 11, slide 10"
+  },
+  {
+   "emne": "test-qa",
+   "niveau": 3,
+   "q": "Jeres test bruger en rigtig PostgreSQL-database i stedet for en mock. Hvilken slags fejl kan det afsløre, som en mock kan overse?",
+   "valg": [
+    "Knapper, som brugeren ikke kan få øje på",
+    "Krav, som kunden ikke har fået med i spec'en",
+    "Data, som databasens egne regler afviser",
+    "Mails, som aldrig når frem til freelanceren"
+   ],
+   "svar": 2,
+   "forklaring": "Meget logik ligger i SQL og databasens regler. En mock efterligner kun det, man selv har tænkt på. Mocks er ellers typisk hurtigere, så fart er prisen for jeres valg.",
+   "kilde": "Rapport afsnit 9.5"
+  }
+ ],
+ "eksamen": [
+  {
+   "emne": "brugerrejse",
+   "type": "forklar",
+   "q": "Hvad vil man opnå med en brugerrejse, og hvad kan den bruges til i systemudvikling?",
+   "modelsvar": "En brugerrejse viser det forløb, en bruger går igennem for at nå et mål, trin for trin og med følelser på. Målet er at se problemet indefra. En virksomhed ser ofte noget andet end brugeren. I bogens eksempel får teatret gode anmeldelser, men Camilla kommer aldrig igen, fordi parkeringen og betjeningen var dårlig. I systemudvikling bruger man rejsen tidligt, før man skriver krav. Hvert smertepunkt peger på et behov, og behovet kan blive til en user story. Hos os viste rejsen, at koordinatoren ikke er mest frustreret over Excel, men over at vente på andre. Det fik betydning for løsningen: Vi flyttede holdafstemningen til produktionen i stedet for kun at automatisere regnearket. Så brugerrejsen hjælper med at bygge det rigtige og ikke bare med at bygge noget pænt.",
+   "noegle": [
+    "Kronologisk forløb mod et mål",
+    "Handlinger, tanker og følelser",
+    "Ser problemet fra brugerens side",
+    "Bro fra pain til krav",
+    "Eksempel fra eget projekt"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er et touchpoint?",
+     "a": "Et punkt, hvor brugeren er i kontakt med virksomheden, fx en mail, et system eller en kollega."
+    },
+    {
+     "q": "Hvor starter en brugerrejse?",
+     "a": "Når behovet opstår hos brugeren. Det er ofte længe før, virksomheden tror."
+    }
+   ],
+   "faelde": "At beskrive figuren i stedet for at sige, hvad den skal bruges til."
+  },
+  {
+   "emne": "brugerrejse",
+   "type": "korrekt?",
+   "q": "Har I lavet jeres brugerrejse korrekt efter metoden?",
+   "modelsvar": "I store træk ja, men med nogle huller. Vi har en afgrænset problemstilling, en persona, ni touchpoints på en tidslinje, en følelseskurve og to moments of truth. Den bygger på interview og på koordinatorens egen procestegning. Det, vi ikke gjorde efter bogen, er analysefasen. Dér skal man sammenligne flere rejser og finde mønstre, og vi har kun data fra én afdeling. Vi bad heller ikke koordinatoren om at udpege de positive punkter, så dem har vi selv tolket. Og nogle af vores touchpoints er opgaver i Excel og ikke kontakt med nogen. Vi støttede rejsen med BPMN, og de to modeller peger på de samme smertepunkter. Det gør fundet stærkere, men begge bygger på samme kilde. I dag ville vi interviewe en agent, en produktionsansvarlig og et par freelancere.",
+   "noegle": [
+    "Persona, tidslinje, touchpoints og følelser er med",
+    "Kun én afdeling, så fase 3 er tynd",
+    "Positive punkter er egen tolkning",
+    "Nogle touchpoints er arbejdsopgaver",
+    "Støttet af BPMN, men samme kilde"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvor er freelancerens rejse?",
+     "a": "Den mangler, selvom underspørgsmål 3 lover to målgrupper. Vi havde ikke data og ville ikke gætte."
+    },
+    {
+     "q": "Hvad er jeres moments of truth?",
+     "a": "Agentens godkendelse og afstemningen af modtagere. Den sidste vejer tungest."
+    }
+   ],
+   "faelde": "At svare et rent ja. Censor kan se, at underspørgsmål 3 siger to målgrupper."
+  },
+  {
+   "emne": "brugerrejse",
+   "type": "kritisk",
+   "q": "Hvilke hypoteser havde I om jeres persona, og hvordan validerede I dem? Hvor mange har det problem, brugerrejsen viser?",
+   "modelsvar": "Problemet rammer direkte koordinatoren og en kollega i administrationen, som laver tourplanerne. Indirekte rammer det omkring 500 freelancere, der venter på datoer. Vores hypotese var en koordinator, der vil have orden og kontrol, men som sidder fast mellem andre. Det blev til personaen Line. Den bygger på interviewet, fx koordinatorens egne ord om, at tingene skal være ordentlige. På midtvejsmødet bekræftede kunden processen. Men vi validerede ikke selve personaen som et selvstændigt punkt, og bekræftelsen kom fra den samme kilde. Vi havde også andre mulige personaer: agenten, der har travlt, og freelanceren, der venter. Dem lavede vi ikke. Et bud på en bedre proces er at lave tre korte hypoteser fra start, teste dem med et interview hver og så vælge, hvem rejsen skal handle om.",
+   "noegle": [
+    "Koordinator direkte, freelancere indirekte",
+    "Line bygger på interviewet",
+    "Processen er bekræftet på midtvejsmødet",
+    "Personaen er ikke testet for sig",
+    "Agent og freelancer mangler"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på en persona og en rigtig bruger?",
+     "a": "Personaen er fiktiv, men bygger på research og samler det typiske for en brugertype."
+    },
+    {
+     "q": "Er én persona nok?",
+     "a": "Til koordinatorens arbejde, ja. Til hele systemet, nej, for freelancere og agenter bruger det helt anderledes."
+    }
+   ],
+   "faelde": "At påstå, at personaen er valideret, fordi processen er."
+  },
+  {
+   "emne": "brugerrejse",
+   "type": "kobling",
+   "q": "Hvorfor har I både en brugerrejse og BPMN? Viser de ikke det samme?",
+   "modelsvar": "De ser på samme forløb, men svarer på to forskellige spørgsmål. BPMN viser, hvem der gør hvad, i hvilken rækkefølge, og hvor der bliver taget beslutninger. Brugerrejsen viser, hvordan det føles for én person. BPMN viste os, at koordinatoren udfører 17 ud af 22 aktiviteter, og at der ventes på agent og produktion. Brugerrejsen viste, hvad ventetiden gør: Koordinatoren mister kontrollen og får skylden. Omvendt kan et trin føles godt og stadig være spild. At rette planen til sidst er grønt på rejsen, fordi agenten endelig har svaret, men i waste-analysen er det omarbejde. Havde vi kun haft BPMN, havde vi måske skåret trin væk uden at se, hvad der betød noget for mennesker. Derfor beholdt vi fx den personlige kontakt ved udsendelsen.",
+   "noegle": [
+    "BPMN: logik og ansvar",
+    "Brugerrejse: oplevelse",
+    "Samme smertepunkter i begge",
+    "Et trin kan føles godt og være spild",
+    "Påvirkede løsningen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilken ville du lave først?",
+     "a": "BPMN gav os faserne til rejsen. Man kan også starte med rejsen, hvis man ikke kender processen."
+    },
+    {
+     "q": "Hvad viser ingen af dem?",
+     "a": "Hvor lang tid hvert trin tager. Det ville en value stream-analyse vise."
+    }
+   ]
+  },
+  {
+   "emne": "brugerrejse",
+   "type": "opfølgning",
+   "q": "Hvad ville I anbefale at ændre ud fra mønstrene i brugerrejsen, og hvad ville I gøre bagefter?",
+   "modelsvar": "Rapporten peger på tre ting. Den vigtigste er at flytte holdafstemningen til produktionen, fordi de kender holdene. De to andre er at automatisere rensning og formatering og at få et bedre udtræk fra SystemOne. Rensningen nåede vi kun delvist. Importen finder ændringer og undgår dubletter, men den retter ikke skrivemåder automatisk. Udtrækket bestemmer leverandøren over. Agentens godkendelse skal blive, for den er en kvalitetssikring. Men i løsningen gjorde vi den lettere: Agenten får en mail med et link til opgaven i stedet for et print. Som opfølgning ville jeg lave en ny rejse for den fremtidige proces og se, om følelseskurven bliver bedre ved punkt 6 og 8. Den skulle testes med rigtige brugere. Jeg ville også lave rejsen for en freelancer: venter, får en mail, åbner linket, svarer og får besked om en ændring. Så ved vi, om vi har løst problemet for begge sider eller bare flyttet det.",
+   "noegle": [
+    "Flyt holdafstemning til produktionen",
+    "Agentens godkendelse bliver, men er gjort lettere",
+    "Automatisk rensning og bedre udtræk",
+    "Ny TO-BE-rejse",
+    "Freelancerens rejse og brugertest"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan ved I, at I ikke bare flytter problemet?",
+     "a": "Det ved vi ikke endnu. Produktionen er ikke interviewet, så det skal afprøves i en pilot."
+    }
+   ],
+   "faelde": "At sige, at datarensning er løst. Automatisk rensning (F19) er ikke bygget."
+  },
+  {
+   "emne": "user-stories",
+   "type": "forklar",
+   "q": "Hvad er en god user story? Tag gerne en af jeres egne.",
+   "modelsvar": "En user story er et kort behov: Som en rolle vil jeg noget, så jeg får en værdi. Den siger, hvad brugeren vil, og ikke hvordan vi bygger det. En god story kan tjekkes med INVEST. Den skal være uafhængig, til forhandling, have værdi, kunne estimeres, være lille og kunne testes. En af vores gode er: Som musiker vil jeg have én måde at svare på, så jeg er sikker på, at mit svar bliver set. Den har en tydelig rolle og værdi, og den kan testes: Når jeg svarer nej, ser den produktionsansvarlige det. En dårlig er vores første om én samlet proces fra start til slut. Den er alt for stor, så det er en epic. Selve teksten er kun et kort. Resten kommer i samtalen og i acceptkriterierne. Det kaldes de tre C'er: Card, Conversation og Confirmation.",
+   "noegle": [
+    "Rolle, mål og værdi",
+    "Hvad og ikke hvordan",
+    "INVEST",
+    "De tre C'er",
+    "Godt og dårligt eget eksempel"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er en epic?",
+     "a": "En story, der er for stor til én iteration og skal deles op."
+    },
+    {
+     "q": "Hvem skriver user stories?",
+     "a": "Ofte kunden eller Product Owner, men de kan også skrives af bruger, leder eller team."
+    }
+   ],
+   "faelde": "At remse INVEST op uden at bruge det på et eksempel."
+  },
+  {
+   "emne": "user-stories",
+   "type": "korrekt?",
+   "q": "Jeres egne krav siger, at user stories skal følge INVEST og have acceptkriterier. Hvor er de i bilaget med jeres user stories?",
+   "modelsvar": "De er ikke i bilaget, og det er en mangel. Bilag 14 viser rolle, historie og begrundelse, men ikke, hvornår en historie er færdig. Acceptkriterierne ligger i vores spec-filer i koden. Et eksempel er importen: Givet et show, der allerede findes, når det kommer med en ny dato, men samme setup, sted og by, så vises det som ændret, og der oprettes ikke et nyt. Det kan man teste med ja eller nej. INVEST holder heller ikke hele vejen i bilaget. Den første story er for stor, to af dem overlapper, og en af agentens er mere en holdning end et krav. Vi opdagede noget af det selv og skrev en rettet version med begrundelse fra interviewet. I dag ville jeg have sat acceptkriterier på de fem vigtigste i bilaget og henvist til resten.",
+   "noegle": [
+    "Indrøm: ikke i bilaget",
+    "De ligger i specs som Given/When/Then",
+    "Konkret eksempel fra importen",
+    "Nogle stories bryder INVEST",
+    "Hvad man ville gøre nu"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er værdien af Given/When/Then?",
+     "a": "Start, handling og resultat er skilt ad, så det næsten er en test i sig selv."
+    },
+    {
+     "q": "Hvilken story ville du slette?",
+     "a": "Nummer 12 kan slås sammen med nummer 10, for begge handler om spildt arbejde med data."
+    }
+   ],
+   "faelde": "At sige, at acceptkriterier ikke var nødvendige. De er Must i jeres eget krav I3."
+  },
+  {
+   "emne": "user-stories",
+   "type": "fordele-ulemper",
+   "q": "Hvad er fordele og ulemper ved user stories i et projekt som jeres?",
+   "modelsvar": "Fordelen er, at de er hurtige at skrive og ændre, og at de holder fokus på, hvem der har behovet og hvorfor. Det passede til os, for vi lærte mere om processen undervejs. De er også nemme at snakke med en kunde om, fordi de ikke er tekniske. Ulempen er, at de er tynde. Uden samtalen og acceptkriterierne kan de forstås på flere måder. Overblikket over hele forløbet forsvinder også let. Vi har historier om import, godkendelse og svar, men ingen af dem viser rækkefølgen. Dér hjalp BPMN os. Og de er dårlige til ikke-funktionelle krav som sikkerhed og svartid. Derfor havde vi en kravspecifikation ved siden af. En særlig ulempe hos os er, at historierne for agent, produktion og musikere er skrevet ud fra koordinatorens fortælling, for vi har ikke talt med dem.",
+   "noegle": [
+    "Hurtige og lette at ændre",
+    "Fokus på værdi",
+    "Tynde uden samtale og kriterier",
+    "Mangler helhed og ikke-funktionelle krav",
+    "Roller, der ikke er interviewet"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan dækkede I de ikke-funktionelle krav?",
+     "a": "Med tekniske krav i Bilag 15 og kvalitetsattributter i Bilag 18."
+    }
+   ]
+  },
+  {
+   "emne": "user-stories",
+   "type": "kobling",
+   "q": "Kan du følge én user story hele vejen til koden?",
+   "modelsvar": "Ja. Jeg tager nummer 10: Koordinatoren vil rette data ét sted, så Excel ikke skal renses hver gang. Den kommer fra interviewet, hvor koordinatoren beskriver, hvordan data bliver rettet både i SystemOne og i Excel. I kravlisten hænger den sammen med F1 om upload af fil og F6 om at vise nye, ændrede og aflyste shows. I spec 002 blev den til en user story om at importere uden dubletter med acceptscenarier. I koden ligger importen samlet, og den sammenligner hvert show på flere felter. Testene uploader blandt andet samme fil igen og kontrollerer, at der ikke kommer nye shows. Historien er ikke opfyldt helt. Automatisk rensning af skrivemåder er ikke bygget, og en fejl skal stadig rettes i SystemOne bagefter. Sporet viser altså både, hvad vi nåede, og hvad der mangler.",
+   "noegle": [
+    "Kilde i interviewet",
+    "Krav F1 og F6",
+    "Spec 002 med acceptscenarier",
+    "Kode og test",
+    "Ærligt om resten (F19 og dobbeltrettelse)"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor er sporbarhed vigtig?",
+     "a": "Man kan se, hvorfor koden findes, og hvad der skal ændres, hvis behovet ændrer sig."
+    },
+    {
+     "q": "Hvor knækker sporet?",
+     "a": "Bilag 14 og 15 henviser ikke til hinanden. Koblingen står først i specs."
+    }
+   ]
+  },
+  {
+   "emne": "kravspecifikation",
+   "type": "forklar",
+   "q": "Hvad er forskellen på funktionelle og ikke-funktionelle krav, og hvad er et godt krav?",
+   "modelsvar": "Et funktionelt krav siger, hvad systemet skal kunne, fx at koordinatoren kan uploade en fil med shows. Et ikke-funktionelt krav siger, hvor godt det skal virke, eller hvilke rammer der gælder, fx svartid, sikkerhed eller at alt kører i Docker. Et godt krav er korrekt, præcist, komplet, konsistent med de andre og til at kontrollere. Den sidste er tit sværest. ”Brugervenligt” kan ingen teste, men ”en ny bruger kan svare på et show på under et minut” kan testes. Vi har selv et svagt eksempel: Krav T15 siger, at systemet skal klare tusind shows uden mærkbar ventetid. Hvad er mærkbar? I vores spec satte vi et mål på under et sekund, og så er det et rigtigt krav. Ikke-funktionelle krav er ikke mindre vigtige. Et system, der lækker honorarer, er ubrugeligt, uanset hvor mange funktioner det har.",
+   "noegle": [
+    "Hvad mod hvor godt",
+    "Fem egenskaber ved gode krav",
+    "Verificerbarhed med eksempel",
+    "T15 som eget svagt krav",
+    "Ikke-funktionelle krav kan være afgørende"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er FURPS+?",
+     "a": "En huskeliste til krav: funktion, brugervenlighed, pålidelighed, ydelse og vedligeholdelse plus rammer."
+    },
+    {
+     "q": "Har I målt T15?",
+     "a": "Nej. Løsningen har indekser og sideinddeling, men vi har ikke lavet en belastningstest."
+    }
+   ]
+  },
+  {
+   "emne": "kravspecifikation",
+   "type": "kritisk",
+   "q": "Hvilke Must have-krav har I ikke leveret, og hvorfor skriver I så 'funktionelt færdigudviklet'?",
+   "modelsvar": "De vigtigste er F16, F17 og F19. F16 og F17 handler om en tourplan som weblink og PDF, med og uden honorar. Vi har en side med honorar, som kan printes til agenten. Freelancere får i stedet en mail og en side med deres egne shows uden honorar. Behovet er altså delvist dækket, men de to færdige planer findes ikke. F19 er automatisk rensning af data. Den satte vi uden for scope. Office 365-login er også Must og er ikke lavet, men det skriver vi åbent i rapporten. Så formuleringen er for stærk. Det er kerneflowet fra import til freelancerens svar, der er færdigt. Fejlen er, at vi ændrede scope i specs uden at rette kravlisten. Et Must er pr. definition noget, produktet ikke kan undvære, så enten var prioriteten forkert, eller også er produktet ikke færdigt.",
+   "noegle": [
+    "Nævn F16, F17 og F19 (og F2)",
+    "Hvad der findes i stedet",
+    "”Færdigudviklet” er for stærkt",
+    "Kravlisten burde være opdateret",
+    "Hvad Must betyder"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilket ville du bygge først?",
+     "a": "F19, for de 95 % automatisk rettede fejl i Bilag 18 bygger på den."
+    },
+    {
+     "q": "Er en printside ikke en PDF?",
+     "a": "Man kan gemme den som PDF i browseren, men den har honorar og er lavet til agenten."
+    }
+   ],
+   "faelde": "At bortforklare. Censor kan slå kravene op i Bilag 15."
+  },
+  {
+   "emne": "kravspecifikation",
+   "type": "korrekt?",
+   "q": "Næsten alle krav i jeres kravspecifikation er Must have. Har I så brugt MoSCoW rigtigt?",
+   "modelsvar": "Ikke rigtig. 19 ud af 26 funktionelle krav er Must, seks er Should, ét er Could, og vi har ingen Won't. Når næsten alt er vigtigst, hjælper listen ikke, når man skal vælge. Det kunne ses undervejs, for vi endte med at lade nogle Must-krav ligge. En grund er, at vi blandede kundens krav med krav fra eksamensopgaven, og dem kan man ikke vælge fra. I dag ville vi spørge ved hvert krav: Kan The Bank Live bruge systemet uden? Hvis der findes en midlertidig løsning, er det et Should. En tourplan i to versioner kunne fx laves i Excel lidt endnu. Så ville vi skrive Won't på SMS, cloud-hosting og Microsoft-login. Det er ikke pynt. Won't viser kunden, hvad de ikke får denne gang, så ingen bliver skuffet.",
+   "noegle": [
+    "19/6/1 og ingen Won't",
+    "Prioriteringen skiller ikke",
+    "Blandede krav fra kunde og opgave",
+    "Kontrolspørgsmål: kan det bruges uden?",
+    "Værdien af Won't"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på Should og Could?",
+     "a": "Et Should gør ondt at undvære, men man kan klare sig. Et Could ryger først, hvis tiden er knap."
+    }
+   ]
+  },
+  {
+   "emne": "kravspecifikation",
+   "type": "opfølgning",
+   "q": "Hvad er forskellen på en prototype og en MVP, og hvad har I lavet?",
+   "modelsvar": "En prototype er en hurtig model, der skal give svar på et spørgsmål. Den må gerne være falsk indeni, og bagefter smider man den ofte ud. En MVP virker rigtigt, men dækker kun det mest nødvendige. Den bruges af rigtige brugere, så man kan lære og bygge videre. Vi startede med en mockup af skærmene, og det er en prototype. Det system, vi afleverede, er mere end en prototype, for det gemmer data, har login og er testet. Det er tættest på en MVP, der ikke har været i brug endnu. Det sidste er vigtigt, for meningen med en MVP er at bygge, måle og lære. Vi har bygget, men ikke målt og lært med rigtige brugere. Næste skridt er derfor ikke flere funktioner, men en pilot, hvor koordinatoren kører en rigtig ugerunde.",
+   "noegle": [
+    "Prototype: lær billigt, må være falsk",
+    "MVP: virker med smalt indhold",
+    "Mockup først, derefter et system der virker",
+    "Build, measure, learn",
+    "Pilot som næste skridt"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Horisontal eller vertikal prototype?",
+     "a": "Mockuppen er horisontal: mange skærme uden funktion. En vertikal prøver én funktion hele vejen ned til data."
+    },
+    {
+     "q": "Hvad ville I måle i en pilot?",
+     "a": "Tid pr. runde, antal rettelser og hvor mange freelancere der må rykke."
+    }
+   ],
+   "faelde": "At kalde det en MVP uden at nævne, at ingen brugere har prøvet det."
+  },
+  {
+   "emne": "spec-driven",
+   "type": "forklar",
+   "q": "Forklar trinene i Spec Kit, og hvad hvert trin giver.",
+   "modelsvar": "Først kommer constitution, som er projektets faste principper. Derefter tager man én funktion ad gangen. Specify beskriver, hvad den skal kunne, for hvem, og hvornår den er en succes. Clarify stiller spørgsmål til det, der er uklart, og svarene skrives ind. Plan siger, hvordan vi bygger det: teknologi, arkitektur og datamodel. Tasks deler planen i små opgaver. Analyze kontrollerer, om de tre dokumenter passer sammen, men ændrer ikke noget. Implement er selve koden. Til sidst sammenligner Converge koden med spec'en, og hvis noget mangler, tilføjer den nye opgaver. Den retter ikke selv koden. Man gentager de to sidste trin, til der ikke er flere mangler. Den vigtigste forskel at huske er, at spec siger hvad, og plan siger hvordan. Og at Analyze ser på dokumenter, mens Converge ser på kode.",
+   "noegle": [
+    "Constitution, Specify, Clarify, Plan, Tasks, Implement, Converge",
+    "Spec = hvad, plan = hvordan",
+    "Analyze er dokumenter, Converge er kode",
+    "Converge tilføjer opgaver og retter ikke",
+    "Gentages til der ikke er mangler"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er Checklist?",
+     "a": "En kontrol af kravene selv: Er de klare og komplette? Et menneske krydser af."
+    },
+    {
+     "q": "Hvilket trin er tættest på validering?",
+     "a": "Clarify, men kun hvis dem, der svarer, kender det virkelige behov."
+    }
+   ],
+   "faelde": "At sige, at Converge retter koden."
+  },
+  {
+   "emne": "spec-driven",
+   "type": "kritisk",
+   "q": "Holdt I jer til flowet i Spec Kit hele vejen?",
+   "modelsvar": "Nej, ikke hele vejen. For de to første features og den sidste lavede vi spec, plan og analyse, før vi skrev koden. Men efter en klikgennemgang rettede vi noget direkte i koden og opdaterede først spec'en bagefter, den 11. december. Det står åbent i spec-filerne. På feature 003 om bemanding kom analysen også efter den første kode. Så når rapporten skriver, at Analyze gav fund, før der blev skrevet kode, gælder det ikke alle features. Vi har også én opgave fra Converge, der stadig er åben. Den handler om, at en fil er længere end vores egen grænse. Risikoen ved at springe over er, at kode og spec siger hver sit. Så er spec'en ikke længere en facitliste. Vi rettede op på det, men i dag ville vi have opdateret spec'en først, også ved små ændringer.",
+   "noegle": [
+    "Ærligt nej",
+    "Efterdokumentation den 11. december",
+    "Analyze kom efter koden i 003",
+    "Åben Converge-opgave T062",
+    "Risiko: kode og spec glider fra hinanden"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor er opgaven stadig åben?",
+     "a": "Den handler om vedligeholdelse og påvirker ikke funktionen. Vi burde have delt filen eller begrundet længden i planen."
+    },
+    {
+     "q": "Hvad fandt Analyze på bemanding?",
+     "a": "At en freelancer, der blev fjernet fra et show, ikke fik besked. Det blev rettet samme aften."
+    }
+   ],
+   "faelde": "At gentage rapportens formulering om, at alle fund kom før koden."
+  },
+  {
+   "emne": "spec-driven",
+   "type": "fordele-ulemper",
+   "q": "Hvad fik I ud af Spec Kit, som gode prompts ikke kunne have givet jer?",
+   "modelsvar": "Det vigtigste var et fælles grundlag. Alle agenter og alle i gruppen læste de samme regler, og vi kunne følge en beslutning fra krav til kode. Trinene tvang os også til at svare på spørgsmål, vi ellers var sprunget over. Analyze fandt fx, at en freelancer ikke fik besked, når vedkommende blev fjernet fra et show. Ulempen er mængden af dokumenter. Hver feature har spec, plan, opgaver, datamodel og mere, og alt skal holdes ajour. Til en lille rettelse er det tungt, og det var netop dér, vi sprang over. Jeg kan ikke bevise, at resultatet blev bedre, for vi har ikke prøvet begge dele. Det skriver vi også i rapporten. Min vurdering er, at Spec Kit er mest værd, når flere arbejder på det samme, og når nogen skal overtage koden senere.",
+   "noegle": [
+    "Fælles regler og kontekst",
+    "Sporbarhed",
+    "Konkret fund fra Analyze",
+    "Mange dokumenter",
+    "Ikke sammenlignet med et forløb uden"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Ville du bruge det igen?",
+     "a": "Til et system, som andre skal vedligeholde: ja. Til en lille prototype: nej, dér ville en kort spec være nok."
+    }
+   ]
+  },
+  {
+   "emne": "spec-driven",
+   "type": "kobling",
+   "q": "Hvordan hænger jeres constitution sammen med det, kunden sagde?",
+   "modelsvar": "Constitution har seks principper, og det første handler om kunden. Der står fx, at intet sendes automatisk til artister og musikere, fordi The Bank Live ikke vil miste den menneskelige kontakt. Der står også, at korrekthed går før hastighed, fordi en forkert dato kan koste en freelancer arbejde. Begge dele kommer fra interviewet. Sådan var det ikke fra start. De første versioner beskrev en bankapplikation, fordi AI gættede ud fra navnet The Bank. Da vi gav den adgang til kundens materiale, blev det rettet i version 2.0.0. Senere ændrede vi også en regel om rettelser, så den passede til vores BPMN TO-BE. Jeg synes, det viser to ting. Reglerne er kun så gode som den kontekst, man giver. Og en constitution må gerne ændres, men det skal ske bevidst og med en ny version.",
+   "noegle": [
+    "Principper bygger på interviewet",
+    "Menneskelig kontakt og korrekthed",
+    "Bank-fejlen og rettelsen i 2.0.0",
+    "Tilpasset BPMN TO-BE",
+    "Ændringer sker med versionsnummer"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilken kvalitetsregel mangler?",
+     "a": "Et bud er: Agenten må ikke ændre et forventet testresultat for at få testen til at bestå."
+    },
+    {
+     "q": "Hvem skrev reglerne?",
+     "a": "Vi formulerede dem i prompten, og AI skrev dem ud. Derefter rettede vi dem."
+    }
+   ]
+  },
+  {
+   "emne": "ai-udvikling",
+   "type": "forklar",
+   "q": "Hvor i udviklingen hjælper AI mest, og hvor er det risikabelt?",
+   "modelsvar": "AI hjælper mest dér, hvor man har et klart mål og selv kan bedømme resultatet. Det kan være kode ud fra en god spec, test, udkast til tekst eller at finde huller i krav. Det er risikabelt i begge ender af forløbet. I starten kan AI opfinde behov, som ingen har. Hos os troede den, at The Bank Live var en bank. Til sidst er det farligt, hvis ingen forstår sikkerhed og drift godt nok til at opdage fejl. AI lyder lige sikker, uanset om den har ret. For slutbrugeren kan det betyde et system, der virker pænt, men løser det forkerte. For udvikleren betyder det kode, man ikke kan forklare. Derfor er grundreglen at kontrollere, før man stoler på det. Vi brugte AI mest i midten og holdt fast i, at vi selv valgte problem, proces og funktioner.",
+   "noegle": [
+    "Bedst med klart mål og mulighed for kontrol",
+    "Risiko ved krav: opfinder behov",
+    "Risiko ved sikkerhed og drift",
+    "Lyder altid sikker",
+    "Verify before you trust"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er en hallucination?",
+     "a": "Et svar, der lyder rigtigt, men er forkert eller opdigtet."
+    },
+    {
+     "q": "Hvad er vibe coding?",
+     "a": "At lade AI skrive koden uden at læse den. Fint til en prototype, men ikke til et system i drift."
+    }
+   ]
+  },
+  {
+   "emne": "ai-udvikling",
+   "type": "kritisk",
+   "q": "Hvad byggede AI i jeres projekt, hvad kontrollerede I selv, og hvad besluttede agenten på egen hånd?",
+   "modelsvar": "AI skrev det meste af koden og testene og lavede udkast til spec, plan og opgaver. Vi bestemte problemet, processen, funktionerne og de regler, der står i constitution. Vi kontrollerede især ved at klikke flowene igennem i browseren og holde dem op mod vores BPMN TO-BE. Agenten har også valgt noget selv. Det gælder tekniske detaljer som databasekolonner og sikkerhedsindstillinger. Der står endda i spec 002, at ét valg blev taget ud fra BPMN, fordi spørgsmålet ikke blev besvaret. Så når rapporten siger, at AI ikke har besluttet løsningen, passer det på det store billede, men ikke på alle detaljer. Vi har heller ikke skrevet ned, hvem der gennemgik hvad. I dag ville vi have en fast linje på hver pull request: Hvad har du kontrolleret, og hvordan?",
+   "noegle": [
+    "AI: kode, test og udkast",
+    "Gruppen: problem, proces, features og regler",
+    "Agenten valgte tekniske detaljer",
+    "Kontrol gennem BPMN og klikgennemgang",
+    "Gennemgang er ikke dokumenteret godt"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Kan du forklare et stykke af koden?",
+     "a": "Forbered importen: filen læses, rækker sammenlignes med kendte shows, og ændringer vises, før de gemmes."
+    },
+    {
+     "q": "Hvorfor er næsten alle commits fra én konto?",
+     "a": "Fortæl ærligt, hvordan I arbejdede. Linjerne med medforfattere er en fast regel og viser ikke, hvem der skrev hvad."
+    }
+   ],
+   "faelde": "At sige, at AI kun var et værktøj, uden at kunne nævne noget, den selv valgte."
+  },
+  {
+   "emne": "ai-udvikling",
+   "type": "kobling",
+   "q": "Bruger jeres system AI, mens det kører? Hvor kunne det, og hvor burde det ikke?",
+   "modelsvar": "Nej. AI har bygget systemet, men der er ingen AI i det. Det var et bevidst valg i krav T8. Derfor er det almindelig kode, som giver samme svar hver gang, og som kan testes på normal vis. AI kunne hjælpe et par steder. Et bud er at foreslå rettelser til skrivemåder og forkortelser fra SystemOne, fx et spillesteds navn, eller at læse en mail og foreslå, at et show skal ændres. I begge tilfælde skal et menneske godkende. AI bør ikke bestemme datoer, honorar eller hvem der må se hvad. Dér er der ét rigtigt svar, og en fejl koster en freelancer arbejde eller afslører fortrolige tal. Hvis vi tilføjede AI, skulle vi også teste anderledes: køre mange eksempler, måle hvor tit svaret er rigtigt, låse modelversionen og overvåge kvaliteten. Kan det løses med almindelige regler, er det bedre.",
+   "noegle": [
+    "Ingen AI i drift (T8)",
+    "Deterministisk kode kan testes normalt",
+    "Mulige steder: forslag, som et menneske godkender",
+    "Ikke til datoer, honorar og rettigheder",
+    "Kræver evals og pass rate"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilken pass rate ville være god nok?",
+     "a": "Det afhænger af skaden. Forslag, som et menneske godkender, kan klare sig med mindre end noget, der sendes direkte."
+    },
+    {
+     "q": "Hvad er model drift?",
+     "a": "At leverandøren ændrer modellen, så systemet pludselig svarer anderledes."
+    }
+   ]
+  },
+  {
+   "emne": "ai-udvikling",
+   "type": "kritisk",
+   "q": "Hvem ejer den kode, AI har skrevet? Er det nok at forstå spec og test?",
+   "modelsvar": "Vi ejer den. Når vi afleverer koden, er det os, der skal kunne forklare den, vurdere en rettelse og tage ansvar for den, med eller uden AI. Er det så nok at forstå spec og test? Til en lille intern ting måske. Men spec og test viser kun det, vi har tænkt på. Hvis der er et sikkerhedshul, som ingen har skrevet et krav om, finder man det ikke dér. Til et system med persondata på omkring 500 freelancere mener jeg, at mindst én person skal forstå selve koden, især login, rettigheder og import. Vi er ærlige om, at vores viden om sikkerhed er begrænset, og derfor anbefaler vi en uafhængig gennemgang. Hos The Bank Live skal der også udpeges en ejer. Ellers er der ingen, der kan rette, når noget går i stykker, og så bliver det hurtigt kode, som ingen tør røre.",
+   "noegle": [
+    "Den, der afleverer, ejer",
+    "Spec og test viser kun det, man har tænkt på",
+    "Kritiske dele skal forstås: login, rettigheder og import",
+    "Ejer hos kunden",
+    "Legacy code uden ejer"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad gør koden lettere at overtage?",
+     "a": "Specs, planer, test, små filer og en README til start. En runbook til drift mangler."
+    }
+   ],
+   "faelde": "At sige, at AI eller værktøjet har ansvaret."
+  },
+  {
+   "emne": "ai-udvikling",
+   "type": "korrekt?",
+   "q": "I bilagene med gap-analysen og kvalitetsattributterne lyder nogle sætninger, som om en AI har skrevet dem. Hvordan passer det med jeres egne regler for AI?",
+   "modelsvar": "Det passer ikke. I vores egne regler skrev vi, at vi ikke måtte kopiere tekst direkte. I Bilag 18 står der ”I mangler nogle målinger”, og i Bilag 17 er der også en sætning, som taler til os. Det er sætninger, vi skulle have skrevet om eller fjernet. Vi har brugt AI til sparring, og i afsnit 3.6 skriver vi, at AI hjalp i analysearbejdet, men vi nævner ikke de to bilag. Det burde vi have gjort. Jeg vil hellere sige det ligeud end forklare det væk. Det vigtige er, om vi kan stå inde for indholdet, og det kan jeg gerne vise. Pointen i Bilag 18 er fx rigtig: Vi har ingen måling fra før, så vi kan ikke bevise, at tiden bliver halveret. Læringen er, at en fast kontrol af bilag før aflevering burde have været på vores liste.",
+   "noegle": [
+    "Indrøm bruddet på egen regel",
+    "Burde stå i afsnit 3.6 og promptloggen",
+    "Vis ejerskab ved at forklare indholdet",
+    "Mangler en måling fra før",
+    "Læring: kontrol før aflevering"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad burde I have skrevet i rapporten?",
+     "a": "At AI også hjalp med Bilag 17 og 18, hvad den lavede, og hvad vi selv rettede bagefter."
+    }
+   ],
+   "faelde": "At påstå, at I selv skrev sætningerne, hvis det ikke passer. Tilpas svaret til det, der faktisk skete i gruppen."
+  },
+  {
+   "emne": "test-qa",
+   "type": "forklar",
+   "q": "Hvordan ved I, at jeres system virker?",
+   "modelsvar": "Det korte svar er, at vi har evidens og ikke bevis. Man kan ikke teste alt. Selv en simpel plusfunktion har flere kombinationer, end man kan nå at prøve. Vi har omkring 400 automatiske test på backenden. De kalder API'et mod en rigtig database og dækker login, rettigheder, import, ugens runde og svar fra freelancere. De kører automatisk ved hver pull request. Frontenden har vi klikket igennem i hånden. Så vi har god grund til at tro, at det er bygget rigtigt efter spec'en. Det kaldes verificering. Det, vi ved mindre om, er, om det er det rigtige system. Det kaldes validering. Kunden har set og kommenteret resultaterne på et møde, men ingen koordinator, agent eller freelancer har brugt systemet i en rigtig uge. Så mit ærlige svar er: Koden virker efter vores krav, men brugen er ikke afprøvet.",
+   "noegle": [
+    "Evidens og ikke bevis",
+    "Verificering og validering",
+    "Automatiske test mod rigtig database",
+    "Manuel test af frontend",
+    "Ingen brugertest"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på verificering og validering?",
+     "a": "Verificering: bygget rigtigt efter spec. Validering: det rigtige for brugerne."
+    },
+    {
+     "q": "Hvad dækker de 400 test?",
+     "a": "232 af dem prøver endpoints med forskellige roller. Resten dækker bl.a. import, runder og bemanding."
+    }
+   ],
+   "faelde": "At svare ”vi har 400 test” og stoppe dér."
+  },
+  {
+   "emne": "test-qa",
+   "type": "fordele-ulemper",
+   "q": "Nævn tre fordele og tre ulemper ved automatiske test. Og hvad er problemet med code coverage?",
+   "modelsvar": "Den første fordel er, at de er hurtige at gentage, så man kan køre dem ved hver ændring. Den anden er, at de fanger regression, altså at noget gammelt går i stykker. Den tredje er, at man tør ændre koden, og det holder den tekniske gæld nede. Den første ulempe er, at de koster tid at skrive og vedligeholde. Den anden er, at de kun finder det, man har tænkt på. Den tredje er, at de ikke siger, om systemet er rart eller nyttigt. Code coverage viser, hvor stor en del af koden der kører under test. Problemet er, at kørt ikke er det samme som kontrolleret. En test kan gå gennem al koden uden at tjekke svaret. Derfor har vi i vores constitution skrevet, at vi ikke jagter et tal, men tester kernelogikken. Ulempen ved det valg er, at vi ikke kan sige, hvor meget der er dækket.",
+   "noegle": [
+    "Hurtige, fanger regression, trygge ændringer",
+    "Koster tid, finder kun det kendte, siger intet om brug",
+    "Coverage: kørt er ikke kontrolleret",
+    "Eget valg: ingen krav til coverage"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er teknisk gæld?",
+     "a": "Genveje i koden, der gør senere ændringer dyrere, som en gæld med renter."
+    },
+    {
+     "q": "Hvad er refactoring?",
+     "a": "At forbedre kodens opbygning uden at ændre, hvad den gør."
+    }
+   ]
+  },
+  {
+   "emne": "test-qa",
+   "type": "korrekt?",
+   "q": "Hvad gjorde I for kvalitetssikring, hvilken evidens har I, og hvad mangler?",
+   "modelsvar": "Jeg deler det i to. Til verificering har vi backend-test i 28 filer, lint, et fast flow på GitHub og kontrollerne i Spec Kit. Evidensen ligger i koden og i spec-filerne. Vi fandt blandt andet et hul i bemandingen på den måde. Til validering har vi interviewet, procestegningen og et midtvejsmøde, hvor kunden så resultater og kom med ønsker, som vi byggede. Det mangler tre ting. For det første en rigtig brugertest. Den er planlagt i spec 006, men der er intet resultat. For det andet automatiske test af frontenden og en belastningstest. For det tredje en sikkerhedsgennemgang, som ellers var et Must-krav hos os. Vi har brugt pull requests til de første features, men vi har ikke beskrevet, hvem der gennemgik hvad. Så vi står stærkt på, om det er bygget rigtigt, og svagere på, om det er det rigtige.",
+   "noegle": [
+    "Verificering: test, CI og Spec Kit",
+    "Validering: interview og midtvejsmøde",
+    "Evidens for hvert punkt",
+    "Mangler brugertest, frontend, belastning og sikkerhed",
+    "Review er ikke dokumenteret"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Er midtvejsmødet en accepttest?",
+     "a": "Nej. Kunden så og kommenterede, men udførte ikke sit eget arbejde i systemet."
+    },
+    {
+     "q": "Hvad er en pull request god til?",
+     "a": "Et review, der er skrevet ned, før koden bliver lagt ind."
+    }
+   ],
+   "faelde": "At kalde midtvejsmødet en brugertest."
+  },
+  {
+   "emne": "test-qa",
+   "type": "opfølgning",
+   "q": "Systemet skal i drift om en måned. Hvilke fem test ville I tilføje, og hvad er jeres tre første handlinger?",
+   "modelsvar": "Jeg tager vores vigtigste historie: koordinatoren importerer ugens shows uden dubletter. Et bud på fem test er: Samme fil to gange giver ingen ændringer. En flyttet dato giver én ændring og ikke et nyt show. En fil uden de rigtige kolonner bliver afvist med en forklaring. Et tvivlsomt match spørger koordinatoren. Og en rigtig fil med tusind shows bliver importeret inden for en aftalt tid. Noget af det er dækket allerede, men ikke den sidste, og ingen af dem går hele vejen gennem skærmbilledet. De tre første handlinger er: for det første en uafhængig sikkerhedsgennemgang, fordi der er persondata. For det andet hosting med backup, rigtig mail og Microsoft-login. For det tredje en pilot med koordinatoren, én agent og én fra produktionen. The Bank Live skal beslutte, om systemet går i drift. Vi kan kun vise evidensen.",
+   "noegle": [
+    "Fem konkrete test på én story",
+    "Nogle er dækket, belastning og skærm er ikke",
+    "Sikkerhed, driftsmiljø og pilot",
+    "Kunden beslutter"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor vælge importen?",
+     "a": "Resten bygger på den. En dublet eller forkert dato går videre til alle."
+    },
+    {
+     "q": "Hvornår er det godt nok?",
+     "a": "Når evidensen passer til risikoen, og kendte fejl er skrevet ned."
+    }
+   ],
+   "faelde": "At sige, at I allerede har gjort det. De fem test og handlinger er et bud."
+  },
+  {
+   "emne": "test-qa",
+   "type": "kritisk",
+   "q": "AI skrev både kode og test. Hvorfor skulle jeg så stole på testene?",
+   "modelsvar": "Det er en god indvending. Hvis samme agent har misforstået et krav, kan koden og testen være forkerte på samme måde, og alt ser grønt ud. Undervisningen siger det sådan, at AI ikke skal rette sine egne lektier. Der er nogle ting, som hjælper. Testene bygger på acceptscenarier, der kommer fra vores egne krav og BPMN. De kører mod en rigtig database, som afviser forkerte data, uanset hvad agenten tror. Og vi har klikket systemet igennem. Men det fjerner ikke problemet helt. Vi har ikke dokumenteret, at et menneske har godkendt hver vigtig test. I dag ville jeg selv skrive forventet resultat for de vigtigste scenarier, før koden bliver lavet, og lade en anden session eller model gennemgå testene. Jeg ville også skrive i constitution, at agenten ikke må ændre et forventet resultat for at få en test til at bestå.",
+   "noegle": [
+    "Fælles misforståelse i kode og test",
+    "Scenarier fra egne krav",
+    "Rigtig database som modvægt",
+    "Menneskelig godkendelse er ikke dokumenteret",
+    "Forbedring: forventet resultat først"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Kan en anden AI ikke bare kontrollere?",
+     "a": "Det hjælper, men modeller kan have samme blinde vinkler. Et menneske skal stadig tage stikprøver."
+    }
+   ]
+  }
+ ]
+}

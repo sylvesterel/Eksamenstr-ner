@@ -1,0 +1,635 @@
+{
+ "emner": [
+  {
+   "id": "forretningsanalyse",
+   "fag": "FDA",
+   "titel": "Forretningsanalyse (Tableau, datakilder og dashboards)",
+   "status": "fravalgt",
+   "kort": "Forretningsanalyse gør data til beslutninger: find data, rens dem, analysér dem, og vis svaret i et dashboard til en bestemt målgruppe.",
+   "hvad": "Forretningsanalyse er det tredje emneområde i faget. Man starter med et spørgsmål fra forretningen, finder de data, der kan besvare det, renser dem og viser resultatet, så nogen kan handle på det. Værktøjet i undervisningen er Tableau. Produktet er som regel et dashboard med få nøgletal og et par grafer.",
+   "bruges_til": "At følge, om noget går godt eller skidt, finde årsager og støtte beslutninger med tal i stedet for mavefornemmelse. Det egner sig bedst, når der findes data, og når nogen har en beslutning, de skal tage igen og igen.",
+   "saadan": [
+    "Formulér en undren eller hypotese sammen med forretningen",
+    "Find datakilder og overvej fejlkilder",
+    "Vask data: rigtige datatyper, ens skrivemåder, langt format",
+    "Kobl tabeller med relationship eller join",
+    "Vælg analysetype: deskriptiv, diagnosticerende, prædiktiv eller præskriptiv",
+    "Lav ét sheet pr. spørgsmål, og vælg graf efter budskabet",
+    "Saml sheets i et dashboard med filtre til målgruppen",
+    "Giv en anbefaling, og aftal hvem der handler på tallet"
+   ],
+   "begreber": [
+    {
+     "term": "Dimension",
+     "def": "Et felt, der beskriver og grupperer, fx artist, by eller status."
+    },
+    {
+     "term": "Measure (måltal)",
+     "def": "Et tal, man kan regne på, fx antal svar eller sum af honorar."
+    },
+    {
+     "term": "Deskriptiv analyse",
+     "def": "Viser, hvordan tilstanden er: hvor mange hold er uafklarede lige nu?"
+    },
+    {
+     "term": "Diagnosticerende analyse",
+     "def": "Forklarer, hvad der er sket, og hvorfor: hos hvem opstår ventetiden?"
+    },
+    {
+     "term": "Prædiktiv analyse",
+     "def": "Bruger mønstre i historiske data til at sige noget om fremtiden: hvilke artister bliver sandsynligvis forsinkede?"
+    },
+    {
+     "term": "Præskriptiv analyse",
+     "def": "Foreslår en handling ud fra data: start disse tre artister en uge før."
+    },
+    {
+     "term": "KPI",
+     "def": "Et nøgletal, der er knyttet til et mål, fx \"andel planer sendt inden fem arbejdsdage, mål 100 %\"."
+    },
+    {
+     "term": "Datavask",
+     "def": "At gøre data klar: rette datatyper, stavemåder, tomme felter og format, før man analyserer."
+    },
+    {
+     "term": "Langt format",
+     "def": "Én række pr. observation i stedet for én kolonne pr. måling. Tableau foretrækker det."
+    },
+    {
+     "term": "Inner join",
+     "def": "Kobler to tabeller og beholder kun de rækker, der har et match i begge."
+    },
+    {
+     "term": "Left join",
+     "def": "Beholder alle rækker fra venstre tabel og viser tomme felter, hvor højre tabel ikke har et match."
+    },
+    {
+     "term": "Relationship",
+     "def": "Kobler tabeller på et fælles felt, men lader hver tabel beholde sit detaljeniveau, så summer ikke tælles dobbelt."
+    },
+    {
+     "term": "Live og extract",
+     "def": "Live læser direkte fra kilden. Extract er et øjebliksbillede, som er hurtigere, men skal opdateres."
+    },
+    {
+     "term": "Dashboard",
+     "def": "Flere visualiseringer på én side, ofte med filtre, lavet til en bestemt målgruppe og beslutning."
+    }
+   ],
+   "fordele": [
+    "Erstatter mavefornemmelse med tal, alle kan se",
+    "Afslører mønstre, som ingen lægger mærke til i hverdagen",
+    "Kan vise, om en forandring har virket",
+    "Tableau er interaktivt og læser mange formater",
+    "Nøgletal giver et fælles sprog på tværs af roller"
+   ],
+   "ulemper": [
+    "Kræver data af god nok kvalitet, og dem mangler man ofte om manuelle processer",
+    "Viser et problem, men løser det ikke",
+    "Få data og korte tidsserier giver usikre konklusioner",
+    "Koster licens, oplæring og endnu et system",
+    "Kan blive til overvågning af enkeltpersoner"
+   ],
+   "foelger_op": [
+    {
+     "id": "datavisualisering",
+     "tekst": "Når tallene er fundet, afgør valget af graf og farver, om målgruppen forstår dem."
+    },
+    {
+     "id": "digital-modenhed",
+     "tekst": "At bruge egne data på tværs er et kendetegn ved højere digital modenhed. Et dashboard løfter dimensionen \"anvendelse af data\"."
+    }
+   ],
+   "eksempel": "Fra undervisningen: Underviseren talte cykler og elcykler mellem EK og Virum og lod ChatGPT analysere tallene. Resultatet var ca. 16 % elcykler og i snit 59 cykler pr. tælling. AI'en havde dog stiltiende udeladt nogle tællinger, så svaret skulle efterprøves af en, der kendte data.",
+   "fravalg": {
+    "hvorfor": "Opgaven krævede mindst to af tre emneområder. Vi valgte forretningsudvikling og forretningsprocesser. I afsnit 3.3.1 skriver vi, at vi ikke forventede at få delt data om artister, omsætning og andet fortroligt, og at de to andre områder var mere relevante for problemet.",
+    "kunne_have_givet": "Et dashboard over tourplanrunden: gennemløbstid pr. artist, agentens svartid, andel uafklarede hold og freelancernes svar. Det kunne have gjort ventetiden til et målt tal i stedet for et skøn fra ét interview. Det kunne også vise forskellen på \"svarede ja\" og \"svarede ikke\". Procestider er ikke fortrolige på samme måde som omsætning, så anonymiserede tider kunne have været nok.",
+    "hvornaar": "Når der findes data om det, man vil vide, og nogen skal træffe samme type beslutning igen og igen. For The Bank Live er det efter ibrugtagning, når The Back Office har gemt tidspunkter fra flere runder."
+   },
+   "billeder": [],
+   "kilder": [
+    "FDA Datavisualisering 1, slide 3, 10 og 12",
+    "FDA Datavisualisering 3 (cykeldata og AI)",
+    "FDA Datavisualisering 5, 6, 11 og 12 (Tableau)",
+    "Eksamensopgaven, side 3, emneområde 3",
+    "Rapport afsnit 3.3.1",
+    "Bilag 15, krav F25",
+    "Materialekort 06, afsnit 9 og 10"
+   ]
+  },
+  {
+   "id": "datavisualisering",
+   "fag": "FDA",
+   "titel": "Datavisualisering: valg af graf, gestaltlove, manipulation og korrelation",
+   "status": "pensum",
+   "kort": "Vælg den graf, der viser budskabet hurtigst og ærligst, og styr øjet med få, bevidste virkemidler.",
+   "hvad": "Datavisualisering oversætter tal til noget, øjet kan forstå hurtigt. Man vælger grafen efter, hvad den skal vise: udvikling, sammenligning, sammenhæng eller andel. Gestaltlove og preattentive attributter forklarer, hvorfor vi ser grupper og kontraster, før vi tænker. De samme virkemidler kan bruges til at snyde, så man skal kunne vurdere andres og egne grafer kritisk.",
+   "bruges_til": "At få en målgruppe til at forstå et budskab i tal og handle på det, og at gennemskue grafer, der giver et skævt billede.",
+   "saadan": [
+    "Afgør om du undersøger data for dig selv eller forklarer noget til andre",
+    "Skriv budskabet i én sætning",
+    "Vælg graf: linje til tid, søjler til kategorier, punkter til sammenhæng, stort tal til ét nøgletal",
+    "Fjern alt, der ikke støtter budskabet",
+    "Fremhæv det vigtige med én farve",
+    "Tjek aksen, enhederne og kilden",
+    "Vis usikkerhed og spredning, hvor det betyder noget",
+    "Lad en fra målgruppen læse grafen, før du afleverer"
+   ],
+   "begreber": [
+    {
+     "term": "Preattentive attributter",
+     "def": "Det øjet opfatter før bevidst tænkning: fx længde, størrelse, form og farve."
+    },
+    {
+     "term": "Gestaltlove",
+     "def": "Regler fra perceptionspsykologien om, hvordan vi samler enkeltdele til grupper og helheder."
+    },
+    {
+     "term": "Loven om nærhed",
+     "def": "Ting, der står tæt på hinanden, opfattes som en gruppe."
+    },
+    {
+     "term": "Loven om lighed",
+     "def": "Ting med samme farve eller form opfattes som samme slags."
+    },
+    {
+     "term": "Loven om indramning",
+     "def": "Ting inden for samme ramme eller baggrund opfattes som en gruppe."
+    },
+    {
+     "term": "Heatmap",
+     "def": "En tabel, hvor farvestyrken viser værdien, så øjet hurtigt finder de høje og lave tal."
+    },
+    {
+     "term": "Slope graph",
+     "def": "En hældningsgraf, der viser før og efter for flere kategorier med en linje mellem to punkter."
+    },
+    {
+     "term": "Punktdiagram (scatter plot)",
+     "def": "Viser sammenhængen mellem to talstørrelser med ét punkt pr. observation."
+    },
+    {
+     "term": "Afkortet akse",
+     "def": "En y-akse, der ikke starter i nul. Ved søjler overdriver den forskellene."
+    },
+    {
+     "term": "Cherry picking",
+     "def": "At vise kun de data, der støtter ens budskab, og udelade resten."
+    },
+    {
+     "term": "r (korrelationskoefficient)",
+     "def": "Styrke og retning af en lineær sammenhæng, fra −1 til 1."
+    },
+    {
+     "term": "R² (forklaringsgrad)",
+     "def": "Hvor stor en del af variationen i Y modellen forklarer, fra 0 til 1."
+    },
+    {
+     "term": "p-værdi",
+     "def": "Hvor sandsynligt det er at se så stor en sammenhæng, hvis der i virkeligheden ingen er. Under 0,05 kaldes normalt signifikant."
+    },
+    {
+     "term": "Factfulness",
+     "def": "Roslings begreb for at bygge sit verdensbillede på data frem for dramatiske historier og instinkter."
+    }
+   ],
+   "fordele": [
+    "Mønstre og afvigelser ses på sekunder",
+    "Gør komplekse tal tilgængelige for folk uden talforståelse",
+    "Skaber fælles samtale om, hvad tallene betyder",
+    "Kan skabe nye hypoteser, som man kan teste"
+   ],
+   "ulemper": [
+    "Et dårligt grafvalg kan skjule eller fordreje budskabet",
+    "Man kan komme til at se årsager, hvor der kun er sammenfald",
+    "Gennemsnit skjuler spredning",
+    "Farver kan være ulæselige for farveblinde"
+   ],
+   "foelger_op": [
+    {
+     "id": "forretningsanalyse",
+     "tekst": "Graferne samles i et dashboard, der er knyttet til en beslutning."
+    },
+    {
+     "id": "brugerrejse",
+     "tekst": "De samme gestaltlove gælder, når man viser en brugerrejse eller et procesdiagram."
+    }
+   ],
+   "eksempel": "Fra undervisningen: Ti grå søjler viser bilfejl, og \"der sker ikke meget\". Farves kun de tre fejltyper, der handler om støj, og får de en kort tekst, står budskabet klart. Tallene er de samme.",
+   "billeder": [],
+   "kilder": [
+    "FDA Datavisualisering 2 (Factfulness)",
+    "FDA Datavisualisering 7 (Choosing an effective visual)",
+    "FDA Datavisualisering 9 (Manipulation og gestaltlove)",
+    "FDA Datavisualisering 10 (R² og p-værdi)",
+    "Materialekort 06, afsnit 5-8 og 14"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "emne": "forretningsanalyse",
+   "niveau": 1,
+   "q": "Hvad bruger man en dimension til, og hvad bruger man et measure til, i Tableau?",
+   "valg": [
+    "En dimension er et beregnet felt, og et measure kommer direkte fra datakilden",
+    "En dimension vises altid på x-aksen, og et measure vises altid på y-aksen",
+    "En dimension grupperer data, og et measure er et tal, man regner på",
+    "En dimension er en hel tabel, og et measure er en enkelt kolonne i tabellen"
+   ],
+   "svar": 2,
+   "forklaring": "Artist er en dimension, antal svar er et measure. Akserne er fristende, men begge typer kan ligge på begge akser. Beregnede felter kan også være begge dele.",
+   "kilde": "FDA Datavisualisering 5"
+  },
+  {
+   "emne": "forretningsanalyse",
+   "niveau": 1,
+   "q": "Hvornår bliver et tal på et dashboard til en KPI?",
+   "valg": [
+    "Når det er knyttet til et mål, som nogen følger op på",
+    "Når det er beregnet som en procent og ikke som et antal",
+    "Når det vises med stor skrift øverst på et dashboard",
+    "Når det opdateres automatisk hver dag fra virksomhedens database"
+   ],
+   "svar": 0,
+   "forklaring": "\"Antal shows\" er bare et tal. \"Andel planer sendt inden fem dage, mål 100 %\" er en KPI. Placeringen øverst på et dashboard er almindelig, men det er målet, der gør tallet til en KPI.",
+   "kilde": "FDA Datavisualisering 1, slide 6"
+  },
+  {
+   "emne": "forretningsanalyse",
+   "niveau": 1,
+   "q": "Hvilket spørgsmål besvarer en diagnosticerende dataanalyse?",
+   "valg": [
+    "Hvordan er tilstanden lige nu?",
+    "Hvad sker der sandsynligvis næste gang?",
+    "Hvilken handling bør vælges nu?",
+    "Hvad er der sket, og hvorfor?"
+   ],
+   "svar": 3,
+   "forklaring": "Diagnosticerende leder efter årsagen. Tilstanden lige nu er deskriptiv, fremtiden er prædiktiv, og valg af handling er præskriptiv.",
+   "kilde": "FDA Datavisualisering 1, slide 12"
+  },
+  {
+   "emne": "forretningsanalyse",
+   "niveau": 2,
+   "q": "Et dashboard viser en linje over, hvor lang tid de seneste ti runder tog. Hvilken type dataanalyse er det?",
+   "valg": [
+    "Prædiktiv, for linjen viser en tendens over tid",
+    "Deskriptiv, for linjen viser kun det, der er sket",
+    "Præskriptiv, for ledelsen kan handle på linjen",
+    "Diagnosticerende, for linjen dækker flere runder"
+   ],
+   "svar": 1,
+   "forklaring": "En historisk linje beskriver. Den bliver først prædiktiv, når man modellerer frem i tiden. Mange kalder en tendens for prædiktiv, men øjet fortsætter bare linjen selv.",
+   "kilde": "FDA Datavisualisering 1, slide 12"
+  },
+  {
+   "emne": "forretningsanalyse",
+   "niveau": 2,
+   "q": "I Tableau samler du to tabeller med et join: et show med et honorar på 50.000 kr. og showets otte freelancere. Hvad viser SUM(honorar)?",
+   "valg": [
+    "50.000 kr., fordi honoraret hører til showet og kun tælles én gang",
+    "400.000 kr., fordi showets række gentages for hver freelancer",
+    "6.250 kr., fordi honoraret fordeles ligeligt på de otte freelancere",
+    "0 kr., fordi honorar og freelancer ligger i to forskellige tabeller"
+   ],
+   "svar": 1,
+   "forklaring": "Et join laver otte rækker med samme honorar, og summen bliver otte gange for stor. 50.000 kr. er det rigtige beløb, og det får man med en relationship, hvor tabellerne beholder hvert sit detaljeniveau.",
+   "kilde": "FDA Datavisualisering 11"
+  },
+  {
+   "emne": "forretningsanalyse",
+   "niveau": 2,
+   "q": "Du vil i Tableau se, om tourplaner bliver forsinkede hver sommer. Hvordan sætter du datofeltet op?",
+   "valg": [
+    "Som date value, så hver måned står for sig på tidslinjen",
+    "Som tekst, så månederne kan sorteres efter deres navn",
+    "Som measure, så månederne kan lægges sammen til en sum",
+    "Som date part, så samme måned samles på tværs af årene"
+   ],
+   "svar": 3,
+   "forklaring": "Date part samler alle juli-måneder og viser sæson. Date value viser juli 2026 og juli 2027 hver for sig og bruges til at se en udvikling, fx om processen bliver bedre.",
+   "kilde": "FDA Datavisualisering 5"
+  },
+  {
+   "emne": "forretningsanalyse",
+   "niveau": 2,
+   "q": "Du laver et left join i Tableau fra 39 cykeltællinger til en tabel med højst én regnmåling pr. dato. Fire datoer mangler en regnmåling. Hvad bliver resultatet?",
+   "valg": [
+    "39 rækker, hvor fire af dem har tomme regnfelter",
+    "35 rækker, hvor alle har både cykler og regn",
+    "35 rækker plus fire rækker med kun regndata",
+    "39 rækker, hvor manglende regn er sat til nul"
+   ],
+   "svar": 0,
+   "forklaring": "Et left join beholder alt fra venstre tabel. 35 rækker er resultatet af et inner join. Tomt er heller ikke det samme som nul: nul millimeter er en måling, tomt betyder, at man ikke ved det.",
+   "kilde": "FDA Datavisualisering 11"
+  },
+  {
+   "emne": "forretningsanalyse",
+   "niveau": 3,
+   "q": "Hvilken begrundelse giver jeres rapport for at fravælge emneområdet forretningsanalyse?",
+   "valg": [
+    "I spurgte kunden og fik afslag på at bruge deres salgsdata",
+    "I manglede undervisning i Tableau, da projektet gik i gang",
+    "I forventede ikke at få delt data om artister og omsætning",
+    "I vurderede, at kunden ikke ville bruge data i beslutninger"
+   ],
+   "svar": 2,
+   "forklaring": "Afsnit 3.3.1 taler om en forventning. Rapporten viser ikke, at I spurgte og fik nej, så sig det aldrig sådan. Kunden vil faktisk gerne være mere datadrevet.",
+   "kilde": "Rapport afsnit 3.3.1 og 4.3.2"
+  },
+  {
+   "emne": "forretningsanalyse",
+   "niveau": 3,
+   "q": "Forestil dig, at I laver et dashboard over freelancernes svar. Hvorfor bør det skille 'svarede ja' fra 'svarede ikke'?",
+   "valg": [
+    "Fordi GDPR forbyder at vise de to slags svar i samme tal",
+    "Fordi de, der ikke svarer, skal fjernes fra holdet med det samme",
+    "Fordi Tableau ikke kan tælle personer, der mangler et svar",
+    "Fordi tavshed tæller som ja, så ét samlet tal skjuler risikoen"
+   ],
+   "svar": 3,
+   "forklaring": "Efter fristen regnes en freelancer som ledig. Slås de to sammen, ser alt grønt ud, selv om ingen har bekræftet. Systemet kender forskellen og gemmer den som to forskellige tilstande.",
+   "kilde": "Rapport afsnit 7.1 og The Back Office, memberState.js"
+  },
+  {
+   "emne": "datavisualisering",
+   "niveau": 1,
+   "q": "Hvad siger gestaltloven om nærhed?",
+   "valg": [
+    "Ting, der ligner hinanden, opfattes som en gruppe",
+    "Ting, der står tæt sammen, opfattes som en gruppe",
+    "Ting, der er tættest på midten, ses altid først",
+    "Ting, der er store, opfattes altid som tættere på"
+   ],
+   "svar": 1,
+   "forklaring": "Nærhed handler om afstand. Ting, der ligner hinanden, er loven om lighed. På et dashboard skal et filter derfor stå ved den graf, det styrer.",
+   "kilde": "FDA Datavisualisering 9"
+  },
+  {
+   "emne": "datavisualisering",
+   "niveau": 1,
+   "q": "En korrelationsanalyse giver R² = 0,85. Hvad betyder det?",
+   "valg": [
+    "Der er 85 % sandsynlighed for en sammenhæng",
+    "85 % af punkterne ligger præcis på linjen",
+    "Modellen forklarer 85 % af variationen i Y",
+    "Y stiger med 0,85, hver gang X stiger med én enhed"
+   ],
+   "svar": 2,
+   "forklaring": "R² er forklaringsgraden. Sandsynlighed hører til p-værdien, og stigningen pr. enhed er linjens hældning. De tre blandes ofte sammen.",
+   "kilde": "FDA Datavisualisering 10"
+  },
+  {
+   "emne": "datavisualisering",
+   "niveau": 1,
+   "q": "Hvad er preattentive attributter i datavisualisering?",
+   "valg": [
+    "Visuelle træk, øjet opfatter, før man tænker over dem",
+    "Tekster, der forklarer læseren, hvad grafen handler om",
+    "Oplysninger, der først vises, når musen holdes over grafen",
+    "Interaktive filtre, som brugeren skal vælge, før data vises"
+   ],
+   "svar": 0,
+   "forklaring": "Det er fx farve, størrelse og længde. Tekst og tooltips kræver, at man læser aktivt, og er derfor ikke preattentive.",
+   "kilde": "FDA Datavisualisering 5 og 9"
+  },
+  {
+   "emne": "datavisualisering",
+   "niveau": 2,
+   "q": "Du vil i én graf vise ventetiden uge for uge, og hvor meget den varierer mellem artisterne. Hvilken graf viser begge dele?",
+   "valg": [
+    "En linje for det typiske med et bånd for spredningen",
+    "Et cirkeldiagram for hver uge med artisternes andele",
+    "Et stort tal med den gennemsnitlige ventetid i år",
+    "Søjler med den samlede ventetid for hver artist i år"
+   ],
+   "svar": 0,
+   "forklaring": "Linjen viser tid, og båndet viser forskellen mellem artister. Søjler pr. artist viser forskellen, men skjuler udviklingen. Et enkelt gennemsnit skjuler begge dele.",
+   "kilde": "FDA Datavisualisering 7"
+  },
+  {
+   "emne": "datavisualisering",
+   "niveau": 2,
+   "q": "En søjlegraf over huspriser går fra 80.000 til 82.000, og y-aksen starter ved 79.000. Hvorfor snyder grafen læseren?",
+   "valg": [
+    "Søjler må ikke bruges til priser, kun til antal og andele",
+    "Y-aksen skal altid slutte præcis ved den højeste værdi",
+    "Søjler læses på længden, så forskellen ser meget større ud",
+    "Prisen skal vises i procent, når den ændrer sig over tid"
+   ],
+   "svar": 2,
+   "forklaring": "Stigningen er 2,5 %, men søjlen ser tre gange så høj ud. En linjegraf kan godt starte et andet sted end nul, fordi den læses på hældningen, hvis det fremgår tydeligt.",
+   "kilde": "FDA Datavisualisering 9"
+  },
+  {
+   "emne": "datavisualisering",
+   "niveau": 2,
+   "q": "Du undersøger, om regn hænger sammen med antallet af cykler, og får R² = 0,161 og p = 0,173. Grænsen for statistisk sikkerhed er 0,05. Hvad viser tallene om sammenhængen?",
+   "valg": [
+    "Regn får omkring 16 % af cyklisterne til at lade cyklen stå",
+    "Data viser ikke en sikker sammenhæng mellem regn og cykler",
+    "Det er bevist, at regn slet ikke påvirker antallet",
+    "Sammenhængen er statistisk sikker, men den er ret svag"
+   ],
+   "svar": 1,
+   "forklaring": "p er over 0,05, så sammenhængen kan være tilfældig. Det beviser dog ikke, at regn er uden betydning. Du har blot ikke data nok til at påvise det. \"Sikker, men svag\" ville kræve en lav p-værdi.",
+   "kilde": "FDA Datavisualisering 10"
+  },
+  {
+   "emne": "datavisualisering",
+   "niveau": 2,
+   "q": "Et cirkeldiagram har 14 omtrent lige store andele. Hvilken graf gør det lettere at se, hvilken andel der er størst?",
+   "valg": [
+    "Et 3D-cirkeldiagram, hvor andelene træder frem",
+    "Et cirkeldiagram med en ny farve til hver andel",
+    "Et linjediagram, hvor andelene bliver forbundet",
+    "Sorterede søjler, hvor længderne kan sammenlignes"
+   ],
+   "svar": 3,
+   "forklaring": "Øjet er dårligt til at sammenligne vinkler, men godt til længder. 3D gør det værre, og en linje antyder en udvikling, som ikke findes mellem kategorier.",
+   "kilde": "FDA Datavisualisering 7"
+  },
+  {
+   "emne": "datavisualisering",
+   "niveau": 3,
+   "q": "Ventetiden falder måneden efter, at systemet er taget i brug. Hvad skal du undersøge, før du siger, at systemet er årsagen?",
+   "valg": [
+    "Om andet ændrede sig, fx færre shows i en stille sæson",
+    "Om R² er højere end 0,5, for så er årsagen bevist",
+    "Om grafen starter i nul, for ellers er faldet ikke ægte",
+    "Om faldet er større end det mål på 50 %, rapporten satte"
+   ],
+   "svar": 0,
+   "forklaring": "En tredje faktor som lavsæson kan give samme fald. En høj R² viser sammenhæng, men aldrig årsag. Sammenlign med samme måned året før, eller lad nogle artister starte senere.",
+   "kilde": "FDA Datavisualisering 9 og 10"
+  }
+ ],
+ "eksamen": [
+  {
+   "emne": "forretningsanalyse",
+   "type": "fravalg",
+   "q": "Der var tre emneområder. Hvorfor valgte I forretningsanalyse fra?",
+   "modelsvar": "Vi skulle vælge mindst to af tre områder. Vores problem var en proces, der gik i stå mellem mennesker, så forretningsprocesser var det oplagte førstevalg. Forretningsudvikling gav os forståelsen af kunden og strategien bag. Forretningsanalyse valgte vi fra, fordi vi ikke forventede at få adgang til data om artister, omsætning og andet fortroligt. Der var heller ingen målinger af selve processen. Set tilbage er begrundelsen for snæver. Den hviler på en forventning, og rapporten viser ikke, at vi spurgte. Og et dashboard om ventetid havde ikke krævet omsætningstal. Jeg synes stadig, at rækkefølgen er rigtig: først skal processen være digital, så opstår data, og så kan man analysere dem. Med The Back Office bliver der gemt tidspunkter for hvert trin. Derfor er et dashboard et naturligt næste skridt og ikke et område, vi afviser.",
+   "noegle": [
+    "Kravet var to af tre områder",
+    "Begrundelsen i 3.3.1: forventning om fortrolige data",
+    "Ærlig kritik: vi viser ikke, at vi spurgte",
+    "Procestider er ikke fortrolige som omsætning",
+    "Rækkefølge: digital proces først, analyse bagefter"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad ville I have spurgt kunden om?",
+     "a": "Om vi måtte få tidspunkter for ti tidligere tourplaner: hvornår de blev lavet, godkendt og sendt. Uden navne og beløb."
+    },
+    {
+     "q": "Kunne I have målt selv?",
+     "a": "Ja. Vi kunne have fulgt én runde og noteret tidspunkter i et regneark. Det havde givet en lille, men ægte før-måling."
+    }
+   ],
+   "faelde": "At sige \"vi måtte ikke få data\". Rapporten siger kun, at vi ikke forventede det."
+  },
+  {
+   "emne": "forretningsanalyse",
+   "type": "kobling",
+   "q": "Forestil dig, at I havde lavet et dashboard til The Bank Live. Hvad skulle det vise?",
+   "modelsvar": "I dag ville jeg lave to visninger, for der er to målgrupper. Koordinatoren skal vide, hvad der kræver handling nu. Ledelsen skal se, om processen bliver bedre over tid. Til koordinatoren ville jeg vise tre tal: hvor mange hold der er uafklarede, hvilke artister der er over fristen, og hvor mange freelancere der aktivt har svaret. Det sidste er vigtigt, fordi tavshed tæller som ja. Jeg ville vise 'svarede ja' og 'antaget ja' hver for sig, så risikoen ikke gemmes væk. Til ledelsen ville jeg vise gennemløbstiden pr. uge som en linje med et bånd for spredningen, for de få meget lange forløb er netop problemet. Data findes i The Back Offices egen database, som gemmer, hvornår en runde åbner, sendes og går til produktionen. Det er et bud, vi har ikke bygget det.",
+   "noegle": [
+    "To målgrupper, to visninger",
+    "Nøgletal: uafklarede hold, over frist, aktive svar, gennemløbstid",
+    "Skil \"ja\" fra \"antaget ja\"",
+    "Datakilde: The Back Offices egne tidspunkter",
+    "Hvert tal skal føre til en beslutning"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilket tal er vigtigst, hvis du kun må vise ét?",
+     "a": "Gennemløbstiden fra rundens start til produktionen har artisten. Den måler ventetiden, som er vores hovedfund."
+    },
+    {
+     "q": "Hvad er risikoen ved at vise agenternes svartid?",
+     "a": "Den kan opleves som overvågning og få folk til at godkende uden at læse. Så falder korrektheden, og den har veto hos os."
+    }
+   ],
+   "faelde": "At remse ti nøgletal op uden at sige, hvem der skal bruge dem til hvad."
+  },
+  {
+   "emne": "forretningsanalyse",
+   "type": "forklar",
+   "q": "Hvordan ville I få data fra jeres system ind i Tableau, og hvad skal man passe på?",
+   "modelsvar": "Jeg ville dele det i fire trin. Først kommer showdata ind i The Back Office fra SystemOne som en fil. Det findes allerede. Dernæst gemmer systemet tidspunkter, når folk godkender og sender. Det findes også. Tredje trin mangler: en læseadgang til Tableau. Det kunne være en visning i databasen uden navne og beløb eller et endpoint med statistik, som Tableau henter som JSON. Til sidst laver Tableau et dagligt udtræk, et extract, så rapporten ikke belaster driften. Man skal passe på, når tabeller kobles. Et show har mange freelancere. Bruger man et join, gentages showet for hver freelancer, og summen af honorarer bliver for høj. En relationship beholder hver tabel på sit eget niveau og undgår det. Og så skal nøgletallene defineres på skrift, så alle regner ens.",
+   "noegle": [
+    "SystemOne → fil → The Back Office → læseadgang → Tableau",
+    "Skeln mellem det, der findes, og det, der mangler",
+    "Live eller extract",
+    "Join gentager rækker, relationship gør ikke",
+    "Fjern navne og beløb, som ikke skal bruges"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på et left join og et inner join?",
+     "a": "Left join beholder alt fra den venstre tabel og viser tomt, hvor der ikke er match. Inner join beholder kun rækker med match i begge."
+    },
+    {
+     "q": "Hvorfor ikke lade Tableau læse direkte i databasen?",
+     "a": "Det kan man, men så binder rapporten sig til vores tabeller. Ændrer vi en tabel, går den i stykker. En visning eller et API er en aftalt grænse."
+    }
+   ]
+  },
+  {
+   "emne": "forretningsanalyse",
+   "type": "kritisk",
+   "q": "I har selv et krav om statistik i jeres kravspecifikation, men det er ikke bygget. Hvordan hænger det sammen med, at I fravalgte forretningsanalyse med data og dashboards?",
+   "modelsvar": "Det er rigtigt. Krav F25 siger, at vi skal kunne se gennemløbstid pr. runde, antal rettelser og antal rykkere, så målene i kvalitetsattributterne kan måles. Kravet er et Should, og i specifikationen for shows står det uden for scope. Vi prioriterede selve flowet først: import, godkendelse, bemanding og svar. Konsekvensen er, at vi har mål som fem arbejdsdage og halveret arbejdstid, men ikke et færdigt sted at aflæse dem. Det er en reel svaghed, for så kan vi ikke dokumentere effekten. Grundlaget er der dog delvist. Rundens tidspunkter bliver gemt, og historikken viser nogle optællinger. Rykkere bliver ikke registreret, fordi de sker på mail og telefon. I dag ville jeg have gjort en enkel måling af gennemløbstid til et Must, fordi hele vores argument handler om ventetid.",
+   "noegle": [
+    "F25: gennemløbstid, rettelser og rykkere, prioritet Should",
+    "Sat uden for scope i spec 002",
+    "Konsekvens: effekten kan ikke dokumenteres",
+    "Tidspunkter gemmes, rykkere gør ikke",
+    "I dag: enkel måling som Must"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan ville du måle, før systemet tages i brug?",
+     "a": "Notér start, godkendelse og afsendelse for én eller to almindelige runder. Så har vi en baseline at sammenligne med."
+    },
+    {
+     "q": "Er det et fravalg af metoden eller af kravet?",
+     "a": "Begge dele, men af forskellige grunde. Metoden faldt på forventet adgang til data. Kravet faldt på prioritering i udviklingen."
+    }
+   ],
+   "faelde": "At love, at systemet allerede kan måle effekten."
+  },
+  {
+   "emne": "datavisualisering",
+   "type": "forklar",
+   "q": "Vælg en graf til at vise ventetiden i tourplanprocessen, og begrund den ud fra teorien.",
+   "modelsvar": "Jeg ville vælge en linjegraf med uger på x-aksen og ventetid i dage på y-aksen. Linjen passer, fordi budskabet er en udvikling over tid. Rundt om linjen ville jeg lægge et bånd, der viser korteste og længste ventetid. Kunden fortæller, at en godkendelse kan tage fem minutter eller fem dage, og et gennemsnit alene ville skjule netop det. Jeg ville bruge medianen, så få ekstreme forløb ikke trækker tallet op. En tynd streg viser målet på fem arbejdsdage. Alt er gråt undtagen de uger, der ligger over målet. Farve er en preattentiv attribut, så øjet finder dem, før man læser. Forklaringen skriver jeg ved siden af linjen i stedet for i en boks langt væk, for det følger loven om nærhed. Titlen skal være konklusionen og ikke bare 'Ventetid'.",
+   "noegle": [
+    "Linje, fordi det er tid",
+    "Bånd for spredning, median frem for gennemsnit",
+    "Målstreg",
+    "Én farve til det vigtige: preattentiv attribut",
+    "Gestaltlov om nærhed brugt på tekst"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor ikke søjler?",
+     "a": "De kan godt bruges til få perioder. Ved mange uger bliver de tunge, og hældningen er sværere at se."
+    },
+    {
+     "q": "Hvilke gestaltlove bruger I i jeres BPMN-model?",
+     "a": "Indramning, for hver lane samler en rolle. Forbindelse, for pilene viser rækkefølgen. Lighed, for ens symboler betyder det samme."
+    }
+   ]
+  },
+  {
+   "emne": "datavisualisering",
+   "type": "korrekt?",
+   "q": "Lad os sige, at ventetiden falder 40 % måneden efter, I går i drift. Har I så bevist, at løsningen virker?",
+   "modelsvar": "Nej, ikke alene med det tal. Vi har set et sammenfald i tid, og det er ikke det samme som en årsag. Måneden kan være en stille sæson med færre shows. Koordinatoren kan have været ekstra opmærksom, fordi vi målte. Og kunden var allerede i december begyndt at lade produktionen skrive til holdene, så noget af faldet kan komme derfra. For at stå stærkere skal vi have en måling fra før, og vi skal sammenligne med noget rimeligt, for eksempel samme måned året før. Man kan også lade nogle artister starte senere og se, om forskellen følger systemet. Statistisk kan jeg regne på sammenhængen med R² og p-værdi, men de siger noget om styrke og sikkerhed. De siger ikke, hvad der er årsag. Vi har i dag ingen målt baseline, så det er dér, jeg ville begynde.",
+   "noegle": [
+    "Korrelation er ikke kausalitet",
+    "Andre forklaringer: sæson, opmærksomhed, nye aftaler",
+    "Baseline mangler",
+    "Sammenlign med samme periode eller gradvis opstart",
+    "R² og p-værdi siger ikke noget om årsag"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad fortæller R² dig?",
+     "a": "Hvor stor en del af variationen modellen forklarer. 0,16 betyder 16 %."
+    },
+    {
+     "q": "Og p-værdien?",
+     "a": "Hvor sandsynligt det er at se så stor en sammenhæng, hvis der ingen er. Under 0,05 kalder man den normalt signifikant."
+    }
+   ],
+   "faelde": "At svare ja, fordi tallet er stort."
+  },
+  {
+   "emne": "datavisualisering",
+   "type": "kritisk",
+   "q": "Hvordan kan man manipulere med grafer, og har I selv gjort det?",
+   "modelsvar": "Man kan afkorte y-aksen, så en lille forskel ligner en stor. Man kan vælge de tal, der passer, og udelade resten. Man kan også bruge en forkert form, for eksempel et cirkeldiagram, der summer til mere end 100 procent. Og man kan bruge ord, der farver tallet. Vi har ikke lavet grafer over data, men vi har et tal, der kan misforstås. Vi skriver, at processen reduceres med 45 procent. Det er antal aktiviteter i vores model, fra 22 til 12. En læser kan tro, at det er tid, og tid har vi ikke målt. Vores mål var desuden 50 procent, og den afvigelse kommenterer rapporten ikke. Det er ikke ment som snyd, men vi burde have skrevet begge dele tydeligt. Reglen, jeg tager med, er at skrive, hvad tallet måler, og hvad det ikke måler.",
+   "noegle": [
+    "Afkortet akse, cherry picking, forkert form, ladede ord",
+    "45 % er aktiviteter og ikke tid",
+    "Målet på 50 % blev ikke nået",
+    "Skriv, hvad tallet måler"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Er det altid forkert, at en akse ikke starter i nul?",
+     "a": "Nej. Søjler skal starte i nul, fordi de læses på længden. En linje læses på hældningen og må starte et andet sted, hvis det er tydeligt."
+    },
+    {
+     "q": "Hvad er cherry picking?",
+     "a": "At vælge de data, der støtter budskabet. Hvis vi kun viste den runde, der gik bedst, ville det være det."
+    }
+   ]
+  }
+ ]
+}

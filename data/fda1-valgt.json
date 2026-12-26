@@ -1,0 +1,1937 @@
+{
+ "emner": [
+  {
+   "id": "bmc",
+   "titel": "Business Model Canvas (AS-IS)",
+   "status": "valgt",
+   "kort": "BMC viser på én side, hvordan en organisation skaber, leverer og fanger værdi, fordelt på ni byggeklodser.",
+   "hvad": "BMC er en visuel skabelon fra Osterwalder og Pigneur. Den deler en forretningsmodel op i ni felter, der hænger sammen: hvem kunden er, hvad kunden får, hvordan det leveres, og hvordan pengene løber. En AS-IS-version beskriver kun forretningen, som den er i dag. Nye idéer hører til i en TO-BE.",
+   "bruges_til": "Man bruger den til hurtigt at forstå en forretning og få et fælles sprog, før man ændrer noget. Den er også input til styrker og svagheder i SWOT.",
+   "saadan": [
+    "1 Value Propositions: hvilken værdi får kunden?",
+    "2 Customer Segments: hvem skaber vi værdi for, både betalende og brugere?",
+    "3 Channels: hvordan når vi kunden og leverer?",
+    "4 Customer Relationships: hvilken relation har vi?",
+    "5 Revenue Streams: hvad betales der for?",
+    "6 Key Activities: hvad skal vi gøre?",
+    "7 Key Resources: hvad skal vi have?",
+    "8 Key Partnerships: hvem er vi afhængige af?",
+    "9 Cost Structure: hvad koster det?",
+    "Til sidst: ryd op til 2-3 vigtige noter pr. felt, og tjek at alle noter hænger sammen med noget i de andre felter"
+   ],
+   "begreber": [
+    {
+     "term": "Value Propositions",
+     "def": "Den samling af fordele, der gør, at kunden vælger netop denne virksomhed. Ikke bare en liste over ydelser."
+    },
+    {
+     "term": "Customer Segments",
+     "def": "De grupper, virksomheden skaber værdi for. To grupper er hvert sit segment, når de kræver forskelligt tilbud, kanal eller relation."
+    },
+    {
+     "term": "Channels",
+     "def": "Vejene til kunden, fra kunden bliver opmærksom, til varen er leveret og følges op."
+    },
+    {
+     "term": "Customer Relationships",
+     "def": "Den type relation, virksomheden har til et segment, fx personlig kontakt eller selvbetjening."
+    },
+    {
+     "term": "Revenue Streams",
+     "def": "De indtægter, der kommer fra et kundesegment, fx salg, abonnement eller provision."
+    },
+    {
+     "term": "Key Activities",
+     "def": "De vigtigste ting, virksomheden skal gøre, for at modellen fungerer."
+    },
+    {
+     "term": "Key Resources",
+     "def": "De vigtigste ting, virksomheden skal have: fysiske, intellektuelle, menneskelige eller finansielle."
+    },
+    {
+     "term": "Key Partnerships",
+     "def": "Netværket af leverandører og partnere, som får modellen til at fungere."
+    },
+    {
+     "term": "Cost Structure",
+     "def": "De vigtigste omkostninger ved at drive forretningsmodellen."
+    },
+    {
+     "term": "Brokerage fee",
+     "def": "Provision for at formidle en aftale mellem to parter, som en ejendomsmægler får. The Bank Lives indtægt ligner denne type."
+    },
+    {
+     "term": "Orphan (forældreløs note)",
+     "def": "En note i en BMC, der ikke hænger sammen med noget i de andre felter. Den skal kobles på eller fjernes."
+    },
+    {
+     "term": "Flersidet platform",
+     "def": "En forretningsmodel, der betjener to eller flere afhængige kundegrupper, fx kortholdere og butikker ved kreditkort."
+    }
+   ],
+   "fordele": [
+    "Giver overblik på én side",
+    "Skaber et fælles sprog i en gruppe eller virksomhed",
+    "Viser, hvordan felterne påvirker hinanden",
+    "Kan bruges til både nutid og fremtid"
+   ],
+   "ulemper": [
+    "Er et øjebliksbillede og bliver hurtigt forældet",
+    "Viser ikke konkurrenter og omverden",
+    "Går ikke i dybden med kunden eller processerne",
+    "Fakta og gæt ser ens ud, hvis man ikke markerer dem"
+   ],
+   "foelger_op": [
+    {
+     "id": "swot",
+     "tekst": "BMC er input til den interne del: styrker og svagheder."
+    },
+    {
+     "id": "vpc",
+     "tekst": "Går i dybden med værditilbuddet og kunden, som BMC kun beskriver kort."
+    },
+    {
+     "id": "bm-environment",
+     "tekst": "Tilføjer omverdenen, som BMC ikke viser."
+    },
+    {
+     "id": "bmc-to-be",
+     "tekst": "Bruger samme skabelon til den fremtidige forretningsmodel."
+    }
+   ],
+   "eksempel": "Ønskeskyen fra undervisningen: Brugerne laver gratis ønskelister, men det er partnerbutikkerne, der betaler. BMC'en gør det synligt, at brugeren og den betalende kunde er to forskellige grupper.",
+   "vores": {
+    "hvor": "Rapport afsnit 4.2 og 7.4, Bilag 5",
+    "gjorde": "Vi lavede en BMC AS-IS for The Bank Live. Den viste, at det er en agentmodel: Artisten er kunden, fordi artisten vælger bureauet og i praksis betaler provisionen. Arrangører, festivaler og spillesteder blev derfor nøglepartnere. Vi fandt også, at gratis rådgivning koster noget uden at give en direkte indtægt, men gør artisten mere attraktiv. I 7.4 vurderede vi, at vores TO-BE-proces ikke ændrer forretningsmodellen.",
+    "korrekt": [
+     "Alle ni felter er udfyldt, og modellen er tydeligt AS-IS uden nye idéer",
+     "Segment, værditilbud og indtægt hænger sammen: artist, formidling af koncerter, provision",
+     "Modellen blev brugt til at afgøre et reelt spørgsmål: Er kunden artisten eller arrangøren?",
+     "Den viste, at personlig kontakt er kernen, og det blev en regel for løsningen"
+    ],
+    "kritik": [
+     {
+      "punkt": "SystemOne står kun under Channels og er skjult som software i omkostningerne.",
+      "forsvar": "Ja, det er den vigtigste rettelse. SystemOne er hovedsystemet, så det burde stå som nøgleressource, og leverandøren som nøglepartner. Vi peger selv på afhængigheden som trussel i SWOT'en."
+     },
+     {
+      "punkt": "Noten 'Gensidig pitch og forhandling' ligger under Key Partnerships.",
+      "forsvar": "Det er en fejl. Det er en aktivitet og hører til i Key Activities. De tre andre noter i feltet er rigtige partnere."
+     },
+     {
+      "punkt": "De cirka 500 freelancere er ikke synlige, selvom projektet handler om dem.",
+      "forsvar": "De er kun med indirekte i værditilbuddet om at koordinere musikere og crew. I dag ville vi sætte dem under Key Partnerships."
+     },
+     {
+      "punkt": "Der er kun ét segment, selvom arrangøren også får værdi.",
+      "forsvar": "Man kan godt argumentere for en flersidet model. Vi valgte den part, der vælger bureauet og betaler provisionen. Arrangøren er stadig med, bare som partner."
+     },
+     {
+      "punkt": "Rapporten siger, at tourplanprocessen ikke indgår direkte i modellen, men koordinering af showdage står som værditilbud.",
+      "forsvar": "Formuleringen i 7.4 er upræcis, men samme afsnit siger også, at processen kan ses som en underproces af værditilbuddet eller nøgleaktiviteterne. Det er den rigtige læsning. Vi ændrer, hvordan det leveres, ikke hvad kunden får eller betaler for."
+     },
+     {
+      "punkt": "Værditilbuddene er skrevet som ydelser og ikke som fordele for artisten.",
+      "forsvar": "Rigtigt. Der står, hvad The Bank Live gør, ikke hvilket problem det løser. Et Value Proposition Canvas ville have hjulpet os med det."
+     },
+     {
+      "punkt": "Der står 15-20 % i provision, men tallet har ingen kildehenvisning.",
+      "forsvar": "Det er rigtigt. Tallet står kun i Bilag 5, og jeg kan ikke pege på et sted i interviewet, hvor det bliver sagt. Vi burde have skrevet kilden på eller markeret det som en antagelse. Konklusionen om, at artisten betaler, hænger ikke på det præcise tal."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag05-bmc.jpg"
+   ],
+   "kilder": [
+    "FDA 1. Intro og BMC AS-IS, slide 9-25",
+    "Business Model Generation s. 20-41",
+    "Designing Crystal Clear Business Model Canvases",
+    "Rapport afsnit 4.2 og 7.4, Bilag 5"
+   ],
+   "fag": "FDA"
+  },
+  {
+   "id": "swot",
+   "titel": "SWOT-analyse",
+   "status": "valgt",
+   "kort": "SWOT samler virksomhedens situation i interne styrker og svagheder og eksterne muligheder og trusler.",
+   "hvad": "SWOT er en situationsanalyse. Styrker og svagheder er interne forhold, som virksomheden selv kan gøre noget ved. Muligheder og trusler er eksterne forhold, som virksomheden ikke kan styre. SWOT er en opsamling på andre analyser og ikke en strategi, så der må ikke stå løsninger i den.",
+   "bruges_til": "Den samler op på nutiden og giver et fælles billede af, hvad man skal holde fast i, forbedre, udnytte og passe på. Den er grundlaget for TOWS.",
+   "saadan": [
+    "Vælg niveau: hele virksomheden, et produkt eller en proces",
+    "Find styrker og svagheder ud fra fx BMC og interview",
+    "Find muligheder og trusler ud fra en omverdensanalyse, fx PESTEL, Porter eller Business Model Environment",
+    "Skriv korte, faktabaserede punkter, og giv dem numre",
+    "Test hvert punkt: Kan virksomheden selv styre det? Ja er internt, nej er eksternt",
+    "Prioritér punkterne, før I går videre til TOWS"
+   ],
+   "begreber": [
+    {
+     "term": "Styrke (Strength)",
+     "def": "Et internt forhold, som virksomheden er bedre til end konkurrenterne, og som kunden har gavn af."
+    },
+    {
+     "term": "Svaghed (Weakness)",
+     "def": "Et internt forhold, der holder virksomheden tilbage, men som den selv kan gøre noget ved."
+    },
+    {
+     "term": "Mulighed (Opportunity)",
+     "def": "En positiv udvikling uden for virksomheden, som den kan udnytte. Ikke en idé til, hvad man kunne gøre."
+    },
+    {
+     "term": "Trussel (Threat)",
+     "def": "Et forhold uden for virksomheden, der kan arbejde imod dens mål."
+    },
+    {
+     "term": "Intern og ekstern",
+     "def": "Interne forhold kan virksomheden selv påvirke. Eksterne forhold må den reagere på."
+    },
+    {
+     "term": "Relativ styrke",
+     "def": "En styrke tæller kun, hvis man er bedre end konkurrenterne. Er alle lige gode, er det ikke en styrke."
+    },
+    {
+     "term": "Medvind og modvind",
+     "def": "Lærebogens billede: Muligheder giver medvind, og trusler giver modvind."
+    },
+    {
+     "term": "Helpful og harmful",
+     "def": "Styrker og muligheder hjælper virksomheden. Svagheder og trusler skader den."
+    },
+    {
+     "term": "Executive summary",
+     "def": "En kort opsamling for beslutningstagere. SWOT er en opsamling på situationsanalysen og ikke selve analysen."
+    }
+   ],
+   "fordele": [
+    "Enkel og kendt af de fleste",
+    "Samler mange analyser i ét billede",
+    "God til at skabe dialog",
+    "Viser forskellen på det, man kan styre, og det, man må reagere på"
+   ],
+   "ulemper": [
+    "Rangordner ikke punkterne af sig selv",
+    "Bliver let subjektiv",
+    "Er kun så god som de analyser, der ligger bag",
+    "Giver ikke selv en løsning"
+   ],
+   "foelger_op": [
+    {
+     "id": "prioriteringsmatrix",
+     "tekst": "Sorterer punkterne, så man kan nøjes med de vigtigste."
+    },
+    {
+     "id": "tows",
+     "tekst": "Kombinerer punkterne til strategier."
+    },
+    {
+     "id": "bm-environment",
+     "tekst": "Bør ligge før SWOT og give fakta til muligheder og trusler."
+    }
+   ],
+   "eksempel": "Fra lærebogen: Hvis alle biler i en klasse har fire stjerner i en crashtest, er sikkerhed ikke en styrke for nogen af dem. Har én bil fem stjerner, er det en styrke for den.",
+   "vores": {
+    "hvor": "Rapport afsnit 4.3, Bilag 6",
+    "gjorde": "Vi lavede en SWOT med tre temaer: brand og marked, digital modenhed og processen for availability og tourplaner. Den har 5 styrker, 8 svagheder, 3 muligheder og 7 trusler. Den viste, at SystemOne både samler data og gør virksomheden afhængig af leverandøren, og at de manuelle processer er blevet en svaghed i sig selv.",
+    "korrekt": [
+     "Interne og eksterne punkter er i hovedsagen placeret rigtigt",
+     "Punkterne er konkrete og har tal og eksempler fra interviewet",
+     "Punkterne har numre, så TOWS kan henvise til dem",
+     "Rapporten siger ærligt, at der ikke ligger en systematisk omverdensanalyse bag"
+    ],
+    "kritik": [
+     {
+      "punkt": "Muligheder og trusler bygger kun på kundeinterviewet.",
+      "forsvar": "Ja, det er den største svaghed, og vi skriver det selv i 4.3.1. I dag ville vi lave en lille Business Model Environment først, så påstandene om markedet var undersøgt og ikke kun fortalt."
+     },
+     {
+      "punkt": "O3 er formuleret som en mangel: SystemOne har ikke et API i dag.",
+      "forsvar": "Formuleringen er uheldig, for den ligner en trussel. Muligheden er, at leverandøren har et API på sin plan for 2027. Lærebogen tillader ventede forhold, men vi burde have skrevet det sådan."
+     },
+     {
+      "punkt": "O6 om konkurrenten United er ikke en tendens i omverdenen.",
+      "forsvar": "Enig. Den fortæller mere, at vores styrke S2 er relativ til en konkurrent. Den burde have stået som begrundelse dér."
+     },
+     {
+      "punkt": "Rapporten siger, at flere styrker også er svagheder og trusler. Det må man ikke.",
+      "forsvar": "Det er to forskellige forhold. At data er samlet, er internt. At leverandøren bestemmer over systemet, er eksternt. Teksten burde have skilt dem ad."
+     },
+     {
+      "punkt": "Rapporten nævner ønsket om optimering som en stor styrke, men det står ikke som en styrke i bilaget.",
+      "forsvar": "Det er en uoverensstemmelse. Et ønske er heller ikke en rigtig styrke. Den vigtigste styrke er S1, de tætte relationer, og den burde have været fremhævet."
+     },
+     {
+      "punkt": "Der er huller i nummereringen, fx mangler O2 og T7.",
+      "forsvar": "Det er en formel fejl uden betydning for indholdet. Vi burde have nummereret om."
+     },
+     {
+      "punkt": "Leverandøren har selv availability på sin plan (Bilag 25), men det står ikke i SWOT'en.",
+      "forsvar": "Det burde have været med. SystemOne skrev, at de vil lave en funktion, hvor man kan se, hvem der er ledig, og hvor folk kan sige ja eller nej. Det er en mulighed for The Bank Live, men en trussel mod vores løsnings levetid. Der er ingen dato på, og aftalen om ansvar er nødvendig uanset hvilket system de bruger."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag06-swot.jpg"
+   ],
+   "kilder": [
+    "FDA 3. Business Model patterns, situationsanalyse og strategi, slide 4-7",
+    "Moderne markedsføring, 5. udg., kap. 11, s. 259-266",
+    "Rapport afsnit 4.3, Bilag 6"
+   ],
+   "fag": "FDA"
+  },
+  {
+   "id": "prioriteringsmatrix",
+   "titel": "Prioriteringsmatrix",
+   "status": "valgt",
+   "kort": "Prioriteringsmatricer sorterer SWOT-punkterne, så man kun arbejder videre med de vigtigste.",
+   "hvad": "En SWOT siger ikke selv, hvilke punkter der er vigtigst. Derfor bruger man matricer. De interne punkter vurderes på vigtighed og præstation. De eksterne punkter vurderes på sandsynlighed og konsekvens, med én matrix til muligheder og én til trusler.",
+   "bruges_til": "Man bruger dem mellem SWOT og TOWS til at udvælge de få punkter, strategien skal bygge på. De gør også prioriteringen synlig, så andre kan være uenige på et oplyst grundlag.",
+   "saadan": [
+    "Tag alle interne punkter, og spørg: Hvor vigtigt er det for kunden, og klarer vi det godt eller dårligt?",
+    "Placér dem i et af fire felter: klart indsatsområde, fortsæt det gode arbejde, ikke høj prioritering eller mulig besparelse",
+    "Tag mulighederne: Hvor sandsynlige og hvor attraktive er de?",
+    "Tag truslerne: Hvor sandsynlige og hvor alvorlige er de?",
+    "Skriv kort, hvorfor hvert punkt ligger, hvor det ligger",
+    "Vælg de 2-3 vigtigste pr. felt til TOWS, og opdatér matricen, hvis I lærer noget nyt"
+   ],
+   "begreber": [
+    {
+     "term": "Vigtighed og præstation",
+     "def": "De to akser for interne punkter: Hvor meget betyder det for kunden, og hvor godt klarer virksomheden det?"
+    },
+    {
+     "term": "Sandsynlighed og konsekvens",
+     "def": "De to akser for eksterne punkter: Hvor sandsynligt er det, og hvor meget betyder det, hvis det sker?"
+    },
+    {
+     "term": "Klart indsatsområde",
+     "def": "En svaghed med stor vigtighed. Her skal man sætte ind først."
+    },
+    {
+     "term": "Fortsæt det gode arbejde",
+     "def": "En styrke med stor vigtighed. Den skal man holde fast i."
+    },
+    {
+     "term": "Ikke høj prioritering",
+     "def": "En svaghed med lille vigtighed. Den kan vente."
+    },
+    {
+     "term": "Mulig besparelse (overkilling)",
+     "def": "En styrke med lille vigtighed. Måske bruger man for mange kræfter på noget, kunden ikke lægger vægt på."
+    },
+    {
+     "term": "Mulighedsmatrix",
+     "def": "Sorterer muligheder efter sandsynlighed og efter, hvor attraktive de er."
+    },
+    {
+     "term": "Trusselsmatrix",
+     "def": "Sorterer trusler efter sandsynlighed og efter, hvor alvorlige de er."
+    }
+   ],
+   "fordele": [
+    "Tvinger gruppen til at vælge",
+    "Gør prioriteringen synlig for andre",
+    "Hurtig at lave",
+    "Fører direkte videre til TOWS"
+   ],
+   "ulemper": [
+    "Placeringen er et skøn",
+    "Kun to trin på hver akse, så nuancer forsvinder",
+    "Vigtighed skal ses med kundens øjne, og det kræver viden om kunden",
+    "Virker ikke, hvis næsten alt bliver vurderet som vigtigt"
+   ],
+   "foelger_op": [
+    {
+     "id": "tows",
+     "tekst": "Bruger de udvalgte punkter til at lave strategier."
+    },
+    {
+     "id": "situationsanalyse",
+     "tekst": "Mangler man viden om, hvad kunden synes er vigtigt, må man tilbage og undersøge det."
+    },
+    {
+     "id": "five-whys",
+     "tekst": "En rodårsagsanalyse kan vise, at et punkt er vigtigere, end man først troede."
+    }
+   ],
+   "eksempel": "Et hotel har en meget dyr reception med guld og marmor, men gæsterne går kun op i hurtig check-in. Receptionen er en styrke med lille vigtighed: mulig besparelse. Langsom check-in er et klart indsatsområde. (Eget eksempel)",
+   "vores": {
+    "hvor": "Rapport afsnit 4.3.5, Bilag 6 og 6.1",
+    "gjorde": "Vi brugte undervisningens tre matricer med symboler. Bilag 6.1 viser, hvad hvert symbol betyder, og symbolerne er sat på sedlerne i SWOT'en i Bilag 6. Seks svagheder blev klare indsatsområder: W1, W2, W3, W4, W5 og W7. O1 blev den vigtigste mulighed. T3 og T4 blev de vigtigste trusler.",
+    "korrekt": [
+     "Vi valgte de rigtige matricer til interne og eksterne punkter",
+     "Akserne er brugt rigtigt",
+     "Alle 23 punkter er vurderet",
+     "De højest prioriterede trusler, T3 og T4, går igen i fem af vores elleve strategier"
+    ],
+    "kritik": [
+     {
+      "punkt": "Alle fem styrker fik samme placering, og 11 af 13 interne punkter blev vurderet som vigtige.",
+      "forsvar": "Så sorterer matricen ikke meget. Vi var for forsigtige. I dag ville vi tvinge os selv til højst at vælge tre punkter pr. felt."
+     },
+     {
+      "punkt": "W8, at koordinatoren er uundværlig, blev nedprioriteret. Senere blev det en rodårsag.",
+      "forsvar": "Ja. Matricen blev lavet tidligt, og BPMN og 5 Whys viste os først senere, hvor alvorligt det var. Vi burde være gået tilbage og have opdateret den."
+     },
+     {
+      "punkt": "W6 og O6 har lav prioritet, men bliver brugt i TOWS.",
+      "forsvar": "Det er ikke konsekvent. Enten skulle de have haft højere prioritet, eller også skulle de være udeladt. W6 burde have ligget højere, for det handler om systemer, der ikke taler sammen."
+     },
+     {
+      "punkt": "GDPR (T5) står som mindre alvorlig med lille sandsynlighed.",
+      "forsvar": "Den blev vurderet ud fra at læse mails automatisk, som vi ikke endte med. Løsningen skal gemme kontaktdata på cirka 500 freelancere, så i dag ville vi placere den højere."
+     },
+     {
+      "punkt": "Man kan ikke se punkterne i selve matricen, og der er ingen begrundelser.",
+      "forsvar": "Man skal koble to bilag for at læse den. I dag ville vi skrive numrene ind i felterne og give hvert valg en kort begrundelse."
+     },
+     {
+      "punkt": "Vigtighed skal vurderes med kundens øjne. Hvis øjne brugte I?",
+      "forsvar": "Det står ikke i bilaget, og det er en mangel. Vurderingen er gruppens egen, og grundlaget er interviewet med koordinatoren. Vi har ikke spurgt artister eller freelancere."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag06-1-prioriteringsmatrix.jpg",
+    "bilag06-swot.jpg"
+   ],
+   "kilder": [
+    "FDA 3, slide 8-9",
+    "Moderne markedsføring, 5. udg., kap. 11, s. 266-268",
+    "Rapport afsnit 4.3.5, Bilag 6 og 6.1"
+   ],
+   "fag": "FDA"
+  },
+  {
+   "id": "tows",
+   "titel": "TOWS-matrix",
+   "status": "valgt",
+   "kort": "TOWS gør en SWOT til handling ved at kombinere interne og eksterne punkter til strategier.",
+   "hvad": "TOWS bruger de samme punkter som SWOT, men stiller dem over for hinanden. Styrker og svagheder krydses med muligheder og trusler, så man får fire felter med strategier. SWOT samler op på nutiden, mens TOWS er overgangen fra AS-IS til TO-BE.",
+   "bruges_til": "Man bruger den til at komme fra analyse til konkrete forslag og til at vise, hvilke fund hvert forslag bygger på.",
+   "saadan": [
+    "Vælg de 2-3 vigtigste punkter fra hvert SWOT-felt",
+    "Styrker + muligheder (maxi/maxi): Brug styrker til at gribe muligheder",
+    "Svagheder + muligheder (mini/maxi): Reducér svagheder for at kunne gribe muligheder",
+    "Styrker + trusler (maxi/mini): Brug styrker til at dæmpe trusler",
+    "Svagheder + trusler (mini/mini): Reducér svagheder for at undgå trusler",
+    "Skriv koderne på hver strategi, fx W3+T4",
+    "Vurdér strategierne op mod målgruppe, værdier og økonomi"
+   ],
+   "begreber": [
+    {
+     "term": "Maxi/maxi (SO)",
+     "def": "Brug virksomhedens styrker til at få mest muligt ud af mulighederne."
+    },
+    {
+     "term": "Mini/maxi (WO)",
+     "def": "Gør svaghederne mindre, så man kan udnytte mulighederne."
+    },
+    {
+     "term": "Maxi/mini (ST)",
+     "def": "Brug styrkerne til at gøre truslerne mindre farlige."
+    },
+    {
+     "term": "Mini/mini (WT)",
+     "def": "Gør svaghederne mindre, så truslerne ikke rammer så hårdt. En defensiv strategi."
+    },
+    {
+     "term": "Strategiværktøj",
+     "def": "Et værktøj, der fører til valg og handling. TOWS er et strategiværktøj, SWOT er en situationsanalyse."
+    },
+    {
+     "term": "Sporbarhed",
+     "def": "At man kan følge en strategi tilbage til de fund, den bygger på. I TOWS sker det med koder som S1+O1."
+    },
+    {
+     "term": "Hovedgreb",
+     "def": "Vores ord for de fire samlede retninger, som de elleve strategier blev til."
+    },
+    {
+     "term": "Fast stop",
+     "def": "Vores strategi W4+T3: Runden slutter til tiden. Det afklarede sendes ud, og resten venter til næste runde."
+    }
+   ],
+   "fordele": [
+    "Bygger bro fra analyse til handling",
+    "Man kan se, hvad hver strategi bygger på",
+    "Tvinger en til at se internt og eksternt sammen",
+    "Giver flere typer strategier, både offensive og defensive"
+   ],
+   "ulemper": [
+    "Arver alle fejl fra SWOT'en",
+    "Kan give mange strategier uden rangordning",
+    "Siger intet om pris, tid eller ansvar",
+    "Resultatet er forslag og ikke færdige svar"
+   ],
+   "foelger_op": [
+    {
+     "id": "bmc-to-be",
+     "tekst": "I undervisningen fører TOWS videre til en ny forretningsmodel."
+    },
+    {
+     "id": "bm-patterns",
+     "tekst": "Kan give idéer til, hvordan strategien bliver til en forretningsmodel."
+    },
+    {
+     "id": "gap",
+     "tekst": "Hos os viste gap-analysen, hvad der skulle til for at komme fra nu til ønsket tilstand."
+    },
+    {
+     "id": "bpmn",
+     "tekst": "Vores fire hovedgreb blev til TO-BE-processen."
+    }
+   ],
+   "eksempel": "Fra vores bilag: Svagheden 'ingen fast måde at tjekke availability' (W3) og truslen 'fejl i datoer rammer freelancerne' (T4) giver strategien: en fast status, hvor freelancere accepterer eller afviser en dato. I rapporten blev det til et svar via link.",
+   "vores": {
+    "hvor": "Rapport afsnit 4.3.5, Bilag 7",
+    "gjorde": "Vi lavede elleve strategier: 3 maxi/maxi, 1 mini/maxi, 2 maxi/mini og 5 mini/mini. Vi samlede dem i fire hovedgreb: bevar den nære kontakt, brug SystemOne som eneste datakilde med CSV nu og måske API senere, flyt afstemningen af hold til produktionen, og lad freelancere svare via link i en runde med fast stop.",
+    "korrekt": [
+     "Hver strategi kobler mindst ét internt punkt med ét eksternt",
+     "Alle fire felter er brugt",
+     "De to vigtigste trusler, T3 og T4, indgår i fem strategier",
+     "Der er en plan, hvis API'et ikke kommer (W1+T1)",
+     "De fire hovedgreb kan genfindes i TO-BE-processen"
+    ],
+    "kritik": [
+     {
+      "punkt": "Bilaget viser alle SWOT-punkter og ikke de 2-3 vigtigste pr. felt.",
+      "forsvar": "Ja, så man kan ikke se udvælgelsen. Den ses kun ved, at otte punkter ikke bliver brugt. I dag ville vi kun vise de udvalgte."
+     },
+     {
+      "punkt": "Fem af elleve strategier er mini/mini. Er det ikke defensivt?",
+      "forsvar": "Jo. Det passer til opgaven, for vi skulle rette en sårbar proces. Skulle The Bank Live vokse, burde der have været flere strategier, der bygger på mulighederne."
+     },
+     {
+      "punkt": "Strategierne er ikke rangeret.",
+      "forsvar": "Vi grupperede dem i fire hovedgreb, men sagde ikke, hvad der giver mest. I dag ville vi vurdere effekt og indsats for hver."
+     },
+     {
+      "punkt": "Flere af strategierne ligner krav til et system.",
+      "forsvar": "Det er rigtigt, og det skyldes, at vi brugte TOWS på en proces og ikke på hele virksomheden. For hele virksomheden skulle de være bredere."
+     },
+     {
+      "punkt": "W3+T4 vil væk fra antagelser, men i TO-BE gælder tavshed stadig som ja.",
+      "forsvar": "Kunden ønskede at beholde reglen, da vi viste løsningen på midtvejsmødet. Forskellen er, at der nu er et link, en frist og en synlig status, så man kan se, om nogen har svaret."
+     },
+     {
+      "punkt": "S2+O6 bygger på den lavest prioriterede mulighed.",
+      "forsvar": "Den strategi kunne vi have undværet. Pointen om én datakilde er allerede dækket af S2+T4."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag07-tows.jpg"
+   ],
+   "kilder": [
+    "FDA 3, slide 14-16",
+    "Moderne markedsføring, 5. udg., kap. 11, s. 268-269",
+    "Rapport afsnit 4.3.5, Bilag 7"
+   ],
+   "fag": "FDA"
+  },
+  {
+   "id": "moscow",
+   "titel": "MoSCoW-prioritering",
+   "status": "valgt",
+   "kort": "MoSCoW sorterer ønsker i Must, Should, Could og Won't, så alle ved, hvad der skal med, og hvad der kan vente.",
+   "hvad": "MoSCoW er en prioriteringsmetode med fire grupper. Must er det, der skal med, for at leverancen lykkes. Should er vigtigt, men ikke afgørende. Could er rart at have. Won't er det, man er enige om ikke at tage med denne gang. Metoden bruges mest til krav i systemudvikling, men vi brugte den også til at vælge analysemetoder.",
+   "bruges_til": "Den bruges til at afstemme forventninger og styre omfanget, når man ikke kan nå alt.",
+   "saadan": [
+    "Skriv alle ønsker eller krav op",
+    "Bliv enige om kriterierne, fx værdi, tid og risiko",
+    "Spørg ved hver: Er leverancen mislykket uden den? Så er den Must",
+    "Fordel resten i Should og Could",
+    "Skriv også ned, hvad der er Won't, så det er et bevidst fravalg",
+    "Tag listen op igen, når I lærer noget nyt"
+   ],
+   "begreber": [
+    {
+     "term": "Must have",
+     "def": "Skal med. Mangler det, er leverancen mislykket eller kan ikke bruges."
+    },
+    {
+     "term": "Should have",
+     "def": "Vigtigt, men leverancen virker stadig uden, måske med en midlertidig løsning."
+    },
+    {
+     "term": "Could have",
+     "def": "Rart at have. Det første, der ryger, hvis tiden bliver knap."
+    },
+    {
+     "term": "Won't have",
+     "def": "Aftalt ikke at være med i denne omgang. Det kan godt komme senere."
+    },
+    {
+     "term": "Scope",
+     "def": "Omfanget af det, man har aftalt at lave. MoSCoW hjælper med at holde det fast."
+    },
+    {
+     "term": "Kriterier",
+     "def": "De grunde, man prioriterer efter. MoSCoW giver kun grupperne, kriterierne skal man selv skrive ned."
+    }
+   ],
+   "fordele": [
+    "Let at forstå for både kunder og udviklere",
+    "Gør fravalg synlige og bevidste",
+    "Hjælper med at holde fast i omfanget",
+    "Viser, hvad der ryger først, når tiden er knap"
+   ],
+   "ulemper": [
+    "Alt har det med at ende i Must",
+    "Viser ikke, hvorfor noget er vigtigt",
+    "Ingen rækkefølge inde i den enkelte gruppe",
+    "Bliver hurtigt forældet, hvis den ikke opdateres"
+   ],
+   "foelger_op": [
+    {
+     "id": "kravspecifikation",
+     "tekst": "Prioriteten følger med hvert krav, så man ved, hvad der skal bygges først."
+    },
+    {
+     "id": "prioriteringsmatrix",
+     "tekst": "Kan bruges, når man vil vise begrundelsen på to akser."
+    },
+    {
+     "id": "bmc",
+     "tekst": "Hos os var BMC den første af de valgte metoder, vi brugte."
+    }
+   ],
+   "eksempel": "Til en booking-app: At kunne booke er Must. At få en mail som kvittering er Should. At vælge farvetema er Could. En version på tysk er Won't i første udgave. (Eget eksempel)",
+   "vores": {
+    "hvor": "Rapport afsnit 3.3.2, Bilag 4 (og prioriteter på krav i Bilag 15)",
+    "gjorde": "Vi brugte MoSCoW til at vælge analysemetoder i FDA. I Must ligger BMC, SWOT/TOWS, BPMN, Root Cause Analysis, SIPOC, digital modenhed og gap-analyse. I Won't ligger Business Model Patterns, Value Stream Analysis, Industri 4.0, Business Operating Model, Business Model Environment, Value Proposition Canvas og Capability Mapping. Vi var i tvivl mellem digital modenhed og Value Proposition Canvas, og koordinatorens interesse afgjorde det.",
+    "korrekt": [
+     "Fravalgene er synlige og bevidste",
+     "Metoderne blev diskuteret ud fra opgavens formål",
+     "Et tvivlsspørgsmål blev afklaret med kunden i interviewet"
+    ],
+    "kritik": [
+     {
+      "punkt": "Should og Could er tomme.",
+      "forsvar": "Ja, så reelt er det en ja/nej-liste. Pointen med at graduere forsvinder. I dag ville vi fx sætte Business Model Environment i Should."
+     },
+     {
+      "punkt": "Der står ingen kriterier på tavlen.",
+      "forsvar": "De står kun i rapportens tekst. I dag ville vi skrive kriterierne på tavlen, fx om metoden hjælper med problemet, og om vi kan få data."
+     },
+     {
+      "punkt": "Nogle metoder mangler på tavlen, fx spildanalyse, prioriteringsmatrix og BMC TO-BE.",
+      "forsvar": "Tavlen er ikke komplet. De er behandlet i teksten, men tavlen burde vise alle valg og fravalg."
+     },
+     {
+      "punkt": "MoSCoW er til krav og ikke til at vælge analysemetoder.",
+      "forsvar": "Det er en utraditionel brug, men idéen er den samme: Vi havde begrænset tid og skulle vælge. Vi bruger den også på den almindelige måde i kravspecifikationen."
+     },
+     {
+      "punkt": "Kunden fik lov at afgøre et fagligt valg.",
+      "forsvar": "Koordinatorens interesse var med til at afgøre det, men den bør ikke stå alene. Det stærkeste argument er, at problemet lå i processen og ikke i værditilbuddet."
+     }
+    ]
+   },
+   "billeder": [
+    "bilag04-moscow.jpg"
+   ],
+   "kilder": [
+    "Systemudvikling lektion 3, kravstilling, slide 29",
+    "Rapport afsnit 3.3.2, Bilag 4 og 15"
+   ],
+   "fag": "FDA"
+  }
+ ],
+ "quiz": [
+  {
+   "emne": "bmc",
+   "niveau": 1,
+   "q": "Hvad er formålet med et Business Model Canvas?",
+   "valg": [
+    "At vise, hvordan en organisation skaber, leverer og fanger værdi",
+    "At vise, hvordan en arbejdsproces forløber fra første til sidste trin",
+    "At vise, hvilke kræfter uden for virksomheden der påvirker den",
+    "At vise, hvilke krav til et nyt system der er de allervigtigste"
+   ],
+   "svar": 0,
+   "forklaring": "BMC beskriver hele forretningens logik på én side. Trin i en arbejdsproces vises med BPMN, som er et helt andet niveau.",
+   "kilde": "FDA 1. Intro og BMC AS-IS, slide 9"
+  },
+  {
+   "emne": "bmc",
+   "niveau": 1,
+   "q": "Hvilke to felter begynder man med, når man udfylder et Business Model Canvas AS-IS ifølge undervisningen?",
+   "valg": [
+    "Key Partnerships og Key Resources",
+    "Cost Structure og Revenue Streams",
+    "Key Activities og Customer Relationships",
+    "Value Propositions og Customer Segments"
+   ],
+   "svar": 3,
+   "forklaring": "Man starter med værdien og kunden, fordi resten af modellen skal understøtte dem. Det er fristende at starte med pengene, men indtægter giver først mening, når man ved, hvem der betaler for hvad.",
+   "kilde": "FDA 1. Intro og BMC AS-IS, slide 12-13"
+  },
+  {
+   "emne": "bmc",
+   "niveau": 1,
+   "q": "Hvilket felt i Business Model Canvas beskriver, hvordan virksomheden når ud til kunden og leverer sit tilbud?",
+   "valg": [
+    "Customer Relationships",
+    "Key Activities",
+    "Channels",
+    "Value Propositions"
+   ],
+   "svar": 2,
+   "forklaring": "Channels er vejene til kunden, fra opmærksomhed til levering og opfølgning. Customer Relationships ligger tæt på, men handler om, hvilken slags relation man har, fx personlig eller selvbetjent.",
+   "kilde": "Business Model Generation s. 26-29"
+  },
+  {
+   "emne": "bmc",
+   "niveau": 2,
+   "q": "Du laver et Business Model Canvas for et bookingbureau. Hvilken note hører til i Key Partnerships?",
+   "valg": [
+    "Forhandling af honorarer og vilkår",
+    "Spillesteder, hvor artisterne optræder",
+    "Agenternes erfaring og kendskab til branchen",
+    "Provision af artisternes honorarer"
+   ],
+   "svar": 1,
+   "forklaring": "Spillestederne er eksterne parter, som modellen er afhængig af. Forhandling er en aktivitet, og det er netop den fejl, der ligger i jeres egen BMC.",
+   "kilde": "Business Model Generation s. 38-39, Bilag 5"
+  },
+  {
+   "emne": "bmc",
+   "niveau": 2,
+   "q": "Hvad er en forældreløs note ('orphan') i et Business Model Canvas?",
+   "valg": [
+    "En note, der kun er foreslået af én person",
+    "En note uden sammenhæng med de andre felter",
+    "En note om noget, virksomheden vil gøre senere",
+    "En note, der er skrevet med for mange detaljer"
+   ],
+   "svar": 1,
+   "forklaring": "Alle klodser skal hænge sammen, fx skal en indtægt komme fra et segment. For mange detaljer er også et kvalitetsproblem, men det er et andet punkt på tjeklisten.",
+   "kilde": "Designing Crystal Clear Business Model Canvases"
+  },
+  {
+   "emne": "bmc",
+   "niveau": 2,
+   "q": "I laver et Business Model Canvas, der kun viser forretningen i dag (AS-IS). Et gruppemedlem vil tilføje en note om en ny app, som kunden kunne lancere. Hvor i canvasset skal noten stå?",
+   "valg": [
+    "Ingen steder, for den hører til i en TO-BE",
+    "I Key Resources, for en app er et system",
+    "I Value Propositions, for appen er til kunden",
+    "I Channels, for appen når ud til kunden"
+   ],
+   "svar": 0,
+   "forklaring": "AS-IS viser forretningen i dag, og appen findes ikke endnu. Derfor hører den ikke til i noget felt.",
+   "kilde": "FDA 1. Intro og BMC AS-IS, slide 11"
+  },
+  {
+   "emne": "bmc",
+   "niveau": 2,
+   "q": "Hvornår er to kundegrupper to forskellige segmenter ifølge Business Model Generation?",
+   "valg": [
+    "Når de er blevet kunder på to forskellige tidspunkter",
+    "Når de køber den samme ydelse på forskellige ugedage",
+    "Når de betjenes af to forskellige medarbejdere i firmaet",
+    "Når de kræver forskellige tilbud, kanaler eller relationer"
+   ],
+   "svar": 3,
+   "forklaring": "Et segment er selvstændigt, når virksomheden skal behandle det anderledes. Bogen nævner også stor forskel i lønsomhed som en grund.",
+   "kilde": "Business Model Generation s. 20-21"
+  },
+  {
+   "emne": "bmc",
+   "niveau": 2,
+   "q": "The Bank Live får en andel af honoraret for at formidle koncerter. Hvilken type indtægt er det i Business Model Canvas?",
+   "valg": [
+    "Usage fee (betaling pr. brug)",
+    "Licensing (betaling for rettigheder)",
+    "Brokerage fee (mæglerprovision)",
+    "Subscription fee (fast abonnement)"
+   ],
+   "svar": 2,
+   "forklaring": "En brokerage fee er betaling for at formidle mellem to parter. En usage fee ligner, men dér betaler kunden for at bruge en ydelse, fx pr. minut eller pr. døgn.",
+   "kilde": "Business Model Generation s. 30-33, Bilag 5"
+  },
+  {
+   "emne": "bmc",
+   "niveau": 3,
+   "q": "Hvorfor er artisten og ikke koncertarrangøren kunde i jeres Business Model Canvas, ifølge rapporten?",
+   "valg": [
+    "Arrangøren får ikke nogen værdi ud af samarbejdet med bureauet",
+    "Arrangøren har ingen økonomisk rolle i de koncerter, der bookes",
+    "Artisten vælger bureauet og betaler reelt provisionen",
+    "Arrangøren kan ikke være kunde, da en BMC kun må have ét segment"
+   ],
+   "svar": 2,
+   "forklaring": "I fulgte pengene og beslutningen. Arrangøren får godt nok værdi, og en BMC må gerne have flere segmenter, så de argumenter holder ikke.",
+   "kilde": "Rapport afsnit 4.2.1"
+  },
+  {
+   "emne": "bmc",
+   "niveau": 3,
+   "q": "I jeres Business Model Canvas står SystemOne kun under Channels. I hvilke to felter mangler systemet og leverandøren bag det?",
+   "valg": [
+    "Systemet i Key Activities, leverandøren i Customer Segments",
+    "Systemet i Key Resources, leverandøren i Key Partnerships",
+    "Systemet i Revenue Streams, leverandøren i Channels",
+    "Systemet i Value Propositions, leverandøren i Customer Relationships"
+   ],
+   "svar": 1,
+   "forklaring": "Forretningen kan ikke køre uden SystemOne, så det er en nøgleressource. Leverandøren er en ekstern part, som The Bank Live er afhængig af, og er derfor en nøglepartner.",
+   "kilde": "Bilag 5 sammenholdt med T1 i Bilag 6"
+  },
+  {
+   "emne": "bmc",
+   "niveau": 3,
+   "q": "Hvilken udgift har The Bank Live, når de giver artisterne gratis rådgivning?",
+   "valg": [
+    "Den tid, medarbejderne bruger på rådgivningen",
+    "Den provision, artisten får tilbage som en rabat",
+    "Den betaling, arrangøren trækker fra i honoraret",
+    "Den licens, leverandøren tager for at bruge systemet"
+   ],
+   "svar": 0,
+   "forklaring": "Rådgivningen er en aktivitet og en del af værditilbuddet. Omkostningen er tiden, som egentlig allerede ligger i medarbejderomkostningerne. Der gives ikke rabat på provisionen.",
+   "kilde": "Rapport afsnit 4.2.2, Bilag 5"
+  },
+  {
+   "emne": "swot",
+   "niveau": 1,
+   "q": "Hvilke felter i en SWOT handler om forhold, virksomheden selv kan påvirke?",
+   "valg": [
+    "Muligheder og trusler",
+    "Styrker og muligheder",
+    "Svagheder og trusler",
+    "Styrker og svagheder"
+   ],
+   "svar": 3,
+   "forklaring": "Styrker og svagheder er interne og kontrollerbare. Styrker og muligheder hører sammen på en anden måde: De er begge gavnlige, men muligheder kan man ikke styre.",
+   "kilde": "FDA 3, slide 4"
+  },
+  {
+   "emne": "swot",
+   "niveau": 1,
+   "q": "Hvad viser en SWOT-analyse om en virksomhed?",
+   "valg": [
+    "Dens plan for de næste handlinger",
+    "Dens arbejdsgange trin for trin",
+    "Dens indtægter og udgifter over tid",
+    "Dens situation nu, både indefra og udefra"
+   ],
+   "svar": 3,
+   "forklaring": "SWOT er en situationsanalyse med interne og eksterne forhold. Handlingerne kommer først i TOWS, som bygger videre på SWOT'en.",
+   "kilde": "FDA 3, slide 5 og 14"
+  },
+  {
+   "emne": "swot",
+   "niveau": 1,
+   "q": "Hvad kendetegner en trussel i en SWOT?",
+   "valg": [
+    "Den kommer indefra og kan rettes af virksomhedens egne folk",
+    "Den er en svaghed, som ledelsen endnu ikke har opdaget selv",
+    "Den kommer udefra og kan arbejde imod virksomhedens mål",
+    "Den er et internt problem, der er blevet meget dyrt at løse"
+   ],
+   "svar": 2,
+   "forklaring": "Trusler er eksterne forhold. Et internt problem er en svaghed, også når det er alvorligt eller dyrt.",
+   "kilde": "Moderne markedsføring, 5. udg., kap. 11, s. 261"
+  },
+  {
+   "emne": "swot",
+   "niveau": 2,
+   "q": "En mulighed i en SWOT skal være noget, der sker uden for virksomheden, og som den ikke selv bestemmer. Hvilket punkt opfylder det for et bookingbureau?",
+   "valg": [
+    "Bureauet kan åbne en ny afdeling i Aarhus",
+    "Flere danskere bruger penge på livemusik",
+    "Bureauet har et stærkt netværk blandt artister",
+    "Bureauet bør bruge flere penge på sociale medier"
+   ],
+   "svar": 1,
+   "forklaring": "Bureauet bestemmer ikke, hvad danskerne bruger penge på. En ny afdeling og flere penge til sociale medier er bureauets egne valg, og netværket er en intern styrke.",
+   "kilde": "FDA 3, slide 5 (eksemplet er opdigtet)"
+  },
+  {
+   "emne": "swot",
+   "niveau": 2,
+   "q": "Du laver en SWOT-analyse for ét bilmærke. Det har fire stjerner i en crashtest, men det har alle konkurrenterne også. Er sikkerhed så en styrke for mærket?",
+   "valg": [
+    "Nej, for mærket er ikke bedre end konkurrenterne",
+    "Ja, for fire stjerner er et højt resultat",
+    "Ja, for alle bilkøbere går op i sikkerhed",
+    "Nej, for sikkerhed er altid et eksternt forhold"
+   ],
+   "svar": 0,
+   "forklaring": "Styrker er relative. Når alle er lige gode, giver det ingen fordel. Det er fristende at kalde fire stjerner en styrke, men så ser man på mærket alene.",
+   "kilde": "Moderne markedsføring, 5. udg., kap. 11, s. 263"
+  },
+  {
+   "emne": "swot",
+   "niveau": 2,
+   "q": "Hvad skal 'vi har 100 års erfaring' føre til, før lærebogen Moderne markedsføring vil kalde det en styrke i en SWOT?",
+   "valg": [
+    "At det giver værdi for kunden",
+    "At det nævnes i strategien",
+    "At det også gælder i fremtiden",
+    "At det bliver brugt i reklamer"
+   ],
+   "svar": 0,
+   "forklaring": "En styrke skal betyde noget for kunden. Erfaring tæller først, når den bliver til fx bedre produkter eller service.",
+   "kilde": "Moderne markedsføring, 5. udg., kap. 11, s. 265"
+  },
+  {
+   "emne": "swot",
+   "niveau": 2,
+   "q": "Hvilke analyser undersøger omverdenen og kan derfor bruges til at finde muligheder og trusler til en SWOT?",
+   "valg": [
+    "BPMN, SIPOC og en spildanalyse",
+    "BMC, VPC og en operating model",
+    "MoSCoW, TOWS og en gap-analyse",
+    "PESTEL, Porter og markedsanalyse"
+   ],
+   "svar": 3,
+   "forklaring": "Muligheder og trusler er eksterne, så de kræver analyser af omverdenen. BMC er også input til SWOT, men til den interne del.",
+   "kilde": "FDA 3, slide 6-7"
+  },
+  {
+   "emne": "swot",
+   "niveau": 2,
+   "q": "Hvad siger lærebogen Moderne markedsføring om at placere det samme forhold flere steder i en SWOT?",
+   "valg": [
+    "Et vigtigt forhold bør stå både internt og eksternt",
+    "Et internt forhold kan være både svaghed og trussel",
+    "Et eksternt forhold kan være både mulighed og trussel",
+    "Et eksternt forhold kan være både mulighed og styrke"
+   ],
+   "svar": 2,
+   "forklaring": "Digitalisering kan fx være både medvind og modvind. Men samme forhold må ikke stå både internt og eksternt, og derfor er de andre svar forkerte.",
+   "kilde": "Moderne markedsføring, 5. udg., kap. 11, s. 261-262"
+  },
+  {
+   "emne": "swot",
+   "niveau": 3,
+   "q": "I rapporten skriver I selv, at jeres SWOT mangler et bestemt grundlag. Hvad bygger den ikke på?",
+   "valg": [
+    "Et interview med kunden",
+    "En systematisk omverdensanalyse",
+    "Eksempler fra virksomhedens hverdag",
+    "Oplysninger om virksomhedens systemer"
+   ],
+   "svar": 1,
+   "forklaring": "I skriver, at indholdet bygger på kundeinterviewet og ikke på en systematisk omverdensanalyse. Derfor er muligheder og trusler dårligst undersøgt.",
+   "kilde": "Rapport afsnit 4.3.1, Bilag 6"
+  },
+  {
+   "emne": "swot",
+   "niveau": 3,
+   "q": "I jeres SWOT står det som en trussel, at The Bank Live ikke selv ejer SystemOne. Hvorfor er det ikke en svaghed?",
+   "valg": [
+    "Medarbejderne bruger systemet på flere forskellige måder",
+    "Leverandøren bestemmer, hvordan systemet udvikler sig",
+    "Systemet er blevet for dyrt for virksomheden at anvende",
+    "Systemet samler ikke de oplysninger, virksomheden har brug for"
+   ],
+   "svar": 1,
+   "forklaring": "Det afgørende er, om virksomheden selv kan styre det. At bookerne bruger systemet forskelligt, er internt og står derfor som en svaghed.",
+   "kilde": "Bilag 6, T1 og W5"
+  },
+  {
+   "emne": "swot",
+   "niveau": 3,
+   "q": "I jeres SWOT er SystemOne både en styrke og en trussel. Hvad ved systemet er styrken, og hvad er truslen?",
+   "valg": [
+    "Styrken er de samlede data, truslen er leverandørens magt",
+    "Styrken er den lave pris, truslen er de mange brugere",
+    "Styrken er agenternes brug, truslen er freelancernes brug",
+    "Styrken er de hurtige svar, truslen er de mange mails"
+   ],
+   "svar": 0,
+   "forklaring": "Det er to forskellige forhold ved samme system. Reglen siger netop, at samme forhold ikke må stå både internt og eksternt, så man skal kunne skille dem ad.",
+   "kilde": "Moderne markedsføring, 5. udg., kap. 11, s. 262, Bilag 6"
+  },
+  {
+   "emne": "swot",
+   "niveau": 3,
+   "q": "En mulighed i en SWOT skal være en positiv udvikling uden for virksomheden. En af jeres muligheder begynder sådan: 'SystemOne har ikke en API til egne data i dag.' Hvilket krav opfylder den sætning ikke?",
+   "valg": [
+    "Den er ikke konkret, for den nævner ikke et bestemt system",
+    "Den er ikke ekstern, for medarbejderne bruger systemet",
+    "Den er ikke aktuel, for den handler om fortiden",
+    "Den er ikke positiv, for den beskriver en mangel"
+   ],
+   "svar": 3,
+   "forklaring": "Den positive udvikling er, at leverandøren har et API på sin plan for 2027. Det står først længere nede i punktet og burde stå først.",
+   "kilde": "Bilag 6 og Bilag 25"
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "niveau": 1,
+   "q": "Hvilke to akser har prioriteringsmatricen for styrker og svagheder?",
+   "valg": [
+    "Sandsynlighed og konsekvens",
+    "Vigtighed og sandsynlighed",
+    "Vigtighed og præstation",
+    "Præstation og konsekvens"
+   ],
+   "svar": 2,
+   "forklaring": "Interne punkter vurderes på, hvor vigtige de er, og hvor godt man klarer dem. Sandsynlighed og konsekvens bruges til de eksterne punkter.",
+   "kilde": "FDA 3, slide 8"
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "niveau": 1,
+   "q": "Hvilke to akser har prioriteringsmatricen for muligheder og trusler?",
+   "valg": [
+    "Vigtighed og præstation",
+    "Sandsynlighed og præstation",
+    "Sandsynlighed og konsekvens",
+    "Vigtighed og omkostning"
+   ],
+   "svar": 2,
+   "forklaring": "Eksterne punkter kan man ikke styre, så man spørger, om de sker, og hvad de så betyder. Præstation giver kun mening for noget, virksomheden selv gør.",
+   "kilde": "FDA 3, slide 9"
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "niveau": 1,
+   "q": "I prioriteringsmatricen for styrker og svagheder ligger en svaghed, som er meget vigtig. Hvad kaldes det felt?",
+   "valg": [
+    "Ikke høj prioritering",
+    "Klart indsatsområde",
+    "Fortsæt det gode arbejde",
+    "Mulig besparelse"
+   ],
+   "svar": 1,
+   "forklaring": "Noget vigtigt, man klarer dårligt, skal man gøre noget ved. 'Fortsæt det gode arbejde' har også stor vigtighed, men gælder styrker.",
+   "kilde": "FDA 3, slide 8"
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "niveau": 2,
+   "q": "Hvad fortæller feltet 'mulig besparelse' i prioriteringsmatricen for styrker og svagheder?",
+   "valg": [
+    "Man bruger måske for mange kræfter på noget, kunden ikke vægter",
+    "Man har en svaghed, som bliver for dyr at rette op på lige nu",
+    "Man har en styrke, som konkurrenterne snart vil kunne kopiere",
+    "Man kan spare penge ved at droppe en trussel med lille sandsynlighed"
+   ],
+   "svar": 0,
+   "forklaring": "Feltet er en styrke med lille vigtighed. Man er altså god til noget, der ikke betyder meget for kunden. Svagheder ligger i den anden kolonne.",
+   "kilde": "Moderne markedsføring, 5. udg., kap. 11, s. 267-268"
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "niveau": 2,
+   "q": "Du skal placere styrker og svagheder i en prioriteringsmatrix. Hvis synspunkt skal ifølge lærebogen Moderne markedsføring først og fremmest afgøre, hvor vigtige de er?",
+   "valg": [
+    "Ledelsens",
+    "Konkurrenternes",
+    "Medarbejdernes",
+    "Kundernes"
+   ],
+   "svar": 3,
+   "forklaring": "Lærebogen siger, at vigtighed skal ses fra kundens side. Ledelsen ved måske, hvad den selv synes er vigtigt, men det er ikke nødvendigvis det, kunden vægter.",
+   "kilde": "Moderne markedsføring, 5. udg., kap. 11, s. 267"
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "niveau": 2,
+   "q": "Hvorfor bruger man en prioriteringsmatrix mellem SWOT og TOWS?",
+   "valg": [
+    "TOWS kan kun lade sig gøre med lige mange punkter i felterne",
+    "SWOT blander interne og eksterne punkter, så de skal skilles ad",
+    "TOWS bruger kun de eksterne punkter, så resten skal sorteres fra",
+    "SWOT viser ikke af sig selv, hvilke punkter der er vigtigst"
+   ],
+   "svar": 3,
+   "forklaring": "I en SWOT ser alle punkter lige vigtige ud. Interne og eksterne punkter er allerede skilt ad i SWOT'en, så det er ikke formålet.",
+   "kilde": "FDA 3, slide 16"
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "niveau": 2,
+   "q": "En trussel vil næsten sikkert ske, men den skader kun lidt. Hvor hører den til i prioriteringsmatricen?",
+   "valg": [
+    "Lille sandsynlighed og mindre alvorlig",
+    "Stor sandsynlighed og meget alvorlig",
+    "Stor sandsynlighed og mindre alvorlig",
+    "Lille sandsynlighed og meget alvorlig"
+   ],
+   "svar": 2,
+   "forklaring": "De to akser vurderes hver for sig. Det er fristende at gøre noget sikkert til noget alvorligt, men hyppighed og konsekvens er to forskellige ting.",
+   "kilde": "FDA 3, slide 9"
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "niveau": 2,
+   "q": "Du laver en prioriteringsmatrix, men ved ikke, hvad kunderne synes er vigtigt. Hvad anbefaler lærebogen?",
+   "valg": [
+    "At lade ledelsen afgøre det",
+    "At undersøge det hos kunderne",
+    "At give alle punkter samme vægt",
+    "At gå direkte videre til TOWS"
+   ],
+   "svar": 1,
+   "forklaring": "Uden kundeviden bliver vigtighed et gæt, så man skal undersøge det, kvalitativt eller kvantitativt. At give alt samme vægt er fristende, men så prioriterer matricen ikke.",
+   "kilde": "Moderne markedsføring, 5. udg., kap. 11, s. 268"
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "niveau": 3,
+   "q": "I jeres prioriteringsmatrix fik 11 af jeres 13 styrker og svagheder stor vigtighed. Hvad kan man så ikke bruge matricen til?",
+   "valg": [
+    "At se, hvad der skal prioriteres først",
+    "At se, hvilke punkter der er interne",
+    "At se, hvor mange punkter der er i alt",
+    "At se, hvilke punkter der er svagheder"
+   ],
+   "svar": 0,
+   "forklaring": "En matrix skal sortere punkter fra. Når næsten alt er vigtigt, har man ikke valgt noget fra. Alle fem styrker og seks af de otte svagheder fik stor vigtighed.",
+   "kilde": "Bilag 6 og 6.1"
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "niveau": 3,
+   "q": "I jeres SWOT står der under den tunge mailkultur, at koordinatoren er uundværlig. Punktet fik lav prioritet. I hvilken senere analyse viste det sig at være en rodårsag?",
+   "valg": [
+    "I jeres 5 Whys",
+    "I jeres TOWS",
+    "I jeres SIPOC",
+    "I jeres BMC"
+   ],
+   "svar": 0,
+   "forklaring": "I 5 Whys er en af rodårsagerne, at én person er blevet uundværlig. Derfor burde I have givet punktet højere prioritet bagefter.",
+   "kilde": "Bilag 6, 7 og 13"
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "niveau": 3,
+   "q": "En mulighed i jeres SWOT er, at SystemOne får et API. Hvor placerede I den i prioriteringsmatricen?",
+   "valg": [
+    "Meget attraktiv med stor sandsynlighed",
+    "Mindre attraktiv med stor sandsynlighed",
+    "Mindre attraktiv med lille sandsynlighed",
+    "Meget attraktiv med lille sandsynlighed"
+   ],
+   "svar": 3,
+   "forklaring": "Et API ville være en stor hjælp, men det er usikkert, om og hvornår det kommer. Derfor byggede I på CSV først. Stor sandsynlighed ville have været for optimistisk.",
+   "kilde": "Bilag 6 og 6.1"
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "niveau": 3,
+   "q": "I jeres prioriteringsmatrix er GDPR en lille trussel. Hvad ved I nu om løsningen, som gør truslen større?",
+   "valg": [
+    "Leverandøren af SystemOne har varslet nye regler om data",
+    "Løsningen læser automatisk alle mails i Outlook igennem",
+    "Løsningen skal gemme kontaktdata på cirka 500 freelancere",
+    "The Bank Live har fået en klage over deres privatlivspolitik"
+   ],
+   "svar": 2,
+   "forklaring": "Truslen blev vurderet ud fra automatisk læsning af mails, men det endte ikke i løsningen. Til gengæld skal den gemme persondata, og det gør emnet mere alvorligt.",
+   "kilde": "Bilag 6 (T5)"
+  },
+  {
+   "emne": "tows",
+   "niveau": 1,
+   "q": "Du har lavet en SWOT. Hvad bruger du bagefter en TOWS til?",
+   "valg": [
+    "At samle op på virksomhedens nutid",
+    "At gøre punkterne til strategier",
+    "At finde flere eksterne forhold",
+    "At vise virksomhedens arbejdsgange"
+   ],
+   "svar": 1,
+   "forklaring": "SWOT beskriver situationen. TOWS kombinerer interne og eksterne punkter og gør dem til strategier.",
+   "kilde": "FDA 3, slide 14"
+  },
+  {
+   "emne": "tows",
+   "niveau": 1,
+   "q": "Hvad går strategitypen maxi/mini ud på i en TOWS-matrix?",
+   "valg": [
+    "At bruge styrker til at gribe muligheder",
+    "At bruge styrker til at dæmpe trusler",
+    "At mindske svagheder for at undgå trusler",
+    "At mindske svagheder for at gribe muligheder"
+   ],
+   "svar": 1,
+   "forklaring": "Maxi står for at udnytte styrkerne, og mini for at gøre truslerne mindre. At bruge styrker til at gribe muligheder er maxi/maxi.",
+   "kilde": "FDA 3, slide 15"
+  },
+  {
+   "emne": "tows",
+   "niveau": 1,
+   "q": "En strategi i en TOWS-matrix kombinerer en svaghed med en mulighed. Hvilket felt hører den til i?",
+   "valg": [
+    "Mini/maxi",
+    "Maxi/mini",
+    "Mini/mini",
+    "Maxi/maxi"
+   ],
+   "svar": 0,
+   "forklaring": "Svagheden skal gøres mindre (mini), så muligheden kan udnyttes (maxi). Maxi/mini er omvendt: en styrke mod en trussel.",
+   "kilde": "FDA 3, slide 15"
+  },
+  {
+   "emne": "tows",
+   "niveau": 2,
+   "q": "Hvor mange SWOT-punkter bør man ifølge undervisningen tage med videre til TOWS-matricen?",
+   "valg": [
+    "Alle punkter fra alle fire felter",
+    "Det ene vigtigste fra hvert felt",
+    "De 2-3 vigtigste i hele analysen",
+    "De 2-3 vigtigste fra hvert felt"
+   ],
+   "svar": 3,
+   "forklaring": "Man udvælger få punkter pr. felt, så strategierne bliver skarpe. Jeres eget bilag viser alle punkter, og det gør udvælgelsen svær at se.",
+   "kilde": "FDA 3, slide 16"
+  },
+  {
+   "emne": "tows",
+   "niveau": 2,
+   "q": "Hvilken sætning er formuleret som en TOWS-strategi?",
+   "valg": [
+    "De store selskaber har skåret ned på deres medarbejdere",
+    "Kontakten til artisterne er tættere end hos konkurrenterne",
+    "Brug den tætte kontakt til at vinde artister fra de store",
+    "Tourplanerne bliver stadig lavet i hånden i et regneark"
+   ],
+   "svar": 2,
+   "forklaring": "En strategi kombinerer noget internt med noget eksternt og siger, hvad man vil gøre. De andre er rene konstateringer og hører til i SWOT'en.",
+   "kilde": "FDA 3, slide 14-16, Bilag 7"
+  },
+  {
+   "emne": "tows",
+   "niveau": 2,
+   "q": "En gruppe laver en strategi i TOWS-matricen ved at kombinere to styrker. Hvad mangler der i kombinationen?",
+   "valg": [
+    "En tredje styrke",
+    "En svaghed",
+    "En mulighed eller en trussel",
+    "En vurdering fra kunden"
+   ],
+   "svar": 2,
+   "forklaring": "TOWS handler om at stille internt over for eksternt. Man må gerne bruge to styrker, så længe der også er en mulighed eller trussel med.",
+   "kilde": "FDA 3, slide 15-16"
+  },
+  {
+   "emne": "tows",
+   "niveau": 2,
+   "q": "Hvad skal man ifølge lærebogen Moderne markedsføring gøre med strategierne fra en TOWS-matrix, før man vælger en af dem?",
+   "valg": [
+    "Udføre dem i den rækkefølge, de står i",
+    "Holde dem op mod målgruppe, værdier og økonomi",
+    "Sende dem til en udvikler som færdige krav",
+    "Skrive dem ind i SWOT'en som nye punkter"
+   ],
+   "svar": 1,
+   "forklaring": "Lærebogen siger, at TOWS ikke giver endelige svar. Tiltagene skal holdes op mod fx målgruppe, værdier og økonomi, før man beslutter noget.",
+   "kilde": "Moderne markedsføring, 5. udg., kap. 11, s. 268-269"
+  },
+  {
+   "emne": "tows",
+   "niveau": 2,
+   "q": "Hvilken af disse strategier for The Bank Live er et eksempel på mini/mini i en TOWS-matrix?",
+   "valg": [
+    "Faste indtastningsregler, så freelancere ikke får forkerte datoer",
+    "Den tætte kontakt bruges til at tiltrække artister fra de store",
+    "Data hentes automatisk, hvis leverandøren leverer et API",
+    "Kendskab til artisterne afgør, hvad der må automatiseres"
+   ],
+   "svar": 0,
+   "forklaring": "Den retter en svaghed (forskellig indtastning) for at undgå en trussel (fejl rammer freelancere). Automatisk hentning af data retter også en svaghed, men udnytter en mulighed: mini/maxi.",
+   "kilde": "Bilag 7, W5+T4"
+  },
+  {
+   "emne": "tows",
+   "niveau": 3,
+   "q": "Mini/mini-strategier retter svagheder for at undgå trusler. Hvorfor passer netop den type til jeres opgave hos The Bank Live?",
+   "valg": [
+    "Mini/mini er altid den bedste type strategi",
+    "The Bank Live har ingen styrker at bygge på",
+    "I fandt ingen muligheder uden for virksomheden",
+    "Opgaven var at rette en sårbar intern proces"
+   ],
+   "svar": 3,
+   "forklaring": "Defensive strategier passer, når målet er at fjerne fejl og ventetid. I fandt både fem styrker og tre muligheder, så de forklaringer holder ikke.",
+   "kilde": "Rapport afsnit 4.3.5, Bilag 7"
+  },
+  {
+   "emne": "moscow",
+   "niveau": 1,
+   "q": "Hvad betyder det i MoSCoW, at et krav er Must have?",
+   "valg": [
+    "Det er vigtigt, men kan vente lidt",
+    "Uden det er leverancen mislykket",
+    "Det er det krav, der er lettest at lave",
+    "Det er det første, der ryger ved tidspres"
+   ],
+   "svar": 1,
+   "forklaring": "Must er det, man ikke kan undvære. Noget vigtigt, der godt kan vente, er Should.",
+   "kilde": "Systemudvikling lektion 3, slide 29"
+  },
+  {
+   "emne": "moscow",
+   "niveau": 1,
+   "q": "Hvad betyder Won't have i MoSCoW?",
+   "valg": [
+    "Det er aftalt ikke at være med denne gang",
+    "Det er forbudt at lave det på noget tidspunkt",
+    "Det er endnu ikke blevet vurderet af gruppen",
+    "Det er en fejl, der skal rettes i næste version"
+   ],
+   "svar": 0,
+   "forklaring": "Won't er et bevidst fravalg for nu. Det betyder ikke aldrig, for det kan godt blive taget op senere.",
+   "kilde": "Systemudvikling lektion 3, slide 29"
+  },
+  {
+   "emne": "moscow",
+   "niveau": 1,
+   "q": "I har prioriteret kravene med MoSCoW, og tiden er ved at løbe ud. Hvilken gruppe skærer man først i?",
+   "valg": [
+    "Could have",
+    "Must have",
+    "Should have",
+    "Won't have"
+   ],
+   "svar": 0,
+   "forklaring": "Could er rart at have og ryger først. Won't er slet ikke med i planen, så der er ikke noget at skære.",
+   "kilde": "Systemudvikling lektion 3, slide 29"
+  },
+  {
+   "emne": "moscow",
+   "niveau": 2,
+   "q": "En rapport i et nyt system er vigtig for kunden, men den kan laves i hånden de første uger. Hvor hører den til i MoSCoW?",
+   "valg": [
+    "Must have",
+    "Could have",
+    "Won't have",
+    "Should have"
+   ],
+   "svar": 3,
+   "forklaring": "Den er vigtig, men systemet virker uden den, fordi der findes en midlertidig løsning. Must ville kræve, at leverancen var ubrugelig uden.",
+   "kilde": "Systemudvikling lektion 3, slide 29"
+  },
+  {
+   "emne": "moscow",
+   "niveau": 2,
+   "q": "Hvorfor hjælper MoSCoW ikke, hvis alle krav ender i Must have?",
+   "valg": [
+    "Der skal være lige mange krav i hver gruppe",
+    "Must have må først laves i den næste version",
+    "Man kan ikke se, hvad der kan undværes",
+    "Kunden må kun vælge ét krav til Must have"
+   ],
+   "svar": 2,
+   "forklaring": "Så er intet prioriteret, og man ved ikke, hvad der kan skæres væk. MoSCoW giver heller ingen rækkefølge inde i Must.",
+   "kilde": "Systemudvikling lektion 3, slide 29"
+  },
+  {
+   "emne": "moscow",
+   "niveau": 2,
+   "q": "En MoSCoW-tavle viser ikke, hvorfor et krav står i Must have. Hvad skal man skrive ned, så andre kan se begrundelsen?",
+   "valg": [
+    "De farver, som viser de fire grupper",
+    "De kriterier, man har prioriteret efter",
+    "De navne, som har skrevet hver seddel",
+    "De krav, der allerede er blevet leveret"
+   ],
+   "svar": 1,
+   "forklaring": "Metoden giver kun fire grupper. Uden kriterier kan andre ikke se, hvorfor noget er Must. Navne på sedlerne viser hvem, men ikke hvorfor.",
+   "kilde": "Bilag 4, Rapport afsnit 3.3.2"
+  },
+  {
+   "emne": "moscow",
+   "niveau": 2,
+   "q": "Hvad bruger man oftest MoSCoW til?",
+   "valg": [
+    "At finde årsagen til et problem",
+    "At prioritere krav til et system",
+    "At sammenligne to forretningsmodeller",
+    "At måle en virksomheds modenhed"
+   ],
+   "svar": 1,
+   "forklaring": "MoSCoW hører hjemme i arbejdet med krav. I brugte den også til at vælge analysemetoder, og det er lovligt, men mindre almindeligt.",
+   "kilde": "Systemudvikling lektion 3, slide 29"
+  },
+  {
+   "emne": "moscow",
+   "niveau": 2,
+   "q": "Både MoSCoW og en prioriteringsmatrix bruges til at prioritere. Hvordan får et punkt sin plads i hver af dem?",
+   "valg": [
+    "MoSCoW: én af fire grupper. Matricen: to akser",
+    "MoSCoW: to akser. Matricen: én lang rangliste",
+    "MoSCoW: point fra 1 til 10. Matricen: farver",
+    "MoSCoW: efter pris. Matricen: efter tid"
+   ],
+   "svar": 0,
+   "forklaring": "MoSCoW giver fire grupper uden at vise begrundelsen. Matricen viser, hvilke to forhold der afgør placeringen, fx vigtighed og præstation.",
+   "kilde": "FDA 3, slide 8, og Systemudvikling lektion 3, slide 29"
+  },
+  {
+   "emne": "moscow",
+   "niveau": 3,
+   "q": "I brugte MoSCoW til at vælge analysemetoder. Hvilke grupper stod tomme på jeres tavle?",
+   "valg": [
+    "Must have og Won't have",
+    "Must have og Should have",
+    "Could have og Won't have",
+    "Should have og Could have"
+   ],
+   "svar": 3,
+   "forklaring": "Alle metoder stod i Must eller Won't, så tavlen blev en ja/nej-liste. Det er en oplagt kritik, for MoSCoW har fire grupper, netop så man kan vise grader.",
+   "kilde": "Bilag 4"
+  },
+  {
+   "emne": "moscow",
+   "niveau": 3,
+   "q": "Hvorfor var Value Proposition Canvas ikke det rigtige værktøj til problemet hos The Bank Live?",
+   "valg": [
+    "Koordinatoren kendte ikke modellen på forhånd",
+    "Modellen er for svær at bruge i en mindre virksomhed",
+    "Problemet lå i processen, ikke i værditilbuddet",
+    "Modellen kan kun bruges til at lave helt nye produkter"
+   ],
+   "svar": 2,
+   "forklaring": "En metode skal vælges efter problemet. I rapporten skriver I også, at koordinatoren var mest interesseret i digital modenhed, men det er et svagt argument, hvis det står alene.",
+   "kilde": "Rapport afsnit 3.3.2 og 3.3.3"
+  }
+ ],
+ "eksamen": [
+  {
+   "emne": "bmc",
+   "type": "forklar",
+   "q": "I har lavet et Business Model Canvas. Hvad er det, og hvorfor startede I med det?",
+   "modelsvar": "Et Business Model Canvas viser på én side, hvordan en virksomhed skaber, leverer og fanger værdi. Det har ni felter. I midten ligger værditilbuddet. Til højre ligger kunderne, kanalerne, relationerne og indtægterne. Til venstre ligger det, der skal til for at levere: aktiviteter, ressourcer, partnere og omkostninger. Vi lavede en AS-IS, altså hvordan forretningen er i dag. Vi startede med den, fordi vi skulle forstå, hvad The Bank Live lever af, før vi rørte ved en af deres processer. Det vigtigste, vi lærte, var, at kunden er artisten og ikke arrangøren, og at den personlige kontakt er kernen i forretningen. Den viden brugte vi videre i SWOT'en, og den blev en ramme for løsningen: Vi må gerne effektivisere, men ikke på en måde, der koster relationen.",
+   "noegle": [
+    "Skaber, leverer og fanger værdi",
+    "Ni felter, der hænger sammen",
+    "AS-IS er nutid uden nye idéer",
+    "Artisten er kunden",
+    "Input til SWOT og ramme for løsningen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilket felt er det vigtigste hos The Bank Live?",
+     "a": "Customer Relationships sammen med værditilbuddet. De konkurrerer på tæt og personlig kontakt."
+    },
+    {
+     "q": "Hvor kom oplysningerne fra?",
+     "a": "Primært fra kundeinterviewet og fra et gruppemedlems kendskab til virksomheden."
+    }
+   ],
+   "faelde": "At remse ni felter op uden at sige, hvad modellen viste om The Bank Live."
+  },
+  {
+   "emne": "bmc",
+   "type": "korrekt?",
+   "q": "Er jeres Business Model Canvas korrekt udfyldt?",
+   "modelsvar": "Overordnet ja. Alle ni felter er udfyldt, det er tydeligt en AS-IS, og hovedlinjen hænger sammen: Artisten er segmentet, vi formidler og planlægger koncerter, og indtægten er provision. Men der er tre ting, jeg ville rette i dag. For det første står 'Gensidig pitch og forhandling' under partnere, og det er en aktivitet. For det andet mangler SystemOne som nøgleressource og leverandøren som partner. Det er vigtigt, fordi hele forretningen kører i det system, og vi peger selv på afhængigheden i SWOT'en. For det tredje kan man ikke se freelancerne, selvom de er nødvendige for at gennemføre en koncert. Værditilbuddene er også skrevet som ydelser og ikke som fordele for artisten. Ingen af fejlene ændrer vores konklusion om, hvem kunden er, men de gør modellen svagere som grundlag for resten.",
+   "noegle": [
+    "Hovedlinjen hænger sammen",
+    "Pitch og forhandling er en aktivitet",
+    "SystemOne mangler som ressource og partner",
+    "Freelancerne mangler",
+    "Konklusionen om kunden holder"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvor ville du sætte freelancerne?",
+     "a": "Under Key Partnerships, fordi de er selvstændige parter, som leverancen afhænger af."
+    },
+    {
+     "q": "Hvordan tjekker man en BMC?",
+     "a": "Med tjeklisten: præcise noter, ingen forældreløse noter, og fakta adskilt fra antagelser."
+    }
+   ],
+   "faelde": "At forsvare alle noter. Det virker stærkere selv at pege på fejlene."
+  },
+  {
+   "emne": "bmc",
+   "type": "fordele-ulemper",
+   "q": "Hvad er styrkerne og svaghederne ved et Business Model Canvas?",
+   "modelsvar": "Den største styrke er overblikket. Man får hele forretningen på én side, og alle kan være med, også uden at kende modellen i forvejen. Den viser også sammenhænge. Hos os kunne man se, at gratis rådgivning giver en omkostning, men samtidig støtter værditilbuddet. Svaghederne er, at modellen er et øjebliksbillede, og at den kun ser på virksomheden selv. Den viser ikke konkurrenter eller tendenser i markedet. Til det skal man bruge et Business Model Environment. Den er også overfladisk om kunden og siger intet om, hvordan arbejdet faktisk foregår. Derfor kunne vi ikke finde problemet i tourplanprocessen ved hjælp af BMC'en. Det krævede SIPOC og BPMN. Endelig ser gæt og fakta ens ud i modellen, hvis man ikke markerer dem, og det gjorde vi ikke.",
+   "noegle": [
+    "Overblik og fælles sprog",
+    "Viser sammenhænge mellem felter",
+    "Statisk øjebliksbillede",
+    "Ingen omverden og ingen processer",
+    "Skeln fakta fra antagelser"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilken model dækker omverdenen?",
+     "a": "Business Model Environment med fire områder uden om canvasset."
+    },
+    {
+     "q": "Hvilken model dækker processerne?",
+     "a": "SIPOC på højt niveau og BPMN i detaljer."
+    }
+   ]
+  },
+  {
+   "emne": "bmc",
+   "type": "opfølgning",
+   "q": "Hvad er det naturlige næste skridt efter et Business Model Canvas AS-IS?",
+   "modelsvar": "Det kommer an på, hvad man vil. I undervisningen er BMC'en input til den interne del af SWOT'en, altså styrker og svagheder. Den vej gik vi. Samtidig bør man lave en omverdensanalyse, så også muligheder og trusler er dækket. Det gjorde vi ikke, og det er en svaghed. Derefter samler man det i SWOT, prioriterer og laver TOWS. Hvis målet er en ny forretningsmodel, fortsætter man med patterns, Value Proposition Canvas og til sidst en BMC TO-BE. Den vej gik vi i Ønskeskyen-projektet. Hos The Bank Live skulle forretningsmodellen bevares, så vi gik i stedet fra TOWS over i procesarbejdet med SIPOC, BPMN og en ny proces. Man kan altså sige, at BMC'en gav os rammen, og at procesmodellerne viste, hvor problemet lå.",
+   "noegle": [
+    "BMC er input til styrker og svagheder",
+    "Omverdensanalysen mangler hos os",
+    "TOWS binder analyse og løsning sammen",
+    "Ny model kræver VPC og BMC TO-BE",
+    "Vi gik over i processen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor lavede I ikke en BMC TO-BE?",
+     "a": "Kunde, værditilbud og indtægt er de samme. Det er kun måden at arbejde på, der ændres."
+    },
+    {
+     "q": "Hvad ville VPC tilføje?",
+     "a": "Et dybere billede af, hvad kunden prøver at opnå, og hvad der er besværligt."
+    }
+   ]
+  },
+  {
+   "emne": "bmc",
+   "type": "kritisk",
+   "q": "I jeres Business Model Canvas er artisten kunden, men pengene kommer fra arrangøren. Hvordan hænger det sammen?",
+   "modelsvar": "Det er et godt spørgsmål, for vi troede selv i starten, at det var arrangøren. Formelt betaler arrangøren honoraret. Men The Bank Live lever af en provision, som bliver taget af artistens honorar. Det er altså reelt artisten, der betaler for bureauets arbejde. Det er også artisten, der vælger bureauet, og som kan gå igen. Derfor satte vi artisten som kundesegment og arrangøren som nøglepartner. Man kan godt argumentere for en flersidet model med to kundegrupper, for arrangøren får også værdi i form af artister og planlægning. Det ville ikke være forkert. Men hvis vi spørger, hvem The Bank Live ikke må miste, er svaret artisten. Det havde også betydning for vores løsning, fordi effektiviseringen ikke måtte koste den personlige kontakt til artisterne og deres hold.",
+   "noegle": [
+    "Provisionen tages af artistens honorar",
+    "Artisten vælger og kan fravælge bureauet",
+    "Arrangøren er nøglepartner",
+    "En flersidet model kan også forsvares",
+    "Betydning for løsningen"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er en flersidet model?",
+     "a": "En model, der betjener to grupper, som er afhængige af hinanden, fx kortholdere og butikker."
+    },
+    {
+     "q": "Hvad er freelancerne så?",
+     "a": "De er partnere i forretningen, men kunder i tourplanprocessen, fordi de modtager planen."
+    }
+   ],
+   "faelde": "At påstå, at kun ét svar er muligt. Vis, at du kender alternativet."
+  },
+  {
+   "emne": "swot",
+   "type": "forklar",
+   "q": "Forklar, hvad en SWOT-analyse er, og hvad jeres viste.",
+   "modelsvar": "En SWOT samler virksomhedens situation i fire felter. Styrker og svagheder er interne, altså noget virksomheden selv kan gøre noget ved. Muligheder og trusler er eksterne, og dem må den reagere på. Den er en opsamling på andre analyser og ikke en strategi. Vores SWOT havde tre temaer: brand og marked, digital modenhed og processen for availability og tourplaner. Den viste, at de tætte relationer er den vigtigste styrke. Den viste også, at arbejdet med tourplaner er meget manuelt, og at ansvaret ligger ét sted og viden et andet. Udefra er de store selskabers nedskæringer en mulighed, fordi nogle artister søger tættere kontakt. Den største afhængighed er SystemOne, som The Bank Live ikke selv kan ændre. Den samlede læring var, at vi skulle rette processen uden at skade relationerne.",
+   "noegle": [
+    "Internt er kontrollerbart, eksternt er ikke",
+    "Situationsanalyse, ikke strategi",
+    "Tre temaer",
+    "Relationer som styrke, manuel proces som svaghed",
+    "Afhængighed af SystemOne"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er forskellen på en svaghed og en trussel?",
+     "a": "En svaghed er intern og kan rettes. En trussel er ekstern og skal håndteres."
+    },
+    {
+     "q": "Hvor kom punkterne fra?",
+     "a": "Fra kundeinterviewet. Derfor er den eksterne del svagere end den interne."
+    }
+   ]
+  },
+  {
+   "emne": "swot",
+   "type": "korrekt?",
+   "q": "Har I lavet jeres SWOT korrekt?",
+   "modelsvar": "Den interne del synes jeg er god. Punkterne er konkrete, har eksempler og numre, og de ligger i de rigtige felter. Den eksterne del er svagere. Undervisningen siger, at muligheder og trusler skal komme fra en omverdensanalyse, og den lavede vi ikke. Vi bygger på, hvad koordinatoren fortalte. Det skriver vi selv i rapporten. Der er også et par punkter, jeg ville formulere om. O3 siger, at SystemOne ikke har et API. Det er en mangel. Muligheden er, at leverandøren har det på sin plan for 2027. Og O6 om konkurrenten United siger mere om vores egen styrke end om markedet. Så mit svar er: rigtig opbygning, god intern del og en ekstern del, der burde have været undersøgt bedre. I dag ville jeg starte med en lille omverdensanalyse.",
+   "noegle": [
+    "Intern del konkret og rigtigt placeret",
+    "Ingen systematisk omverdensanalyse",
+    "O3 burde formuleres om",
+    "O6 er en relativ styrke",
+    "Hvad jeg ville gøre i dag"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Må en SWOT handle om fremtiden?",
+     "a": "Undervisningen siger situationen lige nu. Lærebogen tillader også ventede forhold i planlægningsperioden, hvis de er realistiske."
+    },
+    {
+     "q": "Hvilken analyse ville du lave først?",
+     "a": "En kort Business Model Environment med fokus på branche, regulering og teknologi."
+    }
+   ],
+   "faelde": "At sige 'ja, den er korrekt' uden at nævne omverdensanalysen. Det er det første, en eksaminator leder efter."
+  },
+  {
+   "emne": "swot",
+   "type": "fordele-ulemper",
+   "q": "Hvad kan en SWOT, og hvad kan den ikke?",
+   "modelsvar": "Den er god til at samle meget viden på en enkel måde. Alle kender den, så den er nem at tale ud fra med en kunde. Den tvinger også en til at skille det, man selv kan ændre, fra det, man må leve med. Hos os blev det tydeligt med SystemOne: Vi kan ændre, hvordan data tastes ind, men ikke hvad leverandøren udvikler. Svagheden er, at alle punkter ser lige vigtige ud. Vi havde 23 punkter, og SWOT'en siger ikke selv, hvor man skal starte. Den er også subjektiv og bliver aldrig bedre end de analyser, der ligger bag. Endelig giver den ingen løsning. Derfor skal den følges af en prioritering og en TOWS. Hvis man stopper ved SWOT'en, har man en liste og ikke en retning.",
+   "noegle": [
+    "Enkel og samlende",
+    "Skiller internt fra eksternt",
+    "Ingen rangordning",
+    "Afhænger af input",
+    "Giver ikke selv en løsning"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan løser man, at den ikke rangordner?",
+     "a": "Med prioriteringsmatricer for de interne og de eksterne punkter."
+    },
+    {
+     "q": "Hvordan gør man den mindre subjektiv?",
+     "a": "Man bruger flere kilder og skriver belæg på punkterne."
+    }
+   ]
+  },
+  {
+   "emne": "swot",
+   "type": "opfølgning",
+   "q": "Hvad skal der ske efter en SWOT, og hvad gjorde I?",
+   "modelsvar": "Efter en SWOT skal man først prioritere. De interne punkter vurderes på vigtighed og præstation, og de eksterne på sandsynlighed og konsekvens. Derefter bruger man de vigtigste punkter i en TOWS, hvor man kombinerer internt med eksternt og får strategier ud af det. Det gjorde vi. For eksempel blev svagheden 'ingen fast måde at tjekke availability' koblet med truslen om, at fejl i datoer rammer freelancerne. Det gav strategien om, at freelancere accepterer eller afviser en dato, og i løsningen sker det via et link. Vi endte med elleve strategier, som vi samlede i fire hovedgreb, og dem kan man genfinde i vores nye proces. Skulle vi have udviklet forretningsmodellen, var næste skridt i stedet patterns, Value Proposition Canvas og en BMC TO-BE. Vi gik over i procesarbejdet, fordi det var processen, der skulle ændres.",
+   "noegle": [
+    "Prioritér først",
+    "TOWS kombinerer til strategier",
+    "Konkret eksempel W3 og T4",
+    "Elleve strategier, fire hovedgreb",
+    "Videre til procesarbejdet"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor ikke gå direkte fra SWOT til løsning?",
+     "a": "Så risikerer man at vælge den løsning, man bedst kan lide. TOWS gør det synligt, hvilke punkter løsningen svarer på."
+    }
+   ]
+  },
+  {
+   "emne": "swot",
+   "type": "kritisk",
+   "q": "Opgaven nævner omverdensanalyse sammen med SWOT. Hvor er jeres?",
+   "modelsvar": "Den har vi ikke lavet, og det er en reel svaghed. Omverdensanalysen er nævnt som et eksempel i opgaven, så det er ikke et brud på et krav. Men fagligt burde den ligge bag muligheder og trusler. Vores begrundelse for at fravælge Business Model Environment var, at vi ikke skulle ændre virksomheden. Det argument er ikke helt godt, for modellen ændrer ikke noget. Den undersøger bare omverdenen. Konsekvensen er, at vores eksterne punkter er kundens egen opfattelse. Vi har for eksempel ikke undersøgt, om det passer, at mellemstore artister er trætte af de store selskaber. Løsningen i sig selv hviler mest på interne forhold, som er bedre dokumenteret, så den falder ikke. Men strategien bag er tyndere, end den kunne have været. I dag ville jeg lave en kort analyse af branche, teknologi og regulering, før SWOT'en blev udfyldt.",
+   "noegle": [
+    "Indrøm, at den mangler",
+    "Eksempel og ikke krav i opgaven",
+    "Begrundelsen for fravalget er svag",
+    "Eksterne punkter er kundens opfattelse",
+    "Løsningen hviler mest på interne forhold"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad ville den have vist?",
+     "a": "Fx konkurrenter, alternativer til SystemOne, regler om persondata og freelanceres vilkår."
+    },
+    {
+     "q": "Hvilket punkt ville du undersøge først?",
+     "a": "O1, altså om artister faktisk søger væk fra de store selskaber."
+    }
+   ],
+   "faelde": "At bortforklare. Sig det kort, og vis konsekvensen."
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "type": "forklar",
+   "q": "Hvad er en prioriteringsmatrix, og hvordan brugte I den?",
+   "modelsvar": "En prioriteringsmatrix hjælper med at sortere punkterne fra en SWOT, fordi SWOT'en ikke selv siger, hvad der er vigtigst. Der er to slags. De interne punkter vurderer man på vigtighed og præstation. En svaghed, der er vigtig, bliver et klart indsatsområde. En styrke, der er vigtig, skal man fortsætte med. De eksterne punkter vurderer man på sandsynlighed og konsekvens. Vi brugte symboler. I Bilag 6.1 kan man se, hvad hvert symbol betyder, og i Bilag 6 sidder symbolerne på selve SWOT-sedlerne. Seks svagheder blev klare indsatsområder, blandt andet at ansvaret ikke ligger dér, hvor viden er. De vigtigste trusler var, at artisten bestemmer i sidste ende, og at fejl i datoer rammer freelancerne. De punkter brugte vi videre i TOWS'en.",
+   "noegle": [
+    "SWOT rangordner ikke",
+    "Interne: vigtighed og præstation",
+    "Eksterne: sandsynlighed og konsekvens",
+    "Symbolerne kobler Bilag 6 og 6.1",
+    "Input til TOWS"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad betyder melonen i jeres bilag?",
+     "a": "Klart indsatsområde, altså en vigtig svaghed."
+    },
+    {
+     "q": "Hvad betyder ilden?",
+     "a": "En trussel, der er meget alvorlig, men har lille sandsynlighed."
+    }
+   ],
+   "faelde": "Ikke at kunne læse sine egne symboler. Øv dem med bilaget foran dig."
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "type": "korrekt?",
+   "q": "Er jeres prioriteringsmatrix lavet rigtigt?",
+   "modelsvar": "Vi valgte de rigtige matricer og brugte akserne rigtigt. Alle punkter er vurderet. Men resultatet er ikke skarpt nok. Alle fem styrker fik samme placering, og 11 af 13 interne punkter blev vigtige. Så har man ikke rigtig prioriteret. Der er også steder, hvor vi ikke er konsekvente. W6, at værktøjerne ikke taler sammen, fik lav prioritet, men vi brugte den alligevel i TOWS'en. Og W8, at koordinatoren er uundværlig, fik også lav prioritet, men blev senere en af vores rodårsager. Det skyldes, at matricen blev lavet tidligt, og at vi ikke gik tilbage og rettede den. I dag ville vi opdatere den efter rodårsagsanalysen, skrive en kort begrundelse ved hvert punkt og højst vælge tre pr. felt.",
+   "noegle": [
+    "Rigtige matricer og akser",
+    "For mange punkter er vigtige",
+    "W6 er nedprioriteret, men brugt",
+    "W8 blev en rodårsag",
+    "Burde være opdateret"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvorfor er det et problem, at alt er vigtigt?",
+     "a": "Fordi TOWS skal bygge på få, udvalgte punkter. Ellers får man mange strategier uden retning."
+    },
+    {
+     "q": "Hvem vurderede vigtigheden?",
+     "a": "Gruppen, ud fra interviewet med koordinatoren. Ikke artister eller freelancere."
+    }
+   ]
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "type": "fordele-ulemper",
+   "q": "Hvad er fordele og ulemper ved at prioritere SWOT-punkter i en prioriteringsmatrix?",
+   "modelsvar": "Fordelen er, at man bliver nødt til at tage stilling. Uden matricen havde vi haft 23 punkter, der så lige vigtige ud. Den er hurtig at lave, og den gør det synligt for andre, hvad vi har vægtet, så de kan sige os imod. Ulempen er, at placeringen er et skøn. Der er kun to trin på hver akse, så noget, der er lidt vigtigt, og noget, der er meget vigtigt, kan ende samme sted. Vigtighed skal egentlig vurderes med kundens øjne. Vi havde kun koordinatorens beskrivelse, så vores vurdering er vores egen. Og hvis man ikke skriver begrundelser, kan ingen se, hvorfor et punkt ligger, som det gør. Det mangler hos os. Matricen er altså god til at starte en diskussion, men den er ikke et bevis.",
+   "noegle": [
+    "Tvinger til valg",
+    "Gør prioriteringen synlig",
+    "Skøn med få trin",
+    "Kundens øjne kræver kundeviden",
+    "Begrundelser mangler hos os"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan kunne man gøre den mere sikker?",
+     "a": "Lade flere personer vurdere hver for sig og tale om forskellene, og spørge kunderne."
+    }
+   ]
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "type": "opfølgning",
+   "q": "Hvad bruger man resultatet af en prioriteringsmatrix til?",
+   "modelsvar": "Man bruger det til at vælge, hvilke punkter der skal med i TOWS'en. Undervisningen siger, at man tager de to-tre vigtigste fra hvert felt og kombinerer dem. Hos os kan man se det på truslerne. T3, at artisten bestemmer, og T4, at fejl rammer freelancerne, fik højeste prioritet, og de indgår i fem af de elleve strategier. Det gav blandt andet det faste stop for runden og svaret via link. Men udvælgelsen er ikke tydelig nok, for vores TOWS viser alle SWOT-punkter og ikke kun de udvalgte. En anden brug er at gå tilbage til matricen senere. Når man har lavet BPMN og 5 Whys, ved man mere, og så kan et punkt flytte sig. Det gjorde vi ikke, men det ville have været rigtigt med for eksempel W8.",
+   "noegle": [
+    "Udvælg 2-3 punkter pr. felt til TOWS",
+    "T3 og T4 går igen i fem strategier",
+    "Udvælgelsen er ikke synlig i Bilag 7",
+    "Matricen bør opdateres med ny viden"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad gør man med de lavt prioriterede punkter?",
+     "a": "Man gemmer dem og holder øje med dem. De er ikke slettet, de er bare ikke det første, man gør noget ved."
+    }
+   ]
+  },
+  {
+   "emne": "prioriteringsmatrix",
+   "type": "kritisk",
+   "q": "GDPR står som en lille og usandsynlig trussel i jeres prioriteringsmatrix. Mener I det?",
+   "modelsvar": "Nej, ikke for den løsning, vi endte med. Punktet T5 handler om, at GDPR gælder, hvis The Bank Live automatisk læser mails i Outlook eller segmenterer mere. Læsning af mails blev nævnt i interviewet, men det blev ikke en del af løsningen. Derfor fik det lav prioritet. Men The Back Office skal gemme navn, mail og telefon på omkring 500 freelancere. Det er persondata, og sker der en fejl, rammer det både mennesker og omdømme. I dag ville jeg placere truslen som meget alvorlig. Sandsynligheden kan man gøre lille ved at styre adgangen, gemme så lidt som muligt og kunne slette igen. De krav står i vores constitution. Det viser også en generel svaghed: Vi lavede matricen én gang og opdaterede den ikke, da løsningen tog form.",
+   "noegle": [
+    "T5 handlede om mails og segmentering",
+    "Løsningen gemmer persondata",
+    "Konsekvensen er større i dag",
+    "Sandsynligheden kan sænkes med tiltag",
+    "Matricen blev ikke opdateret"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilke data gemmer I om freelancerne?",
+     "a": "Kontaktoplysninger og svar på datoer. Freelancere ser kun deres egne shows og ikke honorarer."
+    }
+   ],
+   "faelde": "At forsvare placeringen, bare fordi den står i bilaget."
+  },
+  {
+   "emne": "tows",
+   "type": "forklar",
+   "q": "Hvad er en TOWS, og hvordan er den forskellig fra en SWOT?",
+   "modelsvar": "SWOT og TOWS bruger de samme punkter, men til to forskellige ting. SWOT beskriver, hvor virksomheden står. TOWS bruger den viden til at finde ud af, hvad man skal gøre. Man stiller de interne punkter over for de eksterne og får fire felter. Styrker og muligheder giver maxi/maxi, hvor man går efter noget positivt. Svagheder og trusler giver mini/mini, hvor man beskytter sig. De to andre felter blander. Et eksempel fra os er W3 og T4. Svagheden er, at der ikke er en fast måde at tjekke, om en musiker kan. Truslen er, at en fejl i en dato kan koste en freelancer arbejde. Sammen gav de strategien, at freelanceren accepterer eller afviser datoen, og i løsningen sker det via et link. Undervisningen kalder TOWS overgangen fra AS-IS til TO-BE, og sådan brugte vi den også.",
+   "noegle": [
+    "Samme punkter, forskelligt formål",
+    "Fire felter med kombinationer",
+    "Konkret eksempel W3+T4",
+    "Overgang fra AS-IS til TO-BE"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad er maxi/mini?",
+     "a": "Man bruger en styrke til at dæmpe en trussel, fx SystemOne som eneste kilde, så ingen arbejder ud fra gamle datoer."
+    },
+    {
+     "q": "Hvor mange strategier fik I?",
+     "a": "Elleve, som vi samlede i fire hovedgreb."
+    }
+   ]
+  },
+  {
+   "emne": "tows",
+   "type": "korrekt?",
+   "q": "Er jeres TOWS-matrix lavet, som undervisningen foreskriver?",
+   "modelsvar": "I store træk ja. Hver strategi har koder, så man kan se, hvilke punkter den bygger på, og alle kobler noget internt med noget eksternt. Alle fire felter er brugt, og strategierne er konkrete. Det, vi ikke gjorde rigtigt, er udvælgelsen. Man skal tage de to-tre vigtigste punkter fra hvert felt, men vores bilag viser alle 23. Man kan godt se en slags udvælgelse, fordi otte punkter aldrig bliver brugt, men læseren skal selv regne det ud. Vi bruger også O6, som havde lavest prioritet. Og nogle af strategierne ligner mere krav til en løsning end strategi. Det sidste kan jeg forsvare, fordi vi arbejdede med én proces og ikke hele virksomheden. Udvælgelsen ville jeg lave om i dag, så kun de prioriterede punkter stod i modellen.",
+   "noegle": [
+    "Koder og kobling er i orden",
+    "Alle fire felter er brugt",
+    "Alle punkter vises, ikke 2-3 pr. felt",
+    "O6 burde ikke være brugt",
+    "Procesniveau forklarer de konkrete strategier"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilke punkter bruger I ikke?",
+     "a": "S3, S4, S5, W7, W8, T2, T5 og T8."
+    },
+    {
+     "q": "Er T2 så glemt?",
+     "a": "Nej, den er dækket indirekte. T6 henviser til den, og S1+T6 handler om at bevare relationen."
+    }
+   ]
+  },
+  {
+   "emne": "tows",
+   "type": "fordele-ulemper",
+   "q": "Hvad er styrken og svagheden ved at bruge TOWS?",
+   "modelsvar": "Styrken er, at den bygger bro. Uden TOWS er der langt fra en liste med styrker og svagheder til en løsning. Med TOWS kan man vise, hvorfor man foreslår noget. Hvis nogen spørger, hvorfor vi flytter afstemningen af hold til produktionen, kan jeg pege på W2, at ansvaret ikke ligger dér, hvor viden er, og på T3, at artisten bestemmer holdet. Svagheden er, at TOWS arver alt fra SWOT'en. Vores eksterne punkter bygger kun på et interview, og så gør strategierne det også. Den rangordner heller ikke. Vi fik elleve strategier, men modellen siger ikke, hvilken der giver mest, hvad den koster, eller hvem der skal gøre det. Derfor måtte vi selv samle dem i fire hovedgreb, og man burde også have vurderet effekt og indsats.",
+   "noegle": [
+    "Bro fra analyse til handling",
+    "Sporbar begrundelse",
+    "Arver fejl fra SWOT",
+    "Ingen rangordning, pris eller ansvar",
+    "Fire hovedgreb som vores løsning"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan ville du rangordne dem?",
+     "a": "Et bud er effekt mod indsats. At flytte ansvaret til produktionen har stor effekt og koster mest i aftaler, ikke i kode."
+    }
+   ]
+  },
+  {
+   "emne": "tows",
+   "type": "opfølgning",
+   "q": "Hvad brugte I TOWS-strategierne til bagefter?",
+   "modelsvar": "Vi samlede de elleve strategier i fire hovedgreb, og de blev retningen for vores nye proces. Det første er at bevare den nære kontakt, så vi kun automatiserer det, der ikke koster relationen. Det andet er, at SystemOne er eneste datakilde, med CSV nu og måske et API senere. Det tredje er, at produktionen overtager afstemningen af hold, fordi de har viden. Det fjerde er, at freelancere svarer via et link, og at runden har et fast stop. Alle fire kan man finde i BPMN TO-BE. Imellem lavede vi BPMN AS-IS, spildanalyse og 5 Whys, som viste, hvor problemerne lå i detaljer. I undervisningen kunne man også gå videre til patterns, Value Proposition Canvas og en BMC TO-BE. Det ville vi have gjort, hvis forretningsmodellen skulle ændres.",
+   "noegle": [
+    "Fire hovedgreb",
+    "Genfindes i BPMN TO-BE",
+    "AS-IS, spild og 5 Whys gav detaljerne",
+    "Alternativ vej: patterns, VPC, BMC TO-BE"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilket hovedgreb er vigtigst?",
+     "a": "At afstemningen flyttes til produktionen, fordi det løser forskellen mellem ansvar og viden. Uden det hjælper systemet kun lidt."
+    }
+   ]
+  },
+  {
+   "emne": "tows",
+   "type": "kobling",
+   "q": "Vis mig den røde tråd fra ét SWOT-punkt til en funktion i jeres løsning.",
+   "modelsvar": "Jeg tager W2. Svagheden er, at ansvaret ikke ligger dér, hvor viden er: Koordinatoren ejer processen, men produktionen kender holdene. I prioriteringsmatricen blev det et klart indsatsområde. I TOWS'en koblede vi den med T3, at artisten i sidste ende bestemmer holdet. Det gav strategien om at flytte afstemningen af hold til produktionen, mens administrationen beholder datoer og honorarer. Vores 5 Whys støttede det senere, for rodårsagen var, at holdet først bliver afstemt, når planen er lavet, og af andre end dem, der laver den. I TO-BE-processen er det nu den produktionsansvarlige, der sender datoerne til holdet, og i The Back Office arbejder produktionen med bemandingen. Så man kan følge punktet hele vejen. Det svage led er, at vi ikke har talt med produktionen selv. Derfor skal det afprøves med dem, før det tages i brug.",
+   "noegle": [
+    "W2 som udgangspunkt",
+    "Klart indsatsområde i matricen",
+    "W2+T3 i TOWS",
+    "5 Whys støtter fundet",
+    "Produktionen er ansvarlig i TO-BE",
+    "Forbehold: produktionen er ikke interviewet"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad hvis produktionen siger nej?",
+     "a": "Så falder den vigtigste del af løsningen. Derfor er aftalen om ansvar vigtigere end selve systemet."
+    }
+   ],
+   "faelde": "At springe led over. Sig koderne højt, så eksaminator kan følge med i bilagene."
+  },
+  {
+   "emne": "moscow",
+   "type": "forklar",
+   "q": "I brugte MoSCoW til at vælge metoder. Hvad er MoSCoW, og hvordan gjorde I?",
+   "modelsvar": "MoSCoW er en måde at prioritere på. Man deler ting op i fire grupper. Must skal med, ellers er det mislykket. Should er vigtigt, men kan undværes i en periode. Could er rart at have. Won't er det, man bevidst ikke tager med denne gang. Den bruges mest til krav til systemer, og det gør vi også i kravspecifikationen. Men vi brugte den først til at vælge analysemetoder, fordi vi ikke kunne nå dem alle. Vi lagde for eksempel BMC, SWOT og TOWS, BPMN, SIPOC og gap-analyse i Must. I Won't lagde vi blandt andet Business Model Patterns, Industri 4.0 og Value Proposition Canvas. Det gav en god diskussion i gruppen om, hvad vi egentlig skulle bruge hver metode til. Den sværeste var digital modenhed mod Value Proposition Canvas, og dér spurgte vi også kunden.",
+   "noegle": [
+    "Fire grupper",
+    "Normalt til krav",
+    "Brugt til at vælge metoder",
+    "Eksempler på Must og Won't",
+    "Tvivlen om VPC"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad betyder Won't?",
+     "a": "Ikke med denne gang. Det er et bevidst fravalg og ikke et nej for altid."
+    }
+   ]
+  },
+  {
+   "emne": "moscow",
+   "type": "korrekt?",
+   "q": "Har I brugt MoSCoW rigtigt?",
+   "modelsvar": "Delvist. Det, der er godt, er, at vi viser vores fravalg og kan forklare dem. Men vi bruger kun to af de fire grupper. Should og Could er tomme. Så er det i praksis en ja/nej-liste, og man mister det, der er særligt ved MoSCoW, nemlig at graduere. Der står heller ingen kriterier på tavlen, så man kan ikke se, hvorfor en metode er Must. Og nogle metoder mangler helt, for eksempel spildanalysen, som vi endte med at bruge. I dag ville jeg skrive kriterierne på: Hjælper metoden med problemet? Kan vi få data til den? Når vi det? Så ville Business Model Environment nok være landet i Should, fordi den ville have styrket vores SWOT. Resultatet var brugbart, men metoden kunne være brugt bedre.",
+   "noegle": [
+    "Synlige fravalg er godt",
+    "Should og Could er tomme",
+    "Kriterier mangler på tavlen",
+    "Ikke alle metoder er med",
+    "Hvad jeg ville gøre i dag"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvilken metode ville du sætte i Should?",
+     "a": "Business Model Environment, fordi muligheder og trusler ellers kun bygger på interviewet."
+    }
+   ],
+   "faelde": "At forklare de tomme kolonner væk. Sig i stedet, hvad de burde have indeholdt."
+  },
+  {
+   "emne": "moscow",
+   "type": "fordele-ulemper",
+   "q": "Hvilke fordele og ulemper har MoSCoW sammenlignet med andre måder at prioritere på?",
+   "modelsvar": "Den største fordel er, at alle forstår den. Man kan sidde med en kunde og snakke om, hvad der skal med, uden at forklare en masse teori. Den gør også fravalg tydelige, fordi Won't er en gruppe for sig. Det var nyttigt for os, for nu kan vi forklare, hvorfor vi ikke brugte en bestemt model. Ulempen er, at grupperne ikke siger hvorfor. En prioriteringsmatrix viser to akser, for eksempel vigtighed og præstation, så begrundelsen er synlig. Det gør MoSCoW ikke, medmindre man skriver kriterierne ned. En anden ulempe er, at alt let ender i Must, fordi alle synes, deres eget krav er vigtigt. Der er heller ingen rækkefølge inde i Must. Så MoSCoW er god til at aftale omfang, men den kræver, at man selv holder fast i kriterierne.",
+   "noegle": [
+    "Let at forstå",
+    "Fravalg er synlige",
+    "Viser ikke begrundelsen",
+    "Alt ender let i Must",
+    "Sammenlign med matrix på to akser"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvordan undgår man, at alt bliver Must?",
+     "a": "Man spørger, om leverancen er ubrugelig uden. Hvis ikke, er det ikke Must."
+    }
+   ]
+  },
+  {
+   "emne": "moscow",
+   "type": "opfølgning",
+   "q": "Hvad skal man gøre, når MoSCoW-listen er lavet?",
+   "modelsvar": "Man skal bruge den aktivt og ikke bare lægge den væk. Hos os viste listen, hvilke metoder vi skulle bruge, og BPM's fire trin gav rækkefølgen: BMC, SWOT og SIPOC først, så BPMN og til sidst analyserne. Når det er krav, følger prioriteten med hvert krav, så man ved, hvad der skal bygges først. Man skal også tage listen op igen, når man lærer noget nyt. Det kunne vi have gjort bedre. Da vi havde lavet SWOT'en, kunne vi se, at vi manglede viden om omverdenen. Der burde vi være gået tilbage og have flyttet Business Model Environment op. Det samme gælder krav: Hvis omfanget ændrer sig, skal prioriteterne rettes, ellers passer listen ikke med det, man leverer. Så næste skridt er at bruge listen, følge op og opdatere.",
+   "noegle": [
+    "Listen skal bruges aktivt",
+    "Prioritet følger kravene",
+    "Opdateres ved ny viden",
+    "Business Model Environment som eksempel"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvor bruger I ellers MoSCoW?",
+     "a": "I kravspecifikationen i Bilag 15, hvor hvert krav har en prioritet."
+    }
+   ]
+  },
+  {
+   "emne": "moscow",
+   "type": "kritisk",
+   "q": "I brugte MoSCoW til at vælge analysemetoder og lod kundens interesse afgøre, om Value Proposition Canvas skulle med. Er det en god måde at vælge metode på?",
+   "modelsvar": "Ikke hvis det står alene. En metode skal vælges, fordi den passer til problemet. Vi var uenige i gruppen, og derfor tog vi spørgsmålet med til interviewet. Koordinatoren var mest interesseret i digital modenhed. Det er relevant at lytte til, for det er dem, der skal bruge resultatet. Men det stærkere argument er fagligt: Value Proposition Canvas undersøger, om et tilbud passer til kundens behov. The Bank Lives tilbud til artisterne skulle ikke ændres. Problemet lå i en intern proces. Digital modenhed viste derimod, hvor langt de var, og gjorde det muligt at lave en gap-analyse. Vi mistede noget ved fravalget. Et canvas med freelanceren som kunde kunne have vist deres behov, og dem har vi kun beskrevet gennem koordinatoren. Så valget var rimeligt, men begrundelsen i rapporten er tyndere, end den burde være.",
+   "noegle": [
+    "Metode følger problem",
+    "Kundens interesse er relevant, men ikke nok",
+    "Problemet lå i processen",
+    "Digital modenhed førte til gap-analysen",
+    "Tabet: freelancernes behov"
+   ],
+   "opfoelgning": [
+    {
+     "q": "Hvad ville et canvas for freelanceren vise?",
+     "a": "Fx at de vil kende deres datoer i god tid, og at de er usikre, når de ikke får svar. Det er vores antagelser, indtil vi har spurgt dem."
+    }
+   ]
+  }
+ ]
+}

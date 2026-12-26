@@ -1,0 +1,367 @@
+[
+ {
+  "fil": "Semester Pensum/Systemudvikling/_Brugerrejser_trin_for_trin_kap2_3.pdf",
+  "sider": 9,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Bogkapitler: hvad en brugerrejse er (Camilla-casen), touchpoints og de fire faser",
+  "mangler": "Scannet. OCR taber figurerne",
+  "loest": "Al tekst læst som OCR; siderne med figurer (ill. 2.1 og 3.1) er set som billede",
+  "emner": [
+   "brugerrejse"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Systemudvikling/_Bruigerrejser_trin_for_trin_kap6.pdf",
+  "sider": 8,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Fase 2: brugerrejseinterviewets fem dele, pains og gains, etnoraid, observation, service safari",
+  "mangler": "Foto på s. 46 gav volapyk i OCR",
+  "loest": "Al tekst læst som OCR; s. 46, 47 og 49 er set som billede. Fotoet viser post-its på en tidslinje",
+  "emner": [
+   "brugerrejse",
+   "dataindsamling"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Systemudvikling/Links til systemudvikling.docx",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede + net",
+  "indhold": "Linkliste til pensum og et indsat billede om domænemodeller",
+  "mangler": "Kun links",
+  "loest": "Alle links er slået op, se egne poster",
+  "emner": [
+   "kravspecifikation",
+   "domaenemodel",
+   "ibrugtagning",
+   "spec-driven"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Systemudvikling/Online Materiale.docx",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "tekst + net",
+  "indhold": "Næsten samme linkliste; nævner Geekific-videoen ved titel i stedet for URL",
+  "mangler": "Kun links; classDiagram.html giver 404",
+  "loest": "Links slået op, se egne poster",
+  "emner": [
+   "kravspecifikation",
+   "domaenemodel",
+   "ibrugtagning",
+   "spec-driven"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Systemudvikling/Slides/1. -Introduction to systems development E2026 lavo.pdf - itslearning.pdf",
+  "sider": 48,
+  "status": "læst + suppleret",
+  "metode": "OCR + set som billede + net",
+  "indhold": "Kursusintro, læringsmål A-E, SDLC, procesmodeller, UML-oversigt",
+  "mangler": "Slide 42 nævner kun navne på inkrementel, RAD, spiral, prototyping og concurrent",
+  "loest": "https://en.wikipedia.org/wiki/Software_development_process og søgeresultat fra https://cpske.github.io/ISP/resources/Software-Process-Pressman.pdf",
+  "emner": [
+   "udviklingsmetoder",
+   "domaenemodel",
+   "test-qa"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Systemudvikling/Slides/E2026 ITA Systemudvikling lek 3 kravstilling.pdf - itslearning.pdf",
+  "sider": 45,
+  "status": "læst + suppleret",
+  "metode": "OCR + set som billede + net",
+  "indhold": "Krav, use cases, Scrum, user stories, INVEST, MoSCoW, MVP, prototyper, abstraktion, AI til krav",
+  "mangler": "FURPS+ uforklaret; formentlige skrivefejl på slide 14, 17 og 30",
+  "loest": "https://en.wikipedia.org/wiki/FURPS og https://softengbook.org/chapter3; fejlene er listet i materialekortets afsnit 13",
+  "emner": [
+   "kravspecifikation",
+   "user-stories",
+   "use-cases",
+   "udviklingsmetoder",
+   "moscow",
+   "ai-udvikling",
+   "domaenemodel"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Systemudvikling/Slides/ITA systemudvikling spec driven II E2026.pdf - itslearning.pdf",
+  "sider": 18,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Plan, Tasks, Implement og Converge i Spec Kit",
+  "mangler": "Slide 9-18 gentager user story-slides fra lek 3",
+  "loest": "",
+  "emner": [
+   "spec-driven",
+   "user-stories"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Systemudvikling/Slides/ITA systeudvikling AI og case.pdf - itslearning.pdf",
+  "sider": 54,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "LLM, agenter, prompt engineering, Markdown, skills, Spec Kit og case om Bøgegårdens Ridecenter",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "ai-udvikling",
+   "spec-driven"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Systemudvikling/Slides/Lec 11 QA classic and AI.pdf - itslearning.pdf",
+  "sider": 52,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Verificering/validering, testniveauer, review, teknisk gæld, QA med AI, evals og go-live",
+  "mangler": "Tekst i figuren på slide 28 var ulæselig i OCR",
+  "loest": "Sliden er set som billede",
+  "emner": [
+   "test-qa",
+   "spec-driven",
+   "ai-udvikling",
+   "ibrugtagning"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Systemudvikling/Slides/Lec2 - sys ud - itslearning.pdf",
+  "sider": 28,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Brugerrejsens faser 0-5, persona, interview, observation, affinity diagram",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "brugerrejse",
+   "dataindsamling"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Systemudvikling/Slides/Lecture 12 domain model and ibrugtagning.pdf - itslearning.pdf",
+  "sider": 51,
+  "status": "læst",
+  "metode": "OCR + set som billede",
+  "indhold": "Domænemodel, klassediagram, database, DevOps, go-live-strategier, ITIL, vedligehold",
+  "mangler": "Diagrammerne går tabt i OCR",
+  "loest": "Slides er set som billede",
+  "emner": [
+   "domaenemodel",
+   "ibrugtagning",
+   "devops"
+  ]
+ },
+ {
+  "fil": "Semester Pensum/Systemudvikling/UML Distilled 3rd Edition p80-84.pdf",
+  "sider": 5,
+  "status": "læst + suppleret",
+  "metode": "tekst + set som billede + net",
+  "indhold": "Slut på kap. 8 (deployment), hele kap. 9 (use cases), start på kap. 10 (tilstandsdiagrammer)",
+  "mangler": "Kap. 8 og 10 er afkortet. Filnavnet siger s. 80-84, PDF'ens egne sidetal er 79-83",
+  "loest": "UML-diagrammer suppleret med https://softengbook.org/chapter4; tilstandsdiagram kun forklaret kort",
+  "emner": [
+   "use-cases",
+   "domaenemodel"
+  ]
+ },
+ {
+  "fil": "https://softengbook.org/chapter3",
+  "sider": null,
+  "status": "læst",
+  "metode": "net",
+  "indhold": "Krav: F/NF, user stories, use cases, MVP, designsprint, A/B-test",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "kravspecifikation",
+   "user-stories",
+   "use-cases"
+  ]
+ },
+ {
+  "fil": "https://softengbook.org/chapter4",
+  "sider": null,
+  "status": "læst",
+  "metode": "net",
+  "indhold": "UML-modeller: klasse-, pakke-, sekvens- og aktivitetsdiagram",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "domaenemodel"
+  ]
+ },
+ {
+  "fil": "https://softengbook.org/chapter10",
+  "sider": null,
+  "status": "læst",
+  "metode": "net",
+  "indhold": "DevOps, versionsstyring, CI, continuous delivery/deployment, feature flags",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "devops",
+   "ibrugtagning",
+   "git"
+  ]
+ },
+ {
+  "fil": "https://www.softwaretestinghelp.com/functional-and-non-functional-requirements/",
+  "sider": null,
+  "status": "læst",
+  "metode": "net",
+  "indhold": "Forskellen på funktionelle og ikke-funktionelle krav",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "kravspecifikation"
+  ]
+ },
+ {
+  "fil": "https://www.timetac.com/en/?from_domain=early.app",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net",
+  "indhold": "Dødt MoSCoW-link: viser nu TimeTacs forside om tidsregistrering",
+  "mangler": "Den oprindelige artikel findes ikke længere på linket",
+  "loest": "Erstattet af Agile Business Consortium om MoSCoW: https://www.agilebusiness.org/?p=1907",
+  "emner": [
+   "moscow",
+   "kravspecifikation"
+  ]
+ },
+ {
+  "fil": "https://en.wikipedia.org/wiki/Domain_model",
+  "sider": null,
+  "status": "læst",
+  "metode": "net",
+  "indhold": "Domænemodel som begrebsmodel og fælles ordforråd",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "domaenemodel"
+  ]
+ },
+ {
+  "fil": "https://www.youtube.com/watch?v=M1e2XwSADDE",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net + set som billede",
+  "indhold": "Video 'Domain Model - Part A' (BigLeap Solutions, 13:02)",
+  "mangler": "Videoen er ikke afspillet; undertekster kunne ikke hentes",
+  "loest": "Titel, beskrivelse og billedet i linkdokumentet (bankeksempel) brugt; stoffet dækket af Lecture 12 og https://en.wikipedia.org/wiki/Domain_model",
+  "emner": [
+   "domaenemodel"
+  ]
+ },
+ {
+  "fil": "https://www.youtube.com/watch?v=sN2_CoB_kbw",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net",
+  "indhold": "Video 'UML Class and Object Diagrams' om association, aggregering og komposition (Geekific, 9:40)",
+  "mangler": "Videoen er ikke afspillet; undertekster kunne ikke hentes",
+  "loest": "Titel, kapitler og forfatterens rettelse læst; stoffet dækket af https://www.tutorialspoint.com/uml/uml_association_vs_aggregation_vs_composition.htm",
+  "emner": [
+   "domaenemodel"
+  ]
+ },
+ {
+  "fil": "https://github.com/github/spec-kit/blob/main/spec-driven.md",
+  "sider": null,
+  "status": "læst",
+  "metode": "net",
+  "indhold": "Idéen bag spec-driven development, skabeloner og constitutionens ni artikler",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "spec-driven"
+  ]
+ },
+ {
+  "fil": "https://github.com/github/spec-kit",
+  "sider": null,
+  "status": "læst",
+  "metode": "net",
+  "indhold": "Spec Kits README: workflow, kommandoer og udvidelser",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "spec-driven"
+  ]
+ },
+ {
+  "fil": "https://agilemodeling.com/artifacts/classDiagram.htm",
+  "sider": null,
+  "status": "læst",
+  "metode": "net",
+  "indhold": "Klassediagrammer: associationer, arv, aggregering, komposition",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "domaenemodel"
+  ]
+ },
+ {
+  "fil": "https://agilemodeling.com/artifacts/classDiagram.html",
+  "sider": null,
+  "status": "dublet",
+  "metode": "net",
+  "indhold": "Variant af linket ovenfor i Online Materiale.docx",
+  "mangler": "Giver 404",
+  "loest": "Samme side findes på https://agilemodeling.com/artifacts/classDiagram.htm",
+  "emner": [
+   "domaenemodel"
+  ]
+ },
+ {
+  "fil": "https://www.youtube.com/watch?v=jfYJywPBZM8",
+  "sider": null,
+  "status": "læst + suppleret",
+  "metode": "net",
+  "indhold": "Kilde på AI-slides, slide 14: AI-agent forklaret som en person",
+  "mangler": "Videoen er ikke afspillet; undertekster kunne ikke hentes",
+  "loest": "Titel og beskrivelse læst; figuren er set på slide 14, og stoffet dækkes af slide 11-22",
+  "emner": [
+   "ai-udvikling"
+  ]
+ },
+ {
+  "fil": "https://www.infoq.com/minibooks/scrum-xp-from-the-trenches-2/",
+  "sider": null,
+  "status": "kunne ikke afklares",
+  "metode": "net",
+  "indhold": "Kilde på lek 3, slide 15: bogen Scrum and XP from the Trenches",
+  "mangler": "Kun titlen er bekræftet, bogen er ikke læst",
+  "loest": "Slidets tekst om korte og lange sprints er læst og dækker det, der bruges i kurset",
+  "emner": [
+   "udviklingsmetoder"
+  ]
+ },
+ {
+  "fil": "https://www.codeproject.com/Articles/1156196/Code-Review-Checklist",
+  "sider": null,
+  "status": "kunne ikke afklares",
+  "metode": "net",
+  "indhold": "Kilde på Lec 11, slide 28: hvad en reviewer kigger efter",
+  "mangler": "Siden gav intet læsbart indhold",
+  "loest": "Figurerne er læst direkte på slide 28",
+  "emner": [
+   "test-qa"
+  ]
+ },
+ {
+  "fil": "https://www.slideshare.net/MikelRaj/ooad-unit-i-uml-diagrams",
+  "sider": null,
+  "status": "kunne ikke afklares",
+  "metode": "net",
+  "indhold": "Kilde på introen, slide 45: gyngetegningen",
+  "mangler": "Adressen er usikker i OCR og gav intet læsbart indhold",
+  "loest": "Tegningen er set på slide 45",
+  "emner": [
+   "domaenemodel"
+  ]
+ }
+]

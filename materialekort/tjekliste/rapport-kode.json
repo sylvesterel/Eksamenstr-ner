@@ -1,0 +1,561 @@
+[
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 15 - Kravspecifikationer.pdf",
+  "sider": 8,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Krav A1-A9, T1-T16, F1-F26 og I1-I26 med kilde, bruger og MoSCoW-prioritet",
+  "mangler": "Side 8 er tom",
+  "loest": "Kontrolleret at side 8 ikke har indhold; hvert krav holdt op mod koden på main",
+  "emner": [
+   "kravspecifikation",
+   "moscow",
+   "kvalitetsattributter"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 18 - Kvalitetsattributter.pdf",
+  "sider": 2,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Effektivitet, korrekthed og gennemsigtighed med scenarier og mål",
+  "mangler": "Ingen baseline; rest af AI-tekst i dokumentet",
+  "loest": "Beskrevet som kritikpunkt i kortet",
+  "emner": [
+   "kvalitetsattributter"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Bilagsmappe - aflevering/Bilag 26 + 27 - Arkitekturdiagrammer.pdf",
+  "sider": 2,
+  "status": "læst",
+  "metode": "set som billede",
+  "indhold": "AS-IS- og TO-BE-arkitekturdiagram",
+  "mangler": "Diagrammet afviger fra koden på flere punkter",
+  "loest": "Sammenholdt med docker-compose.yml, Dockerfile og koden på main",
+  "emner": [
+   "arkitektur-grundbegreber",
+   "lagdelt",
+   "docker"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/(rod: README, CLAUDE.md, Makefile, docker-compose.yml, .env.example m.m.)",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Opstart, Compose med fem services og make-kommandoer",
+  "mangler": "Den lokale .env er ikke gengivet, da den kan rumme hemmeligheder",
+  "loest": ".env.example og Makefile viser variablerne",
+  "emner": [
+   "docker",
+   "git",
+   "ibrugtagning"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/.github/workflows",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "CI: make up, lint, test og down ved push til main og pull request",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "test-qa",
+   "git",
+   "docker"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/.specify/memory",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Constitution 3.0.0 og dens historik i Git (1.2.0 til 3.0.0)",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "spec-driven",
+   "ai-udvikling"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/.specify (scripts, templates, workflows, integrations)",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Spec Kit 1.2.3 (installeret 2.12.2026): scripts, skabeloner til spec/plan/tasks/checkliste, workflow specify → godkend → plan → godkend → tasks → implement. Uændrede standardfiler",
+  "mangler": "",
+  "loest": "Alle filer er læst. Skabelonen siger, at tests er valgfrie; gruppen gjorde dem til krav i constitution VI",
+  "emner": [
+   "spec-driven"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/.claude/skills",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Ti Spec Kit-kommandoer. Specify = hvad og hvorfor, Clarify = højst 5 spørgsmål, Analyze retter intet, Implement følger tasks, Converge må kun tilføje nye opgaver",
+  "mangler": "",
+  "loest": "Alle kommandofiler er læst",
+  "emner": [
+   "spec-driven",
+   "ai-udvikling"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "app.js (middleware-rækkefølge) og server.js (opstart)",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "openapi",
+   "sikkerhed"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src/config",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Miljøvariabler, login-grænser og frister",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "sikkerhed"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src/db",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Forbindelsespulje, transaktioner og migrationskørsel",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "dataarkitektur"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src/http",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Session, adgangskontrol, fejlformat og log ud",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "sikkerhed",
+   "rest",
+   "api-kontrakt"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src/auth",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Udviklingslogin for medarbejdere og engangskode for freelancere",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "sikkerhed"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src/bootstrap",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Opretter første administrator",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "ibrugtagning"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src/artists",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Artister, setups, agent, produktionsansvarlig og artistimport",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "rest"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src/import",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Fælles fillæsning, CSV/XLSX og grænser",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "sikkerhed",
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src/shows",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Shows, ændringer, rettelser, tjek-up, mærker og manglende shows",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "rest"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src/shows/import",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Showimport: læsning, matchning, plan, token og godkendelse",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "dataarkitektur",
+   "lagdelt",
+   "kvalitetsattributter"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src/rounds",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Ugens runde i syv trin, overflytning og historik",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "bpmn",
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src/staffing",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Bemanding, svar og svar-links",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt",
+   "sikkerhed"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src/tasks",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Afledte opgaver med ansvarlig og frist",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src/users",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Medarbejdere, freelancere og sletning",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "sikkerhed",
+   "rest"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src/settings",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Ansvarlig koordinator",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "rest"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src/mail",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Mailafsendelse og skabeloner",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "ibrugtagning"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/src/repositories",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Datalaget: al SQL",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "dataarkitektur",
+   "lagdelt"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/migrations",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "21 migrationer: tabeller, nøgler, constraints og indekser",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "dataarkitektur"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/baseline",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Testdata, der køres gennem de rigtige services",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "ibrugtagning"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend (rod: openapi.yaml, Dockerfile, package.json)",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "API-kontrakt (OpenAPI 3.0.3), image og afhængigheder",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "openapi",
+   "api-kontrakt",
+   "docker"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/backend/test",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "28 testfiler med 402 tests plus hjælpefiler og testfiler (CSV/XLSX)",
+  "mangler": "",
+  "loest": "Alle testfiler er læst. Testene er ikke kørt, fordi stakken ikke måtte startes; antallet er talt i koden og stemmer med gruppens egen notering 402/402",
+  "emner": [
+   "test-qa"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/db",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Init-script (testdatabase) og script, der tømmer databasen",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker",
+   "dataarkitektur"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/frontend/src",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Routing, API-kald, listehentning og formatering",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "rest",
+   "arkitektur-grundbegreber"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/frontend/src/auth",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Login-visninger og sideværn",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "sikkerhed"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/frontend/src/components",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Fælles komponenter og rundens trin",
+  "mangler": "Læst uden CSS-klasser",
+  "loest": "Styling har ingen betydning for eksamensstoffet",
+  "emner": [
+   "arkitektur-grundbegreber"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/frontend/src/pages",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Alle sider pr. rolle",
+  "mangler": "Læst uden CSS-klasser",
+  "loest": "Styling har ingen betydning for eksamensstoffet",
+  "emner": [
+   "brugerrejse",
+   "arkitektur-grundbegreber"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/frontend (rod: vite.config.js, Dockerfile) og frontend/public",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Proxy til backend, image og logoer",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "docker",
+   "netvaerk"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/specs/001-back-office-foundation",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Fundament: Docker, database, login, artister og artistimport. 72 opgaver i tasks.md, alle afkrydset",
+  "mangler": "",
+  "loest": "Alle filer er læst",
+  "emner": [
+   "spec-driven"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/specs/002-shows",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Shows, import, rettelser og ugens runde. 83 opgaver i tasks.md, alle afkrydset; de sidste 17 er en rettelsesrunde lavet uden plan",
+  "mangler": "",
+  "loest": "Alle filer er læst",
+  "emner": [
+   "spec-driven"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/specs/003-bemanding",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Bemanding, svar og svar-link",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "spec-driven"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/specs/004-overblik-og-historik",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Overblik, spring over, historik og store lister",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "spec-driven"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/specs/005-agentsektioner-og-print",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Afsendelse pr. agent, print og overtagelse",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "spec-driven"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/specs/006-rettelser-efter-afklaring",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Rettelser efter mødet 11.12, bl.a. mærker (FR-005)",
+  "mangler": "",
+  "loest": "",
+  "emner": [
+   "spec-driven"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/docs/design/mockup",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Designreference lavet før frontenden: farver, logo og loginflow. Viser mail-link til freelancere, som blev til en engangskode",
+  "mangler": "",
+  "loest": "Alle filer er læst. Loginvideoen er bevidst udeladt af repoet (står i mockuppens README)",
+  "emner": [
+   "brugerrejse"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office/testdata",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Testudtræk: ét ark, 15 kolonner, 224 shows, uens klokkeslæt (20.00, 17:00, TBC) og bevidste konflikter med delte musikere samme dag",
+  "mangler": "",
+  "loest": "Alle rækker er læst ud af filen",
+  "emner": [
+   "test-qa"
+  ]
+ },
+ {
+  "fil": "Eksamens Opgave/Eksamens Produkt - The Back Office (branch forsvar-systemone-api)",
+  "sider": null,
+  "status": "læst",
+  "metode": "tekst",
+  "indhold": "Demo efter afleveringen: falsk SystemOne-API, webhook, automatisk runde",
+  "mangler": "Ikke en del af afleveringen; stakken er ikke kørt",
+  "loest": "Backend, Compose, README og den falske SystemOne er læst som forskel til main",
+  "emner": [
+   "rest",
+   "sikkerhed",
+   "api-kontrakt"
+  ]
+ }
+]
